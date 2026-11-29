@@ -3,10 +3,11 @@
     "id": "m3b-24-29",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "The ondol is a traditional Korean heating system that has {1|been used} for over a thousand years. Instead of warming the air, ondol heats the floor from below. A fire is built in a furnace outside the room, and hot smoke {2|passes} through channels under a stone floor. The stones store the heat and release it slowly, so the room stays warm for hours. People sit, eat, and sleep on the warm floor, which is why Koreans take off their shoes before {3|enter} a house. Today, modern ondol uses hot water pipes instead of smoke, but the basic idea {4|remains} the same. Many foreign visitors are surprised {5|to find} that a warm floor can feel so comfortable.",
+    "passage": "Have you ever wondered why most manhole covers on city streets are round? One good reason is a simple fact of geometry. A circle has the same width in every direction, so a round cover cannot fall through the hole {1|beneath} it, no matter how it is turned. A square cover, by contrast, could slip through if it were held up along the diagonal, {2|which} is longer than any side. Safety is not the only advantage. A heavy round lid can be rolled along the ground instead of {3|carry} by two workers. It also does not need to be turned to a particular angle before it {4|is put} back in place. The pipes below are often round themselves, since that shape resists the pressure of the surrounding soil well. Not every cover in the world is a circle, and square or rectangular ones are common where the opening is small or {5|shallow}. Still, the next time you step over a round one, you will know that someone chose its shape for a reason.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "온돌은 천 년이 넘게 쓰여 온 한국의 전통 난방 방식이다. 온돌은 공기를 데우는 대신 바닥을 아래에서 데운다. 방 밖의 아궁이에서 불을 때면 뜨거운 연기가 돌바닥 밑의 통로를 지나간다. 돌은 열을 저장했다가 천천히 내보내서 방은 몇 시간 동안 따뜻하게 유지된다. 사람들은 따뜻한 바닥에 앉고 먹고 자는데 그래서 한국인은 집에 들어가기 전에 신발을 벗는다. 오늘날 현대의 온돌은 연기 대신 온수 관을 쓰지만 기본 개념은 같다. 많은 외국인 방문객은 따뜻한 바닥이 그렇게 편안할 수 있다는 것을 알고 놀란다.",
-    "why": "전치사 before 뒤에는 동명사가 와야 하므로 enter가 아니라 entering이어야 합니다.",
+    "translation": "도시 거리의 맨홀 뚜껑 대부분이 왜 둥근지 궁금한 적 있는가? 좋은 이유 하나는 간단한 기하학 사실이다. 원은 모든 방향의 너비가 같아, 둥근 뚜껑은 어떻게 돌려도 아래 구멍으로 빠질 수 없다. 반면 네모 뚜껑은 어느 변보다 긴 대각선을 따라 세우면 빠질 수 있다. 안전만이 장점은 아니다. 무거운 둥근 뚜껑은 두 일꾼이 드는 대신 땅에 굴릴 수 있다. 제자리에 놓기 전에 특정 각도로 돌릴 필요도 없다. 아래의 관도 흔히 둥근데, 그 모양이 주위 흙의 압력에 잘 견디기 때문이다. 세계의 모든 뚜껑이 원은 아니며, 구멍이 작거나 얕은 곳에는 네모나 직사각형이 흔하다. 그래도 다음에 둥근 것을 넘어설 때, 누군가 이유가 있어 그 모양을 골랐음을 알 것이다.",
+    "why": "'두 일꾼에게 들리는 대신'이라는 수동의 뜻이고 전치사 뒤이므로 ③ carry는 being carried여야 합니다.",
     "optionNotes": [
-      "현재완료 수동태 has been used입니다.",
-      "단수 주어 smoke에 맞는 passes입니다.",
-      "정답(틀린 것). 전치사 뒤이므로 entering이어야 합니다.",
-      "단수 주어 idea에 맞는 remains입니다.",
-      "감정의 원인을 나타내는 to부정사입니다."
+      "'~아래의' 전치사 beneath는 맞습니다.",
+      "diagonal을 받는 관계대명사 which는 맞습니다.",
+      "정답(틀림). being carried입니다.",
+      "주어 it에 맞는 수동 is put은 맞습니다.",
+      "is의 보어로 small과 나란한 shallow는 맞습니다."
     ],
-    "trap": "before를 접속사로 착각해 동사원형을 쓰기 쉽습니다.",
-    "tip": "전치사 뒤에는 명사 또는 동명사가 옵니다."
+    "trap": "instead of 뒤에는 동명사가 오며 뒤의 by를 확인하세요.",
+    "tip": "전치사 뒤의 형태와 능동·수동을 보세요."
   },
   {
     "id": "m3b-24-30",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Laughter is a natural way to {1|express} joy, but it also does much more. When we laugh, our bodies release chemicals that make us feel good and {2|reduce} stress. Even a forced laugh can improve our mood. Laughing together also helps people build trust, which is why friends often laugh more than strangers. Interestingly, we laugh about thirty times more often in a group than when we are alone. Babies begin to laugh at around four months old, even before they learn to speak, which suggests that laughter is {3|instinctive}. Doctors in some hospitals now use laughter therapy to help patients {4|recover} faster. Of course, laughing cannot cure every problem, but it can make difficult times {5|harder}.",
+    "passage": "People have carried plants and animals across oceans for centuries, sometimes on purpose and sometimes by accident. Most newcomers fail to survive or remain {1|harmless}. A few, however, spread rapidly and cause serious trouble. In their original homes they were held in check by diseases, competitors, and animals that ate them. In the new place these controls are often {2|missing}. Local species, which have never met the stranger, may have no defense. A snake accidentally brought to an island can empty the forest of birds, and a fast-growing vine can {3|smother} native trees by cutting off their light. Removing an invader once it is established is slow and costly. It is far {4|cheaper} to stop it from arriving or to act while its numbers are still small. That is why many countries inspect luggage and cargo, and ask travelers not to carry fruit or seeds. These rules may feel annoying, but they are {5|useless} protections for places that cannot easily be repaired.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "웃음은 기쁨을 표현하는 자연스러운 방법이지만 그 이상의 일도 한다. 우리가 웃으면 몸은 기분을 좋게 하고 스트레스를 줄이는 물질을 내보낸다. 억지웃음도 기분을 좋게 할 수 있다. 함께 웃는 것은 사람들이 신뢰를 쌓도록 돕기도 하는데 그래서 친구들은 흔히 낯선 사람보다 더 많이 웃는다. 흥미롭게도 우리는 혼자 있을 때보다 무리 속에서 약 서른 배 더 자주 웃는다. 아기는 말을 배우기도 전인 생후 약 넉 달에 웃기 시작하는데 이는 웃음이 본능적임을 시사한다. 일부 병원의 의사들은 이제 환자가 더 빨리 회복하도록 돕는 웃음 치료를 쓴다. 물론 웃음이 모든 문제를 고칠 수는 없지만 힘든 시기를 더 견딜 만하게 만들 수 있다.",
-    "why": "웃음의 좋은 효과를 말하는 흐름이므로 힘든 시기를 '더 견딜 만하게(easier)' 만든다는 의미여야 하고 harder는 부적절합니다.",
+    "translation": "사람은 수 세기 동안 일부러 또는 우연히 동식물을 대양 너머로 날랐다. 새로 온 것 대부분은 살아남지 못하거나 해가 없다. 그러나 몇몇은 빠르게 퍼져 심각한 말썽을 일으킨다. 본고장에서는 병, 경쟁자, 그것을 먹는 동물이 억제했다. 새 곳에는 이런 제어가 흔히 없다. 낯선 것을 만난 적 없는 토착종은 방어가 없을 수 있다. 우연히 섬에 들어온 뱀은 숲의 새를 비울 수 있고, 빨리 자라는 덩굴은 빛을 가려 토착 나무를 질식시킬 수 있다. 자리 잡은 침입자를 없애는 것은 느리고 비싸다. 오지 못하게 막거나 수가 아직 적을 때 조치하는 것이 훨씬 싸다. 그래서 많은 나라가 짐과 화물을 검사하고 여행자에게 과일이나 씨를 가져오지 말라고 한다. 이 규칙은 성가시게 느껴질 수 있지만 쉽게 고칠 수 없는 곳을 위한 쓸모없는 보호이다.",
+    "why": "규칙이 필요한 보호라는 흐름이므로 ⑤ useless는 valuable이어야 합니다.",
     "optionNotes": [
-      "기쁨을 표현한다는 의미로 express가 알맞습니다.",
-      "스트레스를 줄인다는 의미로 reduce가 알맞습니다.",
-      "말을 배우기 전에도 웃으므로 instinctive가 알맞습니다.",
-      "더 빨리 회복한다는 의미로 recover가 알맞습니다.",
-      "정답(부적절). 웃음의 긍정적 효과이므로 easier여야 합니다."
+      "대부분 '해가 없다'는 harmless입니다.",
+      "새 곳에 제어가 '없다'는 missing입니다.",
+      "나무를 '질식시킨다'는 smother입니다.",
+      "막는 것이 '더 싸다'는 cheaper입니다.",
+      "정답(부적절). 귀중한(valuable) 보호여야 합니다."
     ],
-    "trap": "앞의 'cannot cure every problem'에 이끌려 부정적 방향을 고르기 쉽습니다.",
-    "tip": "'but it can ~'는 앞의 한계와 대비되는 긍정적 효과를 나타냅니다."
+    "trap": "'annoying' 뒤의 'but'을 놓치지 마세요.",
+    "tip": "'but' 뒤에는 긍정 평가가 옵니다."
   },
   {
     "id": "m3b-24-31",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In the 1920s, a psychologist named Bluma Zeigarnik noticed that waiters could remember complicated orders perfectly while the meals were being served, but forgot them once the customers had paid. She tested this idea in the laboratory. She asked people to complete simple puzzles but interrupted some of them before they could finish. Later, the participants remembered the interrupted tasks about twice as well as the completed ones. This is called the Zeigarnik effect. She published her findings in 1927, and many students still experience it today when they stop studying in the middle of a chapter. It suggests that an unfinished task creates mental tension that keeps it active in our minds until it is completed. This is why we tend to think about __________.",
+    "passage": "We might expect our memory of an unpleasant experience to add up every minute of it, so that a longer one is always remembered as worse. Experiments suggest otherwise. In one, volunteers held a hand in painfully cold water for sixty seconds. On another occasion they did the same and then kept the hand in for thirty seconds more, while the water was warmed just slightly. The second trial contained all the discomfort of the first, plus some extra. Yet when asked which one they would rather repeat, many chose the longer one. Looking back, people seem to give special weight to the most intense moment and to how things ended, while paying surprisingly little attention to how long it all lasted. The same pattern can shape how we recall a holiday, a concert, or a school year. It suggests that the memory we later consult is not a full recording but a summary in which __________.",
     "options": [
-      "tasks that we have already finished and checked",
-      "things we started but have not finished yet",
-      "problems that other people have solved for us",
-      "stories that we heard a very long time ago",
-      "plans that we will never carry out in our lives"
+      "every second of the experience is counted with equal care",
+      "the peak and the ending count far more than the length",
+      "the longest events are always judged to be the worst ones",
+      "pleasant moments are forgotten before the painful ones",
+      "only the very beginning of an experience is preserved"
     ],
     "answer": 1,
-    "translation": "1920년대에 블루마 자이가르닉이라는 심리학자는 웨이터들이 식사가 나가는 동안은 복잡한 주문을 완벽하게 기억하지만 손님이 계산을 하고 나면 잊는다는 것을 알아챘다. 그녀는 이 생각을 실험실에서 시험했다. 사람들에게 간단한 퍼즐을 완성하게 하되 일부는 끝내기 전에 방해했다. 나중에 참가자들은 방해받은 과제를 완성한 과제보다 약 두 배 잘 기억했다. 이를 자이가르닉 효과라고 한다. 그녀는 1927년에 연구 결과를 발표했고 오늘날에도 많은 학생이 단원 중간에 공부를 멈출 때 이를 경험한다. 이는 끝나지 않은 과제가 마음속 긴장을 만들어 완료될 때까지 그것을 계속 활성 상태로 둔다는 것을 시사한다. 그래서 우리는 시작했지만 아직 끝내지 못한 일에 대해 계속 생각하는 경향이 있다.",
-    "why": "방해받아 끝내지 못한 과제를 더 잘 기억하므로 시작했지만 끝내지 못한 일을 계속 생각하게 됩니다.",
+    "translation": "불쾌한 경험의 기억은 모든 분을 더해, 긴 것이 늘 더 나쁘게 기억되리라 예상할 수 있다. 실험은 다르게 시사한다. 한 실험에서 지원자는 아플 만큼 찬물에 손을 60초 담갔다. 다른 때에는 똑같이 한 뒤 30초를 더 담갔고 그동안 물을 아주 조금 데웠다. 두 번째 시도는 첫 번째의 모든 불편에 더 보탠 것이었다. 그러나 어느 것을 다시 하겠느냐고 묻자 많은 이가 긴 것을 골랐다. 돌아볼 때 사람은 가장 강렬한 순간과 끝이 어땠는지에 특별한 무게를 두고, 얼마나 오래 지속되었는지는 놀라울 만큼 덜 주의하는 듯하다. 같은 양상이 휴가, 연주회, 학년을 떠올리는 방식도 빚을 수 있다. 우리가 나중에 참조하는 기억은 전체 녹화가 아니라 길이보다 절정과 끝이 훨씬 크게 계산되는 요약임을 시사한다.",
+    "why": "가장 강렬한 순간과 끝에 무게를 둔다고 했으므로 ②가 알맞습니다.",
     "optionNotes": [
-      "완성한 과제는 덜 기억된다고 했습니다.",
-      "정답. 시작했지만 아직 끝내지 못한 일입니다.",
-      "다른 사람이 해결해 준 문제는 나오지 않습니다.",
-      "오래전에 들은 이야기는 나오지 않습니다.",
-      "실행하지 않을 계획은 나오지 않습니다."
+      "길이에 덜 주의한다고 했습니다.",
+      "정답. 절정과 끝이 길이보다 중요합니다.",
+      "긴 것을 다시 고른 사람이 많았습니다.",
+      "좋은 순간을 먼저 잊는다는 말은 없습니다.",
+      "시작만 남는 것이 아닙니다."
     ],
-    "trap": "웨이터의 사례에서 '계산 후 잊음'을 놓치면 반대로 고르기 쉽습니다.",
-    "tip": "실험 결과(방해받은 과제를 두 배 잘 기억)가 결론의 근거입니다."
+    "trap": "③은 처음의 예상을 되풀이한 것입니다.",
+    "tip": "'give special weight to ~'를 보세요."
   },
   {
     "id": "m3b-24-32",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In 1941, a Swiss engineer named George de Mestral took his dog for a walk in the mountains. When he came home, he noticed that many small burrs were stuck to his pants and to the dog's fur. It took him a long time to pull them off. Curious, he examined a burr under a microscope and saw that it was covered with tiny hooks that caught on loops of fabric. After years of experiments, he invented a fastener with hooks on one side and loops on the other. He named it Velcro, and today it is used in shoes, bags, and even space suits. The word comes from the French words for velvet and hook. Many inventions like this were born when people looked closely at __________.",
+    "passage": "In the early twentieth century the British psychologist Frederic Bartlett asked people to read a folk tale from an unfamiliar culture and retell it from memory. One person's version was then given to the next, and so on down a chain. Researchers call this method serial reproduction. By the end the story had become noticeably shorter. Details that seemed strange had disappeared, and puzzling events had been replaced by ones that made sense to the readers. A canoe might turn into a boat, and a mysterious ending might acquire an ordinary cause. Nobody in the chain was trying to deceive anyone. Each was simply doing what memory does: keeping the gist and filling gaps with what seemed likely. The changes were small at each step but large when added together. Something similar can happen as a piece of news passes from friend to friend. This is one reason to go back to the earliest source when a story matters. As it travels, a message tends to be __________.",
     "options": [
-      "machines that already existed in factories",
-      "the clever solutions found in nature",
-      "the paintings of famous artists",
-      "ancient books written by scientists",
-      "tools used by doctors in hospitals"
+      "preserved word for word by everyone who happens to hear it",
+      "reshaped to fit what the people passing it on already expect",
+      "made much longer and far more mysterious every single time that it is retold",
+      "forgotten entirely before it can reach the third listener",
+      "checked against the original by each person in the chain"
     ],
     "answer": 1,
-    "translation": "1941년 스위스 기술자 조르주 드 메스트랄은 개와 함께 산으로 산책을 갔다. 집에 돌아왔을 때 그는 작은 우엉 가시가 바지와 개의 털에 많이 붙어 있는 것을 알아챘다. 그것을 떼어 내는 데 오랜 시간이 걸렸다. 호기심이 생긴 그는 현미경으로 가시를 살펴보았고 가시가 천의 고리에 걸리는 작은 갈고리로 덮여 있음을 보았다. 몇 년의 실험 끝에 그는 한쪽에는 갈고리가, 다른 쪽에는 고리가 있는 잠금 장치를 발명했다. 그는 그것을 벨크로라고 이름 붙였고 오늘날 신발, 가방, 심지어 우주복에도 쓰인다. 그 이름은 벨벳과 갈고리를 뜻하는 프랑스어에서 왔다. 이와 같은 많은 발명은 사람들이 자연에서 발견되는 영리한 해결책을 자세히 관찰했을 때 탄생했다.",
-    "why": "우엉 가시의 갈고리를 관찰해 벨크로를 발명했으므로 자연의 영리한 해결책을 관찰했을 때 탄생했습니다.",
+    "translation": "20세기 초 영국 심리학자 프레더릭 바틀릿은 사람들에게 낯선 문화의 민담을 읽고 기억으로 다시 말하게 했다. 한 사람의 판을 다음 사람에게 주고, 사슬을 따라 이어 갔다. 연구자는 이 방법을 연쇄 재생이라 부른다. 끝에는 이야기가 눈에 띄게 짧아졌다. 이상해 보이는 세부는 사라졌고, 어리둥절한 사건은 읽는 이에게 말이 되는 것으로 바뀌었다. 카누가 보트가 되고, 신비로운 결말이 평범한 원인을 얻을 수 있었다. 사슬의 누구도 속이려 하지 않았다. 각자 기억이 하는 일, 곧 요지를 지키고 그럴듯한 것으로 틈을 채웠을 뿐이다. 변화는 단계마다 작았지만 합치면 컸다. 소식이 친구에서 친구로 갈 때도 비슷한 일이 생길 수 있다. 중요한 이야기라면 가장 이른 출처로 돌아갈 이유이다. 메시지는 이동하며 전하는 사람이 이미 예상하는 것에 맞게 다시 빚어지는 경향이 있다.",
+    "why": "낯선 것이 사라지고 익숙한 것으로 바뀌었으므로 ②가 알맞습니다.",
     "optionNotes": [
-      "이미 있던 기계는 나오지 않습니다.",
-      "정답. 자연에서 발견되는 영리한 해결책입니다.",
-      "화가의 그림은 나오지 않습니다.",
-      "고대 과학서는 나오지 않습니다.",
-      "병원 도구는 나오지 않습니다."
+      "짧아지고 바뀌었습니다.",
+      "정답. 예상에 맞게 다시 빚어집니다.",
+      "짧아지고 평범해졌습니다.",
+      "끝까지 전해졌습니다.",
+      "원본 확인은 하지 않았습니다."
     ],
-    "trap": "'space suits'가 나온다고 기계나 도구(①⑤)와 연결하지 마세요.",
-    "tip": "사례(우엉 가시 → 벨크로)가 결론의 근거입니다."
+    "trap": "③은 변화의 방향이 반대입니다.",
+    "tip": "'Details that seemed strange had disappeared'를 보세요."
   },
   {
     "id": "m3b-24-33",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In many Western countries, looking someone in the eye while speaking is seen as a sign of honesty and confidence. Avoiding eye contact may seem rude or suspicious. However, in some Asian, African, and Native American cultures, looking directly into the eyes of an elder or a teacher is considered disrespectful. In these societies, people lower their eyes to show humility and respect. The same is true for gestures. A thumbs-up is friendly in many places but rude in others. Travelers who do not know about these differences may misunderstand the people they meet. Even smiling does not always carry the same message. Such small differences can easily lead to embarrassing misunderstandings. Therefore, even a simple behavior such as eye contact __________.",
+    "passage": "On a January morning in 2007, a man in a baseball cap stood near the entrance of a subway station in Washington, D.C., and played the violin for about forty-five minutes. More than a thousand people passed. Only a few stopped to listen, and his open case collected a little over thirty dollars. The player was Joshua Bell, one of the most celebrated violinists in the world, performing difficult pieces on a very valuable instrument. Concert audiences pay a great deal to hear him. It would be too simple to conclude that those commuters had no taste. They were hurrying to work, the station was noisy, and nothing told them to expect anything remarkable. A concert hall does that telling before a single note is played, with its tickets, its hushed seats, and its printed program. The experiment suggests that what we notice and value depends not only on the thing itself but also on __________.",
     "options": [
-      "can mean very different things in different cultures",
-      "has exactly the same meaning all over the whole world",
-      "is easy to learn from a single short book",
-      "should be avoided in every situation of daily life",
-      "shows that a person is always lying to others"
+      "the situation in which we happen to meet it",
+      "the amount of money that we have in our pockets",
+      "the number of years that the performer has practiced",
+      "the price that was paid to make the instrument",
+      "the length of time that the music continues to play"
     ],
     "answer": 0,
-    "translation": "많은 서구 나라에서는 말할 때 상대의 눈을 보는 것이 정직과 자신감의 표시로 여겨진다. 눈 맞춤을 피하면 무례하거나 의심스러워 보일 수 있다. 그러나 일부 아시아, 아프리카, 아메리카 원주민 문화에서는 어른이나 선생님의 눈을 똑바로 보는 것이 무례하다고 여겨진다. 이런 사회에서는 겸손과 존중을 보이려고 눈을 내리깐다. 몸짓도 마찬가지이다. 엄지를 치켜세우는 것은 많은 곳에서 친근하지만 다른 곳에서는 무례하다. 이런 차이를 모르는 여행자는 만나는 사람을 오해할 수 있다. 웃음조차 늘 같은 메시지를 전하지는 않는다. 이런 작은 차이는 쉽게 난처한 오해로 이어질 수 있다. 그러므로 눈 맞춤 같은 단순한 행동도 문화에 따라 매우 다른 의미를 가질 수 있다.",
-    "why": "서구에서는 눈 맞춤이 정직의 표시이지만 다른 문화에서는 무례이므로 문화마다 의미가 다릅니다.",
+    "translation": "2007년 1월 아침, 야구 모자를 쓴 남자가 워싱턴 D.C.의 지하철역 입구 근처에 서서 45분쯤 바이올린을 켰다. 천 명 넘게 지나갔다. 몇 사람만 멈춰 들었고, 열린 케이스에는 30달러 조금 넘게 모였다. 연주자는 세계에서 가장 칭송받는 바이올리니스트의 하나인 조슈아 벨로, 매우 귀한 악기로 어려운 곡을 연주했다. 연주회 청중은 그를 들으려 많은 돈을 낸다. 출근객에게 안목이 없다고 결론짓는 것은 너무 단순하다. 그들은 직장에 서두르고 있었고 역은 시끄러웠으며 대단한 것을 기대하라고 말하는 것이 없었다. 연주회장은 표, 조용한 좌석, 인쇄한 프로그램으로 한 음이 나기도 전에 그것을 말해 준다. 실험은 우리가 알아채고 귀하게 여기는 것이 대상 자체만이 아니라 우리가 그것을 만나는 상황에도 달려 있음을 시사한다.",
+    "why": "장소와 맥락이 기대를 만든다고 했으므로 ①이 알맞습니다.",
     "optionNotes": [
-      "정답. 문화마다 매우 다른 의미를 가집니다.",
-      "어디서나 같다는 내용은 글과 반대입니다.",
-      "책 한 권으로 쉽게 배운다는 내용은 나오지 않습니다.",
-      "모든 상황에서 피해야 한다는 내용은 나오지 않습니다.",
-      "항상 거짓말이라는 내용은 나오지 않습니다."
+      "정답. 만나는 상황입니다.",
+      "주머니 사정 이야기가 아닙니다.",
+      "연습 연수는 대상 쪽의 조건입니다.",
+      "악기 값은 대상 쪽의 조건입니다.",
+      "연주 길이가 문제가 아닙니다."
     ],
-    "trap": "서구의 의미만 보고 일반화하지 마세요. However 뒤가 핵심입니다.",
-    "tip": "대조(Western vs. other cultures)를 아우르는 결론을 고르세요."
+    "trap": "③은 연주자의 수준만 본 것입니다.",
+    "tip": "역과 연주회장의 대비를 보세요."
   },
   {
     "id": "m3b-24-34",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Scientists have long wondered why zebras have black and white stripes. Some thought that the stripes help the animals hide, but zebras are easy to see in the open savanna. A recent study found a more convincing answer. Biting flies, which spread diseases to horses and zebras, rarely land on striped surfaces. In experiments, horses wearing striped coats were bitten far less than horses wearing plain coats. The flies seem to be confused by the pattern and cannot land smoothly. The stripes work best at close range. These findings may even help farmers protect their horses and cattle. Scientists also noticed that zebras live in areas with the most biting flies. In short, the stripes of zebras most likely work as a defense against __________.",
+    "passage": "A gardener who raises young plants indoors may be puzzled by their weakness. They have had warmth, light, and water, and they have grown tall quickly. Everything seems to have gone according to plan. Yet when they are moved outside, the first breeze bends them over. Plants that have been exposed to wind grow differently. Each time the stem sways, cells respond to the stress, and over the following days the plant tends to become shorter and thicker, with stronger supporting tissue and sometimes more extensive roots. Researchers have produced a similar effect simply by brushing seedlings gently with a hand or a sheet of paper every day. A minute or two was enough to change how the plants grew. The change is not free, since material spent on a sturdy stem cannot be spent on height or leaves. Nor is more always better, for a violent storm can snap a young plant completely. Within limits, however, a sheltered life may leave a plant unprepared, because its strength __________.",
     "options": [
-      "hungry lions that hunt at night",
-      "the strong heat of the sun",
-      "the freezing cold of the winter",
-      "biting flies that carry disease",
-      "loud noises on the open savanna"
+      "is fixed in the seed and cannot be changed by anything",
+      "depends entirely on the amount of water that it receives",
+      "is destroyed by even the gentlest movement of the air",
+      "is built partly in response to the forces that push it",
+      "increases only when it is kept in complete darkness"
     ],
     "answer": 3,
-    "translation": "과학자들은 오랫동안 얼룩말이 왜 검고 흰 줄무늬를 가졌는지 궁금해했다. 일부는 줄무늬가 몸을 숨기도록 돕는다고 생각했지만 얼룩말은 탁 트인 사바나에서 쉽게 눈에 띈다. 최근 연구가 더 설득력 있는 답을 찾았다. 말과 얼룩말에게 병을 옮기는 쇠파리는 줄무늬 표면에 좀처럼 앉지 않는다. 실험에서 줄무늬 옷을 입은 말은 무늬 없는 옷을 입은 말보다 훨씬 덜 물렸다. 파리는 무늬에 혼란스러워 부드럽게 앉지 못하는 것 같다. 줄무늬는 가까운 거리에서 가장 효과적이다. 이 발견은 농부들이 말과 소를 보호하는 데에도 도움이 될 수 있다. 과학자들은 얼룩말이 쇠파리가 가장 많은 지역에 산다는 것도 알아챘다. 요컨대 얼룩말의 줄무늬는 병을 옮기는 쇠파리에 대한 방어 수단으로 작용할 가능성이 크다.",
-    "why": "쇠파리가 줄무늬에 앉지 못해 덜 물리므로 줄무늬는 병을 옮기는 쇠파리에 대한 방어입니다.",
+    "translation": "실내에서 모종을 기른 정원사는 그 약함에 어리둥절할 수 있다. 온기, 빛, 물을 받았고 빨리 키가 컸다. 모든 것이 계획대로 된 듯하다. 그런데 밖으로 옮기면 첫 산들바람에 휘어 넘어진다. 바람을 맞은 식물은 다르게 자란다. 줄기가 흔들릴 때마다 세포가 그 자극에 반응하고, 이후 며칠에 걸쳐 식물은 더 짧고 굵어지며 지탱 조직이 튼튼해지고 때로 뿌리가 넓어지는 경향이 있다. 연구자는 날마다 손이나 종이로 모종을 살살 쓰다듬는 것만으로 비슷한 효과를 냈다. 1~2분이면 식물이 자라는 방식을 바꾸기에 충분했다. 변화는 공짜가 아니어서 튼튼한 줄기에 쓴 재료는 키나 잎에 쓸 수 없다. 많을수록 좋은 것도 아니어서 사나운 폭풍은 어린 식물을 완전히 꺾을 수 있다. 그러나 한도 안에서, 가려진 삶은 식물을 준비 없이 둘 수 있는데, 힘이 부분적으로 자기를 미는 힘에 대한 반응으로 지어지기 때문이다.",
+    "why": "흔들림에 반응해 튼튼해진다고 했으므로 ④가 알맞습니다.",
     "optionNotes": [
-      "사자는 숨는다는 가설과 관련된 내용일 뿐입니다.",
-      "햇볕은 나오지 않습니다.",
-      "추위는 나오지 않습니다.",
-      "정답. 병을 옮기는 쇠파리에 대한 방어입니다.",
-      "소음은 나오지 않습니다."
+      "환경에 따라 바뀝니다.",
+      "물 이야기만이 아닙니다.",
+      "살살 흔들면 튼튼해집니다.",
+      "정답. 미는 힘에 대한 반응으로 지어집니다.",
+      "어둠 이야기가 아닙니다."
     ],
-    "trap": "'hide'라는 옛 가설을 결론으로 착각하지 마세요. 글은 더 설득력 있는 답을 제시합니다.",
-    "tip": "실험 결과(줄무늬 옷을 입은 말이 덜 물림)가 결론의 근거입니다."
+    "trap": "③은 폭풍의 예를 지나치게 넓힌 것입니다.",
+    "tip": "바람을 맞은 식물의 변화를 일반화하세요."
   },
   {
     "id": "m3b-24-35",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Writing a clear and polite email is an important skill for students, especially when they contact teachers or organizations. A good email is easy to read and gets a quick answer. ① Write a clear subject line so that the reader immediately knows what the email is about. ② Begin with a polite greeting and state your purpose in the first sentence. ③ The Amazon River is the largest river in the world by volume of water. ④ Keep the message short and organized, using separate paragraphs for different points. ⑤ Before sending, check your spelling and make sure that you have attached any necessary files.",
+    "passage": "Safe bicycle lanes can benefit a city in ways that reach well beyond the people who ride in them. When a lane is separated from traffic, many residents who were too nervous to cycle begin to try it. Parents may also feel able to let older children ride to school. ① Each trip made by bicycle instead of by car takes up less space on crowded roads and in parking areas. ② Regular riding also gives people exercise as part of an ordinary day, without a visit to a gym. ③ The first bicycles with two wheels of equal size appeared in the late nineteenth century. ④ Streets with less motor traffic tend to be quieter and to have cleaner air near the ground. ⑤ Some shopkeepers have found that customers on bicycles stop often and spend steadily over a month. The results depend on good design, because a painted line that vanishes at a busy crossing persuades few people to ride.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "분명하고 공손한 이메일을 쓰는 것은 학생에게, 특히 선생님이나 기관에 연락할 때 중요한 기술이다. 좋은 이메일은 읽기 쉽고 빠른 답을 얻는다. ① 읽는 사람이 이메일이 무엇에 관한 것인지 곧바로 알도록 분명한 제목을 써라. ② 공손한 인사로 시작하고 첫 문장에서 목적을 밝혀라. ③ 아마존강은 수량으로 세계에서 가장 큰 강이다. ④ 메시지를 짧고 체계적으로 유지하고 내용별로 문단을 나누어라. ⑤ 보내기 전에 철자를 확인하고 필요한 파일을 첨부했는지 확인하라.",
-    "why": "글은 좋은 이메일을 쓰는 요령을 이야기하는데 ③은 아마존강에 관한 별개의 이야기입니다.",
+    "translation": "안전한 자전거 길은 타는 사람을 훨씬 넘어서는 방식으로 도시에 이로울 수 있다. 길이 차량과 분리되면 겁이 나 못 타던 많은 주민이 타 보기 시작한다. 부모는 큰 아이가 자전거로 등교하게 둘 수 있다고 느낄 수도 있다. ① 차 대신 자전거로 가는 이동은 붐비는 도로와 주차장의 자리를 덜 차지한다. ② 규칙적으로 타면 체육관에 가지 않고도 일상의 일부로 운동한다. ③ 크기가 같은 두 바퀴의 첫 자전거는 19세기 후반에 나타났다. ④ 자동차가 적은 거리는 더 조용하고 지면 근처 공기가 맑은 경향이 있다. ⑤ 어떤 가게 주인은 자전거 손님이 자주 들러 한 달 동안 꾸준히 쓴다는 것을 알았다. 결과는 좋은 설계에 달려 있는데, 붐비는 건널목에서 사라지는 칠한 선은 타도록 설득하는 사람이 적기 때문이다.",
+    "why": "자전거 길의 이득을 말하는데 ③은 자전거의 역사라 흐름에서 벗어납니다.",
     "optionNotes": [
-      "제목을 쓰는 요령입니다.",
-      "인사와 목적을 밝히는 요령입니다.",
-      "정답(무관). 아마존강 이야기라 관계가 없습니다.",
-      "짧고 체계적으로 쓰는 요령입니다.",
-      "보내기 전 확인하는 요령입니다."
+      "도로 공간의 이득입니다.",
+      "건강의 이득입니다.",
+      "정답. 자전거의 역사는 무관합니다.",
+      "소음과 공기의 이득입니다.",
+      "상점의 이득입니다."
     ],
-    "trap": "앞뒤가 모두 요령이므로 중간에 낀 별개 주제를 놓치기 쉽습니다.",
-    "tip": "각 문장이 '이메일 쓰기 요령'인지 확인하세요."
+    "trap": "'bicycles'가 겹쳐도 길의 이득이 아닙니다.",
+    "tip": "도시에 주는 이득인지 확인하세요."
   },
   {
     "id": "m3b-24-36",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "The zipper seems so ordinary that we rarely think about it, but it took more than forty years to perfect. The idea began in 1893 when an American engineer named Whitcomb Judson wanted to find an easier way to fasten boots.\n(A) In 1913, a Swedish-American engineer named Gideon Sundback improved the design by adding many small interlocking teeth and a sliding piece. His version was strong and easy to use.\n(B) The zipper was first used for boots and tobacco pouches, and it became popular in clothing in the 1930s. Today, it is found on almost everything from jeans to tents.\n(C) At that time, people had to fasten their boots with long rows of buttons or hooks, which was slow and tiring. Judson's first device, which he called a clasp locker, worked, but it often popped open.",
+    "passage": "The bones of creatures that died millions of years ago can still be seen in museums. Becoming a fossil, however, is an unlikely event, which depends on a series of fortunate steps. Most living things are eaten, broken apart, or decayed until nothing recognizable remains.\n(C) First, the body must be covered quickly, for example by mud at the bottom of a lake, before animals and the weather can scatter and destroy it. Soft parts usually rot away. Hard parts such as bones, teeth, and shells have the best chance.\n(A) As more layers pile up above, the buried bones are pressed. Water seeping through the ground slowly leaves minerals in tiny spaces and may replace the original material. The shape is kept even as the substance changes.\n(B) Much later, movements of the earth lift these layers, and wind and rain wear them down. Only then may a stony bone appear at the surface, where someone has a chance to find it. If nobody passes by, it will soon be worn to dust.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 3,
-    "translation": "지퍼는 너무 평범해 보여서 거의 생각하지 않지만 완성되는 데 사십 년이 넘게 걸렸다. 이 생각은 1893년 미국 기술자 휘트컴 저드슨이 부츠를 채우는 더 쉬운 방법을 찾고 싶어 했을 때 시작되었다. (C) 당시 사람들은 긴 단추나 갈고리 줄로 부츠를 채워야 했는데 느리고 피곤했다. 저드슨이 클래스프 로커라고 부른 첫 장치는 작동했지만 자주 열려 버렸다. (A) 1913년 스웨덴계 미국인 기술자 기디언 순드백은 작은 맞물림 이빨 여러 개와 미끄러지는 조각을 더해 설계를 개선했다. 그의 버전은 튼튼하고 쓰기 쉬웠다. (B) 지퍼는 처음에 부츠와 담배 주머니에 쓰였고 1930년대에 옷에서 인기를 얻었다. 오늘날에는 청바지부터 텐트까지 거의 모든 것에서 볼 수 있다.",
-    "why": "(C) 당시 상황과 저드슨의 첫 장치 → (A) 1913년 순드백의 개선 → (B) 지퍼의 보급과 오늘날 순서입니다.",
+    "translation": "수백만 년 전 죽은 생물의 뼈를 지금도 박물관에서 볼 수 있다. 그러나 화석이 되는 것은 일련의 운 좋은 단계에 달린 드문 사건이다. 대부분의 생물은 먹히거나 부서지거나 썩어 알아볼 것이 남지 않는다. (C) 먼저 동물과 날씨가 흩고 부수기 전에, 이를테면 호수 바닥의 진흙으로 몸이 빨리 덮여야 한다. 연한 부분은 대개 썩어 없어진다. 뼈, 이빨, 껍데기 같은 단단한 부분이 가장 가능성이 크다. (A) 위에 층이 더 쌓이며 묻힌 뼈가 눌린다. 땅을 스미는 물이 아주 작은 틈에 광물을 천천히 남기고 원래 물질을 바꾸기도 한다. 물질이 바뀌어도 모양은 유지된다. (B) 훨씬 나중에 지각 운동이 이 층을 들어 올리고 바람과 비가 깎는다. 그제야 돌이 된 뼈가 지표에 나타나 누군가 발견할 기회가 생긴다. 아무도 지나가지 않으면 곧 닳아 먼지가 된다.",
+    "why": "(C) 빠른 매몰 → (A) 광물로 치환 → (B) 융기와 노출 순서입니다.",
     "optionNotes": [
-      "(A)의 개선이 첫 장치의 설명 없이 먼저 오면 맥락이 부족합니다.",
-      "(B)의 보급이 먼저 올 수 없습니다.",
-      "(B)가 먼저 오면 'first used'의 대상이 불분명합니다.",
-      "정답. 첫 장치 → 개선 → 보급.",
-      "(B)가 (A)보다 먼저 올 수 없습니다."
+      "(A)의 'the buried bones'는 (C) 뒤여야 합니다.",
+      "(B)의 'these layers'가 처음에 올 수 없습니다.",
+      "(B)가 처음에 올 수 없습니다.",
+      "정답. 매몰 → 광물화 → 노출입니다.",
+      "(B)의 'these layers'는 (A) 뒤여야 합니다."
     ],
-    "trap": "(C)의 'At that time'은 주어진 글의 1893년을 가리킵니다.",
-    "tip": "1893 → At that time → 1913 → 1930s → Today의 연도 순서를 따라가세요."
+    "trap": "(B)의 'these layers'는 (A)에서 쌓인 층입니다.",
+    "tip": "'First', 'the buried bones', 'these layers'를 보세요."
   },
   {
     "id": "m3b-24-37",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "The first Olympic Games were held in Olympia, Greece, more than two thousand seven hundred years ago. They were held in honor of the Greek god Zeus, the king of all the gods. Athletes from many city-states took part in them.\n(A) More than fifteen hundred years later, in 1896, a French educator named Pierre de Coubertin brought them back, and the first modern Olympics were held in Athens.\n(B) At first, the games were very simple, and there was only one event: a footrace of about 190 meters. Over time, wrestling, boxing, and chariot racing were added to the program.\n(C) The games were so important that wars stopped while they took place. However, they ended in the fourth century when the Roman emperor banned them as a pagan festival.",
+    "passage": "Few inventions have changed the spread of ideas as much as printing with movable type. To see why, it helps to picture the world before it.\n(B) In medieval Europe most books were copied by hand. A single volume could take months of work, so books were rare and expensive, and errors crept in with each new copy. Only a small number of people could own one.\n(C) Around 1450 Johannes Gutenberg, in what is now Germany, combined metal letters that could be rearranged, a suitable ink, and a press. Movable type had been used in East Asia earlier, but his system spread with great speed. With it, a page that had once taken a day to write could be printed many times over.\n(A) Within a few decades, printing shops had appeared in many European cities. Identical copies could now reach readers far apart, who were able to discuss exactly the same page. Corrections made in one edition could be kept in the next.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 2,
-    "translation": "최초의 올림픽 경기는 이천칠백 년도 더 전에 그리스 올림피아에서 열렸다. 그것은 모든 신의 왕인 그리스 신 제우스를 기리려고 열렸다. 많은 도시 국가의 선수들이 참가했다. (B) 처음에 경기는 매우 단순했고 종목은 약 190미터 달리기 하나뿐이었다. 시간이 지나며 레슬링, 권투, 전차 경주가 프로그램에 더해졌다. (C) 경기는 매우 중요해서 열리는 동안 전쟁이 멈췄다. 그러나 4세기에 로마 황제가 이교도의 축제라며 금지해서 끝났다. (A) 천오백 년도 더 지난 1896년 프랑스 교육자 피에르 드 쿠베르탱이 그것을 부활시켰고 최초의 근대 올림픽이 아테네에서 열렸다.",
-    "why": "(B) 'At first' 초기의 단순한 경기 → (C) 경기의 중요성과 금지 → (A) 1,500년 뒤 부활 순서입니다.",
+    "translation": "활자 인쇄만큼 생각의 확산을 바꾼 발명은 드물다. 까닭을 알려면 그 전의 세상을 그려 보는 것이 도움이 된다. (B) 중세 유럽에서 책 대부분은 손으로 베꼈다. 한 권에 여러 달이 걸릴 수 있어 책은 드물고 비쌌으며 새 사본마다 오류가 스며들었다. 적은 수의 사람만 책을 가질 수 있었다. (C) 1450년경 지금의 독일에서 요하네스 구텐베르크가 다시 배열할 수 있는 금속 글자, 알맞은 잉크, 압착기를 결합했다. 활자는 동아시아에서 더 일찍 쓰였지만 그의 방식은 아주 빠르게 퍼졌다. 이 방식으로 한때 쓰는 데 하루 걸리던 쪽을 여러 번 찍을 수 있었다. (A) 몇십 년 안에 많은 유럽 도시에 인쇄소가 생겼다. 이제 똑같은 사본이 멀리 떨어진 독자에게 닿아 정확히 같은 쪽을 논할 수 있었다. 한 판에서 고친 것은 다음 판에도 유지할 수 있었다.",
+    "why": "(B) 필사 시대 → (C) 구텐베르크 → (A) 확산 순서입니다.",
     "optionNotes": [
-      "(A)의 부활이 중단 설명 없이 먼저 올 수 없습니다.",
-      "(A)가 (B) 바로 뒤에 오면 'they ended'의 맥락이 빠집니다.",
-      "정답. 초기 경기 → 중요성과 금지 → 부활.",
-      "(C)가 (B)보다 먼저 올 수 없습니다.",
-      "(C)가 (B)보다 먼저 올 수 없습니다."
+      "(A)의 'Within a few decades'는 기준 시점이 필요합니다.",
+      "(A)가 (C)보다 앞설 수 없습니다.",
+      "정답. 필사 → 발명 → 확산입니다.",
+      "(C) 뒤에 (A), (B) 순이면 과거가 마지막에 옵니다.",
+      "(B)의 필사 설명은 (C)보다 앞이어야 합니다."
     ],
-    "trap": "(A)의 'brought them back'은 (C)에서 금지되어 끝난 경기를 되살린 것입니다.",
-    "tip": "At first → ended → brought them back의 사건 순서를 따라가세요."
+    "trap": "(A)의 'Within a few decades'는 1450년 이후입니다.",
+    "tip": "'Around 1450', 'Within a few decades'를 보세요."
   },
   {
     "id": "m3b-24-38",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nBecause of these efforts, the number of wild tigers has begun to increase again.\n\n[글]\n( ① ) Tigers once lived across most of Asia, but their numbers fell dramatically during the twentieth century. ( ② ) Hunting and the loss of forests were the main causes, and only about four thousand wild tigers remained in the early 2010s. ( ③ ) In recent years, several countries have strengthened their laws against hunting and created large protected areas. ( ④ ) Local communities have also joined the effort by helping to guard the forests and by reporting illegal activity. ( ⑤ ) Experts hope that this positive trend will continue for many years to come.",
+    "passage": "[주어진 문장]\nUntil it catches up, you may be wide awake at midnight and struggle to stay alert in the middle of the day.\n\n[글]\nOur bodies run on an internal clock that follows a cycle of about twenty-four hours. We rarely notice it when life follows its usual pattern. ( ① ) It helps decide when we feel sleepy, when we feel hungry, and how our temperature rises and falls. It keeps running even when we are shut in a room without windows. ( ② ) Normally this clock is kept in step with the world mainly by the light that reaches our eyes. ( ③ ) When a plane carries us across many time zones in a few hours, the sun suddenly rises and sets at unfamiliar times. Meals and bedtimes move as well. ( ④ ) The clock inside cannot jump to the new schedule at once and shifts only gradually, often by about an hour a day. ( ⑤ ) Spending time in daylight at the right hours can help it adjust.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 이런 노력 덕분에 야생 호랑이의 수가 다시 늘기 시작했다. [글] 호랑이는 한때 아시아 대부분에 살았지만 20세기 동안 그 수가 급격히 줄었다. 사냥과 숲의 감소가 주된 원인이었고 2010년대 초에는 야생 호랑이가 약 사천 마리밖에 남지 않았다. 최근 몇 년간 여러 나라가 사냥을 금지하는 법을 강화하고 넓은 보호 구역을 만들었다. 지역 공동체도 숲을 지키고 불법 행위를 신고하며 노력에 동참했다. 전문가들은 이 긍정적인 추세가 앞으로 여러 해 계속되기를 바란다.",
-    "why": "여러 노력(법 강화, 보호 구역, 지역 공동체)을 설명한 뒤 'these efforts'로 결과가 이어지고 다음 문장이 그 추세의 지속을 말하므로 ⑤에 들어갑니다.",
+    "translation": "[주어진 문장] 그것이 따라잡기 전까지는 한밤에 말똥말똥하고 한낮에 깨어 있기 힘들 수 있다. [글] 우리 몸은 약 24시간 주기를 따르는 몸속 시계로 움직인다. 생활이 평소대로일 때는 좀처럼 알아채지 못한다. 언제 졸리고 배고픈지, 체온이 어떻게 오르내리는지 정하게 돕는다. 창 없는 방에 갇혀도 계속 돌아간다. 평소 이 시계는 주로 눈에 닿는 빛으로 세상과 발을 맞춘다. 비행기가 몇 시간에 여러 시간대를 건너게 하면 해가 갑자기 낯선 때에 뜨고 진다. 식사와 잠자리 시간도 옮겨진다. 몸속 시계는 새 일정으로 한 번에 뛸 수 없고 흔히 하루에 한 시간쯤씩 점차 옮긴다. 알맞은 시간에 햇빛을 쬐면 적응에 도움이 된다.",
+    "why": "시계가 천천히 옮겨 간다고 말한 뒤 'Until it catches up'이 이어지므로 ⑤입니다.",
     "optionNotes": [
-      "'these efforts'가 가리킬 노력이 아직 없습니다.",
-      "원인 설명 중이라 결과가 이릅니다.",
-      "노력의 첫 사례 앞이라 'these efforts'가 불충분합니다.",
-      "지역 공동체의 노력 설명 앞이라 노력이 아직 다 나오지 않았습니다.",
-      "정답. 노력 뒤에 결과가 나오고 추세의 지속이 이어집니다."
+      "시계를 설명하기 전입니다.",
+      "시계의 역할을 말하는 중입니다.",
+      "시차 상황 전입니다.",
+      "'it'이 따라잡아야 할 지체가 아직 나오지 않았습니다.",
+      "정답. 점차 옮김 → 따라잡기 전의 증상 → 돕는 법입니다."
     ],
-    "trap": "'these efforts'는 ③과 ④에서 나온 여러 노력을 모두 가리킵니다.",
-    "tip": "Because of these efforts는 노력이 모두 소개된 직후에 놓입니다."
+    "trap": "④는 시계가 늦는다는 설명 전이라 이릅니다.",
+    "tip": "'Until it catches up'의 it과 지체를 찾으세요."
   },
   {
     "id": "m3b-24-39",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nIn this way, a single sentence can become a habit that shapes who we are.\n\n[글]\n( ① ) The way we talk to ourselves affects how we feel and act in everyday life. ( ② ) If we tell ourselves, \"I always fail,\" we begin to believe it and stop trying. ( ③ ) On the other hand, saying \"I can improve if I practice\" makes us more willing to try again. ( ④ ) Psychologists suggest that we repeat such encouraging sentences to ourselves every day. ( ⑤ ) As a result, we become more confident and better able to recover from mistakes.",
+    "passage": "[주어진 문장]\nThe new system did far more than remove the smell, for it also kept human waste out of much of the drinking water.\n\n[글]\nIn the middle of the nineteenth century, London's waste flowed largely into the River Thames. Many people also took their drinking water from the same river or from wells that had become dirty. For years, plans to improve matters had been discussed and put off. ( ① ) In the hot summer of 1858 the stench became so strong that it was difficult for lawmakers to work in their building beside the river. ( ② ) The episode came to be called the Great Stink. ( ③ ) Within weeks money was approved for a plan by the engineer Joseph Bazalgette. ( ④ ) He built a network of large underground pipes that collected sewage and carried it far downstream of the crowded city. ( ⑤ ) Diseases spread by dirty water, such as cholera, became much less of a threat in the areas that were connected. Parts of this system are still in use today.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 이렇게 해서 한 문장이 우리가 어떤 사람인지를 만드는 습관이 될 수 있다. [글] 우리가 스스로에게 말하는 방식은 일상에서 우리의 기분과 행동에 영향을 준다. 스스로에게 \"난 늘 실패해.\"라고 말하면 우리는 그것을 믿기 시작하고 시도를 멈춘다. 반면 \"연습하면 나아질 수 있어.\"라고 말하면 다시 시도할 의욕이 더 생긴다. 심리학자들은 그런 격려의 문장을 날마다 스스로에게 되풀이하라고 제안한다. 그 결과 우리는 더 자신감이 생기고 실수에서 더 잘 회복하게 된다.",
-    "why": "격려의 문장을 날마다 되풀이한다는 문장 뒤에 'In this way'로 습관이 된다는 내용이 이어지고, 다음 문장 'As a result'가 그 결과를 말하므로 ⑤에 들어갑니다.",
+    "translation": "[주어진 문장] 새 체계는 냄새를 없애는 것을 훨씬 넘어섰는데, 사람의 배설물을 식수의 많은 부분에서 떼어 놓기도 했기 때문이다. [글] 19세기 중반 런던의 오물은 대부분 템스강으로 흘러들었다. 많은 사람이 같은 강이나 더러워진 우물에서 식수를 얻기도 했다. 여러 해 동안 개선 계획은 논의되고 미뤄졌었다. 1858년의 더운 여름 악취가 너무 심해져 강가 건물의 입법자가 일하기 어려웠다. 이 일은 대악취라 불리게 되었다. 몇 주 안에 기술자 조지프 바잘제트의 계획에 돈이 승인되었다. 그는 오수를 모아 붐비는 도시의 훨씬 하류로 나르는 큰 지하 관망을 지었다. 연결된 지역에서 콜레라 같은 더러운 물로 퍼지는 병은 훨씬 덜한 위협이 되었다. 이 체계의 일부는 지금도 쓰인다.",
+    "why": "관망 설치를 말한 뒤 'The new system'이 받고, 병의 감소가 이어지므로 ⑤입니다.",
     "optionNotes": [
-      "'In this way'가 가리킬 방법이 아직 없습니다.",
-      "부정적 말의 예시 중이라 흐름이 끊깁니다.",
-      "긍정적 말의 예시 직후이지만 되풀이하는 방법이 아직 나오지 않았습니다.",
-      "되풀이를 제안하는 문장 앞이라 'this way'의 지시가 맞지 않습니다.",
-      "정답. 되풀이하는 방법 뒤에 습관이 되고 그 결과가 이어집니다."
+      "체계가 아직 나오지 않았습니다.",
+      "악취의 별명을 말하기 전입니다.",
+      "계획 승인 전입니다.",
+      "'The new system'이 가리킬 관망이 아직 없습니다.",
+      "정답. 관망 → 추가 효과 → 병의 감소입니다."
     ],
-    "trap": "'In this way'는 바로 앞에 나온 '방법'을 가리키므로 ④ 뒤여야 합니다.",
-    "tip": "In this way는 방법이 소개된 직후에 놓입니다."
+    "trap": "④는 관망이 지어지기 전입니다.",
+    "tip": "'The new system'이 가리키는 것을 찾으세요."
   },
   {
     "id": "m3b-24-40",
     "level": "m3",
     "set": "mock-24",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In a famous experiment, researchers gave participants a sum of money and asked them to decide how much to share with a stranger. Those who had just received a gift from another person were more generous. Others who observed this generosity also gave more in later rounds. The researchers followed the chain of giving through three links and found that each act of generosity inspired about two more acts. Another study showed that people who see someone helping a stranger feel inspired and are more likely to help someone else soon after. Small acts of kindness do not stay small; they travel from person to person like ripples on a pond.\n\n▶ A small act of (A) can spread to others and create a chain of (B).",
+    "passage": "In an often cited study from the 1970s, researchers observed young children who already enjoyed drawing with colored markers. The children were divided into groups. Those in one group were told beforehand that they would receive a certificate with a ribbon for drawing. Those in a second group received the same certificate as a surprise afterward, and a third group received nothing. One or two weeks later the markers were placed in the classroom again, and the researchers quietly noted how long each child chose to use them. The children who had been promised the prize spent noticeably less time drawing than before. The other two groups showed no such drop. One explanation is that the promise changed how the activity looked: something done for its own pleasure began to seem like work done to earn something. Rewards do not always have this effect, especially when the task is dull to begin with. For an activity already enjoyed, however, they deserve some care.\n\n▶ Children who had (A) a reward for something they liked later showed (B) interest in it.",
     "options": [
-      "(A) anger — (B) trouble",
-      "(A) silence — (B) fear",
-      "(A) kindness — (B) generosity",
-      "(A) hurry — (B) mistakes",
-      "(A) pride — (B) jealousy"
+      "(A) refused — (B) greater",
+      "(A) forgotten — (B) equal",
+      "(A) expected — (B) less",
+      "(A) shared — (B) sudden",
+      "(A) received — (B) growing"
     ],
     "answer": 2,
-    "translation": "한 유명한 실험에서 연구자들은 참가자들에게 일정 금액의 돈을 주고 낯선 사람과 얼마나 나눌지 결정하게 했다. 방금 다른 사람에게서 선물을 받은 사람들은 더 너그러웠다. 이 너그러움을 지켜본 다른 사람들도 이후 단계에서 더 많이 주었다. 연구자들은 베풂의 연쇄를 세 고리까지 추적해 너그러운 행동 하나가 약 두 개의 행동을 더 일으킨다는 것을 발견했다. 다른 연구는 누군가가 낯선 사람을 돕는 것을 본 사람이 감동하여 곧바로 다른 사람을 도울 가능성이 더 크다는 것을 보여 주었다. 작은 친절은 작게 머물지 않고 연못의 물결처럼 사람에서 사람으로 퍼진다. ▶ 작은 (A) 행동은 다른 사람들에게 퍼져 (B)의 연쇄를 만들 수 있다.",
-    "why": "작은 친절이 너그러움의 연쇄를 일으키므로 (A)는 kindness, (B)는 generosity입니다.",
+    "translation": "1970년대의 자주 인용되는 연구에서 연구자는 이미 색 사인펜 그리기를 즐기던 어린아이를 관찰했다. 아이를 모둠으로 나누었다. 한 모둠은 그리면 리본 달린 상장을 받는다고 미리 들었다. 둘째 모둠은 같은 상장을 나중에 깜짝 선물로 받았고 셋째는 아무것도 받지 않았다. 한두 주 뒤 사인펜을 다시 교실에 두고 아이마다 얼마나 오래 쓰기를 택하는지 조용히 적었다. 상을 약속받은 아이는 전보다 눈에 띄게 덜 그렸다. 다른 두 모둠은 그런 감소가 없었다. 한 설명은 약속이 활동의 모습을 바꾸었다는 것이다. 그 자체의 즐거움으로 하던 것이 무언가를 얻으려는 일처럼 보이기 시작했다. 보상이 늘 이런 효과를 내는 것은 아니며 특히 일이 애초에 지루할 때 그렇다. 그러나 이미 즐기는 활동에는 조심할 만하다. ▶ 좋아하는 일에 보상을 기대했던 아이는 나중에 그 일에 덜한 흥미를 보였다.",
+    "why": "상을 미리 약속받은 아이의 그리기가 줄었으므로 (A) expected, (B) less인 ③입니다.",
     "optionNotes": [
-      "anger와 trouble은 글에 나오지 않습니다.",
-      "silence와 fear는 글에 나오지 않습니다.",
-      "정답. 작은 친절이 너그러움의 연쇄를 만듭니다.",
-      "hurry와 mistakes는 글에 나오지 않습니다.",
-      "pride와 jealousy는 글에 나오지 않습니다."
+      "거절한 것이 아닙니다.",
+      "잊거나 같아진 것이 아닙니다.",
+      "정답. 기대, 더 적은 흥미입니다.",
+      "나눔 이야기가 아닙니다.",
+      "깜짝 선물 모둠은 늘지 않았습니다."
     ],
-    "trap": "실험 설계(돈 나누기)에 끌려 anger, pride 같은 감정어를 고르지 마세요.",
-    "tip": "요약문은 마지막 비유('ripples')가 가리키는 핵심(퍼짐)을 반영하세요."
+    "trap": "⑤는 단순히 받은 것과 기대한 것을 구별하지 못한 것입니다.",
+    "tip": "미리 약속받은 모둠과 깜짝 선물 모둠을 비교하세요."
   }
 ]
