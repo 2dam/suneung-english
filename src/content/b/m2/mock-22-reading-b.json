@@ -3,10 +3,11 @@
     "id": "m2b-22-29",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Bees are very important for our food. About one third of the food we eat {1|depend} on pollination by insects such as bees. When a bee visits a flower, pollen sticks to its body. The bee then carries the pollen to {2|another} flower, and this helps plants {3|produce} fruits and seeds. Without bees, many fruits and vegetables would become {4|expensive} or disappear completely. Unfortunately, the number of bees is falling because of pesticides and the loss of flowers. To help bees, we can plant flowers in our gardens and avoid {5|using} chemicals that can harm them.",
+    "passage": "Sunflowers are famous for facing the sun, but this is true mainly while they are young. In the morning, a growing sunflower bud {1|face} the east. During the day it slowly turns toward the west, following the sun across the sky. At night, while no one is watching, it swings back so that it is ready {2|to greet} the sunrise again. Scientists have found that this movement happens {3|because} one side of the stem grows faster than the other at different times of day. The plant also seems to keep its own daily rhythm, {4|which} helps it expect where the light will appear. As the flower matures, its stem becomes stiff and the daily dance stops. Most adult sunflowers remain {5|facing} east. This may be useful, since flowers warmed early in the morning tend to attract more bees. A field of grown sunflowers all looking the same way is therefore not following the sun at that moment.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "벌은 우리 음식에 매우 중요하다. 우리가 먹는 음식의 약 3분의 1은 벌 같은 곤충의 수분에 의존한다. 벌이 꽃을 찾아가면 꽃가루가 몸에 붙는다. 그다음 벌은 꽃가루를 다른 꽃으로 옮기고 이는 식물이 열매와 씨앗을 만들도록 돕는다. 벌이 없다면 많은 과일과 채소가 비싸지거나 완전히 사라질 것이다. 불행히도 살충제와 꽃의 감소 때문에 벌의 수가 줄고 있다. 벌을 돕기 위해 우리는 정원에 꽃을 심고 벌에게 해로울 수 있는 화학 물질을 쓰지 않을 수 있다.",
-    "why": "주어 'About one third'는 단수로 취급하므로 depend가 아니라 depends여야 합니다.",
+    "translation": "해바라기는 해를 바라보는 것으로 유명하지만 주로 어릴 때의 일이다. 아침에 자라는 해바라기 봉오리는 동쪽을 향한다. 낮 동안 해를 따라 하늘을 가로지르며 천천히 서쪽으로 돈다. 아무도 보지 않는 밤에는 다시 해돋이를 맞을 준비가 되도록 되돌아온다. 과학자들은 하루 중 때에 따라 줄기 한쪽이 다른 쪽보다 빨리 자라서 이 움직임이 생긴다는 것을 알아냈다. 식물은 자체의 하루 리듬도 지니는 듯해 빛이 나타날 곳을 예상하게 돕는다. 꽃이 성숙하면 줄기가 뻣뻣해져 날마다의 춤이 멈춘다. 대부분의 다 자란 해바라기는 동쪽을 향한 채 있다. 아침 일찍 데워진 꽃은 벌을 더 끄는 경향이 있어 유용할 수 있다. 그러니 모두 같은 쪽을 보는 다 자란 해바라기 밭은 그 순간 해를 따르는 것이 아니다.",
+    "why": "주어 a growing sunflower bud가 단수이므로 ① face는 faces여야 합니다.",
     "optionNotes": [
-      "정답(틀린 것). 단수 주어에 맞게 depends여야 합니다.",
-      "another 뒤에 단수 명사 flower가 옵니다.",
-      "help 뒤의 원형부정사 produce입니다.",
-      "become의 보어인 형용사 expensive입니다.",
-      "전치사 avoid 뒤의 동명사 using입니다."
+      "정답(틀림). faces입니다.",
+      "'~할 준비가 된'의 ready to greet는 맞습니다.",
+      "절을 이끄는 접속사 because는 맞습니다.",
+      "앞 내용을 받는 관계대명사 which는 맞습니다.",
+      "'~한 채로 남다'의 remain facing은 맞습니다."
     ],
-    "trap": "'the food we eat'의 'food'와 'we'에 이끌려 복수로 착각하기 쉽습니다.",
-    "tip": "주어-동사 수일치는 수식어구(we eat)를 제외한 핵심 주어를 찾으세요."
+    "trap": "주어의 핵심은 bud 하나입니다.",
+    "tip": "주어와 동사의 수를 확인하세요."
   },
   {
     "id": "m2b-22-30",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Recycling paper saves trees and energy. To make new paper, factories need a lot of wood, water, and electricity. When we recycle used paper, we {1|reduce} the number of trees that must be cut down. Recycled paper also takes less energy to produce, so it {2|helps} to protect the environment. First, used paper is collected and sent to a factory. There, it is mixed with water and turned into a soft pulp. Then the pulp is cleaned, pressed, and {3|dried} into new sheets. Recycling can be repeated several times, but paper fibers become shorter each time and finally {4|stronger}. That is why fresh wood fibers are still needed. Even so, recycling is one of the {5|easiest} ways for everyone to help the Earth.",
+    "passage": "Many players want to start the game the moment they arrive at the field. Coaches, however, usually ask them to warm up first, and there are good reasons for this. Light jogging and easy movements {1|raise} the temperature of the muscles. Warm muscles can stretch and contract more smoothly than cold ones. At the same time, the heart begins to beat faster and sends {2|more} blood to the parts of the body that will work hard. Breathing also speeds up. A warm-up helps the mind as well, giving players a few quiet minutes to {3|focus} before the match. A good warm-up begins gently and slowly becomes stronger. It should include movements like those used in the sport, such as short runs for soccer or arm circles for swimming. Skipping it may save a little time, but it can {4|lower} the chance of getting hurt, especially on a cold day. Ten patient minutes are a small price for a body that is {5|ready} to play.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "종이를 재활용하면 나무와 에너지를 아낀다. 새 종이를 만들려면 공장은 많은 나무, 물, 전기가 필요하다. 쓴 종이를 재활용하면 베어야 하는 나무의 수를 줄인다. 재활용 종이는 생산에 에너지도 덜 들어서 환경을 보호하는 데 도움이 된다. 먼저 쓴 종이를 모아 공장으로 보낸다. 거기서 물과 섞어 부드러운 펄프로 만든다. 그다음 펄프를 깨끗이 하고 눌러서 말려 새 종이로 만든다. 재활용은 여러 번 반복할 수 있지만 종이 섬유는 매번 짧아져서 결국 약해진다. 그래서 신선한 나무 섬유가 여전히 필요하다. 그래도 재활용은 누구나 지구를 돕는 가장 쉬운 방법 중 하나이다.",
-    "why": "섬유가 매번 짧아지므로 결국 '더 강해지는(stronger)' 것이 아니라 '더 약해진다(weaker)'가 알맞습니다.",
+    "translation": "많은 선수가 경기장에 도착하자마자 경기를 시작하고 싶어 한다. 그러나 감독은 대개 먼저 준비 운동을 하라고 하며 그럴 만한 이유가 있다. 가벼운 달리기와 쉬운 동작은 근육 온도를 올린다. 따뜻한 근육은 찬 근육보다 부드럽게 늘고 줄 수 있다. 동시에 심장이 빨리 뛰기 시작해 열심히 일할 몸 부분에 더 많은 피를 보낸다. 호흡도 빨라진다. 준비 운동은 경기 전에 집중할 조용한 몇 분을 주어 마음에도 도움이 된다. 좋은 준비 운동은 부드럽게 시작해 천천히 강해진다. 축구의 짧은 달리기나 수영의 팔 돌리기처럼 그 종목에 쓰는 동작을 넣어야 한다. 건너뛰면 시간은 조금 아낄 수 있지만, 특히 추운 날에 다칠 가능성을 낮출 수 있다. 참을성 있는 10분은 뛸 준비가 된 몸을 위한 작은 대가이다.",
+    "why": "준비 운동을 건너뛰면 다칠 가능성이 커지므로 ④ lower는 raise여야 합니다.",
     "optionNotes": [
-      "나무 수를 줄인다는 의미로 reduce가 알맞습니다.",
-      "환경을 보호하는 데 도움이 된다는 의미로 helps가 알맞습니다.",
-      "새 종이로 말린다는 의미로 dried가 알맞습니다.",
-      "정답(부적절). 섬유가 짧아지므로 weaker여야 합니다.",
-      "가장 쉬운 방법이라는 의미로 easiest가 알맞습니다."
+      "근육 온도를 '올린다'는 raise입니다.",
+      "'더 많은' 피를 보낸다는 more입니다.",
+      "'집중할' 시간이라는 focus입니다.",
+      "정답(부적절). 다칠 가능성을 높인다(raise)여야 합니다.",
+      "뛸 '준비가 된' 몸이라는 ready입니다."
     ],
-    "trap": "뒤의 'fresh wood fibers are still needed'와 호응하는 방향을 놓치기 쉽습니다.",
-    "tip": "'shorter and finally ~'의 방향이 뒤 문장의 이유와 일치하는지 확인하세요."
+    "trap": "'save a little time'의 좋은 점에 이어 읽지 마세요.",
+    "tip": "'but' 뒤에는 나쁜 점이 옵니다."
   },
   {
     "id": "m2b-22-31",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Emperor penguins live in Antarctica, where the temperature can drop below minus forty degrees. The winds are strong, and there is no place to hide. To survive, the penguins stand very close together in a huge group. The penguins in the center are warm, but those on the outside are cold. So they slowly move, and the cold ones go to the middle while the warm ones take their place at the edge. In this way, every penguin gets a turn to stay warm. Emperor penguins survive the freezing winter because they __________.",
+    "passage": "A desert may receive no rain for many months, yet cacti live there for years. Their shapes make sense once we know the problem that they face. Most plants lose a great deal of water through their leaves. A cactus has turned its leaves into thin spines, which give up very little moisture and also discourage hungry animals. The green stem does the work that leaves do in other plants, making food from sunlight. It is thick and can swell to hold water after a rare shower. A waxy skin covers the surface like a raincoat worn the other way, keeping water in. Many cacti also open the tiny holes in their skin mainly at night, when the air is cooler and less is lost. Their roots often spread widely just below the ground to catch rain quickly. Almost every part of the plant, in other words, is arranged to __________.",
     "options": [
-      "build houses with large blocks of ice",
-      "fly to warmer places during the winter",
-      "eat a lot of food every single hour",
-      "dig deep holes under the snow",
-      "take turns standing in the warm center"
+      "grow taller than every other plant around it",
+      "invite as many animals as possible to rest",
+      "lose its stored water during the hottest hours",
+      "produce large soft leaves throughout the year",
+      "gather water when it can and waste very little"
     ],
     "answer": 4,
-    "translation": "황제펭귄은 기온이 영하 40도 아래로 떨어질 수 있는 남극에 산다. 바람이 세고 숨을 곳이 없다. 살아남기 위해 펭귄들은 거대한 무리를 지어 아주 가까이 모여 선다. 가운데 있는 펭귄은 따뜻하지만 바깥쪽 펭귄은 춥다. 그래서 그들은 천천히 움직이고 추운 펭귄은 가운데로 가며 따뜻한 펭귄은 가장자리에서 그 자리를 차지한다. 이렇게 해서 모든 펭귄이 따뜻할 차례를 얻는다. 황제펭귄이 얼어붙는 겨울을 견디는 것은 따뜻한 가운데에 번갈아 서기 때문이다.",
-    "why": "추운 펭귄은 가운데로, 따뜻한 펭귄은 가장자리로 자리를 바꾸어 모두가 번갈아 따뜻한 곳에 서므로 ⑤가 알맞습니다.",
+    "translation": "사막은 여러 달 비가 오지 않을 수 있지만 선인장은 거기서 여러 해를 산다. 마주한 문제를 알면 모양이 이해된다. 대부분의 식물은 잎으로 물을 많이 잃는다. 선인장은 잎을 가는 가시로 바꾸었는데 가시는 수분을 거의 내놓지 않고 배고픈 동물도 막는다. 초록 줄기가 다른 식물의 잎이 하는 일, 곧 햇빛으로 양분 만들기를 한다. 두껍고 드문 소나기 뒤에 부풀어 물을 담을 수 있다. 밀랍 같은 껍질이 거꾸로 입은 비옷처럼 표면을 덮어 물을 가둔다. 많은 선인장은 껍질의 작은 구멍을 주로 공기가 서늘하고 덜 잃는 밤에 연다. 뿌리는 흔히 땅 바로 아래 넓게 퍼져 비를 빨리 붙잡는다. 다시 말해 식물의 거의 모든 부분이 물을 모을 수 있을 때 모으고 거의 낭비하지 않도록 되어 있다.",
+    "why": "가시, 줄기, 껍질, 뿌리가 모두 물을 모으고 아끼는 구조이므로 ⑤가 알맞습니다.",
     "optionNotes": [
-      "얼음 집을 짓는다는 내용은 나오지 않습니다.",
-      "날아간다는 내용은 나오지 않습니다.",
-      "먹이 이야기는 나오지 않습니다.",
-      "눈 속에 구멍을 판다는 내용은 나오지 않습니다.",
-      "정답. 따뜻한 가운데에 번갈아 섭니다."
+      "키 이야기가 아닙니다.",
+      "가시는 동물을 막습니다.",
+      "물을 아끼는 구조입니다.",
+      "잎은 가시가 되었습니다.",
+      "정답. 물을 모으고 아낍니다."
     ],
-    "trap": "'no place to hide'를 보고 구멍을 판다(④)고 추측하지 마세요.",
-    "tip": "앞 문장(every penguin gets a turn)이 정답의 근거입니다."
+    "trap": "③은 밤에 구멍을 여는 이유와 반대입니다.",
+    "tip": "각 부분이 공통으로 해결하는 문제를 찾으세요."
   },
   {
     "id": "m2b-22-32",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Have you ever seen a plant on a windowsill bending toward the window? This is not an accident. Plants need light to make food, so they try to get as much light as they can. Inside the stem, a special chemical moves to the side that is away from the light. This chemical makes the cells grow longer. As a result, the stem bends toward the light. If you turn the pot around, the plant will slowly change its direction again. Plants bend toward the light because the cells on the dark side __________.",
+    "passage": "More than a century ago, a French engineer named Max Ringelmann measured how hard people pulled on a rope. We might expect eight people to pull eight times as hard as one. They did not. As the group grew larger, the average effort of each person became smaller. Part of the reason is that it is difficult for many people to pull at exactly the same moment. Later studies showed that this is not the whole story. People also tried less hard, often without noticing it, when they believed that their own effort was mixed together with that of others. The same thing can happen in a school project, where one or two members do the work while others wait. Fortunately, the effect tends to become weaker under certain conditions. Giving each person a clear job and letting the group see who did what can help, because members usually work harder when __________.",
     "options": [
-      "stop growing completely at night time",
-      "turn into leaves of a deep green color",
-      "take in more water",
-      "become colder at night",
-      "grow longer than the bright cells"
+      "nobody can tell how much any single person did",
+      "the group is made as large as it can possibly be",
+      "they are told that one member will do everything",
+      "every task is shared without names or roles",
+      "their own contribution is visible and matters"
     ],
     "answer": 4,
-    "translation": "창턱의 식물이 창문 쪽으로 휘어 있는 것을 본 적이 있는가? 이는 우연이 아니다. 식물은 양분을 만들려고 빛이 필요해서 가능한 한 많은 빛을 얻으려 한다. 줄기 안에서는 특별한 화학 물질이 빛에서 먼 쪽으로 이동한다. 이 물질은 세포를 더 길게 자라게 한다. 그 결과 줄기는 빛 쪽으로 휜다. 화분을 돌려 놓으면 식물은 다시 서서히 방향을 바꾼다. 식물이 빛 쪽으로 휘는 것은 어두운 쪽의 세포가 밝은 쪽의 세포보다 더 길게 자라기 때문이다.",
-    "why": "화학 물질이 어두운 쪽으로 이동해 그쪽 세포를 더 길게 자라게 하므로 줄기가 빛 쪽으로 휩니다.",
+    "translation": "한 세기도 더 전에 프랑스 기술자 막스 링겔만은 사람들이 밧줄을 얼마나 세게 당기는지 쟀다. 여덟 명은 한 명의 여덟 배로 당길 것 같다. 그렇지 않았다. 집단이 커질수록 한 사람의 평균 힘은 작아졌다. 많은 사람이 정확히 같은 순간에 당기기 어려운 것이 이유의 일부이다. 이후 연구는 그것이 전부가 아님을 보였다. 자기 노력이 남의 것과 섞인다고 믿으면 사람들은 흔히 알아채지 못한 채 덜 애썼다. 학교 과제에서도 한두 명이 일하고 나머지는 기다리는 같은 일이 생길 수 있다. 다행히 이 효과는 어떤 조건에서 약해지는 경향이 있다. 각자에게 분명한 일을 주고 누가 무엇을 했는지 보게 하면 도움이 되는데, 자기 기여가 보이고 중요할 때 대개 더 열심히 일하기 때문이다.",
+    "why": "각자 맡은 일이 드러날 때 더 노력하므로 ⑤가 알맞습니다.",
     "optionNotes": [
-      "성장을 멈춘다는 내용은 나오지 않습니다.",
-      "잎으로 변한다는 내용은 나오지 않습니다.",
-      "물을 더 흡수한다는 내용은 나오지 않습니다.",
-      "밤의 온도는 나오지 않습니다.",
-      "정답. 어두운 쪽 세포가 더 길게 자랍니다."
+      "알 수 없으면 덜 애씁니다.",
+      "클수록 개인 노력이 줄었습니다.",
+      "남이 다 하면 기다리게 됩니다.",
+      "역할을 분명히 하라고 했습니다.",
+      "정답. 기여가 보이고 중요할 때입니다."
     ],
-    "trap": "밝은 쪽이 더 많이 자란다고 방향을 거꾸로 생각하지 마세요.",
-    "tip": "원인(화학 물질이 어두운 쪽으로 이동) → 결과(세포가 길어짐 → 휨)를 따라가세요."
+    "trap": "②는 큰 집단일수록 힘이 줄었다는 결과와 반대입니다.",
+    "tip": "'Giving each person a clear job ~'의 이유를 찾으세요."
   },
   {
     "id": "m2b-22-33",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Humans sleep with the whole brain, but dolphins cannot. Dolphins breathe air, and they must swim to the surface to take a breath. If a dolphin fell into a deep sleep, it would stop breathing and drown. So dolphins have a special way of sleeping. While one half of the brain sleeps, the other half stays awake and controls breathing and swimming. After a few hours, the two halves exchange roles. During this time, one eye stays open to watch for danger. In this way, dolphins can rest while they __________.",
+    "passage": "Shoppers usually believe that they decide for themselves how long to stay in a store. Sounds around them may play a part that they do not notice. In a study from the early 1980s, a researcher changed the background music in a supermarket on different days. On some days the music was slow, and on others it was fast. Nothing else about the store was meant to be different, and the shoppers were not told that anything was being tested. Shoppers walked through the aisles more slowly when the music was slow, and the store sold more on those days. When they were asked afterward, many could not even say what kind of music had been playing. Later research suggests that the result is not the same in every shop or for every customer. Loudness, style, and how crowded the place is can all matter. Still, the study points to something worth remembering the next time you go shopping. Without meaning to, we may __________.",
     "options": [
-      "stay completely still at the bottom",
-      "keep breathing and watch for danger",
-      "eat small fish in the deep sea",
-      "dream about swimming much faster",
-      "talk with other dolphins very loudly"
+      "remember every song that we hear in a store",
+      "move at a pace that follows the sounds around us",
+      "buy only the things written on our shopping list",
+      "walk faster whenever the music becomes slower",
+      "decide on prices before we enter the building"
     ],
     "answer": 1,
-    "translation": "인간은 뇌 전체로 자지만 돌고래는 그럴 수 없다. 돌고래는 공기로 숨을 쉬며 숨을 쉬려면 수면으로 헤엄쳐 올라가야 한다. 돌고래가 깊은 잠에 빠지면 숨을 멈추고 익사할 것이다. 그래서 돌고래는 특별한 방식으로 잔다. 뇌의 절반이 자는 동안 나머지 절반은 깨어서 호흡과 헤엄을 조절한다. 몇 시간 뒤 두 절반이 역할을 바꾼다. 이때 한쪽 눈은 위험을 살피려고 뜬 채로 있다. 이렇게 해서 돌고래는 숨을 쉬고 위험을 살피면서 쉴 수 있다.",
-    "why": "뇌의 절반은 깨어 호흡을 조절하고 한쪽 눈은 위험을 살피므로 숨을 쉬면서 위험을 살피며 쉽니다.",
+    "translation": "쇼핑객은 대개 가게에 얼마나 머물지 스스로 정한다고 믿는다. 주변의 소리가 알아채지 못하는 몫을 할 수 있다. 1980년대 초의 연구에서 한 연구자는 날마다 슈퍼마켓의 배경 음악을 바꾸었다. 어떤 날은 느리고 어떤 날은 빨랐다. 가게의 다른 점은 달라지지 않게 했고, 쇼핑객은 무언가 시험 중이라는 말을 듣지 않았다. 음악이 느릴 때 쇼핑객은 통로를 더 천천히 걸었고 가게는 그날 더 많이 팔았다. 나중에 물으니 많은 이가 어떤 음악이 나왔는지도 말하지 못했다. 이후 연구는 결과가 모든 가게나 고객에게 같지는 않음을 시사한다. 음량, 종류, 붐비는 정도가 모두 영향을 줄 수 있다. 그래도 이 연구는 다음에 장 보러 갈 때 기억할 만한 것을 가리킨다. 그럴 뜻이 없어도 우리는 주변 소리를 따르는 속도로 움직일 수 있다.",
+    "why": "느린 음악에 느리게 걸었으므로 ②가 알맞습니다.",
     "optionNotes": [
-      "가만히 있는다는 내용은 나오지 않습니다.",
-      "정답. 숨을 쉬고 위험을 살피면서 쉽니다.",
-      "먹이 이야기는 나오지 않습니다.",
-      "꿈 이야기는 나오지 않습니다.",
-      "대화 이야기는 나오지 않습니다."
+      "음악을 기억하지 못했습니다.",
+      "정답. 소리를 따르는 속도입니다.",
+      "목록 이야기는 없습니다.",
+      "느린 음악에는 느리게 걸었습니다.",
+      "가격 이야기가 아닙니다."
     ],
-    "trap": "'sleep'만 보고 완전히 멈춰 있다(①)고 오해하지 마세요.",
-    "tip": "앞 문장(half awake, one eye open)이 정답의 근거입니다."
+    "trap": "④는 결과를 반대로 말한 것입니다.",
+    "tip": "음악의 빠르기와 걷는 속도의 관계를 보세요."
   },
   {
     "id": "m2b-22-34",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A thermos bottle can keep soup hot for hours and juice cold all day. It is very useful on picnics. It does this with a simple idea: it has two walls, one inside the other. The air between the two walls is removed, so there is almost nothing in the space. Heat cannot easily travel through empty space. As a result, the heat from hot soup cannot escape, and the heat from the outside cannot enter to warm the cold juice. The shiny inner wall also reflects heat back. A thermos works well because it __________.",
+    "passage": "A girl who is learning the piano sits down and plays her piece from beginning to end. She stumbles in the middle, keeps going, and starts again from the first note. After an hour the opening sounds wonderful, and the difficult part in the middle sounds just as it did before. Her time was not wasted, but much of it went to the parts that she could already play. Skilled musicians often practice differently. They find the two or three measures that cause trouble and play them slowly, again and again, until the fingers know the way. Only then do they join them to the rest. This kind of practice feels less pleasant, because it is full of mistakes and does not sound like music. The same is true of a basketball player's weak hand or a student's weakest type of math problem. Those who improve quickly are often those who __________.",
     "options": [
-      "makes a drink cold with ice inside",
-      "uses a battery to heat the drink",
-      "blocks heat from moving in or out",
-      "adds some salt to the water",
-      "is made of heavy stone"
+      "repeat the parts that already sound beautiful",
+      "stop practicing as soon as they make a mistake",
+      "spend their time on exactly what they find hard",
+      "play the whole piece as fast as they possibly can",
+      "choose only pieces that never cause any trouble"
     ],
     "answer": 2,
-    "translation": "보온병은 수프를 몇 시간 동안 뜨겁게, 주스를 하루 종일 차갑게 유지할 수 있다. 소풍 갈 때 매우 유용하다. 이는 간단한 아이디어로 이루어진다. 한 벽 안에 또 하나의 벽이 있는 두 겹의 벽이다. 두 벽 사이의 공기는 제거되어 그 공간에는 거의 아무것도 없다. 열은 빈 공간을 쉽게 지나가지 못한다. 그 결과 뜨거운 수프의 열은 빠져나가지 못하고 바깥의 열은 들어와 차가운 주스를 데우지 못한다. 반짝이는 안쪽 벽은 열을 다시 반사하기도 한다. 보온병이 잘 작동하는 것은 열이 안팎으로 이동하는 것을 막기 때문이다.",
-    "why": "벽 사이를 진공으로 만들어 열이 들어오거나 나가지 못하게 막기 때문입니다.",
+    "translation": "피아노를 배우는 소녀가 앉아 곡을 처음부터 끝까지 친다. 중간에서 더듬고 계속 치다가 첫 음부터 다시 시작한다. 한 시간 뒤 첫 부분은 훌륭하게 들리고 중간의 어려운 부분은 전과 똑같이 들린다. 시간이 헛된 것은 아니지만 많은 시간이 이미 칠 수 있는 부분에 갔다. 숙련된 음악가는 흔히 다르게 연습한다. 문제를 일으키는 두세 마디를 찾아 손가락이 길을 알 때까지 천천히 거듭 친다. 그다음에야 나머지에 잇는다. 이런 연습은 실수투성이고 음악처럼 들리지 않아 덜 즐겁다. 농구 선수의 약한 손이나 학생의 가장 약한 수학 문제 유형도 마찬가지이다. 빨리 느는 사람은 흔히 바로 어려워하는 것에 시간을 쓰는 사람이다.",
+    "why": "어려운 마디를 골라 연습하는 예이므로 ③이 알맞습니다.",
     "optionNotes": [
-      "얼음을 넣는다는 내용은 나오지 않습니다.",
-      "배터리는 나오지 않습니다.",
-      "정답. 열의 이동을 막습니다.",
-      "소금은 나오지 않습니다.",
-      "돌로 만든다는 내용은 나오지 않습니다."
+      "잘되는 부분만 반복하면 어려운 곳은 그대로입니다.",
+      "실수가 있어도 반복합니다.",
+      "정답. 어려워하는 것에 시간을 씁니다.",
+      "천천히 치라고 했습니다.",
+      "문제를 피하는 것이 아닙니다."
     ],
-    "trap": "'cold juice'가 나온다고 얼음(①)을 연결하지 마세요.",
-    "tip": "원인(빈 공간) → 결과(열이 이동하지 못함)를 따라가세요."
+    "trap": "①은 소녀의 방식입니다.",
+    "tip": "숙련된 음악가가 찾는 마디가 무엇인지 보세요."
   },
   {
     "id": "m2b-22-35",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "You do not need an expensive camera to take beautiful photos. Your smartphone can do the job if you remember a few simple tips. ① Clean the lens with a soft cloth, because fingerprints make photos look blurry. ② Use natural light whenever possible, and avoid taking photos against a strong light. ③ Hold the phone with both hands and keep your elbows close to your body to avoid shaking. ④ Elephants live in groups that are led by an experienced old female. ⑤ Take several shots of the same scene and choose the best one.",
+    "passage": "Walking to school can be good for students in several ways, as long as the route is safe. Many children spend most of their day sitting, so even a short walk adds welcome movement. It also costs nothing and can easily become part of a daily routine, so students do not need to set aside extra time for it. ① A brisk walk of twenty minutes makes the heart and leg muscles work without any special equipment. ② Some students also say that they feel more awake when their first class begins. ③ Walking with friends gives them time to talk and to learn the streets of their own neighborhood. They may notice a new shop, a friendly neighbor, or the first flowers of spring, things that are easy to miss from a car window. ④ School uniforms are made in different colors depending on the season and the school. ⑤ In addition, when fewer families drive, there is less traffic and cleaner air around the school gate. Schools and towns can help by making sidewalks wider and crossings easier to see.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "아름다운 사진을 찍으려고 비싼 카메라가 필요하지는 않다. 몇 가지 간단한 요령만 기억하면 스마트폰으로도 해낼 수 있다. ① 지문이 사진을 흐릿하게 만들므로 부드러운 천으로 렌즈를 닦아라. ② 가능하면 자연광을 쓰고 강한 빛을 등지고 찍는 것은 피하라. ③ 흔들림을 피하려면 두 손으로 휴대전화를 잡고 팔꿈치를 몸에 붙여라. ④ 코끼리는 경험 많은 늙은 암컷이 이끄는 무리로 산다. ⑤ 같은 장면을 여러 장 찍고 가장 좋은 것을 골라라.",
-    "why": "글은 스마트폰으로 사진을 잘 찍는 요령을 이야기하는데 ④는 코끼리 무리에 관한 별개의 이야기입니다.",
+    "translation": "길이 안전하다면 걸어서 등교하기는 여러 면에서 학생에게 좋을 수 있다. 많은 아이가 하루 대부분을 앉아 지내므로 짧은 걷기도 반가운 움직임을 더한다. 돈도 들지 않고 쉽게 일상이 되므로 따로 시간을 낼 필요가 없다. ① 20분의 빠른 걷기는 특별한 장비 없이 심장과 다리 근육을 일하게 한다. ② 어떤 학생은 첫 수업이 시작될 때 더 깨어 있다고 말한다. ③ 친구와 걷기는 이야기하고 동네 길을 익힐 시간을 준다. 새 가게, 친절한 이웃, 봄의 첫 꽃처럼 차창에서는 놓치기 쉬운 것을 알아챌 수 있다. ④ 교복은 계절과 학교에 따라 다른 색으로 만든다. ⑤ 또한 차를 모는 가정이 줄면 교문 주변의 교통이 줄고 공기가 맑아진다. 학교와 마을은 인도를 넓히고 건널목을 잘 보이게 해 도울 수 있다.",
+    "why": "걸어서 등교하는 것의 좋은 점을 말하는데 ④는 교복 색 이야기라 흐름에서 벗어납니다.",
     "optionNotes": [
-      "렌즈를 닦는 요령입니다.",
-      "자연광을 쓰는 요령입니다.",
-      "흔들림을 막는 요령입니다.",
-      "정답(무관). 코끼리 무리 이야기라 관계가 없습니다.",
-      "여러 장 찍는 요령입니다."
+      "건강에 좋은 점입니다.",
+      "정신이 맑아지는 점입니다.",
+      "친구와 동네를 알게 되는 점입니다.",
+      "정답. 교복 색은 무관합니다.",
+      "교통과 공기가 좋아지는 점입니다."
     ],
-    "trap": "앞뒤가 모두 요령이므로 중간에 낀 별개 주제를 놓치기 쉽습니다.",
-    "tip": "각 문장이 '스마트폰 사진 요령'인지 확인하세요."
+    "trap": "'School'이라는 낱말이 겹쳐도 내용이 다릅니다.",
+    "tip": "걷기의 좋은 점인지 확인하세요."
   },
   {
     "id": "m2b-22-36",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Cotton candy is a sweet snack made of sugar, and it looks like a soft cloud. It is usually pink or blue, and it is popular at fairs and amusement parks.\n(A) The melted sugar is pushed through tiny holes in the bowl and flies out as thin threads.\n(B) These threads cool down quickly and become hard. A worker then collects them on a paper cone by turning it around the bowl. Within a minute, a fluffy ball of sugar is ready to eat.\n(C) The machine has a small bowl in the center, which spins very fast, and the sugar inside is heated until it melts.",
+    "passage": "A raindrop that lands on your umbrella may have spent part of its past in an ocean, a river, or even a leaf. Water on the earth is used again and again, moving between the ground and the sky in a cycle that never really ends.\n(C) A drop's trip into the sky begins when the sun warms water. Some of the water changes into an invisible gas called water vapor, which rises with the warm air. Plants add to the supply as well, releasing water from their leaves.\n(A) High above the ground, the air is much colder. There the vapor turns back into liquid, gathering on specks of dust as tiny droplets that together form a cloud. Without such specks, droplets would form far less easily.\n(B) These droplets are so small that they float. Inside the cloud, however, they bump into one another and join. When a drop grows too heavy for the air to hold up, it falls. After landing, it may soak into the soil or run into a stream, ready to begin the journey once more.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 3,
-    "translation": "솜사탕은 설탕으로 만든 달콤한 간식이며 부드러운 구름처럼 보인다. 보통 분홍색이나 파란색이고 축제와 놀이공원에서 인기가 있다. (C) 기계에는 가운데에 작은 그릇이 있어 아주 빠르게 돌고 안의 설탕은 녹을 때까지 가열된다. (A) 녹은 설탕은 그릇의 작은 구멍으로 밀려 나가 가는 실로 날아간다. (B) 이 실은 빠르게 식어서 굳는다. 그러면 작업자가 그릇 둘레로 종이 콘을 돌려 그것을 모은다. 일 분 안에 폭신한 설탕 덩어리를 먹을 수 있다.",
-    "why": "(C) 기계와 설탕이 녹음 → (A) 녹은 설탕이 구멍으로 나옴 → (B) 'These threads'가 식어 모아짐 순서입니다.",
+    "translation": "우산에 떨어지는 빗방울은 과거의 일부를 바다, 강, 심지어 잎에서 보냈을 수 있다. 지구의 물은 거듭 쓰이며 땅과 하늘 사이를 결코 끝나지 않는 순환으로 오간다. (C) 물방울이 하늘로 가는 여행은 해가 물을 데울 때 시작한다. 물의 일부가 수증기라는 보이지 않는 기체로 바뀌어 따뜻한 공기와 함께 오른다. 식물도 잎에서 물을 내보내 보탠다. (A) 땅 위 높은 곳은 공기가 훨씬 차다. 거기서 수증기는 다시 액체가 되어 먼지 알갱이에 모여 작은 물방울이 되고, 함께 구름을 이룬다. 이런 알갱이가 없으면 물방울은 훨씬 생기기 어렵다. (B) 이 물방울은 너무 작아 떠 있다. 그러나 구름 속에서 서로 부딪쳐 합쳐진다. 방울이 공기가 받치기에 너무 무거워지면 떨어진다. 땅에 닿은 뒤에는 흙에 스미거나 개울로 흘러, 다시 여행을 시작할 준비를 한다.",
+    "why": "(C) 증발 → (A) 구름 형성 → (B) 합쳐져 낙하 순서입니다.",
     "optionNotes": [
-      "(A)의 'melted sugar'가 (C)의 가열보다 먼저 나올 수 없습니다.",
-      "(B)의 'These threads'가 가리킬 실이 앞에 없습니다.",
-      "(B)가 먼저 오면 'These threads'가 불분명합니다.",
-      "정답. 가열 → 구멍으로 나옴 → 모으기.",
-      "(B)가 (A)보다 먼저 올 수 없습니다."
+      "(A)의 'the vapor'는 (C) 뒤여야 합니다.",
+      "(B)의 'These droplets'가 처음에 올 수 없습니다.",
+      "(B)가 처음에 올 수 없습니다.",
+      "정답. 증발 → 구름 → 비입니다.",
+      "(B)의 'These droplets'는 (A) 뒤여야 합니다."
     ],
-    "trap": "(B)의 'These threads'는 (A)에서 나온 가는 실을 가리킵니다.",
-    "tip": "melts → melted → These threads의 지시어를 따라가세요."
+    "trap": "(B)의 'These droplets'는 (A)에서 처음 나옵니다.",
+    "tip": "'the vapor', 'These droplets'를 단서로 삼으세요."
   },
   {
     "id": "m2b-22-37",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Last Sunday, my family went camping by a lake. We put up our tent in the afternoon, and then my father suggested that we make a campfire for the evening.\n(A) We sat around the fire, roasted marshmallows, and told funny stories until late at night. It was one of the happiest nights of my life.\n(B) First, we gathered dry sticks and small branches from the forest near the lake. My sister found the biggest ones.\n(C) My father piled them up carefully and lit them with a match. Soon the fire grew warm and bright, and its light shone on our faces.",
+    "passage": "You write a card to your grandmother, put a stamp on it, and drop it into a red mailbox. What happens to it next? It may look like a simple trip, but several people and machines work together before it arrives.\n(B) A postal worker empties the box at a set time and carries everything to a large mail center. There, your card is only one among many thousands of letters and small packages. Each one has to be sent in a different direction as quickly as possible.\n(C) Machines at the center read the postal code on each envelope. Following that number, they sort the mail into separate groups according to where each piece is going. This is why writing the correct code is so helpful.\n(A) The group for your grandmother's area is then loaded onto a truck and taken to a nearby post office, where a mail carrier puts it in order and delivers it to her door. A few days after you wrote it, your grandmother opens the envelope and reads your words.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 2,
-    "translation": "지난 일요일 우리 가족은 호숫가로 캠핑을 갔다. 오후에 텐트를 쳤고 그다음 아버지가 저녁에 모닥불을 피우자고 제안하셨다. (B) 먼저 우리는 호수 근처 숲에서 마른 막대와 작은 가지를 모았다. 내 여동생이 가장 큰 것들을 찾았다. (C) 아버지는 그것들을 조심스럽게 쌓고 성냥으로 불을 붙이셨다. 곧 불이 따뜻하고 밝게 타올라 불빛이 우리 얼굴을 비추었다. (A) 우리는 불 주위에 앉아 마시멜로를 구워 먹고 늦은 밤까지 웃긴 이야기를 나누었다. 그것은 내 인생에서 가장 행복한 밤 중 하나였다.",
-    "why": "(B) 'First'로 나뭇가지 모으기 → (C) 'them'을 쌓아 불 붙이기 → (A) 불 주위에서 보낸 시간 순서입니다.",
+    "translation": "할머니께 카드를 쓰고 우표를 붙여 빨간 우체통에 넣는다. 그다음 카드에 무슨 일이 생길까? 단순한 여행처럼 보여도 도착하기까지 여러 사람과 기계가 함께 일한다. (B) 우편 직원이 정해진 시각에 우체통을 비워 모두 큰 우편 센터로 나른다. 거기서 당신의 카드는 수천 통의 편지와 작은 소포 중 하나일 뿐이다. 하나하나를 가능한 한 빨리 서로 다른 방향으로 보내야 한다. (C) 센터의 기계가 봉투마다 우편 번호를 읽는다. 그 번호에 따라 갈 곳별로 우편물을 나눈다. 그래서 번호를 바르게 적는 것이 큰 도움이 된다. (A) 할머니 지역의 묶음은 트럭에 실려 근처 우체국으로 가고, 집배원이 순서를 맞춰 문 앞까지 배달한다. 쓴 지 며칠 뒤 할머니는 봉투를 열고 당신의 글을 읽는다.",
+    "why": "(B) 수거 → (C) 분류 → (A) 배달 순서입니다.",
     "optionNotes": [
-      "(A)의 'the fire'가 가리킬 불이 앞에 없습니다.",
-      "(A)는 불을 피운 뒤의 일이라 (B) 다음에 올 수 없습니다.",
-      "정답. 가지 모으기 → 불 피우기 → 불 주위에서 보내기.",
-      "(C)의 'them'이 가리킬 대상이 앞에 없습니다.",
-      "(C)가 먼저 오면 'them'이 불분명합니다."
+      "(A)의 'The group'이 처음에 올 수 없습니다.",
+      "(A)의 'The group'은 (C)의 분류 뒤여야 합니다.",
+      "정답. 수거 → 분류 → 배달입니다.",
+      "(C)의 'the center'가 처음에 올 수 없습니다.",
+      "(C)가 처음에 올 수 없습니다."
     ],
-    "trap": "(C)의 'them'은 (B)에서 모은 나뭇가지를 가리킵니다.",
-    "tip": "First → them → the fire의 지시어를 따라가세요."
+    "trap": "(C)의 'the center'는 (B)의 우편 센터입니다.",
+    "tip": "'the center', 'The group'을 단서로 삼으세요."
   },
   {
     "id": "m2b-22-38",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nAs a result, many people now carry their own bags to the supermarket.\n\n[글]\n( ① ) Plastic bags are cheap and useful, but they cause serious problems for the environment. ( ② ) They take hundreds of years to break down, and many of them end up in rivers and in the ocean. ( ③ ) Sea animals often mistake them for food and become sick. ( ④ ) To solve this problem, many countries have started to charge a small fee for each plastic bag. ( ⑤ ) Some stores even give discounts to customers who bring their own bags.",
+    "passage": "[주어진 문장]\nThat is why catching a small ball becomes noticeably harder when one of your eyes is covered.\n\n[글]\nWhy do we have two eyes when a single one is enough to see? ( ① ) Try holding a finger in front of your face and closing one eye and then the other. Keep your finger still and look past it at something on the far side of the room. ( ② ) The finger seems to jump from side to side against the wall behind it. ( ③ ) Because your eyes are a few centimeters apart, each of them receives a slightly different picture of the same scene. The difference is large for objects that are close to you and very small for objects far away. ( ④ ) Your brain compares the two pictures and uses the difference between them to judge how far away things are. ( ⑤ ) Even so, one eye is not helpless, since it can still use clues such as size and shadows to guess distance. People who see with only one eye often learn to move their heads a little to gather more information.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 그 결과 이제 많은 사람이 슈퍼마켓에 자기 가방을 가져간다. [글] 비닐봉지는 싸고 유용하지만 환경에 심각한 문제를 일으킨다. 분해되는 데 수백 년이 걸리고 많은 비닐봉지가 강과 바다로 흘러 들어간다. 바다 동물은 종종 그것을 먹이로 착각해 병이 든다. 이 문제를 해결하려고 많은 나라가 비닐봉지마다 작은 요금을 받기 시작했다. 일부 상점은 자기 가방을 가져온 손님에게 할인을 해 주기도 한다.",
-    "why": "요금을 부과하기 시작했다는 원인 뒤에 'As a result'로 사람들이 가방을 가져가는 결과가 이어지고, 다음 문장이 할인 이야기이므로 ⑤에 들어갑니다.",
+    "translation": "[주어진 문장] 그래서 한쪽 눈을 가리면 작은 공 잡기가 눈에 띄게 어려워진다. [글] 하나만 있어도 보는데 왜 눈이 둘일까? 얼굴 앞에 손가락을 들고 한 눈씩 번갈아 감아 보라. 손가락은 가만히 두고 그 너머 방 건너편의 것을 보라. 손가락이 뒤의 벽에 대해 좌우로 뛰는 것 같다. 두 눈은 몇 센티미터 떨어져 있어 각각 같은 장면의 조금 다른 그림을 받는다. 그 차이는 가까운 물체에서는 크고 먼 물체에서는 아주 작다. 뇌는 두 그림을 비교해 그 차이로 물건이 얼마나 먼지 판단한다. 그렇다 해도 눈 하나가 속수무책은 아닌데, 크기와 그림자 같은 단서로 거리를 짐작할 수 있기 때문이다. 한 눈으로만 보는 사람은 흔히 정보를 더 모으려고 머리를 조금 움직이는 법을 익힌다.",
+    "why": "거리 판단 원리를 말한 뒤 결과를 들고, 'Even so'로 한 눈의 보완을 말하므로 ⑤입니다.",
     "optionNotes": [
-      "'As a result'의 원인이 아직 없습니다.",
-      "문제를 설명하는 도중이라 결과가 이릅니다.",
-      "바다 동물의 피해 설명 뒤에 오면 어색합니다.",
-      "요금 부과의 문장 바로 앞이라 원인이 부족합니다.",
-      "정답. 요금 부과의 결과로 가방을 가져가고 할인 이야기가 이어집니다."
+      "원리가 아직 나오지 않았습니다.",
+      "실험 결과를 말하기 전입니다.",
+      "그림 차이를 말하기 전입니다.",
+      "거리 판단을 말하기 전이라 'That is why'가 이어지지 않습니다.",
+      "정답. 원리 → 결과 → 한 눈의 보완입니다."
     ],
-    "trap": "결과 문장은 원인(요금 부과) 뒤에 와야 합니다.",
-    "tip": "As a result는 원인 직후에 놓입니다."
+    "trap": "③은 손가락 실험 직후라 거리 판단과 연결되지 않습니다.",
+    "tip": "'That is why'의 That이 받을 원리를 찾으세요."
   },
   {
     "id": "m2b-22-39",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nIn fact, some students even finish a whole book in a single week.\n\n[글]\n( ① ) Our school started a reading challenge at the beginning of this semester. ( ② ) Every student chooses a book and reads for twenty minutes each day. ( ③ ) After finishing a book, they write a short review and post it on the bulletin board near the library. ( ④ ) Many students are enjoying the challenge much more than they expected. ( ⑤ ) The librarian says that the library has never been so busy before.",
+    "passage": "[주어진 문장]\nTo solve this problem, some people began to measure the passing hours with water instead.\n\n[글]\nLong before there were clocks with moving hands, people needed ways to tell the time. Farmers, travelers, and officials all had to know when to begin and end their work. ( ① ) One of the oldest tools for this was the sundial. ( ② ) A stick or a flat piece casts a shadow, and the shadow moves as the sun appears to cross the sky. By checking where the shadow falls on marked lines, a person can read the hour. ( ③ ) A sundial, however, is of no use at night or on a heavily clouded day. ( ④ ) Water was allowed to drip slowly out of one container, and marks inside it showed how much time had passed as the level went down. It could work in the dark and indoors, so it was useful when the sun could not help. ( ⑤ ) Such water clocks were not perfect, because cold weather and dirt could change the way the water flowed.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 실제로 일부 학생은 일주일 만에 책 한 권을 다 읽기도 한다. [글] 우리 학교는 이번 학기 초에 독서 도전을 시작했다. 모든 학생은 책을 한 권 골라 매일 이십 분씩 읽는다. 책을 다 읽은 뒤에는 짧은 감상문을 써서 도서관 근처 게시판에 붙인다. 많은 학생이 예상보다 훨씬 더 이 도전을 즐기고 있다. 사서 선생님은 도서관이 이렇게 붐빈 적이 없다고 말한다.",
-    "why": "학생들이 도전을 예상보다 즐긴다는 문장 뒤에 'In fact'로 구체적 사례가 이어지고, 다음 문장이 도서관의 변화를 말하므로 ④에 들어갑니다.",
+    "translation": "[주어진 문장] 이 문제를 풀려고 어떤 사람들은 대신 물로 흐르는 시간을 재기 시작했다. [글] 바늘이 도는 시계가 있기 훨씬 전부터 사람에게는 시간을 아는 방법이 필요했다. 농부, 여행자, 관리 모두 언제 일을 시작하고 끝낼지 알아야 했다. 이를 위한 가장 오래된 도구 하나는 해시계였다. 막대나 납작한 조각이 그림자를 드리우고, 해가 하늘을 가로지르는 듯 보이면 그림자가 움직인다. 그림자가 표시선 어디에 떨어지는지 보면 시각을 읽을 수 있다. 그러나 해시계는 밤이나 구름이 짙은 날에는 쓸모가 없다. 물이 한 그릇에서 천천히 떨어지게 하고, 수면이 내려가면 안쪽 눈금이 얼마나 지났는지 보여 주었다. 어둠 속과 실내에서도 작동해 해가 도울 수 없을 때 쓸모 있었다. 이런 물시계는 완벽하지 않았는데 추운 날씨와 먼지가 물 흐름을 바꿀 수 있었기 때문이다.",
+    "why": "해시계의 한계를 말한 뒤 'this problem'을 받아 물시계를 소개하므로 ④입니다.",
     "optionNotes": [
-      "'In fact'의 앞 진술이 아직 없습니다.",
-      "독서 방법을 설명하는 도중이라 흐름이 끊깁니다.",
-      "감상문 설명 바로 뒤라 어색합니다.",
-      "정답. 즐긴다는 진술 뒤에 구체적 사례가 옵니다.",
-      "도서관 이야기 뒤에 오면 어색합니다."
+      "문제가 아직 나오지 않았습니다.",
+      "해시계 설명 전입니다.",
+      "한계를 말하기 전입니다.",
+      "정답. 한계 → 물시계 → 작동 방식입니다.",
+      "물시계 작동을 먼저 말할 수 없습니다."
     ],
-    "trap": "'In fact'는 앞의 진술을 구체적으로 뒷받침하는 문장 앞에 놓입니다.",
-    "tip": "In fact는 일반적인 진술 직후에 사례를 덧붙일 때 씁니다."
+    "trap": "⑤에 넣으면 'Water was allowed ~'가 갑자기 나옵니다.",
+    "tip": "'this problem'이 가리키는 문장 뒤를 찾으세요."
   },
   {
     "id": "m2b-22-40",
     "level": "m2",
     "set": "mock-22",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A teacher compared two study methods. One group studied for ninety minutes without stopping. The other group studied for twenty-five minutes, took a five-minute break, and repeated this three times. After a week, both groups took the same test. The group that took breaks scored higher. The teacher explained that the brain gets tired when it works for too long. A short break lets the brain rest so that it can focus again. The students who took breaks also said that they felt less stressed. The teacher advised students to study in short periods with regular breaks.\n\n▶ Studying in (A) periods with (B) helps students remember more.",
+    "passage": "Two students had the same list of forty English words to learn and the same two hours to study them. Doyun studied for the whole two hours on the night before the test. Seojin studied for thirty minutes on each of four different days. On the morning of the test, both of them did well. Doyun was pleased, since he had spent no more time than his classmate. One week later their teacher gave them the same test again without any warning. This time Seojin remembered most of the words, while Doyun had forgotten more than half. Many experiments have found a similar pattern with words, facts, and even skills. Coming back to something after a break forces the brain to pull it out of memory again, and that effort seems to make the memory stronger. Studying everything at once may be enough for tomorrow, but it is a poor way to learn for later.\n\n▶ Study time that is (A) over several days helps people remember what they learned for a (B) time.",
     "options": [
-      "(A) long — (B) no rest",
-      "(A) noisy — (B) music",
-      "(A) late — (B) snacks",
-      "(A) quiet — (B) friends",
-      "(A) short — (B) breaks"
+      "(A) wasted — (B) shorter",
+      "(A) hidden — (B) difficult",
+      "(A) packed — (B) single",
+      "(A) reduced — (B) brief",
+      "(A) divided — (B) longer"
     ],
     "answer": 4,
-    "translation": "한 교사가 두 가지 공부 방법을 비교했다. 한 집단은 쉬지 않고 구십 분 동안 공부했다. 다른 집단은 이십오 분 공부하고 오 분 쉬는 것을 세 번 반복했다. 일주일 뒤 두 집단은 같은 시험을 보았다. 쉬는 시간을 가진 집단이 더 높은 점수를 받았다. 교사는 뇌가 너무 오래 일하면 피곤해진다고 설명했다. 짧은 휴식은 뇌를 쉬게 해서 다시 집중하게 한다. 쉬는 시간을 가진 학생들은 스트레스도 덜 받는다고 말했다. 교사는 학생들에게 규칙적인 휴식과 함께 짧게 나누어 공부하라고 조언했다. ▶ (A) 시간으로 나누어 (B)과 함께 공부하면 학생들이 더 많이 기억하도록 돕는다.",
-    "why": "짧게 나누어 공부하고 규칙적으로 쉰 집단이 더 높은 점수를 받았으므로 (A)는 short, (B)는 breaks입니다.",
+    "translation": "두 학생에게 익힐 영어 낱말 40개의 같은 목록과 같은 두 시간이 있었다. 도윤은 시험 전날 밤 두 시간 내내 공부했다. 서진은 나흘에 30분씩 공부했다. 시험 아침에 둘 다 잘했다. 도윤은 친구보다 시간을 더 쓰지 않았기에 흡족했다. 일주일 뒤 선생님이 예고 없이 같은 시험을 다시 냈다. 이번에 서진은 대부분 기억했고 도윤은 절반 넘게 잊었다. 많은 실험이 낱말, 사실, 기술에서도 비슷한 양상을 발견했다. 쉰 뒤 다시 돌아오면 뇌가 기억에서 다시 꺼내야 하고 그 노력이 기억을 튼튼하게 하는 듯하다. 한꺼번에 공부하면 내일에는 충분할 수 있지만 나중을 위한 학습으로는 좋지 않다. ▶ 여러 날에 나눈 공부 시간은 배운 것을 더 오래 기억하게 돕는다.",
+    "why": "나눠 공부한 학생이 일주일 뒤에도 기억했으므로 (A) divided, (B) longer인 ⑤입니다.",
     "optionNotes": [
-      "long과 no rest는 글과 반대입니다.",
-      "noisy와 music은 나오지 않습니다.",
-      "late와 snacks는 나오지 않습니다.",
-      "quiet와 friends는 나오지 않습니다.",
-      "정답. 짧게 공부하고 휴식을 취하면 더 많이 기억합니다."
+      "낭비한 시간이 아닙니다.",
+      "숨긴 시간이 아닙니다.",
+      "몰아서 한 것은 도윤의 방식입니다.",
+      "시간을 줄인 것이 아닙니다.",
+      "정답. 나눔, 더 오래입니다."
     ],
-    "trap": "공부 시간의 총량(구십 분)에 끌려 long(①)을 고르지 마세요.",
-    "tip": "요약문은 실험 결과(쉬는 집단이 더 높음)를 일반화하세요."
+    "trap": "③의 packed는 한꺼번에 몰아 한 것입니다.",
+    "tip": "두 학생의 총시간은 같았다는 점을 보세요."
   }
 ]
