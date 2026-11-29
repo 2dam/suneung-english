@@ -3,10 +3,11 @@
     "id": "m2b-25-29",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Giant pandas live in the mountain forests of China. They spend most of the day {1|eating} bamboo, and an adult panda can eat up to twelve kilograms every day. Although pandas belong to the bear family, they {2|rarely} eat meat. Baby pandas are born very small, about the size of a stick of butter, and they {3|is} blind for the first month. Their mothers take care of them with great patience. Pandas are in danger because their forests are being cut down. Thanks to protected areas, the number of wild pandas has {4|increased} in recent years. This shows that we can {5|save} an endangered animal if we try.",
+    "passage": "Along the western coast of North America grow the tallest trees on earth. Some coast redwoods rise more than one hundred meters, which is higher than a building with thirty floors. Many of them {1|have stood} for over a thousand years. Getting water to the top of such a tree is a serious problem, since the water has to travel a very long way up from the roots. The redwoods receive help from the sky. Thick fog often rolls in from the ocean and {2|covers} the forest. Their leaves can take in some of this moisture directly, and drops that collect on the branches fall to the ground, {3|which} they water the roots. The bark of an old redwood is very thick, so it protects the tree {4|from} fire and insects. Even when a trunk is damaged, new shoots can sprout from its base. Visitors who walk among these giants often say that they feel {5|surprisingly} small and quiet.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "자이언트 판다는 중국의 산림에 산다. 하루의 대부분을 대나무를 먹으며 보내고 다 큰 판다는 날마다 최대 12킬로그램을 먹을 수 있다. 판다는 곰과에 속하지만 고기는 거의 먹지 않는다. 아기 판다는 버터 한 조각 크기 정도로 아주 작게 태어나고 첫 한 달 동안은 앞을 보지 못한다. 어미들은 큰 인내심으로 새끼를 돌본다. 판다는 숲이 베어지고 있어서 위험에 처해 있다. 보호 구역 덕분에 최근 몇 년간 야생 판다의 수가 늘었다. 이는 우리가 노력하면 멸종 위기 동물을 구할 수 있음을 보여 준다.",
-    "why": "주어 they(Baby pandas)는 복수이므로 is가 아니라 are여야 합니다.",
+    "translation": "북아메리카 서해안을 따라 지구에서 가장 키 큰 나무가 자란다. 어떤 해안 삼나무는 30층 건물보다 높은 100미터 넘게 솟는다. 많은 것이 천 년 넘게 서 있었다. 물이 뿌리에서 아주 먼 길을 올라가야 하므로 그런 나무 꼭대기에 물을 보내는 것은 심각한 문제이다. 삼나무는 하늘의 도움을 받는다. 짙은 안개가 흔히 바다에서 밀려와 숲을 덮는다. 잎은 이 습기의 일부를 직접 빨아들일 수 있고, 가지에 맺힌 물방울은 땅에 떨어지는데 거기서 뿌리에 물을 준다. 늙은 삼나무의 껍질은 매우 두꺼워 불과 곤충에서 나무를 지킨다. 줄기가 상해도 밑동에서 새순이 돋을 수 있다. 이 거인들 사이를 걷는 방문객은 흔히 놀라울 만큼 작고 고요해진다고 말한다.",
+    "why": "뒤에 빠진 것이 없는 완전한 절이 오므로 ③ which는 장소를 받는 where여야 합니다.",
     "optionNotes": [
-      "spend 시간 + -ing 구문의 eating입니다.",
-      "빈도부사 rarely입니다.",
-      "정답(틀린 것). 복수 주어에 맞게 are여야 합니다.",
-      "현재완료 has increased의 과거분사입니다.",
-      "조동사 can 뒤의 동사원형 save입니다."
+      "'~해 왔다'의 현재 완료 have stood는 맞습니다.",
+      "주어 Thick fog에 맞는 covers입니다.",
+      "정답(틀림). where입니다.",
+      "'~로부터 지키다'의 from은 맞습니다.",
+      "형용사 small을 꾸미는 부사 surprisingly는 맞습니다."
     ],
-    "trap": "앞의 'born very small'에 이끌려 단수로 착각하기 쉽습니다.",
-    "tip": "주어의 수(복수 they)와 be동사의 형태가 일치하는지 확인하세요."
+    "trap": "which 뒤에 주어와 목적어가 모두 있는지 확인하세요.",
+    "tip": "관계사 뒤 절이 완전한지 보세요."
   },
   {
     "id": "m2b-25-30",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Washing your hands is one of the simplest ways to {1|prevent} disease. Germs on your hands can {2|leave} your body through your mouth, nose, or eyes. To wash properly, wet your hands with clean water and rub them with soap for at least twenty seconds. Many people forget to clean between their fingers and under their nails, which is where germs hide. Then rinse well and dry your hands with a clean towel. You should always wash your hands before eating and after using the toilet. During flu season, washing your hands often is especially {3|important}. Doctors say that this simple habit can {4|reduce} the number of colds by about twenty percent, so teach children this habit as {5|early} as possible.",
+    "passage": "Many students carry bags filled with textbooks, a laptop, a water bottle, and things that they no longer even remember putting in. A heavy bag pulls the body backward. To keep their balance, students {1|lean} forward and push their heads out in front. Walking this way for a long time can make the neck and shoulders tired and {2|comfortable}. Carrying the bag on one shoulder is worse, since one side of the body must work {3|harder} than the other. A few simple habits can help. Use both straps and tighten them so that the bag sits close to your back. Put the heaviest items nearest to your body. Once a week, empty the bag completely and {4|remove} whatever you do not need. Some schools also provide lockers where books can be left overnight. A bag should help you carry what you need for the day, not become a {5|burden} that you drag from morning to evening.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "손을 씻는 것은 질병을 예방하는 가장 간단한 방법 중 하나이다. 손에 있는 세균은 입, 코, 눈을 통해 몸으로 들어올 수 있다. 제대로 씻으려면 깨끗한 물로 손을 적시고 비누로 적어도 이십 초 동안 문질러라. 많은 사람이 세균이 숨는 곳인 손가락 사이와 손톱 밑을 씻는 것을 잊는다. 그다음 잘 헹구고 깨끗한 수건으로 말려라. 식사 전과 화장실에 다녀온 뒤에는 늘 손을 씻어야 한다. 독감 철에는 손을 자주 씻는 것이 특히 중요하다. 의사들은 이 간단한 습관이 감기 횟수를 약 20퍼센트 줄일 수 있다고 하니 아이들에게 이 습관을 가능한 한 일찍 가르쳐라.",
-    "why": "세균은 입, 코, 눈을 통해 몸으로 '들어오므로(enter)' leave는 부적절합니다.",
+    "translation": "많은 학생이 교과서, 노트북, 물병, 넣은 것조차 기억 못 하는 물건으로 가득한 가방을 멘다. 무거운 가방은 몸을 뒤로 당긴다. 균형을 잡으려 학생은 앞으로 기울고 머리를 앞으로 내민다. 오래 이렇게 걸으면 목과 어깨가 피곤하고 편안해질 수 있다. 한쪽 어깨에 메면 한쪽이 다른 쪽보다 더 일해야 해 더 나쁘다. 간단한 습관이 도움이 된다. 두 끈을 쓰고 가방이 등에 붙게 조인다. 가장 무거운 것은 몸에 가장 가깝게 둔다. 일주일에 한 번 가방을 완전히 비우고 필요 없는 것을 뺀다. 어떤 학교는 책을 밤새 둘 사물함도 준다. 가방은 하루에 필요한 것을 나르게 도와야지 아침부터 저녁까지 끌고 다니는 짐이 되어서는 안 된다.",
+    "why": "피곤함에 이어지는 나쁜 상태이므로 ② comfortable은 uncomfortable이어야 합니다.",
     "optionNotes": [
-      "질병을 예방한다는 의미로 prevent가 알맞습니다.",
-      "정답(부적절). 몸에 들어온다는 의미이므로 enter여야 합니다.",
-      "특히 중요하다는 의미로 important가 알맞습니다.",
-      "감기 횟수를 줄인다는 의미로 reduce가 알맞습니다.",
-      "가능한 한 일찍이라는 의미로 early가 알맞습니다."
+      "앞으로 '기운다'는 lean입니다.",
+      "정답(부적절). 불편한(uncomfortable) 상태여야 합니다.",
+      "한쪽이 '더 힘들게' 일한다는 harder입니다.",
+      "필요 없는 것을 '뺀다'는 remove입니다.",
+      "'짐'이 되지 않아야 한다는 burden입니다."
     ],
-    "trap": "'through your mouth, nose, or eyes'를 보고 몸을 빠져나가는 통로로 오해하기 쉽습니다.",
-    "tip": "세균이 질병을 일으키는 방향(몸 안으로)과 동사가 일치하는지 확인하세요."
+    "trap": "'tired and'로 이어지는 낱말의 방향을 확인하세요.",
+    "tip": "오래 잘못 걸으면 어떻게 될지 생각하세요."
   },
   {
     "id": "m2b-25-31",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "When you are cold, your body begins to shiver. Babies and adults both shiver in cold weather. Shivering may feel uncomfortable, but it is actually a clever way to protect you. Your brain senses that your body temperature is dropping and sends signals to your muscles. The muscles then contract and relax very quickly. This movement uses energy, and energy produces heat. Even though you cannot control shivering, it can raise your body temperature by several degrees. Once you are warm again, the shaking stops. So you shiver because your body is __________.",
+    "passage": "You stop at a store on the way home, planning to buy only milk and eggs. It is nearly dinner time, and you have not eaten since noon. Ten minutes later you walk out with milk, eggs, two kinds of snacks, a frozen pizza, and a box of sweet bread. This is a familiar experience, and studies of shoppers support it. People who are hungry tend to choose more food, especially food that is high in energy. The body is sending a strong message that it needs fuel, and that message colors the way things look on the shelf. We may not notice it at all, and simply feel that today everything looks good. A photo of fried chicken seems more attractive than it did an hour after lunch. Knowing this, some people eat a small snack before shopping, and others write a list and promise to follow it. Both methods work for the same reason. They help keep __________.",
     "options": [
-      "making heat by moving the muscles quickly to keep you warm",
-      "afraid of the outside air",
-      "getting ready to sleep",
-      "losing energy in the muscles",
-      "trying to cool itself down"
+      "a feeling of the moment from deciding what ends up in the basket",
+      "the prices of all the goods lower than usual",
+      "the store from selling any food that is high in energy",
+      "shoppers walking quickly past every single shelf",
+      "the milk and eggs fresh until the next morning comes"
     ],
     "answer": 0,
-    "translation": "추우면 몸이 떨리기 시작한다. 아기도 어른도 추운 날씨에는 떤다. 떨림은 불편할 수 있지만 사실 당신을 보호하는 영리한 방법이다. 뇌는 체온이 떨어지는 것을 감지하고 근육에 신호를 보낸다. 그러면 근육이 매우 빠르게 수축하고 이완한다. 이 움직임은 에너지를 쓰고 에너지는 열을 만든다. 떨림을 조절할 수는 없지만 체온을 몇 도 올릴 수 있다. 다시 따뜻해지면 떨림은 멈춘다. 그러니 당신이 떠는 것은 몸이 근육을 빠르게 움직여 열을 만들어 따뜻하게 하려 하기 때문이다.",
-    "why": "근육이 빠르게 수축·이완하며 에너지를 써서 열을 만들어 체온을 올립니다.",
+    "translation": "집에 가는 길에 우유와 달걀만 사려고 가게에 들른다. 거의 저녁 시간이고 점심 이후 먹지 않았다. 10분 뒤 우유, 달걀, 과자 두 가지, 냉동 피자, 단 빵 한 상자를 들고 나온다. 익숙한 경험이며 쇼핑객 연구가 뒷받침한다. 배고픈 사람은 음식을, 특히 열량 높은 음식을 더 고르는 경향이 있다. 몸은 연료가 필요하다는 강한 메시지를 보내고 그것이 선반 위 물건의 모습을 물들인다. 전혀 알아채지 못한 채 오늘은 다 좋아 보인다고 느낄 수 있다. 튀긴 닭 사진은 점심 한 시간 뒤보다 더 끌려 보인다. 이를 알아 어떤 이는 장 보기 전에 가볍게 먹고, 다른 이는 목록을 적고 따르기로 약속한다. 두 방법은 같은 까닭으로 통한다. 순간의 느낌이 장바구니에 담길 것을 정하지 못하게 돕는다.",
+    "why": "배고픔이 선택을 좌우하지 않게 하는 방법이므로 ①이 알맞습니다.",
     "optionNotes": [
-      "정답. 근육을 빠르게 움직여 열을 만듭니다.",
-      "공기를 무서워한다는 내용은 나오지 않습니다.",
-      "잠들 준비는 나오지 않습니다.",
-      "에너지를 잃는다는 내용은 열을 만든다는 내용과 반대입니다.",
-      "열을 식히려는 것은 글과 반대입니다."
+      "정답. 순간의 느낌이 결정하지 못하게 합니다.",
+      "값을 낮추지 않습니다.",
+      "가게의 판매를 막지 않습니다.",
+      "빨리 걷게 하는 방법이 아닙니다.",
+      "신선도 이야기가 아닙니다."
     ],
-    "trap": "'uncomfortable'을 보고 몸에 해롭다고 오해하지 마세요.",
-    "tip": "앞 문장(energy produces heat)이 정답의 근거입니다."
+    "trap": "④는 방법의 효과를 엉뚱하게 말한 것입니다.",
+    "tip": "두 방법이 막으려는 것이 무엇인지 보세요."
   },
   {
     "id": "m2b-25-32",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Many people think that a camel's hump stores water, but this is a myth. In fact, the hump is filled with fat. When a camel cannot find food for a long time, its body breaks down the fat and turns it into energy. As the fat is used, the hump becomes smaller and may even fall to one side. Camels can also drink more than a hundred liters of water in a few minutes, and they lose very little water through sweat. These features help camels survive in hot deserts for days without eating or drinking. A camel's hump is a storage place for __________.",
+    "passage": "Every autumn, long lines of wild geese cross the sky in the shape of a letter V. The pattern is pretty, but it is also practical. As a bird flaps its wings, it leaves moving air behind. Just beyond the tip of each wing, some of that air flows upward. The effect is invisible, but it is strong enough to matter on a long trip. A goose flying a little behind and to the side of another can ride on this rising air and spend less energy than it would alone. The bird at the very front gets no such help. It works the hardest and grows tired first. Watch the flock for long enough, and you will see the leader drop back and another goose move up to take its place. No single bird has to pay the full price for the whole journey. The geese are able to travel very long distances partly because they __________.",
     "options": [
-      "fresh drinking water for the long journey",
-      "fresh air for breathing in the desert",
-      "fat that can be turned into energy",
-      "sand to protect the camel from the heat",
-      "milk for the baby camels in the herd"
+      "let the strongest bird lead from the beginning to the end",
+      "fly as far from one another as the sky will allow",
+      "share the hardest position by taking turns at the front",
+      "stop flapping their wings once the V has been formed",
+      "choose only days when there is no wind of any kind"
     ],
     "answer": 2,
-    "translation": "많은 사람이 낙타의 혹이 물을 저장한다고 생각하지만 이는 근거 없는 믿음이다. 사실 혹은 지방으로 가득 차 있다. 낙타가 오랫동안 먹이를 찾지 못하면 몸은 지방을 분해해 에너지로 바꾼다. 지방이 쓰이면 혹은 작아지고 한쪽으로 쓰러지기도 한다. 낙타는 몇 분 안에 백 리터가 넘는 물을 마실 수 있고 땀으로 물을 거의 잃지 않는다. 이런 특징은 낙타가 먹거나 마시지 않고도 뜨거운 사막에서 며칠 동안 살아남도록 돕는다. 낙타의 혹은 에너지로 바뀔 수 있는 지방을 저장하는 곳이다.",
-    "why": "혹은 지방으로 가득 차 있고 이것이 에너지로 바뀌므로 지방 저장고입니다.",
+    "translation": "가을마다 기러기의 긴 줄이 V 자 모양으로 하늘을 건넌다. 모양은 예쁘지만 실용적이기도 하다. 새가 날개를 치면 뒤에 움직이는 공기를 남긴다. 날개 끝 바로 바깥에서 그 공기의 일부가 위로 흐른다. 효과는 보이지 않지만 긴 여행에서는 중요할 만큼 크다. 다른 새의 조금 뒤 옆에서 나는 기러기는 이 오르는 공기를 타고 혼자일 때보다 에너지를 덜 쓸 수 있다. 맨 앞의 새는 그런 도움이 없다. 가장 힘들게 일하고 먼저 지친다. 무리를 오래 보면 우두머리가 뒤로 물러나고 다른 기러기가 올라와 자리를 맡는 것을 보게 된다. 어느 한 새도 여행 전체의 값을 다 치르지 않는다. 기러기가 아주 먼 거리를 갈 수 있는 것은 번갈아 앞에 서서 가장 힘든 자리를 나누는 덕도 있다.",
+    "why": "앞자리를 돌아가며 맡는다고 했으므로 ③이 알맞습니다.",
     "optionNotes": [
-      "물을 저장한다는 것은 근거 없는 믿음이라고 했습니다.",
-      "공기는 나오지 않습니다.",
-      "정답. 에너지로 바뀔 수 있는 지방입니다.",
-      "모래는 나오지 않습니다.",
-      "젖은 나오지 않습니다."
+      "한 새가 계속 이끌지 않습니다.",
+      "너무 멀면 오르는 공기를 못 탑니다.",
+      "정답. 번갈아 앞에 섭니다.",
+      "계속 날개를 칩니다.",
+      "바람 없는 날 이야기가 아닙니다."
     ],
-    "trap": "첫 문장의 통념(물 저장)을 결론으로 착각하지 마세요.",
-    "tip": "'In fact' 뒤의 사실이 정답의 근거입니다."
+    "trap": "①은 우두머리가 바뀐다는 내용과 반대입니다.",
+    "tip": "'No single bird has to pay the full price'를 보세요."
   },
   {
     "id": "m2b-25-33",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Some people think that sign language is just a set of gestures that copies spoken words. This is not true. Sign languages, such as Korean Sign Language or American Sign Language, are complete languages. They have their own grammar and vocabulary, and they use facial expressions and body movements to show meaning. Deaf people can use sign language to tell jokes, discuss science, and write poems. Also, sign languages from different countries are not the same, just as spoken languages differ. So sign language is a real language because it __________.",
+    "passage": "After a bad day, thoughts can go round and round. Why did I say that? What will they think of me? Lying in bed, we replay the same scene again and again without getting anywhere. The harder we try to stop, the louder the questions seem to become. Some people find that writing in a notebook helps. The page does not need beautiful sentences, and nobody else has to read it. Putting a worry into words, however, asks for something that silent thinking does not. A sentence must have a beginning and an end. To write \"I felt embarrassed because I forgot my lines,\" a person has to name the feeling and choose a cause. The cloud becomes a thing that can be looked at. Sometimes the writer notices that the problem is smaller than it seemed, or sees one step that could be taken tomorrow. Writing does not remove every trouble. It can help, though, because it __________.",
     "options": [
-      "is easier to learn than any other language in the world",
-      "has the same signs in every country around the world",
-      "can be understood by everyone without any learning",
-      "has its own grammar and vocabulary",
-      "uses only the movements of the hands and nothing else"
+      "makes us forget everything that happened during the day",
+      "allows other people to solve the problem in our place",
+      "turns a very small problem into one that is far more serious than before",
+      "gives a clear shape to feelings that were tangled and vague",
+      "teaches us how to write beautiful sentences for a contest"
     ],
     "answer": 3,
-    "translation": "일부 사람들은 수어가 말을 흉내 낸 몸짓의 모음일 뿐이라고 생각한다. 이는 사실이 아니다. 한국 수어나 미국 수어 같은 수어는 완전한 언어이다. 수어는 고유한 문법과 어휘를 가지고 있으며 얼굴 표정과 몸의 움직임으로 의미를 나타낸다. 청각 장애인은 수어로 농담을 하고 과학을 토론하고 시를 쓸 수 있다. 또 말이 다르듯이 나라마다 수어도 같지 않다. 그래서 수어는 음성 언어처럼 고유한 문법과 어휘를 가지고 있기 때문에 진짜 언어이다.",
-    "why": "수어는 고유한 문법과 어휘를 가지고 있어 음성 언어처럼 완전한 언어입니다.",
+    "translation": "나쁜 하루 뒤에 생각이 맴돌 수 있다. 왜 그런 말을 했지? 나를 어떻게 생각할까? 침대에 누워 같은 장면을 거듭 돌려도 어디에도 닿지 않는다. 멈추려 애쓸수록 질문이 더 커지는 듯하다. 어떤 이는 공책에 쓰는 것이 도움이 된다고 여긴다. 아름다운 문장이 필요 없고 남이 읽을 필요도 없다. 그러나 걱정을 말로 옮기는 일은 말없는 생각이 요구하지 않는 것을 요구한다. 문장은 시작과 끝이 있어야 한다. \"대사를 잊어 부끄러웠다\"고 쓰려면 감정에 이름을 붙이고 원인을 골라야 한다. 구름이 바라볼 수 있는 것이 된다. 때로 문제가 보인 것보다 작음을 알아채거나, 내일 디딜 수 있는 한 걸음을 본다. 쓰기가 모든 고민을 없애지는 않는다. 그래도 얽히고 흐릿하던 감정에 분명한 모양을 주기에 도움이 될 수 있다.",
+    "why": "감정에 이름을 붙이고 구름이 볼 수 있는 것이 된다고 했으므로 ④가 알맞습니다.",
     "optionNotes": [
-      "가장 쉽다는 내용은 나오지 않습니다.",
-      "나라마다 다르다고 했습니다.",
-      "배우지 않고 이해할 수 있다는 내용은 나오지 않습니다.",
-      "정답. 고유한 문법과 어휘를 가집니다.",
-      "표정과 몸의 움직임도 쓰입니다."
+      "잊게 하는 것이 아닙니다.",
+      "남이 읽을 필요가 없습니다.",
+      "작아 보이기도 한다고 했습니다.",
+      "정답. 흐릿한 감정에 모양을 줍니다.",
+      "문장 대회와 무관합니다."
     ],
-    "trap": "'gestures'라는 통념을 정답으로 착각하지 마세요. 글은 그것을 부정합니다.",
-    "tip": "'This is not true' 뒤의 설명이 정답의 근거입니다."
+    "trap": "⑤는 '아름다운 문장이 필요 없다'는 내용과 어긋납니다.",
+    "tip": "'The cloud becomes a thing that can be looked at'을 보세요."
   },
   {
     "id": "m2b-25-34",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Chopping an onion often makes our eyes water. It is a common problem in kitchens. When we cut an onion, its cells are broken, and chemicals inside mix together. They form a gas that rises into the air. When the gas touches our eyes, it mixes with the water on the surface and turns into a mild acid. Our eyes feel a stinging, so the brain tells the tear glands to wash it away. Chilling the onion in the refrigerator before cutting slows the chemical reaction and reduces tears. We cry when cutting onions because they __________.",
+    "passage": "\"My child won't eat carrots.\" Many parents say this after offering a vegetable two or three times and watching it come back untouched. They conclude that the child simply dislikes it and stop serving it. A year later, the child may still say that carrots are terrible without having tasted one since. Research on young children suggests that this may be too soon. A new taste is often met with caution, which made good sense for our ancestors, since an unknown plant could be harmful. In several studies, children who were offered a small piece of an unfamiliar vegetable again and again, often eight times or more, gradually became more willing to eat it. Forcing them did not help and could even make things worse. It worked better to place a little on the plate, let the child taste it or not, and try again another day. When a food is new, then, liking it may __________.",
     "options": [
-      "release a gas that irritates our eyes",
-      "make us feel sad when we think about food",
-      "contain a lot of water in their thick skin",
-      "are covered with sharp hairs on the outside",
-      "are grown in dirty soil under the ground"
+      "come only after it has been met calmly many times",
+      "depend completely on how large the first serving is",
+      "be decided forever the first time it is tasted",
+      "appear faster when a child is forced to finish it",
+      "have nothing to do with whether it is offered again"
     ],
     "answer": 0,
-    "translation": "양파를 썰면 눈물이 나는 경우가 많다. 부엌에서 흔한 문제이다. 양파를 자르면 세포가 터져서 안의 물질이 섞인다. 그 물질이 공기 중으로 올라가는 기체를 만든다. 이 기체가 눈에 닿으면 표면의 물과 섞여 약한 산이 된다. 눈이 따끔거려서 뇌는 눈물샘에 그것을 씻어 내라고 한다. 썰기 전에 양파를 냉장고에서 차게 하면 화학 반응이 느려져 눈물이 줄어든다. 양파를 썰 때 우는 것은 양파가 눈을 자극하는 기체를 내보내기 때문이다.",
-    "why": "양파를 자르면 생기는 기체가 눈을 자극해 눈물이 납니다.",
+    "translation": "\"우리 아이는 당근을 안 먹어요.\" 많은 부모가 채소를 두세 번 내고 손대지 않은 채 돌아오는 것을 본 뒤 이렇게 말한다. 아이가 그냥 싫어한다고 결론짓고 그만 낸다. 1년 뒤 아이는 그 뒤로 맛본 적 없이도 여전히 당근이 끔찍하다고 말할 수 있다. 어린아이 연구는 이것이 너무 이를 수 있음을 시사한다. 새 맛은 흔히 경계로 맞는데, 모르는 식물은 해로울 수 있었으니 조상에게는 타당했다. 여러 연구에서 낯선 채소 작은 조각을 거듭, 흔히 여덟 번 이상 권받은 아이는 점차 더 기꺼이 먹게 되었다. 억지로 먹이는 것은 도움이 안 되고 오히려 나쁘게 할 수 있었다. 접시에 조금 놓고 맛보든 말든 두었다가 다른 날 다시 해 보는 것이 더 잘 통했다. 그러니 새 음식을 좋아하게 되는 일은 차분히 여러 번 만난 뒤에야 올 수 있다.",
+    "why": "거듭 권한 아이가 점차 먹었으므로 ①이 알맞습니다.",
     "optionNotes": [
-      "정답. 눈을 자극하는 기체를 내보내기 때문입니다.",
-      "슬퍼서 우는 것이 아닙니다.",
-      "껍질의 물은 나오지 않습니다.",
-      "털은 나오지 않습니다.",
-      "흙은 나오지 않습니다."
+      "정답. 여러 번 만난 뒤에 올 수 있습니다.",
+      "양이 기준이 아닙니다.",
+      "처음 맛으로 정해지지 않습니다.",
+      "억지는 도움이 안 됩니다.",
+      "다시 권하는 것이 중요합니다."
     ],
-    "trap": "'cry'라는 단어에 이끌려 감정 때문(②)이라고 생각하지 마세요.",
-    "tip": "원인(기체가 눈에 닿음) → 결과(자극 → 눈물)를 따라가세요."
+    "trap": "④는 'Forcing them did not help'와 반대입니다.",
+    "tip": "'again and again'의 결과를 보세요."
   },
   {
     "id": "m2b-25-35",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Packing a healthy lunch box can be easy if you follow some simple steps. A good lunch gives you energy for the whole afternoon. ① Include a main dish such as rice, sandwiches, or pasta. ② Add fresh vegetables and fruit to get enough vitamins. ③ Use an ice pack to keep the food cold in summer. ④ Wrap the food tightly so that it does not spill in your bag. ⑤ The Pacific Ocean is deeper than any other ocean on Earth.",
+    "passage": "A few minutes of gentle stretching can be a useful break for students who sit for most of the day. It requires no equipment and very little space, and it can be done beside a desk. Many teachers find that a short break of this kind helps a tired class settle down again. ① Slowly rolling the shoulders can ease the tight feeling that comes from bending over a book. ② Standing up and reaching toward the ceiling lets the back straighten after a long time in one position. ③ Turning the head softly from side to side gives the neck a chance to move. ④ Breathing slowly during each movement also helps some people feel calmer before a test. ⑤ Chairs in school libraries come in several colors that match the walls. Stretching should never be painful, and anyone who feels a sharp pain should stop at once. Done with care, it is a small habit that is easy to keep.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "몇 가지 간단한 단계를 따르면 건강한 도시락을 싸는 것은 쉬울 수 있다. 좋은 점심은 오후 내내 쓸 에너지를 준다. ① 밥, 샌드위치, 파스타 같은 주 요리를 넣어라. ② 비타민을 충분히 얻도록 신선한 채소와 과일을 더하라. ③ 여름에는 음식을 차게 유지하려고 아이스팩을 써라. ④ 가방에서 새지 않도록 음식을 단단히 싸라. ⑤ 태평양은 지구의 다른 어떤 바다보다 깊다.",
-    "why": "글은 도시락을 싸는 요령을 이야기하는데 ⑤는 태평양에 관한 별개의 이야기입니다.",
+    "translation": "몇 분의 가벼운 스트레칭은 하루 대부분을 앉아 지내는 학생에게 쓸모 있는 휴식이 될 수 있다. 도구가 필요 없고 자리도 거의 안 들며 책상 곁에서 할 수 있다. 많은 교사는 이런 짧은 휴식이 지친 학급을 다시 가라앉힌다고 여긴다. ① 어깨를 천천히 돌리면 책에 몸을 숙여 생긴 뻐근함이 풀릴 수 있다. ② 일어나 천장으로 손을 뻗으면 한 자세로 오래 있던 등이 펴진다. ③ 머리를 좌우로 부드럽게 돌리면 목이 움직일 기회가 생긴다. ④ 동작마다 천천히 숨 쉬면 어떤 이는 시험 전에 차분해진다. ⑤ 학교 도서관의 의자는 벽에 맞춘 여러 색이 있다. 스트레칭은 아프면 안 되며 날카로운 통증이 느껴지면 바로 멈춰야 한다. 조심히 하면 지키기 쉬운 작은 습관이다.",
+    "why": "스트레칭의 방법과 효과를 말하는데 ⑤는 의자 색 이야기라 흐름에서 벗어납니다.",
     "optionNotes": [
-      "주 요리를 넣는 요령입니다.",
-      "채소와 과일을 더하는 요령입니다.",
-      "아이스팩을 쓰는 요령입니다.",
-      "단단히 싸는 요령입니다.",
-      "정답(무관). 태평양 이야기라 관계가 없습니다."
+      "어깨에 좋은 동작입니다.",
+      "등에 좋은 동작입니다.",
+      "목에 좋은 동작입니다.",
+      "마음에 좋은 점입니다.",
+      "정답. 의자 색은 무관합니다."
     ],
-    "trap": "마지막 문장이라 결론처럼 보이지만 주제와 관계가 없습니다.",
-    "tip": "각 문장이 '도시락 싸는 요령'인지 확인하세요."
+    "trap": "'Chairs'가 앉기와 관련 있어 보여도 색 이야기입니다.",
+    "tip": "스트레칭에 관한 문장인지 확인하세요."
   },
   {
     "id": "m2b-25-36",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Bubble gum is a popular treat that children love to blow into big bubbles. It was invented by accident in 1928.\n(A) A young accountant named Walter Diemer was experimenting with gum recipes at a candy company. He did not expect to create anything new.\n(B) To make the gum easy to recognize, he added pink color because it was the only dye available. Pink is still the typical color of bubble gum today.\n(C) One day, he mixed a new batch of gum that was softer and stretchier than normal gum. When he tested it, he found that it could form large bubbles.",
+    "passage": "The sweet brown syrup that some people pour on pancakes comes from maple trees. Making it takes patience and a great deal of liquid. The work can only be done during a few weeks of the year, when the weather is just right.\n(A) In late winter, when nights are freezing and days are warmer, farmers make a small hole in each trunk. A thin, watery sap drips out and is collected in buckets or tubes. It looks and tastes almost like water.\n(C) The sap contains only a little sugar, so it must be boiled for a long time. As the water goes off as steam, what is left grows thicker, darker, and sweeter. The person watching the pan cannot leave it for long, because it can easily burn near the end.\n(B) When it reaches the right thickness, the syrup is filtered to remove tiny bits and poured into bottles while still hot. About forty liters of sap give only one liter of syrup. This is one reason why real maple syrup costs more than many other sweet sauces.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 0,
-    "translation": "풍선껌은 아이들이 큰 방울로 부는 것을 좋아하는 인기 간식이다. 그것은 1928년에 우연히 발명되었다. (A) 월터 디머라는 젊은 회계사가 사탕 회사에서 껌 조리법을 실험하고 있었다. 그는 새로운 것을 만들 줄은 예상하지 못했다. (C) 어느 날 그는 보통 껌보다 더 부드럽고 잘 늘어나는 새 껌 한 판을 섞었다. 시험해 보니 큰 방울을 만들 수 있었다. (B) 껌을 알아보기 쉽게 하려고 그는 유일하게 구할 수 있는 염료였던 분홍색을 더했다. 분홍색은 오늘날에도 풍선껌의 전형적인 색이다.",
-    "why": "(A) 실험 중이던 디머 → (C) 어느 날 새 껌과 큰 방울 → (B) 분홍색을 더함 순서입니다.",
+    "translation": "어떤 사람이 팬케이크에 붓는 달콤한 갈색 시럽은 단풍나무에서 온다. 만들려면 인내와 아주 많은 액체가 든다. 날씨가 꼭 맞는 해의 몇 주 동안에만 할 수 있는 일이다. (A) 밤은 얼고 낮은 따뜻한 늦겨울에 농부는 줄기마다 작은 구멍을 낸다. 묽고 물 같은 수액이 흘러나와 통이나 관에 모인다. 겉모습과 맛이 거의 물 같다. (C) 수액에는 당이 조금뿐이라 오래 끓여야 한다. 물이 김으로 날아가며 남은 것이 걸쭉하고 짙고 달아진다. 끝 무렵에는 쉽게 타므로 팬을 지키는 사람은 오래 자리를 비울 수 없다. (B) 알맞은 농도에 이르면 작은 찌꺼기를 거르고 뜨거울 때 병에 붓는다. 수액 약 40리터에서 시럽 1리터만 나온다. 진짜 단풍 시럽이 다른 많은 단 소스보다 비싼 한 가지 까닭이다.",
+    "why": "(A) 수액 채취 → (C) 끓이기 → (B) 거르고 담기 순서입니다.",
     "optionNotes": [
-      "정답. 실험 → 발견 → 분홍색.",
-      "(B)의 'the gum'이 가리킬 껌이 앞에 없습니다.",
-      "(B)가 먼저 오면 'the gum'이 불분명합니다.",
-      "(C)의 'he'가 가리킬 인물이 앞에 없습니다.",
-      "(C)가 먼저 오면 'he'가 불분명합니다."
+      "정답. 채취 → 끓이기 → 병입입니다.",
+      "(B)의 'it'이 처음에 올 수 없습니다.",
+      "(B)가 처음에 올 수 없습니다.",
+      "(C)의 'The sap'은 (A) 뒤여야 합니다.",
+      "(C)가 처음에 올 수 없습니다."
     ],
-    "trap": "(C)의 'he'는 (A)의 월터 디머를 가리킵니다.",
-    "tip": "인물 소개 → One day → 결과의 순서를 따라가세요."
+    "trap": "(C)의 'The sap'은 (A)에서 처음 나옵니다.",
+    "tip": "'The sap', 'When it reaches the right thickness'를 보세요."
   },
   {
     "id": "m2b-25-37",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Tomorrow is Parents' Day, and Hana wants to make a card for her mother. She wants it to be special. She has never made one by herself before.\n(A) Next, she cut out small flowers from pink paper and glued them around the heart. Inside the card, she wrote a letter to her mother.\n(B) Finally, she put the card in an envelope and hid it in her bag. She could not wait to see her mother's smile.\n(C) First, she folded a piece of colored paper in half and drew a big heart on the front.",
+    "passage": "Last spring our class turned a corner of hard, empty ground behind the school into a vegetable garden. None of us had grown anything larger than a bean in a paper cup, so we expected some trouble.\n(C) At first the soil was so packed that a shovel could hardly enter it. We spent two afternoons breaking it up, pulling out stones, and mixing in rotted leaves. Our hands were sore, and some of us wondered whether anything would ever grow there.\n(A) Once the ground was soft, we drew rows with a stick and planted lettuce, beans, and radish seeds. Then we made a chart showing whose turn it was to water. Every morning someone checked whether anything had come up.\n(B) The first leaves appeared within ten days. By early summer we had so much lettuce that we shared it with the school kitchen and ate it at lunch. Even students who usually left their vegetables wanted to try it.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 3,
-    "translation": "내일은 어버이날이고 하나는 어머니께 드릴 카드를 만들고 싶다. 그녀는 그것이 특별하기를 바란다. 하나는 전에 혼자 카드를 만들어 본 적이 없다. (C) 먼저 그녀는 색종이를 반으로 접고 앞면에 큰 하트를 그렸다. (A) 다음으로 그녀는 분홍색 종이에서 작은 꽃을 오려 하트 둘레에 붙였다. 카드 안쪽에는 어머니께 쓰는 편지를 썼다. (B) 마지막으로 그녀는 카드를 봉투에 넣어 가방에 숨겼다. 어머니의 미소를 빨리 보고 싶었다.",
-    "why": "(C) First, 접고 하트 그리기 → (A) Next, 꽃 붙이고 편지 쓰기 → (B) Finally, 봉투에 넣기 순서입니다.",
+    "translation": "지난봄 우리 반은 학교 뒤 딱딱하고 빈 땅 한 모퉁이를 채소밭으로 바꾸었다. 종이컵의 콩보다 큰 것을 길러 본 적이 없어 어느 정도 어려움을 예상했다. (C) 처음에 흙은 삽이 거의 안 들어갈 만큼 다져 있었다. 오후 두 번을 흙을 부수고 돌을 골라내고 썩은 잎을 섞는 데 썼다. 손이 아팠고, 몇몇은 거기서 과연 무언가 자랄까 싶었다. (A) 땅이 부드러워지자 막대로 줄을 긋고 상추, 콩, 무 씨를 심었다. 그리고 누가 물 줄 차례인지 보이는 표를 만들었다. 아침마다 누군가 무엇이 올라왔는지 확인했다. (B) 열흘 안에 첫 잎이 났다. 초여름에는 상추가 너무 많아 급식실과 나누고 점심에 먹었다. 평소 채소를 남기던 학생도 맛보고 싶어 했다.",
+    "why": "(C) 흙 고르기 → (A) 파종 → (B) 싹과 수확 순서입니다.",
     "optionNotes": [
-      "(A)의 'the heart'가 가리킬 하트가 앞에 없습니다.",
-      "(B)의 Finally가 맨 앞에 올 수 없습니다.",
-      "(B)의 Finally가 맨 앞에 올 수 없습니다.",
-      "정답. 하트 그리기 → 꽃과 편지 → 봉투.",
-      "(B)가 (A)보다 먼저 올 수 없습니다."
+      "(A)의 'Once the ground was soft'는 (C) 뒤여야 합니다.",
+      "(B)의 첫 잎은 파종 뒤여야 합니다.",
+      "(B)가 처음에 올 수 없습니다.",
+      "정답. 흙 → 파종 → 수확입니다.",
+      "(B)는 씨를 심은 (A) 뒤여야 합니다."
     ],
-    "trap": "(A)의 'the heart'는 (C)에서 그린 하트를 가리킵니다.",
-    "tip": "First → Next → Finally의 순서 표현을 따라가세요."
+    "trap": "(A)의 'soft'는 (C)에서 흙을 부순 결과입니다.",
+    "tip": "'At first', 'Once the ground was soft'를 보세요."
   },
   {
     "id": "m2b-25-38",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nBecause of this, many parents are looking for ways to limit their children's screen time.\n\n[글]\n( ① ) Children today spend more time in front of screens than ever before. ( ② ) Experts say that too much screen time can cause problems with sleep and eyesight. ( ③ ) Some children also have less time for outdoor play and conversations with their families. ( ④ ) A recent survey showed that the average student watches screens for more than five hours a day. ( ⑤ ) Setting clear rules, such as no phones during meals, can help.",
+    "passage": "[주어진 문장]\nAs the angle changes from day to day, we see more or less of that bright half.\n\n[글]\nThe moon seems to change its shape, growing from a thin curve to a full circle and then shrinking again. People have watched this cycle for thousands of years and used it to count the months. ( ① ) The moon itself, of course, stays a ball the whole time. ( ② ) It does not make its own light but reflects the light of the sun. ( ③ ) At any moment, the half of the moon that faces the sun is lit, and the other half is dark. ( ④ ) Meanwhile the moon is traveling around the earth, taking about a month for one trip, so we look at it from a changing direction. ( ⑤ ) When we face nearly the whole lit side we call it a full moon, and when we see almost none of it we call it a new moon. In between, we see curves and half circles of every size.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 이 때문에 많은 부모가 자녀의 화면 시청 시간을 제한할 방법을 찾고 있다. [글] 오늘날 아이들은 어느 때보다 많은 시간을 화면 앞에서 보낸다. 전문가들은 화면 시간이 너무 길면 수면과 시력에 문제가 생길 수 있다고 말한다. 일부 아이들은 바깥 놀이와 가족과의 대화 시간도 줄어든다. 최근 조사에 따르면 평균적인 학생은 하루 다섯 시간 넘게 화면을 본다. 식사 중 휴대전화 금지 같은 분명한 규칙을 세우는 것이 도움이 될 수 있다.",
-    "why": "문제들을 설명한 뒤 'Because of this'로 부모들의 노력이 이어지고, 다음 문장이 구체적 방법이므로 ⑤에 들어갑니다.",
+    "translation": "[주어진 문장] 각도가 날마다 바뀌면서 우리는 그 밝은 절반을 더 또는 덜 본다. [글] 달은 가는 곡선에서 둥근 원으로 자랐다 다시 줄며 모양이 바뀌는 듯하다. 사람들은 수천 년 동안 이 주기를 보며 달을 세는 데 썼다. 물론 달 자체는 내내 공 모양이다. 스스로 빛을 내지 않고 햇빛을 반사한다. 어느 순간이든 해를 향한 절반은 밝고 다른 절반은 어둡다. 그동안 달은 지구를 약 한 달에 한 바퀴 돌고 있어 우리는 바뀌는 방향에서 본다. 밝은 면을 거의 다 마주하면 보름달, 거의 안 보이면 삭이라 부른다. 그 사이에는 온갖 크기의 눈썹달과 반달을 본다.",
+    "why": "보는 방향이 바뀐다고 말한 뒤 'the angle'과 'that bright half'가 이어지므로 ⑤입니다.",
     "optionNotes": [
-      "'this'가 가리킬 문제가 아직 없습니다.",
-      "수면·시력 문제를 말하기 전이라 이릅니다.",
-      "문제를 나열하는 도중에 해결 노력이 오면 어색합니다.",
-      "조사 결과 앞이라 문제가 다 제시되지 않았습니다.",
-      "정답. 문제 뒤에 부모들의 노력이 이어지고 규칙이 나옵니다."
+      "밝은 절반이 아직 나오지 않았습니다.",
+      "반사 설명 전입니다.",
+      "밝은 절반을 말하기 전입니다.",
+      "방향이 바뀐다는 말 전이라 'the angle'이 이릅니다.",
+      "정답. 방향 변화 → 보이는 부분 → 이름입니다."
     ],
-    "trap": "④의 조사 결과도 문제의 근거이므로 그 뒤에 해결책이 오는 것이 자연스럽습니다.",
-    "tip": "Because of this는 문제나 원인이 모두 소개된 직후에 놓입니다."
+    "trap": "④는 'the angle'이 가리킬 변화가 아직 없습니다.",
+    "tip": "'the angle', 'that bright half'가 가리키는 것을 찾으세요."
   },
   {
     "id": "m2b-25-39",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThis habit not only wastes water but also costs extra money.\n\n[글]\n( ① ) Many people leave the tap running while they brush their teeth. ( ② ) A running tap can waste up to ten liters of water in just two minutes. ( ③ ) Turning off the tap while brushing is a simple way to save water. ( ④ ) Using a cup to rinse your mouth uses even less. ( ⑤ ) Small habits like these can make a big difference.",
+    "passage": "[주어진 문장]\nOne evening in 1905, an eleven-year-old American boy named Frank Epperson left a cup of sweet soda mixture on his porch with a stirring stick in it.\n\n[글]\nSome favorite treats began by accident, and one of them is enjoyed on hot days all over the world. ( ① ) It is nothing more than a sweet liquid frozen around a stick. ( ② ) The night turned unusually cold. ( ③ ) In the morning he found that the drink had frozen solid around the stick. He pulled it out of the cup and tasted it, holding the stick like a handle. It was sweet, cold, and easy to eat without a spoon or a cup. He remembered the discovery for a long time. ( ④ ) Years later, as an adult, Epperson began making and selling these frozen treats and received a patent for the idea. Other companies soon sold similar products in many flavors. ( ⑤ ) Today children who have never heard his name hold the little wooden stick in just the same way.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 이 습관은 물을 낭비할 뿐 아니라 추가 비용도 든다. [글] 많은 사람이 양치하는 동안 수도꼭지를 틀어 놓는다. 틀어 놓은 수도꼭지는 단 이 분 만에 최대 10리터의 물을 낭비할 수 있다. 양치하는 동안 수도꼭지를 잠그는 것은 물을 아끼는 간단한 방법이다. 컵으로 입을 헹구면 물이 더 적게 든다. 이런 작은 습관이 큰 차이를 만들 수 있다.",
-    "why": "수도꼭지를 틀어 놓는 습관을 소개한 뒤 'This habit'가 이를 가리키고, 다음 문장이 낭비되는 양을 구체적으로 말하므로 ②에 들어갑니다.",
+    "translation": "[주어진 문장] 1905년의 어느 저녁, 프랭크 에퍼슨이라는 열한 살 미국 소년이 젓는 막대를 꽂은 채 달콤한 탄산음료 가루 탄 컵을 현관에 두었다. [글] 어떤 좋아하는 간식은 우연히 시작되었고, 그중 하나는 세계의 더운 날에 즐긴다. 그것은 막대 둘레에 얼린 단 액체일 뿐이다. 밤이 유난히 추워졌다. 아침에 그는 음료가 막대 둘레로 꽁꽁 언 것을 발견했다. 막대를 손잡이처럼 쥐고 컵에서 빼내 맛보았다. 달고 차며 숟가락이나 컵 없이 먹기 쉬웠다. 그는 이 발견을 오래 기억했다. 여러 해 뒤 어른이 된 에퍼슨은 이 얼린 간식을 만들어 팔기 시작했고 특허를 받았다. 다른 회사들도 곧 여러 맛의 비슷한 제품을 팔았다. 오늘날 그의 이름을 들어 본 적 없는 아이도 작은 나무 막대를 똑같이 쥔다.",
+    "why": "뒤의 'The night'과 'he'가 주어진 문장의 저녁과 소년을 받으므로 ②입니다.",
     "optionNotes": [
-      "'This habit'가 가리킬 습관이 아직 없습니다.",
-      "정답. 습관을 소개한 뒤 낭비를 말하고 수치가 이어집니다.",
-      "잠그는 방법을 말하는 문장 뒤라 'This habit'의 지시가 어색합니다.",
-      "컵으로 헹구는 방법 앞이라 흐름이 어색합니다.",
-      "결론 앞이라 어색합니다."
+      "뒤의 'It'이 간식이 아니라 컵을 가리키게 됩니다.",
+      "정답. 간식 설명 → 그날 저녁 → 추운 밤입니다.",
+      "'The night'가 먼저 나와 늦습니다.",
+      "아침의 일을 말한 뒤라 늦습니다.",
+      "어른이 된 뒤의 이야기 다음이라 늦습니다."
     ],
-    "trap": "'This habit'가 가리키는 것은 수도꼭지를 틀어 놓는 습관입니다.",
-    "tip": "This habit 같은 표현은 습관이 소개된 직후에 놓입니다."
+    "trap": "①에 넣으면 'It is nothing more than ~'이 컵을 설명하게 됩니다.",
+    "tip": "'The night'가 어느 밤인지 찾으세요."
   },
   {
     "id": "m2b-25-40",
     "level": "m2",
     "set": "mock-25",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A teacher divided her class into two groups before a math quiz. She praised the first group for their effort and told them they were smart. She said nothing special to the second group. When the results came out, the praised group scored ten percent higher. They also tried harder problems on the next quiz. The teacher explained that praise makes students feel confident and motivated. However, she added that praise should be sincere and specific, such as \"You worked hard on this problem.\" Empty praise does not have the same effect.\n\n▶ (A) praise can make students feel more (B) and perform better.",
+    "passage": "A teacher wanted to know whether it mattered who picked the books for reading time. For one month, half of her class read stories that she had selected with great care. The other half went to the library shelves and picked whatever they liked, as long as it was a book. Each day she quietly noted how long the students kept their eyes on the page after the bell had rung to end reading time. Those who had made their own choices were far more likely to go on reading. Some of their books were easy, and one was about nothing but insects, yet they did not want to stop. Her small classroom trial is no scientific proof, but larger studies have also linked choice with stronger interest. A good list from a teacher still has value. Students may discover things that they would never have picked.\n\n▶ Students who (A) their own books tended to keep reading for a (B) time.",
     "options": [
-      "(A) Harsh — (B) nervous",
-      "(A) Empty — (B) tired",
-      "(A) Rare — (B) lonely",
-      "(A) Loud — (B) angry",
-      "(A) Sincere — (B) confident"
+      "(A) lost — (B) shorter",
+      "(A) bought — (B) difficult",
+      "(A) copied — (B) quiet",
+      "(A) disliked — (B) strange",
+      "(A) chose — (B) longer"
     ],
     "answer": 4,
-    "translation": "한 교사가 수학 퀴즈 전에 반을 두 집단으로 나누었다. 그녀는 첫 번째 집단의 노력을 칭찬하고 똑똑하다고 말해 주었다. 두 번째 집단에는 특별한 말을 하지 않았다. 결과가 나오자 칭찬받은 집단이 10퍼센트 더 높은 점수를 받았다. 그들은 다음 퀴즈에서 더 어려운 문제도 시도했다. 교사는 칭찬이 학생을 자신감 있고 의욕적으로 만든다고 설명했다. 하지만 칭찬은 \"이 문제를 열심히 풀었구나.\"처럼 진심 어리고 구체적이어야 한다고 덧붙였다. 빈 칭찬은 같은 효과가 없다. ▶ (A) 칭찬은 학생들을 더 (B) 느끼게 하고 더 잘하게 할 수 있다.",
-    "why": "진심 어리고 구체적인 칭찬이 자신감을 높여 성적을 올렸으므로 (A)는 Sincere, (B)는 confident입니다.",
+    "translation": "한 교사는 독서 시간의 책을 누가 고르는지가 중요한지 알고 싶었다. 한 달 동안 반의 절반은 교사가 아주 정성껏 고른 이야기를 읽었다. 나머지 절반은 도서관 서가로 가 책이기만 하면 마음에 드는 것을 골랐다. 날마다 교사는 독서 시간 종료 종이 울린 뒤 학생이 얼마나 오래 책에서 눈을 떼지 않는지 조용히 적었다. 스스로 고른 학생은 계속 읽을 가능성이 훨씬 컸다. 어떤 책은 쉬웠고 하나는 곤충 이야기뿐이었지만 멈추려 하지 않았다. 작은 교실 실험은 과학적 증명이 아니지만 더 큰 연구들도 선택을 강한 흥미와 연결했다. 교사의 좋은 목록은 여전히 가치가 있다. 학생은 결코 고르지 않았을 것을 발견할 수 있다. ▶ 스스로 책을 고른 학생은 더 오래 계속 읽는 경향이 있었다.",
+    "why": "스스로 고른 학생이 더 읽었으므로 (A) chose, (B) longer인 ⑤입니다.",
     "optionNotes": [
-      "Harsh와 nervous는 글과 반대입니다.",
-      "Empty는 효과가 없다고 했습니다.",
-      "Rare와 lonely는 글에 나오지 않습니다.",
-      "Loud와 angry는 글에 나오지 않습니다.",
-      "정답. 진심 어린 칭찬이 자신감을 줍니다."
+      "책을 잃은 것이 아닙니다.",
+      "산 것이 아닙니다.",
+      "베낀 것이 아닙니다.",
+      "싫어한 것이 아닙니다.",
+      "정답. 고름, 더 오래입니다."
     ],
-    "trap": "마지막 문장의 'Empty praise'를 긍정적 효과로 오해하지 마세요.",
-    "tip": "요약문은 칭찬의 조건(진심, 구체적)과 결과(자신감)를 짝지으세요."
+    "trap": "②의 bought는 도서관에서 고른 것과 다릅니다.",
+    "tip": "두 모둠의 차이와 결과를 보세요."
   }
 ]
