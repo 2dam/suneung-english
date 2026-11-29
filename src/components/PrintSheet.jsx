@@ -25,9 +25,15 @@ export default function PrintSheet({ job, onDone }) {
       onDone()
     }
     window.addEventListener('afterprint', finish, { once: true })
-    // 렌더가 끝난 뒤에 인쇄 창을 연다.
-    const timer = setTimeout(() => window.print(), 150)
+    // 렌더가 끝나고 그림까지 불러온 뒤에 인쇄 창을 연다.
+    let cancelled = false
+    const timer = setTimeout(async () => {
+      const images = [...document.querySelectorAll('.print-root img')]
+      await Promise.all(images.map((img) => img.decode().catch(() => {})))
+      if (!cancelled) window.print()
+    }, 150)
     return () => {
+      cancelled = true
       clearTimeout(timer)
       window.removeEventListener('afterprint', finish)
       document.body.classList.remove('printing')

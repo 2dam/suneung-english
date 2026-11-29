@@ -117,6 +117,8 @@ for (const q of questions) {
     else if (items.some((item, i) => item.no !== i + 1 || !item.emoji || !item.label)) {
       err(id, 'picture.items는 no 1~5, emoji, label을 모두 가져야 합니다')
     }
+    const image = q.picture?.image
+    if (image && !fs.existsSync(path.join(root, 'public', image))) err(id, `그림 파일이 없습니다: public/${image}`)
   }
   if (q.type === 'l-chart' || q.type === 'chart') {
     const c = q.chart

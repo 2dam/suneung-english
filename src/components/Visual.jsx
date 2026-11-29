@@ -2,10 +2,19 @@ import { CIRCLED } from './Passage'
 
 /**
  * 그림·도표 자료. 수능의 그림 문항(듣기 4번)과 도표 문항(듣기 10번, 읽기 25번)을 같은 형식으로 푼다.
- *   picture: { title?, items: [{ no: 1~5, emoji, label }] }   번호가 붙은 다섯 부분
+ *   picture: { title?, image?, items: [{ no: 1~5, emoji, label }] }   번호가 붙은 다섯 부분
+ *            image는 public/ 아래 그림 한 장(scripts/make-scenes.mjs). 없으면 이모지 카드로 보여 준다.
  *   chart:   { title, unit?, labels: [...], series: [{ name, values: [...] }] }  막대 그래프
  */
 function Picture({ picture }) {
+  // 그림 한 장이 준비된 문항은 그림만 보여 준다(영어 설명을 보이면 듣지 않고도 대조할 수 있다).
+  if (picture.image) {
+    return (
+      <figure className="scene">
+        <img src={`${import.meta.env.BASE_URL}${picture.image}`} alt="번호 ①~⑤가 표시된 그림" />
+      </figure>
+    )
+  }
   return (
     <figure className="picture">
       {picture.title && <figcaption>{picture.title}</figcaption>}
