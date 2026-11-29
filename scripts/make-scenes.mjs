@@ -3,6 +3,9 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import bm2 from './scenes/b-m2.mjs'
 import bm3 from './scenes/b-m3.mjs'
+import am1 from './scenes/a-m1.mjs'
+import am2 from './scenes/a-m2.mjs'
+import am3 from './scenes/a-m3.mjs'
 
 const INK = '#222'
 const G1 = '#eeeeee'
@@ -203,9 +206,10 @@ const layout = (items) => () => {
   return drawing + labels
 }
 
-for (const [id, items] of Object.entries({ ...bm2, ...bm3 })) {
+for (const [id, scene] of Object.entries({ ...am1, ...am2, ...am3, ...bm2, ...bm3 })) {
+  const { items, bg } = Array.isArray(scene) ? { items: scene } : scene
   if (items.length !== 5) throw new Error(`${id}: 그림 항목이 5개가 아닙니다`)
-  SCENES[id] = id === 'm3b-23-04' ? () => rain() + layout(items)() : layout(items)
+  SCENES[id] = id === 'm3b-23-04' ? () => rain() + layout(items)() : bg ? () => bg() + layout(items)() : layout(items)
 }
 
 function rain() {
@@ -235,8 +239,8 @@ if (sheetAt > 0) {
   const cards = Object.keys(SCENES)
     .sort()
     .map((id) => {
-      const [, grade, number] = id.match(/^(m[0-9])b-([0-9][0-9])-04$/)
-      const q = JSON.parse(readFileSync(`src/content/b/${grade}/mock-${number}-listening.json`, 'utf8')).find((x) => x.no === 4)
+      const [, grade, course, number] = id.match(/^(m[0-9])(b?)-([0-9][0-9])-04$/)
+      const q = JSON.parse(readFileSync(`src/content/${course || 'a'}/${grade}/mock-${number}-listening.json`, 'utf8')).find((x) => x.no === 4)
       const list = q.picture.items.map((i) => `<li${i.no === q.answer + 1 ? ' class="a"' : ''}>${i.label}</li>`).join('')
       return `<section id="${id}"><h3>${id}</h3><img src="/scenes/${id}.svg"><ol>${list}</ol></section>`
     })
