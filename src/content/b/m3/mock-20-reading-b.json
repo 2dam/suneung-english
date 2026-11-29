@@ -3,10 +3,11 @@
     "id": "m3b-20-29",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Johannes Gutenberg, a German goldsmith, {1|invented} the printing press around 1440. Before then, each book had to be copied by hand, which took months and made books so expensive that only the rich could afford them. Gutenberg's machine used movable metal letters that {2|was} arranged into words, covered with ink, and pressed onto paper. This allowed workers to print hundreds of pages in a single day. Within fifty years, millions of books {3|had been} printed across Europe. As books became cheaper, more people learned to read, and new ideas spread quickly. Historians consider the printing press one of the most {4|important} inventions in history because it helped to change science, religion, and politics. Without it, the modern world {5|would look} very different.",
+    "passage": "A glacier looks as motionless as the rock around it, but it is in fact a river of ice that moves very slowly. The ice begins as snow that fails {1|to melt} in summer. Year after year new layers press down on old ones until the buried snow turns into solid ice. Once the mass becomes thick enough, its own weight causes it {2|move} downhill. Stakes driven into the surface in a straight line are found, some months later, {3|to have formed} a curve, with those in the middle carried farthest. This shows that the sides, {4|where} the ice rubs against the valley walls, move more slowly than the center. As a glacier advances, it drags along stones that scrape the ground beneath. Over thousands of years a narrow valley can be carved into a broad trough. When the ice finally disappears, the shape {5|remains}, telling geologists where glaciers once flowed.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "독일의 금세공인 요하네스 구텐베르크는 1440년경 인쇄기를 발명했다. 그 전에는 모든 책을 손으로 베껴야 했는데 몇 달이 걸렸고 책이 너무 비싸서 부자만 살 수 있었다. 구텐베르크의 기계는 낱말로 배열하고 잉크를 바르고 종이에 눌러 찍는 움직이는 금속 활자를 사용했다. 이로써 일꾼들은 하루에 수백 쪽을 인쇄할 수 있었다. 오십 년 안에 유럽 전역에서 수백만 권의 책이 인쇄되었다. 책이 싸지자 더 많은 사람이 읽는 법을 배웠고 새로운 생각이 빠르게 퍼졌다. 역사가들은 인쇄기가 과학, 종교, 정치를 바꾸는 데 도움이 되었기 때문에 역사상 가장 중요한 발명품 중 하나라고 본다. 그것이 없었다면 현대 세계는 매우 달라 보일 것이다.",
-    "why": "선행사 letters는 복수이므로 관계절의 동사는 was가 아니라 were여야 합니다.",
+    "translation": "빙하는 주위의 바위만큼 움직임이 없어 보이지만 사실 아주 천천히 흐르는 얼음 강이다. 얼음은 여름에 녹지 못한 눈에서 시작한다. 해마다 새 층이 옛 층을 눌러 묻힌 눈이 단단한 얼음이 된다. 덩어리가 충분히 두꺼워지면 자체 무게가 아래로 움직이게 한다. 표면에 일직선으로 박은 말뚝은 몇 달 뒤 곡선을 이룬 것으로 발견되는데 가운데 것이 가장 멀리 간다. 이는 얼음이 계곡 벽에 쓸리는 가장자리가 중심보다 느리게 움직임을 보여 준다. 빙하는 나아가며 아래 땅을 긁는 돌을 끌고 간다. 수천 년에 걸쳐 좁은 계곡이 넓은 구유 모양으로 깎일 수 있다. 얼음이 마침내 사라지면 모양이 남아 지질학자에게 빙하가 흐른 곳을 알려 준다.",
+    "why": "cause + 목적어 + to부정사이므로 ② move는 to move여야 합니다.",
     "optionNotes": [
-      "과거의 사실을 나타내는 invented입니다.",
-      "정답(틀린 것). 복수 선행사 letters에 맞춰 were arranged여야 합니다.",
-      "과거 이전의 시점을 나타내는 과거완료 수동태입니다.",
-      "최상급 구문 one of the most 뒤의 형용사 important입니다.",
-      "가정법 과거의 would look입니다."
+      "fail의 목적어 to melt는 맞습니다.",
+      "정답(틀림). causes it to move입니다.",
+      "발견 시점보다 앞선 일을 나타내는 to have formed는 맞습니다.",
+      "the sides를 받는 관계부사 where는 맞습니다.",
+      "주어 the shape에 대한 동사 remains는 맞습니다."
     ],
-    "trap": "관계절 직전의 명사 'metal letters'가 복수임을 놓치기 쉽습니다.",
-    "tip": "관계대명사 that의 동사는 선행사의 수에 일치시키세요."
+    "trap": "③의 완료 부정사가 낯설어 틀렸다고 보기 쉽습니다.",
+    "tip": "cause의 목적격 보어 형태를 확인하세요."
   },
   {
     "id": "m3b-20-30",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Ocean currents are like rivers inside the sea. They move huge amounts of water around the globe and {1|affect} the climate of nearby land. For example, the Gulf Stream carries warm water from the tropics to the North Atlantic, which keeps the winters in western Europe much {2|milder} than in other places at the same latitude. Currents also {3|carry} nutrients that feed fish and other sea life, which is why fishing is often good where two currents meet. Sailors have used currents for thousands of years to {4|shorten} their journeys. Today, scientists use satellites and floating sensors to measure them. If the Gulf Stream slowed down, Europe's winters could become much {5|warmer}, and this would have serious effects on farming and cities.",
+    "passage": "Peatlands are wet, spongy places that few people would choose for a walk, and for centuries they were often drained to create farmland or cut for fuel. Their quiet importance has only lately been {1|appreciated}. In ordinary soil, dead plants decay and release their carbon back into the air fairly soon. In a peatland the ground is so full of water that oxygen is {2|scarce}, and decay proceeds extremely slowly. Plant remains therefore pile up, a little each year, until they form layers that may be several meters deep. Although they cover only a small fraction of the land surface, peatlands are estimated to {3|hold} more carbon than all the world's forests. Draining them lets air into the peat, and the stored material begins to break down. It can also catch fire and smolder underground for months. For this reason, some countries are now {4|blocking} old drainage ditches so that the water level can rise again. A wet bog is unlikely ever to look impressive, but keeping it wet is one of the simpler ways to {5|release} carbon where it is.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "해류는 바다 속의 강과 같다. 그것은 엄청난 양의 물을 지구 곳곳으로 옮기고 인근 육지의 기후에 영향을 준다. 예를 들어 멕시코 만류는 열대의 따뜻한 물을 북대서양으로 나르는데 이는 서유럽의 겨울을 같은 위도의 다른 곳보다 훨씬 온화하게 유지한다. 해류는 또 물고기와 다른 바다 생물을 먹이는 영양분을 나르며 그래서 두 해류가 만나는 곳에서 어업이 잘되는 경우가 많다. 선원들은 수천 년 동안 항해를 단축하려고 해류를 이용했다. 오늘날 과학자들은 위성과 떠다니는 센서로 그것을 측정한다. 멕시코 만류가 느려지면 유럽의 겨울은 훨씬 더 따뜻해질 수 있고 이는 농업과 도시에 심각한 영향을 줄 것이다.",
-    "why": "멕시코 만류가 따뜻한 물을 날라 겨울이 온화하므로 만류가 느려지면 겨울은 더 '따뜻해지는(warmer)' 것이 아니라 더 '추워질(colder)' 것입니다.",
+    "translation": "이탄 습지는 산책하러 고를 사람이 거의 없는 축축하고 푹신한 곳이며, 수백 년 동안 농지를 만들려 물을 빼거나 연료로 잘라 냈다. 조용한 중요성은 최근에야 인정받았다. 보통 흙에서 죽은 식물은 썩어 비교적 곧 탄소를 공기로 돌려보낸다. 이탄 습지는 땅이 물로 가득해 산소가 드물고 부패가 극히 느리게 진행된다. 그래서 식물 잔해가 해마다 조금씩 쌓여 몇 미터 깊이의 층이 될 수 있다. 육지 표면의 작은 부분만 덮지만 이탄 습지는 세계의 모든 숲보다 많은 탄소를 품는 것으로 추정된다. 물을 빼면 공기가 이탄에 들어가 저장된 물질이 분해되기 시작한다. 불이 붙어 몇 달 동안 땅속에서 타기도 한다. 그래서 일부 나라는 수위가 다시 오르도록 옛 배수로를 막고 있다. 젖은 늪이 인상적으로 보일 일은 없겠지만 젖은 채로 두는 것은 탄소를 있는 곳에서 내보내는 비교적 간단한 방법의 하나이다.",
+    "why": "탄소를 제자리에 가둬 두는 방법이어야 하므로 ⑤ release는 keep(lock)이어야 합니다.",
     "optionNotes": [
-      "기후에 영향을 준다는 의미로 affect가 알맞습니다.",
-      "겨울이 온화하다는 의미로 milder가 알맞습니다.",
-      "영양분을 나른다는 의미로 carry가 알맞습니다.",
-      "항해를 단축한다는 의미로 shorten이 알맞습니다.",
-      "정답(부적절). 따뜻한 물이 줄면 더 추워지므로 colder여야 합니다."
+      "중요성이 '인정받았다'는 appreciated입니다.",
+      "산소가 '드물다'는 scarce입니다.",
+      "탄소를 '품는다'는 hold입니다.",
+      "배수로를 '막는다'는 blocking입니다.",
+      "정답(부적절). 가둬 둔다(keep)는 뜻이어야 합니다."
     ],
-    "trap": "만류가 따뜻한 물을 나른다는 앞의 설명과 '느려지면'의 결과 방향을 놓치기 쉽습니다.",
-    "tip": "원인(따뜻한 물 공급)이 줄면 결과(온화함)도 줄어드는 방향이어야 합니다."
+    "trap": "'where it is'와 release가 어긋나는지 확인하세요.",
+    "tip": "글 전체가 탄소를 내보내려는지 지키려는지 보세요."
   },
   {
     "id": "m3b-20-31",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Have you ever been sure that you could finish your homework in an hour, only to find that it took three? Many students experience this before exams. Psychologists call this the planning fallacy. In one study, students were asked to predict when they would finish their senior thesis. On average, they estimated thirty-four days, but the actual average was fifty-six days. Even when they were reminded of past projects that took longer than expected, they believed that this time would be different. We tend to imagine the best-case scenario and ignore the problems that might appear. A helpful tip is to look at how long similar tasks took in the past and to add extra time. In short, we usually __________.",
+    "passage": "A bicycle is found missing from the hallway. One neighbor says that someone must have borrowed it. Another proposes that a thief climbed in through an upper window, copied the key while the owner slept, carried the bicycle across the roof, and left a false footprint to mislead everyone. Both stories would explain an empty space by the door. Few people would hesitate over which to check first. The second might conceivably be true, but it asks us to accept a long chain of events, none of which we have any independent reason to believe. This habit of thought is often linked with a medieval scholar, William of Ockham. It does not claim that the world is simple or that the plainest account is always right; sometimes the strange story turns out to be the correct one. It is a rule about where to begin. When two explanations account for the facts equally well, it is sensible to try first the one that __________.",
     "options": [
-      "plan more carefully when we work in groups",
-      "finish most of our tasks much faster than experts predict",
-      "underestimate the time that a task will actually take",
-      "forget what we have promised to other people",
-      "prefer difficult tasks to easy ones"
+      "contains the largest number of surprising and unusual details",
+      "was suggested by the person who speaks with most confidence",
+      "requires us to assume the fewest things that we cannot show",
+      "would be the most exciting one to describe to other people",
+      "cannot be tested by looking for any further evidence at all"
     ],
     "answer": 2,
-    "translation": "한 시간이면 숙제를 끝낼 수 있다고 확신했는데 실제로는 세 시간이 걸린 적이 있는가? 많은 학생이 시험 전에 이를 겪는다. 심리학자들은 이를 계획 오류라고 부른다. 한 연구에서 학생들에게 졸업 논문을 언제 끝낼지 예측하게 했다. 평균적으로 그들은 34일을 예상했지만 실제 평균은 56일이었다. 예상보다 오래 걸렸던 과거 프로젝트를 상기시켜 주어도 그들은 이번에는 다를 것이라고 믿었다. 우리는 가장 좋은 경우를 상상하고 생길 수 있는 문제를 무시하는 경향이 있다. 도움이 되는 요령은 비슷한 일이 과거에 얼마나 걸렸는지 보고 여유 시간을 더하는 것이다. 요컨대 우리는 보통 일이 실제로 걸릴 시간을 과소평가한다.",
-    "why": "학생들이 예상(34일)보다 실제(56일)가 훨씬 오래 걸렸으므로 우리는 보통 일이 실제로 걸릴 시간을 과소평가합니다.",
+    "translation": "복도에서 자전거가 없어진 것이 발견된다. 한 이웃은 누가 빌려 갔을 것이라고 말한다. 다른 이는 도둑이 위층 창으로 들어와, 주인이 자는 동안 열쇠를 복사하고, 자전거를 지붕 너머로 나르고, 모두를 속이려 가짜 발자국을 남겼다고 제안한다. 두 이야기 모두 문 옆의 빈자리를 설명할 것이다. 어느 쪽을 먼저 확인할지 망설일 사람은 거의 없다. 둘째도 참일 수는 있지만, 따로 믿을 이유가 없는 사건의 긴 사슬을 받아들이라고 요구한다. 이 사고 습관은 흔히 중세 학자 오컴의 윌리엄과 연결된다. 세상이 단순하다거나 가장 평범한 설명이 늘 옳다고 주장하지 않는다. 때로 이상한 이야기가 맞는 것으로 드러난다. 어디서 시작할지에 관한 규칙이다. 두 설명이 사실을 똑같이 잘 설명할 때는 보일 수 없는 것을 가장 적게 가정하게 하는 것을 먼저 시도하는 것이 현명하다.",
+    "why": "근거 없는 가정의 긴 사슬을 피하라는 것이므로 ③이 알맞습니다.",
     "optionNotes": [
-      "집단에서 더 신중하다는 내용은 나오지 않습니다.",
-      "전문가보다 빨리 끝낸다는 내용은 글과 반대입니다.",
-      "정답. 걸릴 시간을 과소평가합니다.",
-      "약속을 잊는다는 내용은 나오지 않습니다.",
-      "어려운 일을 선호한다는 내용은 나오지 않습니다."
+      "놀라운 세부가 많으면 가정이 늘어납니다.",
+      "화자의 확신은 무관합니다.",
+      "정답. 보일 수 없는 가정이 가장 적은 것입니다.",
+      "흥미로움은 기준이 아닙니다.",
+      "검증할 수 없는 설명을 권하지 않습니다."
     ],
-    "trap": "예상 일수(34일)와 실제 일수(56일)의 대소를 반대로 읽지 마세요.",
-    "tip": "실험 결과(예상보다 오래 걸림)를 일반화하면 빈칸이 나옵니다."
+    "trap": "①은 둘째 이야기의 특징입니다.",
+    "tip": "'a long chain of events ... no independent reason'의 반대를 고르세요."
   },
   {
     "id": "m3b-20-32",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "There are about seven thousand languages in the world, but nearly half of them are in danger of disappearing. Some languages are spoken by fewer than ten people today. Experts say that, on average, one language dies every two weeks, usually when its last elderly speakers pass away and the children learn a more widely used language instead. Many of the endangered languages belong to small indigenous communities. These languages contain words for local plants, animals, and weather patterns that no other language has, and they carry songs, stories, and traditional medicine that were never written down. This loss is happening faster than at any time in history. Linguists are recording the speakers and teaching the languages to children, but time is short. Therefore, when a language disappears, __________.",
+    "passage": "One morning a rumor spreads through a town that sugar is about to run short. In fact the warehouses are full and the trucks are running as usual. Some people half believe the story and buy an extra bag, just to be safe. Others hear nothing of the rumor but see the thinning shelf and buy two. By afternoon the shop has none, and a photograph of the empty space is passed around as proof that the warning was correct. Shops can restock within days, but not within hours, and so for a while there really is no sugar to be had. The sociologist Robert Merton called such cases self-fulfilling prophecies. They can arise wherever people act on what they expect and their actions change the very thing they were expecting something about: in banking, in traffic, even in a classroom where a teacher quietly expects little of a pupil. What these cases have in common is that __________.",
     "options": [
-      "a country can save money on education and public services",
-      "a unique way of understanding the world, along with a community's knowledge, is lost",
-      "people can communicate more easily in one common language",
-      "other languages become harder to learn for beginners",
-      "new words are created more quickly in nearby communities"
+      "every prediction that people make turns out to be false",
+      "an expectation helps to bring about the very thing expected",
+      "shortages happen only when factories stop producing goods",
+      "rumors disappear as soon as the real facts are announced",
+      "people never act upon the things that they hear"
     ],
     "answer": 1,
-    "translation": "세계에는 약 칠천 개의 언어가 있지만 그중 거의 절반이 사라질 위험에 처해 있다. 일부 언어는 오늘날 열 명도 안 되는 사람이 쓴다. 전문가들은 평균적으로 이 주마다 언어 하나가 사라진다고 말하는데 보통 마지막 고령 화자가 세상을 떠나고 아이들이 대신 더 널리 쓰이는 언어를 배울 때 그렇다. 위기에 처한 언어의 상당수는 소규모 토착 공동체의 것이다. 이 언어에는 다른 언어에 없는 지역 식물, 동물, 날씨 양상을 가리키는 낱말이 있고 한 번도 기록된 적 없는 노래, 이야기, 전통 의학이 담겨 있다. 이런 손실은 역사상 어느 때보다 빠르게 일어나고 있다. 언어학자들은 화자를 녹음하고 아이들에게 그 언어를 가르치지만 시간이 부족하다. 그러므로 언어가 사라질 때 세상을 이해하는 고유한 방식이 공동체의 지식과 함께 사라진다.",
-    "why": "언어에는 고유한 낱말과 이야기, 전통 지식이 담겨 있으므로 언어가 사라지면 세상을 이해하는 고유한 방식과 공동체의 지식이 함께 사라집니다.",
+    "translation": "어느 아침 마을에 설탕이 곧 모자란다는 소문이 퍼진다. 사실 창고는 가득하고 트럭은 평소처럼 다닌다. 어떤 이는 반쯤 믿고 혹시 몰라 한 봉지를 더 산다. 다른 이는 소문을 듣지 못했지만 줄어드는 선반을 보고 두 봉지를 산다. 오후가 되면 가게에는 하나도 없고, 빈자리 사진이 경고가 맞았다는 증거로 돌아다닌다. 가게는 며칠 안에는 다시 채우지만 몇 시간 안에는 못 하므로 한동안 정말 설탕을 구할 수 없다. 사회학자 로버트 머튼은 이런 경우를 자기 충족적 예언이라 불렀다. 사람이 예상에 따라 행동하고 그 행동이 예상의 대상 자체를 바꾸는 곳이면 어디서나 생길 수 있다. 은행, 교통, 심지어 교사가 한 학생에게 조용히 기대를 적게 하는 교실에서도. 이 경우들의 공통점은 예상이 예상한 바로 그 일을 일으키는 데 한몫한다는 것이다.",
+    "why": "소문을 믿고 산 행동이 품절을 만들었으므로 ②가 알맞습니다.",
     "optionNotes": [
-      "교육 예산 절약은 나오지 않습니다.",
-      "정답. 고유한 이해 방식과 공동체의 지식이 사라집니다.",
-      "공통어 소통 용이성은 나오지 않습니다.",
-      "다른 언어 학습 난이도는 나오지 않습니다.",
-      "새 낱말 창조는 나오지 않습니다."
+      "이 경우에는 예상이 실현됩니다.",
+      "정답. 예상이 그 일을 일으킵니다.",
+      "공장은 멈추지 않았습니다.",
+      "사실이 있어도 품절이 생겼습니다.",
+      "행동이 바뀌었습니다."
     ],
-    "trap": "'widely used language'를 배우는 것이 이득이라는 주장으로 오해하지 마세요.",
-    "tip": "앞의 설명(고유한 낱말, 노래, 전통 의학)을 한 문장으로 요약하면 빈칸이 나옵니다."
+    "trap": "①은 소문이 처음에 거짓이었다는 점만 본 것입니다.",
+    "tip": "'self-fulfilling'의 뜻을 설탕 사례에서 확인하세요."
   },
   {
     "id": "m3b-20-33",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Do you want people to like you more? Try asking them questions. Researchers analyzed conversations between strangers who met for the first time, for example in speed dating and online chats. They found that people who asked more follow-up questions, such as \"What happened next?\" or \"How did you feel?\", were liked more by their partners. The reason is that follow-up questions show that we are really listening, and they make the other person feel understood. Most people, however, do not ask enough questions, because they worry about seeming nosy or want to talk about themselves. Asking a simple question about what someone just said costs nothing, and it makes a conversation warmer and more interesting. In short, in a conversation, asking questions can __________.",
+    "passage": "A gardener kneels in a vegetable bed and pulls up a dandelion. Across the fence, her neighbor is carefully gathering the leaves of the same species for a salad. To one the plant is a nuisance, and to the other it is lunch. Which of them is dealing with a weed? A botanist can tell us a great deal about the plant: its family, how its seeds travel, how deep its root goes. None of this will say whether it is a weed. A rose that springs up in the middle of a wheat field is in the way of the farmer, and wheat that sprouts in a rose garden is promptly removed. Neither plant has changed in any way. Some kinds of plants do tend to earn the name more often, because they grow fast and spread easily wherever soil has been disturbed. Still, the label is not found by examining the leaves. Like \"litter\" or \"noise,\" the word \"weed\" describes __________.",
     "options": [
-      "make us appear less intelligent",
-      "bring the conversation to a quick end",
-      "prevent other people from sharing their own ideas with us",
-      "make the other person like us more",
-      "show that we know all the answers"
+      "a fixed biological group whose members all share a single common ancestor",
+      "the exact chemical makeup of a plant's leaves and roots",
+      "only those plants that are poisonous to human beings",
+      "a relationship between a thing and what people want there",
+      "any plant that has never been grown by farmers anywhere"
     ],
     "answer": 3,
-    "translation": "사람들이 당신을 더 좋아하기를 바라는가? 그들에게 질문해 보라. 연구자들은 처음 만난 낯선 사람들의 대화를, 예를 들어 소개팅과 온라인 채팅에서 분석했다. 그들은 \"그다음에 어떻게 됐어요?\"나 \"기분이 어땠어요?\" 같은 후속 질문을 더 많이 한 사람들이 상대에게 더 호감을 얻는다는 것을 발견했다. 이유는 후속 질문이 우리가 정말 듣고 있음을 보여 주고 상대가 이해받는다고 느끼게 하기 때문이다. 그러나 대부분의 사람은 참견하는 것처럼 보일까 걱정하거나 자기 이야기를 하고 싶어서 충분히 질문하지 않는다. 누군가 방금 한 말에 대한 간단한 질문은 비용이 들지 않으며 대화를 더 따뜻하고 흥미롭게 한다. 요컨대 대화에서 질문하는 것은 상대가 우리를 더 좋아하게 만들 수 있다.",
-    "why": "후속 질문을 더 많이 한 사람이 상대에게 더 호감을 얻었으므로 질문은 상대가 우리를 더 좋아하게 만들 수 있습니다.",
+    "translation": "정원사가 채소밭에 무릎 꿇고 민들레를 뽑는다. 담 너머에서 이웃은 샐러드에 쓰려 같은 종의 잎을 정성껏 모은다. 한쪽에는 골칫거리이고 다른 쪽에는 점심이다. 둘 중 누가 잡초를 다루는 것인가? 식물학자는 그 식물에 관해 많은 것을 말해 줄 수 있다. 과, 씨가 이동하는 법, 뿌리의 깊이. 그 어느 것도 잡초인지는 말해 주지 않는다. 밀밭 한가운데 돋은 장미는 농부에게 방해이고, 장미 정원에 싹튼 밀은 곧바로 뽑힌다. 어느 식물도 조금도 달라지지 않았다. 흙이 파헤쳐진 곳이면 빨리 자라 쉽게 퍼지기에 그 이름을 더 자주 얻는 식물도 있다. 그래도 그 딱지는 잎을 살펴서 찾는 것이 아니다. '쓰레기'나 '소음'처럼 '잡초'라는 말은 사물과 사람이 그곳에서 원하는 것 사이의 관계를 묘사한다.",
+    "why": "같은 식물이 목적에 따라 잡초가 되기도 하므로 ④가 알맞습니다.",
     "optionNotes": [
-      "덜 똑똑해 보인다는 내용은 나오지 않습니다.",
-      "대화를 끝낸다는 내용은 글과 반대입니다.",
-      "상대의 이야기를 막는다는 내용은 글과 반대입니다.",
-      "정답. 상대가 우리를 더 좋아하게 만들 수 있습니다.",
-      "모든 답을 안다는 것은 나오지 않습니다."
+      "생물학적 분류가 아닙니다.",
+      "화학 성분이 아닙니다.",
+      "독성과 무관합니다.",
+      "정답. 사물과 사람이 원하는 것의 관계입니다.",
+      "재배 역사로 정해지지 않습니다."
     ],
-    "trap": "'nosy'에 대한 걱정을 질문의 부정적 결과로 오해하지 마세요.",
-    "tip": "연구 결과(후속 질문 → 호감)를 일반화하면 빈칸이 나옵니다."
+    "trap": "①은 식물학자가 말할 수 있는 분류와 혼동한 것입니다.",
+    "tip": "장미와 밀의 예가 말하는 바를 찾으세요."
   },
   {
     "id": "m3b-20-34",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "When we have too little of something, such as time or money, our mind starts to focus on that shortage. Imagine that you have an important deadline tomorrow and only three hours left. You will probably think about the deadline all the time, even when you are doing something else. Researchers call this a scarcity effect. In one experiment, people who were worried about paying their bills did worse on thinking tests than people who were not. This was not because they were less intelligent but because part of their mind was busy with money problems. The effect appeared in many countries. The more mental space the shortage takes up, the less is left for other matters, including planning for the future. Thus, scarcity can __________.",
+    "passage": "A pilot begins to descend toward the wrong runway, notices the mistake in time, and lands safely. Nobody is hurt and nothing is damaged. In many workplaces that would be the end of it, and perhaps a quiet sigh of relief that no one else saw. Aviation has taken a different path. Pilots and controllers in a number of countries can report such near misses to systems that protect them, within limits, from punishment. Analysts collect the reports and look for patterns. If several crews have confused the same two runways, the trouble probably lies less in any one person than in the lights, the signs, or the wording of instructions, and it can be changed before the day when nobody notices in time. Hospitals and factories have borrowed the practice with varying success, the difficulty being that people will not speak where speaking is costly. The value of the method comes from __________.",
     "options": [
-      "make us relax and forget our problems",
-      "improve our ability to plan for the future",
-      "capture our attention so strongly that we neglect other concerns",
-      "help us notice new opportunities around us",
-      "make our decisions faster and always better than before in every case"
+      "punishing every single person who makes even the smallest kind of error",
+      "keeping every mistake secret from those who did not see it",
+      "treating small failures as information before large ones happen",
+      "waiting until a serious accident reveals what has gone wrong",
+      "replacing all human workers with machines that never err"
     ],
     "answer": 2,
-    "translation": "시간이나 돈 같은 무언가가 너무 부족하면 마음은 그 부족에 집중하기 시작한다. 내일 중요한 마감이 있는데 세 시간밖에 남지 않았다고 상상해 보자. 아마 다른 일을 할 때도 내내 마감을 생각할 것이다. 연구자들은 이를 결핍 효과라고 부른다. 한 실험에서 공과금을 낼 걱정이 있는 사람들은 그렇지 않은 사람들보다 사고력 시험에서 더 못했다. 이는 지능이 낮아서가 아니라 마음의 일부가 돈 문제로 바빴기 때문이다. 이 효과는 여러 나라에서 나타났다. 부족이 차지하는 정신적 공간이 클수록 미래 계획을 포함한 다른 문제에 쓸 공간이 줄어든다. 따라서 결핍은 우리의 주의를 너무 강하게 사로잡아 다른 걱정거리를 소홀히 하게 할 수 있다.",
-    "why": "부족이 정신적 공간을 차지해 다른 문제에 쓸 공간이 줄어들므로 결핍은 주의를 사로잡아 다른 걱정거리를 소홀히 하게 합니다.",
+    "translation": "조종사가 잘못된 활주로로 하강하기 시작했다가 제때 실수를 알아채고 안전하게 착륙한다. 아무도 다치지 않고 아무것도 손상되지 않는다. 많은 직장에서는 그것으로 끝이고, 아무도 못 봤다는 조용한 안도의 한숨 정도일 것이다. 항공은 다른 길을 택했다. 여러 나라의 조종사와 관제사는 이런 아차 사고를, 한도 안에서 처벌로부터 보호해 주는 체계에 보고할 수 있다. 분석가는 보고를 모아 양상을 찾는다. 여러 승무원이 같은 두 활주로를 혼동했다면 문제는 어느 한 사람보다 조명, 표지, 지시 문구에 있을 것이며, 아무도 제때 알아채지 못하는 날 전에 바꿀 수 있다. 병원과 공장도 성공 정도는 달라도 이 관행을 빌렸는데, 어려움은 말하는 것이 비싼 곳에서는 사람이 말하지 않는다는 것이다. 이 방법의 가치는 큰 실패가 일어나기 전에 작은 실패를 정보로 다루는 데서 온다.",
+    "why": "아차 사고를 모아 큰 사고 전에 고치므로 ③이 알맞습니다.",
     "optionNotes": [
-      "문제를 잊게 한다는 내용은 글과 반대입니다.",
-      "미래 계획 능력이 향상된다는 내용은 글과 반대입니다.",
-      "정답. 주의를 사로잡아 다른 걱정거리를 소홀히 하게 합니다.",
-      "새 기회를 알아챈다는 내용은 나오지 않습니다.",
-      "결정이 더 빠르고 좋아진다는 내용은 나오지 않습니다."
+      "처벌에서 보호한다고 했습니다.",
+      "보고해서 공유합니다.",
+      "정답. 작은 실패를 정보로 다룹니다.",
+      "큰 사고 전에 바꿉니다.",
+      "기계 대체는 나오지 않습니다."
     ],
-    "trap": "'not because they were less intelligent'를 능력 저하가 없다는 뜻으로 오해하지 마세요.",
-    "tip": "실험 결과(걱정이 있는 사람의 낮은 성적)와 설명에서 결론을 추론하세요."
+    "trap": "④는 방법의 목적과 반대입니다.",
+    "tip": "'before the day when nobody notices in time'을 보세요."
   },
   {
     "id": "m3b-20-35",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Keeping a diary may seem old-fashioned, but it offers surprising benefits. Even five minutes of writing before bed can make a difference. ① Putting your feelings into words helps you understand your emotions and reduces stress, especially after a difficult day. ② Writing about daily events also trains your memory, and years later, a diary lets you relive moments that you would have forgotten. ③ In addition, writing regularly improves your vocabulary and helps you organize your thoughts clearly. ④ Honeybees communicate the location of flowers to each other through a special dance. ⑤ Finally, by reading old entries, you can see how you have grown and what really matters to you.",
+    "passage": "A healthy coral reef owes much of its color and nearly all of its energy to a partnership. Tiny algae live inside the bodies of the coral animals. Neither partner would do nearly as well alone in clear tropical water that holds little food. ① Using sunlight, the algae make food and pass a large share of it to their hosts. ② In return they receive shelter and the substances that they need in order to grow, including waste that the animal would otherwise have to get rid of. ③ When the water stays unusually warm for several weeks, this arrangement breaks down and the coral expels its partners. A rise of only a degree or two above the usual summer level can be enough. ④ Many travelers choose coastal hotels that offer comfortable rooms and a good view of the sea. ⑤ The pale skeleton then shows through the clear tissue, a condition known as bleaching, and the coral will starve unless the algae return in time. If cooler water comes back soon, many corals recover.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "일기를 쓰는 것은 구식처럼 보일 수 있지만 놀라운 이점이 있다. 자기 전 단 오 분의 글쓰기도 차이를 만들 수 있다. ① 감정을 말로 옮기면 자신의 감정을 이해하고 특히 힘든 하루 뒤 스트레스가 줄어든다. ② 일상의 일을 쓰는 것은 기억력도 훈련하고 몇 년 뒤 일기는 잊었을 순간을 다시 겪게 해 준다. ③ 게다가 규칙적으로 쓰면 어휘가 늘고 생각을 분명히 정리하게 된다. ④ 꿀벌은 특별한 춤으로 꽃의 위치를 서로에게 알린다. ⑤ 마지막으로 지난 기록을 읽으면 자신이 얼마나 성장했고 무엇이 정말 중요한지 알 수 있다.",
-    "why": "글은 일기를 쓰는 이점을 이야기하는데 ④는 꿀벌의 춤에 관한 별개의 이야기입니다.",
+    "translation": "건강한 산호초는 색의 많은 부분과 에너지의 거의 전부를 협력 관계에 빚진다. 아주 작은 조류가 산호 동물의 몸 안에 산다. 먹이가 적은 맑은 열대 바다에서 어느 쪽도 홀로는 그만큼 잘 살지 못한다. ① 조류는 햇빛으로 양분을 만들어 큰 몫을 숙주에게 넘긴다. ② 대신 은신처와 자라는 데 필요한 물질을 받는다. 거기에는 동물이 그러지 않으면 버려야 할 노폐물도 들어 있다. ③ 물이 몇 주 동안 유난히 따뜻하면 이 관계가 무너지고 산호는 동반자를 내쫓는다. 평소 여름 수준보다 1~2도 오르는 것만으로도 충분할 수 있다. ④ 많은 여행객은 편안한 방과 좋은 바다 전망을 주는 해안 호텔을 고른다. ⑤ 그러면 투명한 조직 너머로 흰 뼈대가 비치는 백화라 불리는 상태가 되고, 조류가 제때 돌아오지 않으면 산호는 굶주린다. 서늘한 물이 곧 돌아오면 많은 산호가 회복한다.",
+    "why": "글은 산호와 조류의 관계와 백화를 다루는데 ④는 해안 호텔 이야기라 흐름에서 벗어납니다.",
     "optionNotes": [
-      "감정 이해와 스트레스 감소라는 이점입니다.",
-      "기억력 훈련이라는 이점입니다.",
-      "어휘와 생각 정리라는 이점입니다.",
-      "정답(무관). 꿀벌의 춤은 일기의 이점과 관계가 없습니다.",
-      "성장 확인이라는 이점입니다."
+      "조류가 주는 것입니다.",
+      "조류가 받는 것입니다.",
+      "관계가 깨지는 조건입니다.",
+      "정답. 호텔 선택은 무관합니다.",
+      "③의 결과인 백화입니다."
     ],
-    "trap": "'communicate'라는 말이 글쓰기와 관련 있어 보여 흐름에 맞는다고 착각하기 쉽습니다.",
-    "tip": "각 문장이 '일기를 쓰는 이점'을 뒷받침하는지 확인하세요."
+    "trap": "'coastal'과 'sea'가 나와도 산호 이야기가 아닙니다.",
+    "tip": "⑤의 'then'이 어느 문장을 받는지 보세요."
   },
   {
     "id": "m3b-20-36",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "In 1886, a pharmacist named John Pemberton in Atlanta tried to create a new medicine for headaches. He mixed a sweet syrup from several plants. He hoped that it would also help people to feel less tired. At that time, pharmacies often made and sold cold drinks to attract customers.\n(A) Customers loved the taste, and soon the drink became more popular than the medicine itself, especially in summer.\n(B) He sold the syrup at a local pharmacy, where it was mixed with soda water to make a refreshing drink for hot afternoons.\n(C) Today, the drink is sold in more than two hundred countries, and its name is known all over the world, although the original recipe is still kept as a secret.",
+    "passage": "Broad valleys with steep sides and flat floors are a sign that rivers of ice once passed through them.\n(B) The process starts high in the mountains, in places where more snow falls each winter than can melt in summer. Layer is added to layer for many years. The weight of the growing pile gradually presses the lower layers into dense ice.\n(A) When this ice grows thick enough, it begins to creep downward along the valley that a stream had earlier cut. Rocks frozen into its base and sides grind away at the ground like rough sandpaper. The ice may move only a few meters in a month, but it keeps going as long as snow keeps arriving.\n(C) After the climate warms and the ice melts back, the narrow V shape made by the stream is gone. In its place lies a wide U-shaped trough, sometimes later filled by a long lake. Walkers can see this shape in many mountains that are free of ice today.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 1,
-    "translation": "1886년 애틀랜타의 약사 존 펨버턴은 두통을 위한 새 약을 만들려 했다. 그는 여러 식물로 달콤한 시럽을 섞었다. 그는 그것이 사람들이 덜 피곤하게 느끼도록도 돕기를 바랐다. 당시 약국은 손님을 끌려고 차가운 음료를 만들어 파는 경우가 많았다. (B) 그는 그 시럽을 지역 약국에서 팔았는데 거기서 시럽을 탄산수와 섞어 더운 오후를 위한 상쾌한 음료를 만들었다. (A) 손님들은 그 맛을 매우 좋아했고 곧 그 음료는 약 자체보다 특히 여름에 더 인기를 얻었다. (C) 오늘날 그 음료는 이백 개가 넘는 나라에서 팔리며 원래의 제조법은 여전히 비밀로 지켜지지만 그 이름은 전 세계에 알려져 있다.",
-    "why": "(B) 시럽을 음료로 팖 → (A) 'Customers'로 인기를 얻음 → (C) 'Today'로 오늘날 순서입니다.",
+    "translation": "가파른 옆면과 평평한 바닥을 가진 넓은 계곡은 얼음 강이 한때 지나갔다는 표시이다. (B) 과정은 높은 산, 곧 겨울마다 내리는 눈이 여름에 녹을 수 있는 것보다 많은 곳에서 시작한다. 여러 해 동안 층에 층이 더해진다. 늘어나는 더미의 무게가 아래층을 서서히 단단한 얼음으로 누른다. (A) 이 얼음이 충분히 두꺼워지면 개울이 앞서 깎은 계곡을 따라 아래로 기어가기 시작한다. 바닥과 옆면에 얼어붙은 바위가 거친 사포처럼 땅을 갈아 낸다. 얼음은 한 달에 몇 미터밖에 움직이지 않을 수 있지만 눈이 계속 오는 한 멈추지 않는다. (C) 기후가 따뜻해져 얼음이 녹아 물러난 뒤에는 개울이 만든 좁은 V자 모양이 사라진다. 대신 넓은 U자 골이 놓이고, 나중에 긴 호수로 채워지기도 한다. 오늘날 얼음이 없는 많은 산에서 이 모양을 볼 수 있다.",
+    "why": "(B) 얼음 형성 → (A) 이동과 침식 → (C) 녹은 뒤의 U자 계곡 순서입니다.",
     "optionNotes": [
-      "(A)의 'the drink'가 가리킬 음료가 앞에 없습니다.",
-      "정답. 음료로 팖 → 인기 → 오늘날.",
-      "(C)의 'Today'가 중간 과정보다 먼저 나올 수 없습니다.",
-      "(C)가 먼저 오면 'the drink'가 불분명합니다.",
-      "(C)가 먼저 오면 'Today'의 기준 과거가 없습니다."
+      "(A)의 'this ice'가 처음에 올 수 없습니다.",
+      "정답. 형성 → 침식 → 결과입니다.",
+      "(C)의 'After ... melts back'이 침식보다 앞설 수 없습니다.",
+      "(C)가 처음에 올 수 없습니다.",
+      "(C)가 처음에 올 수 없습니다."
     ],
-    "trap": "(A)의 'the drink'는 (B)에서 만든 음료를 가리킵니다.",
-    "tip": "the syrup → the drink → Today의 지시어와 시간 표현을 따라가세요."
+    "trap": "(A)의 'this ice'는 (B)의 dense ice입니다.",
+    "tip": "'The process starts'와 'After'를 보세요."
   },
   {
     "id": "m3b-20-37",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Twice a day, the sea rises and falls along most coasts. These movements, called tides, are caused mainly by the moon. Few people notice it, but the pull is strong enough to move the oceans. Fishermen and sailors have used tide tables for centuries to plan their work.\n(A) The moon's gravity pulls the water on the side of the Earth closest to it, creating a bulge of water. On the opposite side, another bulge forms.\n(B) When the coastline moves out of the bulge, the water level falls, and low tide occurs about six hours later, as the Earth continues to turn.\n(C) As the Earth rotates, a given coastline passes through this bulge, and the sea level there rises, which we call high tide.",
+    "passage": "Until the early 1920s, a diagnosis of the most severe form of diabetes meant that a child had little time to live. The body had stopped making a substance that it needed in order to use sugar.\n(A) A young Canadian surgeon, Frederick Banting, had an idea about how to obtain the missing substance from the pancreas. Several earlier attempts by other people had failed. In 1921 he began experiments in a borrowed laboratory in Toronto, helped by a student, Charles Best.\n(C) Within months they had prepared extracts that lowered the high blood sugar of diabetic dogs. Animals that had been growing weaker became lively again. A biochemist, James Collip, then joined the work and found a way to make the extract pure enough to try on people.\n(B) In January 1922 it was given to a fourteen-year-old boy, Leonard Thompson, who was dying in a Toronto hospital. After a second, better batch, his condition improved dramatically. Soon other children who had been close to death were gaining weight and going home.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 0,
-    "translation": "하루에 두 번 대부분의 해안에서 바다가 높아졌다 낮아진다. 조석이라고 불리는 이 움직임은 주로 달 때문에 생긴다. 알아채는 사람은 드물지만 그 끌어당김은 바다를 움직일 만큼 강하다. 어부와 선원은 수 세기 동안 일을 계획하려고 조석표를 써 왔다. (A) 달의 중력은 지구에서 달에 가장 가까운 쪽의 물을 끌어당겨 물이 불룩한 부분을 만든다. 반대쪽에도 또 다른 불룩한 부분이 생긴다. (C) 지구가 자전하면서 어떤 해안이 이 불룩한 부분을 지나고 그곳의 해수면이 올라가는데 이를 밀물이라 한다. (B) 해안이 불룩한 부분에서 벗어나면 수위가 내려가고 지구가 계속 자전하면서 약 여섯 시간 뒤 썰물이 일어난다.",
-    "why": "(A) 달의 중력이 물을 끌어당김 → (C) 'this bulge'로 밀물 → (B) 'When the coastline moves out'으로 썰물 순서입니다.",
+    "translation": "1920년대 초까지 가장 심한 형태의 당뇨병 진단은 아이에게 남은 시간이 거의 없다는 뜻이었다. 당을 쓰는 데 필요한 물질을 몸이 더는 만들지 않았다. (A) 캐나다의 젊은 외과 의사 프레더릭 밴팅은 췌장에서 부족한 물질을 얻는 방법에 대한 생각이 있었다. 다른 이들의 앞선 시도 여럿은 실패했었다. 1921년 학생 찰스 베스트의 도움으로 토론토의 빌린 실험실에서 실험을 시작했다. (C) 몇 달 안에 당뇨에 걸린 개의 높은 혈당을 낮추는 추출물을 만들었다. 약해져 가던 동물들이 다시 활발해졌다. 그다음 생화학자 제임스 콜립이 합류해 사람에게 시험할 만큼 순수하게 만드는 방법을 찾았다. (B) 1922년 1월 토론토 병원에서 죽어 가던 14세 소년 레너드 톰프슨에게 투여되었다. 두 번째의 더 나은 제조분 뒤 상태가 극적으로 좋아졌다. 곧 죽음에 가까웠던 다른 아이들도 몸무게가 늘어 집으로 갔다.",
+    "why": "(A) 실험 시작 → (C) 개 실험과 정제 → (B) 첫 환자 순서입니다.",
     "optionNotes": [
-      "정답. 중력 → 밀물 → 썰물.",
-      "(B)가 먼저 오면 'the bulge'가 소개되지 않았습니다.",
-      "(B)가 먼저 오면 원인 설명이 뒤로 밀립니다.",
-      "(C)의 'this bulge'가 가리킬 대상이 앞에 없습니다.",
-      "(C)가 먼저 오면 'this bulge'가 불분명합니다."
+      "정답. 시작 → 정제 → 투여입니다.",
+      "(B)의 'it'이 처음에 올 수 없습니다.",
+      "(B)가 처음에 올 수 없습니다.",
+      "(C)의 'they'가 처음에 올 수 없습니다.",
+      "(C)가 처음에 올 수 없습니다."
     ],
-    "trap": "(C)의 'this bulge'는 (A)에서 만들어진 불룩한 물을 가리킵니다.",
-    "tip": "a bulge → this bulge → out of the bulge의 지시어를 따라가세요."
+    "trap": "(B)의 'it'은 (C)에서 정제한 추출물입니다.",
+    "tip": "연도와 'Within months'를 따라가세요."
   },
   {
     "id": "m3b-20-38",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nSurprisingly, most customers praised the change and began to bring their own bags.\n\n[글]\n( ① ) A supermarket in Sweden removed all plastic bags from its checkout counters. ( ② ) The managers feared that customers would be upset and shop elsewhere. ( ③ ) Within a year, the store had saved more than two million bags. ( ④ ) Other stores in the city began to follow this example. ( ⑤ ) Now many shops in the country charge a small fee for bags.",
+    "passage": "[주어진 문장]\nIn fact, photographs show that the disk is the same size near the horizon as it is high in the sky.\n\n[글]\nA full moon rising behind distant buildings can look enormous, far larger than the one that hangs overhead later the same night. ( ① ) Many people assume that the thick air near the ground magnifies it, rather like a lens. ( ② ) If that were so, a camera ought to record a larger circle when the moon is low. ( ③ ) The difference must therefore arise not in the sky but in the way the brain judges size. ( ④ ) According to one explanation, trees and rooftops make the low moon seem very far away, and an object that looks farther yet covers the same area of the eye is taken to be bigger. ( ⑤ ) The matter is still debated, but you can test the effect yourself by viewing the low moon through a paper tube, which hides the scenery.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "[주어진 문장] 놀랍게도 대부분의 손님이 그 변화를 칭찬하며 자기 가방을 가져오기 시작했다. [글] 스웨덴의 한 슈퍼마켓이 계산대에서 모든 비닐봉지를 없앴다. 관리자들은 손님들이 화가 나서 다른 곳에서 쇼핑할까 봐 걱정했다. 일 년 안에 그 가게는 이백만 개가 넘는 봉지를 아꼈다. 도시의 다른 가게들이 이 사례를 따르기 시작했다. 이제 그 나라의 많은 가게가 봉지에 작은 요금을 받는다.",
-    "why": "관리자들의 걱정 뒤에 'Surprisingly'로 반대의 결과가 나오고, 이어서 일 년 동안 아낀 봉지 수가 나오므로 ③에 들어갑니다.",
+    "translation": "[주어진 문장] 사실 사진은 원반이 지평선 근처에서나 하늘 높이에서나 같은 크기임을 보여 준다. [글] 먼 건물 뒤로 뜨는 보름달은 그날 밤 나중에 머리 위에 걸리는 것보다 훨씬 커 보여 거대할 수 있다. 많은 사람은 땅 근처의 두꺼운 공기가 렌즈처럼 확대한다고 여긴다. 그렇다면 카메라는 달이 낮을 때 더 큰 원을 기록해야 한다. 그러므로 차이는 하늘이 아니라 뇌가 크기를 판단하는 방식에서 생겨야 한다. 한 설명에 따르면 나무와 지붕이 낮은 달을 아주 멀어 보이게 하고, 더 멀어 보이면서 눈에서 같은 면적을 차지하는 물체는 더 크다고 여겨진다. 이 문제는 아직 논쟁 중이지만 풍경을 가리는 종이 대롱으로 낮은 달을 보면 직접 시험할 수 있다.",
+    "why": "'그렇다면 카메라에 크게 찍혀야 한다'는 가정 뒤에 '실제로는 같다'가 와야 하고, 그래서(therefore) 뇌의 문제라는 결론이 이어지므로 ③입니다.",
     "optionNotes": [
-      "걱정을 말하기 전이라 'Surprisingly'가 어색합니다.",
-      "걱정을 설명하는 문장 앞이라 반전이 이릅니다.",
-      "정답. 걱정 뒤에 뜻밖의 반응이 이어집니다.",
-      "봉지를 아낀 결과 뒤라 반전이 어색합니다.",
-      "마지막에 오면 흐름이 끊깁니다."
+      "아직 확대 가설이 나오지 않았습니다.",
+      "카메라 검증을 말하기 전이라 이릅니다.",
+      "정답. 가정 → 실제 결과 → 결론입니다.",
+      "'therefore'의 근거가 앞에 필요합니다.",
+      "설명이 끝난 뒤라 맞지 않습니다."
     ],
-    "trap": "'Surprisingly'는 앞의 걱정과 반대되는 결과를 이끕니다.",
-    "tip": "Surprisingly는 예상과 반대되는 내용 앞에 놓이므로 먼저 예상(걱정)이 제시되어야 합니다."
+    "trap": "②에 넣으면 'If that were so'가 사진 결과 뒤에서 어색해집니다.",
+    "tip": "'therefore'의 근거가 되는 사실을 찾으세요."
   },
   {
     "id": "m3b-20-39",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nHowever, the experiment had one important limitation.\n\n[글]\n( ① ) Researchers tested whether a new teaching method could improve students' math scores. ( ② ) They taught half of a class with the new method and the other half in the traditional way. ( ③ ) After one semester, the students taught with the new method scored ten percent higher. ( ④ ) Only forty students took part, so the result may not apply to all schools. ( ⑤ ) More research with larger groups is needed to confirm the finding.",
+    "passage": "[주어진 문장]\nHalf joking, she and her supervisor labeled the source with letters standing for \"little green men.\"\n\n[글]\nIn 1967 Jocelyn Bell, a graduate student at Cambridge, was examining long rolls of paper on which a radio telescope that she had helped to build recorded signals from the sky. ( ① ) Among many meters of ordinary wiggles she noticed a small patch of something that did not fit. It was a tiny mark on a very long chart, and she was just twenty-four. ( ② ) When recorded in more detail, it turned out to be a series of sharp pulses arriving about every one and a third seconds. ( ③ ) Nothing known in nature was expected to behave with such regularity. ( ④ ) The idea of a message from distant beings was soon abandoned, because Bell found a second, similar source in an entirely different part of the sky. ( ⑤ ) These objects, now called pulsars, proved to be extremely dense remains of exploded stars, spinning rapidly and sweeping beams of radio waves past the earth.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 그러나 그 실험에는 한 가지 중요한 한계가 있었다. [글] 연구자들은 새로운 교수법이 학생들의 수학 점수를 높일 수 있는지 시험했다. 그들은 학급의 절반은 새 방법으로, 나머지 절반은 전통적인 방식으로 가르쳤다. 한 학기 뒤 새 방법으로 배운 학생들은 점수가 10퍼센트 더 높았다. 참가한 학생은 마흔 명뿐이어서 그 결과가 모든 학교에 적용되지 않을 수 있다. 결과를 확인하려면 더 큰 집단으로 더 많은 연구가 필요하다.",
-    "why": "실험 결과(점수 향상)를 말한 뒤 'However'로 한계를 소개하고 이어서 그 한계를 설명하므로 ④에 들어갑니다.",
+    "translation": "[주어진 문장] 반쯤 농담으로 그녀와 지도 교수는 그 신호원에 '작은 초록 인간'을 뜻하는 글자를 붙였다. [글] 1967년 케임브리지의 대학원생 조슬린 벨은 자신이 만드는 것을 도운 전파 망원경이 하늘의 신호를 기록한 긴 종이 두루마리를 살피고 있었다. 수 미터의 평범한 꿈틀거림 속에서 맞지 않는 작은 부분을 알아챘다. 아주 긴 기록지의 작은 자국이었고, 그녀는 겨우 스물넷이었다. 더 자세히 기록하니 약 1.33초마다 오는 날카로운 맥동의 연속이었다. 자연의 알려진 어떤 것도 그런 규칙성을 보일 것으로 기대되지 않았다. 먼 존재의 전갈이라는 생각은 곧 버려졌는데, 벨이 전혀 다른 하늘에서 비슷한 두 번째 신호원을 찾았기 때문이다. 이제 펄서라 불리는 이 천체는 폭발한 별의 극히 조밀한 잔해로 빠르게 돌며 전파 빔이 지구를 스치게 하는 것으로 드러났다.",
+    "why": "자연물 같지 않다는 말 뒤에 외계 신호 별명이 붙고, 이어 '먼 존재의 전갈이라는 생각'이 버려졌다고 하므로 ④입니다.",
     "optionNotes": [
-      "'the experiment'가 소개되기 전이라 어색합니다.",
-      "실험 방법을 설명하는 중간이라 흐름이 끊깁니다.",
-      "결과를 말하기 전이라 'However'가 어색합니다.",
-      "정답. 결과 뒤 'However'로 한계를 소개하고 이어서 설명합니다.",
-      "한계를 설명한 뒤 한계를 소개하면 중복됩니다."
+      "신호가 아직 발견되지 않았습니다.",
+      "'the source'의 정체가 아직 안 나왔습니다.",
+      "규칙성의 놀라움을 말하기 전이라 이릅니다.",
+      "정답. 놀라운 규칙성 → 별명 → 그 생각의 폐기입니다.",
+      "폐기 뒤라 늦습니다."
     ],
-    "trap": "'However'는 앞의 긍정적 결과에 대한 반전이므로 결과가 먼저 나와야 합니다.",
-    "tip": "However는 앞의 긍정적 내용에 대한 반대이므로 결과를 말한 뒤에 놓입니다."
+    "trap": "⑤에 넣으면 이미 버린 생각을 다시 꺼내게 됩니다.",
+    "tip": "'The idea of a message'가 받는 내용이 바로 앞에 있어야 합니다."
   },
   {
     "id": "m3b-20-40",
     "level": "m3",
     "set": "mock-20",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Plants cannot run away from their enemies, but they have clever ways to defend themselves. When a caterpillar begins to chew on a leaf, the plant releases chemical compounds into the air. Neighboring plants detect these chemicals and begin to produce substances that taste bad to insects before they are attacked. Some plants also release chemicals that attract wasps, which lay their eggs inside the caterpillars and kill them. Scientists have recorded this kind of chemical communication in tomatoes, corn, and wild sagebrush. Although plants have no ears or voices, they seem to \"talk\" to each other through the air, sending messages that help their neighbors to survive. Farmers have begun to use this knowledge.\n\n▶ When attacked by insects, plants (A) chemicals that (B) neighboring plants.",
+    "passage": "In the 1950s the psychologist Solomon Asch showed groups of people a line and asked which of three other lines was the same length. The answer was obvious. Only one member of each group, however, was a real participant; the others had been told in advance to give the same wrong answer on certain rounds. Facing this, real participants gave the wrong answer on about a third of those rounds, and most of them did so at least once. Some said later that they had doubted their own eyes, others that they simply had not wished to stand out. Many, it should be noted, stayed independent throughout. Asch then changed one detail: he had one of the others give the correct answer before the participant spoke. With this single companion, the rate of wrong answers fell sharply. The findings come from a particular time and place, and later studies show that the strength of the effect varies.\n\n▶ Participants often (A) with a wrong majority, but much less when (B) person also disagreed with it.",
     "options": [
-      "(A) absorb — (B) harm",
-      "(A) hide — (B) ignore",
-      "(A) store — (B) confuse",
-      "(A) drink — (B) attract",
-      "(A) release — (B) warn"
+      "(A) argued — (B) no",
+      "(A) laughed — (B) every",
+      "(A) competed — (B) a rude",
+      "(A) avoided — (B) the oldest",
+      "(A) went along — (B) one other"
     ],
     "answer": 4,
-    "translation": "식물은 적에게서 도망칠 수 없지만 스스로를 방어하는 영리한 방법이 있다. 애벌레가 잎을 씹기 시작하면 식물은 화학 화합물을 공기 중으로 내보낸다. 이웃 식물은 이 화학 물질을 감지하고 공격받기도 전에 곤충에게 맛이 없는 물질을 만들기 시작한다. 일부 식물은 애벌레 안에 알을 낳아 죽이는 말벌을 끌어들이는 화학 물질도 내보낸다. 과학자들은 토마토, 옥수수, 야생 쑥에서 이런 종류의 화학적 의사소통을 기록했다. 식물은 귀도 목소리도 없지만 공기를 통해 서로에게 \"말하는\" 것 같으며 이웃이 살아남도록 돕는 메시지를 보낸다. 농부들은 이 지식을 활용하기 시작했다. ▶ 곤충에게 공격받으면 식물은 이웃 식물에게 (B)하는 화학 물질을 (A)한다.",
-    "why": "공격받은 식물이 화학 물질을 내보내 이웃 식물에게 위험을 알리므로 (A)는 release, (B)는 warn입니다.",
+    "translation": "1950년대 심리학자 솔로몬 애시는 사람들의 집단에 선 하나를 보여 주고 다른 세 선 중 같은 길이를 물었다. 답은 뻔했다. 그러나 집단마다 진짜 참가자는 한 명뿐이었고, 나머지는 특정 회에 같은 오답을 하도록 미리 지시받았다. 이에 직면한 진짜 참가자는 그런 회의 약 3분의 1에서 오답을 했고 대부분 적어도 한 번은 그랬다. 어떤 이는 나중에 자기 눈을 의심했다고, 다른 이는 튀고 싶지 않았을 뿐이라고 했다. 많은 이가 내내 독립적이었다는 것도 적어 두어야 한다. 애시는 한 가지를 바꿨다. 참가자가 말하기 전에 나머지 중 한 명이 정답을 하게 했다. 이 단 한 명의 동지로 오답률이 급감했다. 결과는 특정 시대와 장소의 것이며 이후 연구는 효과의 세기가 다름을 보여 준다. ▶ 참가자는 틀린 다수에 자주 따라갔지만, 다른 한 사람도 반대하면 훨씬 덜했다.",
+    "why": "다수를 따라 오답했으나 동지가 있으면 줄었으므로 (A) went along, (B) one other인 ⑤입니다.",
     "optionNotes": [
-      "absorb와 harm은 글과 맞지 않습니다.",
-      "hide와 ignore는 글과 맞지 않습니다.",
-      "store와 confuse는 글에 나오지 않습니다.",
-      "drink와 attract는 글과 맞지 않습니다.",
-      "정답. 화학 물질을 내보내 이웃에게 경고합니다."
+      "다툰 것이 아닙니다.",
+      "웃은 것이 아닙니다.",
+      "경쟁이 아닙니다.",
+      "피한 것이 아닙니다.",
+      "정답. 따라갔고, 다른 한 사람입니다."
     ],
-    "trap": "말벌을 끌어들이는 부분(attract)을 이웃 식물에 대한 행동으로 혼동하지 마세요.",
-    "tip": "요약문은 행동(화학 물질 방출)과 목적(이웃에게 경고)을 짝지으세요."
+    "trap": "(B)는 다수가 아니라 '한 명'이 핵심입니다.",
+    "tip": "조건을 바꾼 부분의 결과를 확인하세요."
   }
 ]
