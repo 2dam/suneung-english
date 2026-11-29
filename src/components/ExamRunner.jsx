@@ -26,6 +26,8 @@ export default function ExamRunner({ title, questions, minutes, onSubmit, onExit
 
   const question = questions[index]
   const isListening = TYPES[question.type]?.section === 'listening'
+  // 듣기 QR은 하나만: 첫 듣기 문항에서 듣기 전체를 담아 보여 준다.
+  const listening = questions.filter((item) => TYPES[item.type]?.section === 'listening')
   const rate = getLevel(question.level)?.speechRate ?? 0.95
   const numbersOnly = question.options.every((option, optionIndex) => option === CIRCLED[optionIndex])
   const answered = answers.filter((value) => value !== null).length
@@ -101,7 +103,7 @@ export default function ExamRunner({ title, questions, minutes, onSubmit, onExit
       </h2>
 
       {isListening ? (
-        <ListeningPlayer key={question.id} question={question} rate={rate} showScript={false} maxPlays={2} showQr />
+        <ListeningPlayer key={question.id} question={question} rate={rate} showScript={false} maxPlays={2} qrIds={question === listening[0] ? listening.map((item) => item.id) : undefined} />
       ) : (
         <Passage text={question.passage} />
       )}

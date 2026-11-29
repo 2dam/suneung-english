@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { Fragment, useEffect } from 'react'
 import { createPortal } from 'react-dom'
 import { getLevel } from '../data/levels'
 import { TYPES, typeLabel } from '../data/types'
@@ -43,6 +43,9 @@ export default function PrintSheet({ job, onDone }) {
   const showQuestions = mode === 'questions' || mode === 'both'
   const showAnswers = mode === 'answers' || mode === 'both'
   const levelName = (question) => getLevel(question.level)?.name || ''
+  // 듣기 QR은 문서에 하나만: 이 문서의 듣기 문항 전체를 담아 첫 듣기 문항 앞에 둔다.
+  const listening = questions.filter((question) => TYPES[question.type]?.section === 'listening')
+  const listenNumbers = listening.map((question) => question.no ?? questions.indexOf(question) + 1)
 
   return createPortal(
     <div className={job.onScreen ? 'print-root on-screen' : 'print-root'}>
@@ -73,7 +76,20 @@ export default function PrintSheet({ job, onDone }) {
         const isListening = TYPES[question.type]?.section === 'listening'
         const numbersOnly = question.options.every((option, optionIndex) => option === CIRCLED[optionIndex])
         return (
-          <article key={question.id} className="print-q">
+          <Fragment key={question.id}>
+          {showQuestions && question === listening[0] && (
+            <figure className="print-listen">
+              <QrCode value={listenUrl(listening.map((item) => item.id))} size={128} />
+              <figcaption>
+                <b>
+                  듣기 전체 QR ({listening.length === 1 ? `${listenNumbers[0]}번` : `${listening.length}문항`})
+                </b>
+                <br />
+                한 번만 스캔하면 듣기 문항이 차례로 재생됩니다. 대본은 정답 및 해설에 있습니다.
+              </figcaption>
+            </figure>
+          )}
+          <article className="print-q">
             <h2>
               {number}. {question.stem}
               <small>
@@ -82,18 +98,7 @@ export default function PrintSheet({ job, onDone }) {
               </small>
             </h2>
 
-            {showQuestions &&
-              (isListening ? (
-                // 듣기 문항에만 QR이 있다: 스캔하면 이 문항의 듣기가 재생된다.
-                <figure className="print-listen">
-                  <QrCode value={listenUrl(question.id)} />
-                  <figcaption>
-                    듣기 문항 — QR을 스캔하면 음원을 들을 수 있어요. 대본은 정답 및 해설에 있습니다.
-                  </figcaption>
-                </figure>
-              ) : (
-                <Passage text={question.passage} />
-              ))}
+            {showQuestions && !isListening && <Passage text={question.passage} />}
             {showQuestions && <Visual question={question} />}
 
             {showQuestions && !numbersOnly && (
@@ -134,6 +139,7 @@ export default function PrintSheet({ job, onDone }) {
               </div>
             )}
           </article>
+          </Fragment>
         )
       })}
     </div>,

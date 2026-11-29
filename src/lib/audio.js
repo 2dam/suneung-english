@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react'
 // scripts/make-audio.mjs가 음원을 만들면서 갱신한다. 없거나 비어 있으면 임시 음성(브라우저 TTS)으로 대체한다.
 let manifestPromise = null
 
-function loadManifest() {
+export function loadManifest() {
   if (!manifestPromise) {
     manifestPromise = fetch('/audio/manifest.json')
       .then((response) => (response.ok ? response.json() : {}))

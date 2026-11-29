@@ -17,6 +17,8 @@ export default function QuizRunner({ title, questions, onFinish, onExit }) {
   const question = questions[index]
   const isLast = index === questions.length - 1
   const isListening = TYPES[question.type]?.section === 'listening'
+  // 듣기 QR은 하나만: 첫 듣기 문항에서 듣기 전체를 담아 보여 준다.
+  const listening = questions.filter((item) => TYPES[item.type]?.section === 'listening')
   const rate = getLevel(question.level)?.speechRate ?? 0.95
   // 어법처럼 보기가 ①~⑤ 번호뿐인 문제는 번호만 한 줄로 보여 준다.
   const numbersOnly = question.options.every((option, optionIndex) => option === CIRCLED[optionIndex])
@@ -57,7 +59,7 @@ export default function QuizRunner({ title, questions, onFinish, onExit }) {
       <h2 className="stem">{question.stem}</h2>
 
       {isListening ? (
-        <ListeningPlayer key={question.id} question={question} rate={rate} showScript={revealed} showQr />
+        <ListeningPlayer key={question.id} question={question} rate={rate} showScript={revealed} qrIds={question === listening[0] ? listening.map((item) => item.id) : undefined} />
       ) : (
         <Passage text={question.passage} />
       )}

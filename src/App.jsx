@@ -108,9 +108,9 @@ export default function App() {
   }
 
   const [pdfJob] = useState(pdfJobFromUrl)
-  const [listenId] = useState(() => new URLSearchParams(window.location.search).get('listen')) // 문제지의 듣기 QR로 들어왔으면 그 문항 듣기만 보여 준다
+  const [listenId] = useState(() => new URLSearchParams(window.location.search).get('listen')) // 문제지의 듣기 QR로 들어왔으면 듣기만 보여 준다
   if (pdfJob) return <PrintSheet job={pdfJob} onDone={clearPrint} />
-  if (listenId) return <ListenView questionId={listenId} />
+  if (listenId) return <ListenView code={listenId} />
   if (printJob) return <PrintPreview job={printJob} onClose={clearPrint} />
 
   if (!level) return <LevelSelect onSelect={chooseLevel} />

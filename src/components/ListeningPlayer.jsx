@@ -10,9 +10,9 @@ const SPEAKER_NAME = { W: '여', M: '남', N: '해설' }
 /**
  * 듣기 플레이어. 녹음된 음원(audio manifest)이 있으면 그것을, 없으면 브라우저 음성으로 읽어 준다.
  * maxPlays를 주면 그 횟수까지만 재생할 수 있다(모의고사는 2회).
- * showQr: 이 문항의 듣기 QR(휴대폰으로 스캔하면 이 문항만 재생된다)을 함께 보여 준다.
+ * qrIds: 주면 그 문항들의 듣기가 담긴 QR 하나를 함께 보여 준다(풀이 화면의 첫 듣기 문항에서만 준다).
  */
-export default function ListeningPlayer({ question, rate, showScript, maxPlays = Infinity, showQr = false }) {
+export default function ListeningPlayer({ question, rate, showScript, maxPlays = Infinity, qrIds }) {
   const { id, script: lines } = question
   const audioUrl = useAudioUrl(id)
   const [playing, setPlaying] = useState(false)
@@ -93,10 +93,10 @@ export default function ListeningPlayer({ question, rate, showScript, maxPlays =
           {Number.isFinite(maxPlays) ? `${plays} / ${maxPlays}회 재생` : plays > 0 ? `${plays}회 재생` : ''}
         </span>
       </div>
-      {showQr && (
+      {qrIds?.length > 0 && (
         <div className="listen-qr">
-          <QrCode value={listenUrl(id)} size={88} />
-          <p className="muted small">휴대폰으로 스캔하면 이 문항의 듣기가 열려요.</p>
+          <QrCode value={listenUrl(qrIds)} size={112} />
+          <p className="muted small">휴대폰으로 스캔하면 듣기 {qrIds.length}문항 전체가 차례로 재생돼요.</p>
         </div>
       )}
       {!audioUrl && (

@@ -12,7 +12,7 @@ export default function QrCode({ value, size = 96 }) {
     }
   }
   return (
-    <svg className="qr" role="img" aria-label="이 회차를 온라인으로 푸는 QR 코드" width={size} height={size} viewBox={`0 0 ${count} ${count}`} shapeRendering="crispEdges">
+    <svg className="qr" role="img" aria-label="듣기 QR 코드" width={size} height={size} viewBox={`0 0 ${count} ${count}`} shapeRendering="crispEdges">
       <rect width={count} height={count} fill="#fff" />
       <g fill="#000">{cells}</g>
     </svg>
