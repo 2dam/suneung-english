@@ -3,10 +3,11 @@
     "id": "m3b-21-29",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Sleep is not just a time when the body rests; it is also a time when the brain {1|organizes} what we have learned during the day. During deep sleep, the brain moves new information from short-term memory to long-term memory. This is why students who sleep well {2|tend} to remember more than those who stay up all night. In one experiment, two groups studied the same list of words. One group slept for eight hours, and the other group {3|stay} awake. The next morning, the sleeping group recalled about twenty percent more words. Scientists believe that sleep also helps the brain {4|clear} away waste that builds up while we are awake. If you want to do well on tomorrow's test, it is better {5|to get} a good night's sleep than to study until dawn.",
+    "passage": "Long before there were electronic calculators, merchants in many lands did sums by moving counters. The abacus, a frame in which beads slide along rods, is the best-known form of this idea. Each rod stands for a different place, such as ones, tens, or hundreds, so that a few beads can represent {1|very} large numbers. A trained user pushes beads up and down with remarkable speed, {2|carrying} from one rod to the next just as we do on paper. Some people who practice for years are able to picture the frame in their minds and calculate without {3|touch} anything. Their fingers may twitch as they work, {4|as if} the beads were really there. Today few shopkeepers need such a skill. Still, many teachers value the abacus because it lets young children see {5|what} happens when ten ones become one ten, something that a screen showing only the answer does not reveal.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "잠은 몸이 쉬는 시간일 뿐 아니라 뇌가 낮 동안 배운 것을 정리하는 시간이기도 하다. 깊은 잠을 자는 동안 뇌는 새 정보를 단기 기억에서 장기 기억으로 옮긴다. 그래서 잘 자는 학생이 밤을 새우는 학생보다 더 많이 기억하는 경향이 있다. 한 실험에서 두 집단이 같은 단어 목록을 공부했다. 한 집단은 여덟 시간 잤고 다른 집단은 깨어 있었다. 다음 날 아침 잔 집단이 약 20퍼센트 더 많은 단어를 기억해 냈다. 과학자들은 잠이 또 뇌가 깨어 있는 동안 쌓이는 노폐물을 치우는 것도 돕는다고 믿는다. 내일 시험을 잘 보고 싶다면 새벽까지 공부하는 것보다 푹 자는 것이 더 낫다.",
-    "why": "앞 절의 과거 동사 slept와 병렬이므로 the other group stayed awake처럼 과거형이어야 해서 ③ stay는 틀렸습니다.",
+    "translation": "전자 계산기가 있기 훨씬 전에 여러 땅의 상인은 말을 옮겨 셈했다. 알이 막대를 따라 미끄러지는 틀인 주판은 이 생각의 가장 잘 알려진 형태이다. 각 막대는 일, 십, 백처럼 다른 자리를 나타내 알 몇 개로 아주 큰 수를 나타낼 수 있다. 숙련된 사용자는 종이에서 하듯 한 막대에서 다음으로 받아올리며 놀라운 속도로 알을 위아래로 민다. 여러 해 연습한 어떤 사람은 틀을 머릿속에 그려 아무것도 만지지 않고 계산할 수 있다. 일하는 동안 알이 정말 거기 있는 것처럼 손가락이 움찔거리기도 한다. 오늘날 그런 솜씨가 필요한 가게 주인은 거의 없다. 그래도 많은 교사는 어린이가 일 열 개가 십 하나가 될 때 무슨 일이 일어나는지 보게 해 주어 주판을 귀하게 여기는데, 답만 보여 주는 화면은 드러내지 않는 것이다.",
+    "why": "전치사 without 뒤에는 동명사가 와야 하므로 ③ touch는 touching이어야 합니다.",
     "optionNotes": [
-      "관계절의 동사 organizes는 3인칭 단수 주어 brain과 맞습니다.",
-      "주어 students에 맞는 tend입니다.",
-      "정답(틀린 것). 과거 시제 slept와 병렬이므로 stayed여야 합니다.",
-      "help 뒤의 원형부정사 clear입니다.",
-      "가주어 it에 맞는 진주어 to get입니다."
+      "large를 꾸미는 부사 very는 맞습니다.",
+      "동시 동작을 나타내는 분사 carrying은 맞습니다.",
+      "정답(틀림). without touching입니다.",
+      "'마치 ~인 것처럼'의 as if는 맞습니다.",
+      "see의 목적어절에서 주어 역할을 하는 what은 맞습니다."
     ],
-    "trap": "'the other group'을 단수로 보고 3인칭 단수 현재형을 떠올리면 시제를 놓칩니다.",
-    "tip": "병렬 구조에서는 앞 절의 시제와 일치하는지 확인하세요."
+    "trap": "④의 as if 뒤 were는 가정법이라 맞습니다.",
+    "tip": "전치사 뒤 동사의 형태를 확인하세요."
   },
   {
     "id": "m3b-21-30",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Many people think flying is the best way to travel long distances, but trains have important {1|advantages}. First, trains are much more energy efficient than planes, so they produce far less carbon dioxide per passenger. Second, stations are usually in the center of cities, so passengers do not have to {2|spend} a long time traveling to and from the airport. Third, train seats are more {3|uncomfortable}, and passengers can move freely, work, or enjoy the scenery. However, trains are not always the cheapest choice. In some countries, high-speed rail tickets cost more than low-cost flights, and the number of routes may be {4|limited}. Even so, many travelers choose trains because they value comfort and care about the {5|environment}.",
+    "passage": "Where a large river meets the sea, it often spreads into a fan of channels crossing low, flat land. Such a delta is built from material that the river has {1|carried} from far inland. While the water is moving quickly, it can hold fine grains of sand and mud. As it enters the still sea, it {2|slows} down, and the grains sink. Year by year the deposits pile up until new land appears. Deltas are usually very {3|barren}, since floods regularly leave behind fresh soil rich in nutrients, and for thousands of years people have farmed and settled them. They are also fragile. Soft sediment gradually settles under its own weight, so a delta stays above water only if new material keeps arriving. When dams upstream {4|trap} that material and walls along the banks stop floods from spreading it, the land can no longer rebuild itself. With the sea level rising at the same time, many delta communities find that the ground beneath them is, in effect, {5|sinking}.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "많은 사람은 비행기가 장거리를 이동하는 최선의 방법이라고 생각하지만 기차에는 중요한 장점이 있다. 첫째, 기차는 비행기보다 에너지 효율이 훨씬 높아서 승객 한 명당 이산화탄소를 훨씬 적게 배출한다. 둘째, 역은 보통 도시 중심에 있어서 승객이 공항을 오가며 오랜 시간을 쓰지 않아도 된다. 셋째, 기차 좌석은 더 편안하고 승객은 자유롭게 움직이고 일하거나 경치를 즐길 수 있다. 그러나 기차가 늘 가장 싼 선택인 것은 아니다. 일부 나라에서는 고속 열차표가 저가 항공권보다 비싸고 노선 수가 제한적일 수 있다. 그래도 많은 여행자는 편안함을 중시하고 환경을 걱정하기 때문에 기차를 택한다.",
-    "why": "기차의 장점을 나열하는 흐름이고 뒤에 '자유롭게 움직일 수 있다'고 하므로 uncomfortable이 아니라 comfortable이어야 합니다.",
+    "translation": "큰 강이 바다를 만나는 곳에서는 흔히 낮고 평평한 땅을 가로지르는 부채꼴 물길로 퍼진다. 이런 삼각주는 강이 먼 내륙에서 실어 온 물질로 지어진다. 물이 빠르게 움직이는 동안은 고운 모래와 진흙 알갱이를 품을 수 있다. 잔잔한 바다에 들어가면 느려지고 알갱이가 가라앉는다. 해마다 퇴적물이 쌓여 새 땅이 나타난다. 삼각주는 홍수가 정기적으로 양분이 풍부한 새 흙을 남기므로 대개 매우 척박해서 수천 년 동안 사람이 농사짓고 정착했다. 또한 연약하다. 부드러운 퇴적물은 자체 무게로 서서히 가라앉으므로 새 물질이 계속 와야 물 위에 남는다. 상류의 댐이 그 물질을 가두고 둑의 벽이 홍수가 퍼뜨리지 못하게 하면 땅은 스스로 다시 지을 수 없다. 동시에 해수면이 오르니 많은 삼각주 공동체는 발밑의 땅이 사실상 가라앉고 있음을 알게 된다.",
+    "why": "양분이 풍부한 흙이 쌓여 농사에 좋으므로 ③ barren은 fertile이어야 합니다.",
     "optionNotes": [
-      "장점을 소개하므로 advantages가 알맞습니다.",
-      "시간을 쓴다는 의미로 spend가 알맞습니다.",
-      "정답(부적절). 장점을 나열하는 흐름이므로 comfortable이어야 합니다.",
-      "노선이 제한적일 수 있다는 의미로 limited가 알맞습니다.",
-      "환경을 걱정한다는 의미로 environment가 알맞습니다."
+      "강이 '실어 온' 물질이라는 carried입니다.",
+      "바다에서 '느려진다'는 slows입니다.",
+      "정답(부적절). 비옥한(fertile)이어야 합니다.",
+      "댐이 물질을 '가둔다'는 trap입니다.",
+      "땅이 '가라앉는' 셈이라는 sinking입니다."
     ],
-    "trap": "뒤의 'However'와 혼동해 단점을 말하는 문장으로 착각하기 쉽습니다.",
-    "tip": "First, Second, Third로 이어지는 장점 나열의 방향이 일관되는지 확인하세요."
+    "trap": "뒤의 'rich in nutrients'를 놓치지 마세요.",
+    "tip": "사람들이 농사지은 까닭을 생각하세요."
   },
   {
     "id": "m3b-21-31",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "On social media, people usually post their happiest moments: vacations, birthday parties, and perfect meals. They rarely share bad days or boring afternoons. When we scroll through these posts, we tend to compare our own ordinary lives with the best moments of others. Psychologists call this upward social comparison. In one study, students who used social media for more than three hours a day reported feeling lonelier. They were also less satisfied with their lives than those who used it for less than one hour. The images online are carefully chosen and edited, and they show only a small part of reality. Therefore, the more we compare ourselves with what we see on social media, the more likely we are to __________.",
+    "passage": "A peacock drags behind him a train of feathers so long that it must make escaping from a hunter harder. It takes food and energy to grow, and it advertises his presence to anyone looking for a meal. After the breeding season the long feathers drop off, and a new set has to be grown the following year. Why would such a burden survive? Females show an interest in these displays, but that only moves the question: why should they care about something so useless? One influential proposal, put forward by the biologist Amotz Zahavi in the 1970s, is that the cost is the point. A signal that anyone could produce for free would tell a watcher nothing, because weak birds would send it as readily as strong ones. A magnificent train is hard to grow and carry while sick or hungry. How well this explains peacocks in particular is still being studied. The general logic, however, is that a signal can be trusted when __________.",
     "options": [
-      "enjoy our daily lives with more satisfaction",
-      "feel unhappy about our own ordinary lives",
-      "learn how to take better photographs",
-      "make friends who live in other countries",
-      "spend less time with our smartphones"
+      "every member of the group can produce it without effort",
+      "it is too expensive for those lacking the quality to fake",
+      "it is sent so quickly that nobody has time to examine it",
+      "it brings no disadvantage of any kind to the one sending it",
+      "the receiver has never seen anything like it before in life"
     ],
     "answer": 1,
-    "translation": "소셜 미디어에서 사람들은 보통 가장 행복한 순간, 즉 휴가, 생일 파티, 완벽한 식사를 올린다. 나쁜 날이나 지루한 오후는 거의 공유하지 않는다. 이런 게시물을 넘겨 보면 우리는 자신의 평범한 삶을 남들의 가장 좋은 순간과 비교하는 경향이 있다. 심리학자들은 이를 상향 사회적 비교라고 부른다. 한 연구에서 하루 세 시간 넘게 소셜 미디어를 쓰는 학생은 한 시간 미만 쓰는 학생보다 더 외롭다고 답했다. 또 한 시간 미만 쓰는 학생보다 삶에 덜 만족했다. 온라인 이미지는 신중히 고르고 편집된 것이며 현실의 작은 부분만 보여 준다. 그러므로 소셜 미디어에서 보는 것과 우리 자신을 더 많이 비교할수록 우리는 자신의 평범한 삶에 대해 불행하게 느낄 가능성이 더 커진다.",
-    "why": "평범한 삶을 남들의 최고의 순간과 비교하면 외롭고 덜 만족하게 되므로 평범한 삶에 대해 불행하게 느끼기 쉽습니다.",
+    "translation": "수컷 공작은 포식자에게서 도망치기를 분명 어렵게 할 만큼 긴 깃털 자락을 끈다. 자라게 하는 데 먹이와 에너지가 들고, 식사를 찾는 이에게 존재를 광고한다. 번식기가 지나면 긴 깃털은 빠지고 이듬해 새로 길러야 한다. 왜 이런 짐이 살아남을까? 암컷은 이 과시에 관심을 보이지만 그것은 질문을 옮길 뿐이다. 왜 그렇게 쓸모없는 것에 마음 쓸까? 생물학자 아모츠 자하비가 1970년대에 내놓은 영향력 있는 제안은 비용이 요점이라는 것이다. 누구나 공짜로 낼 수 있는 신호는 약한 새도 강한 새처럼 쉽게 보낼 것이므로 보는 이에게 아무것도 말해 주지 않는다. 장엄한 자락은 아프거나 굶주린 상태로 자라게 하고 나르기 어렵다. 이것이 특히 공작을 얼마나 잘 설명하는지는 아직 연구 중이다. 그러나 일반 논리는 그 자질이 없는 자가 꾸며 내기에 너무 비쌀 때 신호를 믿을 수 있다는 것이다.",
+    "why": "약한 개체가 흉내 내기 어려워야 믿을 수 있으므로 ②가 알맞습니다.",
     "optionNotes": [
-      "연구 결과와 반대입니다.",
-      "정답. 자신의 평범한 삶에 불만을 느끼기 쉽습니다.",
-      "사진 촬영 기술은 나오지 않습니다.",
-      "외국 친구는 나오지 않습니다.",
-      "사용 시간 감소는 나오지 않습니다."
+      "누구나 낼 수 있으면 정보가 없습니다.",
+      "정답. 자질이 없으면 꾸미기에 너무 비쌉니다.",
+      "속도는 무관합니다.",
+      "비용이 요점이라고 했습니다.",
+      "낯섦은 기준이 아닙니다."
     ],
-    "trap": "사진이 편집된다는 내용을 사진 기술(③)과 연결하지 마세요.",
-    "tip": "연구 결과(lonelier, less satisfied)가 결론의 근거입니다."
+    "trap": "①은 글이 정보가 없다고 한 신호입니다.",
+    "tip": "'A signal that anyone could produce for free'의 반대를 찾으세요."
   },
   {
     "id": "m3b-21-32",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "By the 1920s, wolves had disappeared from Yellowstone National Park because people hunted them. Without wolves, the number of deer increased rapidly, and the deer ate so many young trees along the rivers that the riverbanks began to collapse. In 1995, scientists brought wolves back to the park. The wolves hunted deer, but, more importantly, they changed where the deer fed, because the deer avoided open valleys where they could be attacked. As a result, trees grew back along the rivers, and birds and beavers returned. The beavers built dams, which created new ponds for fish and other animals. Even the shape of the rivers changed. Scientists now call this chain of effects a trophic cascade. This shows that the return of just one predator can __________.",
+    "passage": "It has often been argued that a resource shared by many is bound to be ruined. Each herder gains from adding one more animal to the common pasture, while the damage is spread among all, so every herder adds animals until the grass is gone. The only cures, on this view, are to divide the land into private plots or to hand control to the state. The political economist Elinor Ostrom looked at what people had actually done. She found mountain meadows, forests, and irrigation systems that communities had managed together for centuries. Success was far from automatic, and she also recorded failures. The lasting systems tended to have clear boundaries and rules suited to local conditions, users who took part in changing those rules, members who watched one another, and penalties that began mildly. Her work showed that shared resources need not be doomed, because people who depend on them can __________.",
     "options": [
-      "make the national park much smaller than before",
-      "reduce the number of visitors every single year",
-      "bring balance back to an entire ecosystem, from plants to rivers",
-      "cause the deer to grow larger and stronger",
-      "stop young trees from growing along the water"
+      "use them without any rules and still keep them healthy forever",
+      "depend entirely on distant officials who never visit the land",
+      "design, watch over, and enforce workable arrangements of their own making",
+      "solve the problem only by selling every part to private owners",
+      "stop using the resource altogether and look for food elsewhere"
     ],
     "answer": 2,
-    "translation": "1920년대에 이르러 사람들이 사냥한 탓에 늑대가 옐로스톤 국립공원에서 사라졌다. 늑대가 없자 사슴의 수가 급격히 늘었고 사슴이 강을 따라 어린 나무를 너무 많이 먹어 강둑이 무너지기 시작했다. 1995년 과학자들은 늑대를 공원에 다시 데려왔다. 늑대는 사슴을 사냥했지만 더 중요하게는 사슴이 먹이를 먹는 장소를 바꾸었다. 사슴이 공격받을 수 있는 탁 트인 골짜기를 피했기 때문이다. 그 결과 강을 따라 나무가 다시 자랐고 새와 비버가 돌아왔다. 비버는 댐을 지었고 이것이 물고기와 다른 동물을 위한 새 연못을 만들었다. 강의 모양마저 변했다. 과학자들은 이제 이 연쇄 효과를 영양 단계 연쇄라고 부른다. 이는 단 하나의 포식자가 돌아오는 것이 식물에서 강에 이르기까지 생태계 전체에 균형을 되찾아 줄 수 있음을 보여 준다.",
-    "why": "늑대의 복귀가 나무, 새, 비버, 강의 모양까지 바꾸었으므로 생태계 전체의 균형을 되찾아 주었다는 결론이 알맞습니다.",
+    "translation": "많은 이가 나누는 자원은 망할 수밖에 없다고 자주 주장되었다. 목동마다 공동 목초지에 한 마리를 더해 이득을 얻고 피해는 모두에게 퍼지므로, 풀이 없어질 때까지 모두 가축을 더한다. 이 견해에 따르면 유일한 처방은 땅을 사유지로 나누거나 통제를 국가에 넘기는 것이다. 정치 경제학자 엘리너 오스트롬은 사람들이 실제로 한 일을 살폈다. 공동체가 수백 년 함께 관리해 온 산악 초지, 숲, 관개 체계를 발견했다. 성공은 결코 자동이 아니었고 실패도 기록했다. 오래간 체계는 분명한 경계와 현지에 맞는 규칙, 규칙 변경에 참여하는 이용자, 서로 지켜보는 구성원, 가볍게 시작하는 벌칙을 가진 경향이 있었다. 그녀의 연구는 공유 자원이 파멸할 필요가 없음을 보였는데, 거기 기대는 사람들이 스스로 작동하는 장치를 설계하고 집행할 수 있기 때문이다.",
+    "why": "공동체가 스스로 규칙을 만들고 지켰으므로 ③이 알맞습니다.",
     "optionNotes": [
-      "공원 면적은 나오지 않습니다.",
-      "방문객 수는 나오지 않습니다.",
-      "정답. 식물에서 강까지 생태계의 균형을 되찾아 줍니다.",
-      "사슴이 더 커진다는 내용은 나오지 않습니다.",
-      "나무가 다시 자랐다는 내용과 반대입니다."
+      "규칙이 필요했습니다.",
+      "먼 관리에 맡기는 것이 아닙니다.",
+      "정답. 스스로 장치를 설계하고 집행합니다.",
+      "사유화만이 답이라는 견해를 반박합니다.",
+      "사용 중단은 나오지 않습니다."
     ],
-    "trap": "사슴을 사냥한다는 부분만 보고 생태계에 해롭다고 오해하지 마세요.",
-    "tip": "결론은 모든 결과(나무, 새, 비버, 강)를 포괄하는 표현을 고르세요."
+    "trap": "④는 글이 반박한 견해입니다.",
+    "tip": "오래간 체계의 공통점이 누구의 일인지 보세요."
   },
   {
     "id": "m3b-21-33",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Many people try to change their lives with big resolutions, such as exercising for an hour every day, but most of them give up within a few weeks. They feel guilty and often decide that they simply lack willpower. Behavior scientists suggest a different approach: start so small that it feels almost too easy. For example, instead of promising to read for an hour, promise to read just one page every night. Because such a small task requires almost no effort or motivation, you can do it even on busy or tired days. Once the habit is firmly established, you will naturally want to do more. Over time, these tiny actions add up to big changes. In short, lasting change is more likely to come from __________.",
+    "passage": "A student writing about daily life two thousand years ago may feel that the facts are simply there to be collected. Consider what has actually come down to us. Stone and fired clay survive well; wood, cloth, and food usually rot. Official decrees were carved to last, while a mother's advice to her daughter was spoken and gone. Writing was mostly produced by or for those who could read, which in many societies meant a small and privileged group. Fire, flood, war, and hungry insects then removed much of what had been written, without caring what a later reader might want. Later copyists then chose which old texts were worth the trouble of copying again. None of this makes the past unknowable, and a rubbish pit or a scratched shopping list can speak for people who wrote no books. But a careful historian keeps asking what is missing and why. The picture that the sources give is not the past itself; it is __________.",
     "options": [
-      "waiting for a perfect moment to begin something new",
-      "setting the hardest goal that you can possibly imagine",
-      "small steps repeated consistently each day",
-      "rewards that are given to us by other people",
-      "trying to do everything in our lives at the same time"
+      "a complete record of everything that every person ever did",
+      "an invention that has no connection with real events at all",
+      "the part that happened to be made and preserved",
+      "a collection chosen to include ordinary people above all",
+      "the same for every period, however long ago it may have been"
     ],
     "answer": 2,
-    "translation": "많은 사람이 하루 한 시간 운동하기 같은 큰 결심으로 삶을 바꾸려 하지만 대부분은 몇 주 안에 포기한다. 그들은 죄책감을 느끼고 단지 의지력이 부족하다고 결론짓기도 한다. 행동 과학자들은 다른 접근을 제안한다. 거의 너무 쉽게 느껴질 만큼 작게 시작하라는 것이다. 예를 들어 한 시간 읽겠다고 약속하는 대신 밤마다 한 쪽만 읽겠다고 약속하라. 그런 작은 일은 노력이나 동기가 거의 필요 없으므로 바쁘거나 피곤한 날에도 할 수 있다. 습관이 확고하게 자리 잡으면 자연스럽게 더 하고 싶어진다. 시간이 지나면 이 작은 행동들이 쌓여 큰 변화가 된다. 요컨대 지속적인 변화는 매일 꾸준히 반복되는 작은 걸음에서 나올 가능성이 더 크다.",
-    "why": "아주 작은 행동을 매일 반복해 쌓으면 큰 변화가 된다는 내용이므로 꾸준히 반복되는 작은 걸음이 알맞습니다.",
+    "translation": "2천 년 전 일상에 관해 쓰는 학생은 사실이 모으기만 하면 되게 거기 있다고 느낄지 모른다. 실제로 우리에게 전해진 것을 생각해 보라. 돌과 구운 점토는 잘 남고 나무, 천, 음식은 대개 썩는다. 공식 법령은 오래가게 새겼지만 어머니가 딸에게 한 조언은 말해지고 사라졌다. 글은 대개 읽을 수 있는 이가 또는 그들을 위해 만들었는데, 많은 사회에서 이는 작은 특권층이었다. 그 뒤 불, 홍수, 전쟁, 굶주린 벌레가 후대 독자가 무엇을 원할지 아랑곳없이 쓰인 것의 많은 부분을 없앴다. 이후의 필사자는 어느 옛 글이 다시 베낄 수고를 들일 만한지 골랐다. 이 어느 것도 과거를 알 수 없게 만들지는 않으며, 쓰레기 구덩이나 긁어 쓴 장보기 목록이 책을 쓰지 않은 이를 대변할 수 있다. 그러나 신중한 역사가는 무엇이 왜 빠졌는지 계속 묻는다. 사료가 주는 그림은 과거 자체가 아니라 우연히 만들어지고 보존된 부분이다.",
+    "why": "남은 것은 만들어지고 보존된 일부이므로 ③이 알맞습니다.",
     "optionNotes": [
-      "완벽한 시기를 기다린다는 내용은 나오지 않습니다.",
-      "가장 어려운 목표는 글과 반대입니다.",
-      "정답. 매일 꾸준히 반복되는 작은 걸음입니다.",
-      "남이 주는 보상은 나오지 않습니다.",
-      "모든 것을 동시에 하는 것은 글과 반대입니다."
+      "빠진 것이 많다고 했습니다.",
+      "알 수 없게 하지는 않는다고 했습니다.",
+      "정답. 만들어지고 보존된 부분입니다.",
+      "특권층 중심이라고 했습니다.",
+      "보존 조건이 다릅니다."
     ],
-    "trap": "'big changes'라는 표현만 보고 큰 목표(②)를 고르지 마세요.",
-    "tip": "예시(한 쪽만 읽기)가 결론의 근거입니다."
+    "trap": "②는 'None of this makes the past unknowable'과 어긋납니다.",
+    "tip": "무엇이 남고 무엇이 사라졌는지의 예를 보세요."
   },
   {
     "id": "m3b-21-34",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Most of us think of listening as simply waiting for our turn to speak. In fact, good listening is an active skill. When we listen actively, we keep eye contact, nod to show that we are following, and avoid interrupting. Our body language tells the speaker that we truly care about the conversation. We also ask follow-up questions and repeat what we heard in our own words to make sure we understood correctly. Speakers who feel heard become more open and honest, so conflicts are solved more quickly. In contrast, if we are thinking about our reply while the other person is talking, we miss important details and the speaker feels ignored. Even a few seconds of undivided attention can make a big difference. Real listening, therefore, means __________.",
+    "passage": "A student asks why the moon does not fall down. The teacher could answer in three clear sentences, and sometimes that is exactly right. A clear explanation saves time, and nobody can be expected to rediscover everything alone. This teacher instead asks, \"What happens if you throw a ball sideways?\" It lands a few steps away. \"And if you throw it much harder?\" Farther. \"Now remember that the ground is curved. What if you could throw it so fast that the ground kept bending away as quickly as the ball dropped?\" There is a long pause, and then the student says, slowly, \"It would never land.\" The teacher did not supply that sentence. Each question was small enough to answer and led to the next, and the last step was taken by the learner. This method takes longer and can annoy someone who only needs a fact. When the aim is understanding, however, its strength is that the student __________.",
     "options": [
-      "speaking louder than other people in the group",
-      "preparing an excellent reply while the other person is still talking",
-      "agreeing with everything that the speaker says without thinking",
-      "paying full attention and trying to understand the speaker",
-      "ending the conversation as quickly as we possibly can"
+      "receives the correct answer before having time to wonder",
+      "can memorize the teacher's words without changing them",
+      "learns that questions about science have no real answers",
+      "arrives at the idea through reasoning of his or her own",
+      "is spared the effort of thinking about anything difficult"
     ],
     "answer": 3,
-    "translation": "우리 대부분은 듣기를 그저 자기 말할 차례를 기다리는 것으로 생각한다. 사실 잘 듣기는 능동적인 기술이다. 능동적으로 들을 때 우리는 눈을 맞추고 따라가고 있음을 보이려고 고개를 끄덕이며 끼어들지 않는다. 우리의 몸짓은 우리가 대화를 진심으로 중요하게 여긴다는 것을 화자에게 알려 준다. 또 후속 질문을 하고 제대로 이해했는지 확인하려고 들은 것을 자기 말로 되풀이한다. 자신의 말이 들린다고 느끼는 화자는 더 열린 마음으로 솔직해져서 갈등이 더 빨리 해결된다. 반대로 상대가 말하는 동안 우리가 답할 말을 생각하고 있으면 중요한 세부 사항을 놓치고 화자는 무시당한다고 느낀다. 단 몇 초의 온전한 집중도 큰 차이를 만들 수 있다. 그러므로 진정한 듣기는 온전히 집중해 화자를 이해하려고 노력하는 것을 뜻한다.",
-    "why": "눈 맞춤, 끄덕임, 질문, 되풀이로 상대를 이해하려는 능동적 듣기이므로 온전히 집중해 이해하려는 것이 알맞습니다.",
+    "translation": "학생이 왜 달은 떨어지지 않느냐고 묻는다. 교사는 분명한 세 문장으로 답할 수 있고 때로 그것이 딱 맞다. 분명한 설명은 시간을 아끼며, 누구도 모든 것을 혼자 다시 발견하리라 기대할 수 없다. 이 교사는 대신 \"공을 옆으로 던지면 어떻게 되지?\"라고 묻는다. 몇 걸음 앞에 떨어진다. \"훨씬 세게 던지면?\" 더 멀리. \"이제 땅이 둥글다는 걸 떠올려 봐. 공이 떨어지는 만큼 빨리 땅이 굽어 멀어지도록 빠르게 던질 수 있다면?\" 긴 침묵 뒤에 학생이 천천히 말한다. \"영영 안 떨어지겠네요.\" 교사는 그 문장을 주지 않았다. 질문 하나하나는 답할 만큼 작고 다음으로 이어졌으며, 마지막 걸음은 배우는 이가 디뎠다. 이 방법은 더 오래 걸리고 사실만 필요한 사람을 짜증 나게 할 수 있다. 그러나 목표가 이해일 때 강점은 학생이 자기 추론을 통해 생각에 이른다는 것이다.",
+    "why": "마지막 걸음을 학생이 디뎠으므로 ④가 알맞습니다.",
     "optionNotes": [
-      "큰 소리로 말하기는 듣기가 아닙니다.",
-      "답변을 미리 준비하는 것은 글에서 잘못이라고 한 내용입니다.",
-      "무조건 동의하는 것은 나오지 않습니다.",
-      "정답. 온전히 집중하고 이해하려는 것입니다.",
-      "대화를 빨리 끝내는 것은 나오지 않습니다."
+      "답을 먼저 주지 않았습니다.",
+      "암기하게 하는 방법이 아닙니다.",
+      "답에 이르렀습니다.",
+      "정답. 스스로의 추론으로 이릅니다.",
+      "생각하게 하는 방법입니다."
     ],
-    "trap": "'reply'를 준비하는 것(②)이 듣기라고 착각하지 마세요. 글에서는 그것을 반대 사례로 듭니다.",
-    "tip": "'In contrast' 앞뒤의 대조 구조에서 바람직한 쪽이 정답입니다."
+    "trap": "②는 설명을 그대로 외우는 것이라 반대입니다.",
+    "tip": "'the last step was taken by the learner'를 보세요."
   },
   {
     "id": "m3b-21-35",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Volunteering benefits not only the people we help but also ourselves. Studies show that there are at least four reasons to give our time to others. ① Helping others gives us a sense of purpose, which improves our mental health and reduces stress. ② Volunteers learn practical skills such as teamwork, planning, and communication that they can use in school and later at work. ③ By working together toward a shared goal, volunteers meet people from different backgrounds and build lasting friendships. ④ Honey never spoils because it contains very little water and has a natural acid that stops bacteria from growing. ⑤ Volunteer experience also looks impressive on school and job applications, because it shows responsibility and kindness.",
+    "passage": "Many people believe that we use only a small part of our brains, perhaps a tenth, and that the rest waits to be awakened. The idea is appealing, but the evidence does not support it. It has been repeated in advertisements and films, often by people who promise to unlock the hidden part. ① Scans of living people show activity spread widely across the brain over the course of a day, even during sleep. ② Damage to almost any region tends to cause some kind of loss, which would be strange if nine tenths did nothing. ③ The brain also uses a large share of the body's energy, an expensive habit for an organ that was mostly idle. ④ Some puzzle games are sold in colorful boxes that attract the attention of shoppers. ⑤ It is true that not every part is busy at every moment, but that is not the same as having parts that are never used.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "자원봉사는 우리가 돕는 사람들뿐 아니라 우리 자신에게도 이롭다. 연구에 따르면 시간을 남에게 내어줄 이유는 적어도 네 가지가 있다. ① 남을 돕는 것은 삶의 목적의식을 주어 정신 건강을 개선하고 스트레스를 줄인다. ② 봉사자는 학교와 나중의 직장에서 쓸 수 있는 팀워크, 계획, 의사소통 같은 실용적 기술을 배운다. ③ 공통의 목표를 향해 함께 일하면서 봉사자는 다양한 배경의 사람들을 만나 오래가는 우정을 쌓는다. ④ 꿀은 수분이 매우 적고 세균의 번식을 막는 천연 산이 있어서 상하지 않는다. ⑤ 봉사 경험은 책임감과 친절함을 보여 주므로 학교와 직장 지원서에서도 인상적으로 보인다.",
-    "why": "글은 자원봉사의 이점을 이야기하는데 ④는 꿀이 상하지 않는 이유에 관한 별개의 이야기입니다.",
+    "translation": "많은 사람은 우리가 뇌의 작은 부분, 아마 10분의 1만 쓰고 나머지는 깨워지기를 기다린다고 믿는다. 매력적인 생각이지만 증거는 지지하지 않는다. 광고와 영화에서 거듭되었고, 흔히 숨은 부분을 열어 주겠다고 약속하는 이들이 말했다. ① 살아 있는 사람의 영상은 하루 동안, 잠잘 때도 뇌 전체에 널리 퍼진 활동을 보여 준다. ② 거의 어느 부위든 손상되면 어떤 상실을 일으키는 경향이 있는데, 10분의 9가 아무것도 안 한다면 이상할 것이다. ③ 뇌는 몸의 에너지의 큰 몫을 쓰는데, 대부분 노는 기관으로서는 비싼 습관이다. ④ 어떤 퍼즐 게임은 쇼핑객의 눈길을 끄는 화려한 상자에 담겨 팔린다. ⑤ 모든 부분이 매 순간 바쁘지 않은 것은 사실이지만, 결코 쓰이지 않는 부분이 있는 것과는 다르다.",
+    "why": "글은 뇌의 10%만 쓴다는 통념을 반박하는데 ④는 게임 상자 이야기라 흐름에서 벗어납니다.",
     "optionNotes": [
-      "정신 건강이라는 봉사의 이점입니다.",
-      "실용적 기술이라는 봉사의 이점입니다.",
-      "우정이라는 봉사의 이점입니다.",
-      "정답(무관). 꿀이 상하지 않는 이유라 관계가 없습니다.",
-      "지원서에서의 이점입니다."
+      "널리 퍼진 활동이라는 근거입니다.",
+      "손상 영향이라는 근거입니다.",
+      "에너지 사용이라는 근거입니다.",
+      "정답. 퍼즐 게임 상자는 무관합니다.",
+      "흔한 오해를 가르는 보충입니다."
     ],
-    "trap": "네 번째 이유처럼 순서상 자연스럽게 놓여 있어도 내용이 다르면 무관한 문장입니다.",
-    "tip": "각 문장이 '자원봉사의 이점'인지 확인하세요."
+    "trap": "'puzzle'이 뇌를 떠올리게 해도 근거가 아닙니다.",
+    "tip": "통념을 반박하는 근거인지 확인하세요."
   },
   {
     "id": "m3b-21-36",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Sticky notes are now found in almost every office and classroom, but they were invented by accident. In 1968, a scientist named Spencer Silver was trying to make a very strong glue at the company 3M.\n(A) Years later, his colleague Art Fry became annoyed because the paper bookmarks in his hymn book kept falling out. He remembered Silver's weak glue and realized it would be perfect for a bookmark that stayed in place without damaging the page. In 1980, the notes went on sale across the United States and soon became a huge success.\n(B) Instead, he made a glue that was so weak that it barely held two sheets of paper together. It was considered a failure, and for years no one could find a use for it.\n(C) Silver, however, believed that his strange glue must be useful for something, so he kept telling his coworkers about it at meetings and seminars.",
+    "passage": "Some caves hold forests of stone, with spikes hanging from the roof and pillars rising from the floor. Visitors often imagine that some great force carved these places, but the work was mostly done by water, a little at a time.\n(B) Their story starts with rain, which picks up carbon dioxide from the air and, in much larger amounts, from the soil. This makes the water slightly acidic, able to dissolve limestone very slowly. Limestone is made largely of a mineral that gives way to even a weak acid.\n(C) The weak acid trickles into cracks in the rock and widens them. Over many thousands of years, small openings join into passages and chambers, especially where underground water keeps flowing through.\n(A) Later the water level falls, leaving the chambers filled with air. Drops seeping through the roof now release some of the gas that they carry, and each leaves behind a trace of stone. Added together over centuries, these traces become the hanging spikes and rising pillars.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 2,
-    "translation": "포스트잇은 이제 거의 모든 사무실과 교실에서 볼 수 있지만 우연히 발명되었다. 1968년 스펜서 실버라는 과학자가 3M 회사에서 아주 강한 접착제를 만들려 하고 있었다. (B) 그 대신 그는 종이 두 장을 겨우 붙일 만큼 약한 접착제를 만들었다. 그것은 실패로 여겨졌고 여러 해 동안 아무도 쓸모를 찾지 못했다. (C) 그러나 실버는 자신의 이상한 접착제가 분명 어딘가에 쓸모가 있다고 믿어서 회의와 세미나에서 동료들에게 계속 이야기했다. (A) 몇 년 뒤 그의 동료 아트 프라이는 찬송가책의 종이 책갈피가 자꾸 떨어져서 짜증이 났다. 그는 실버의 약한 접착제를 떠올리고 그것이 페이지를 상하게 하지 않으면서 제자리에 붙어 있는 책갈피에 완벽하다는 것을 깨달았다. 1980년 그 쪽지는 미국 전역에서 판매되었고 곧 큰 성공을 거두었다.",
-    "why": "(B) 'Instead'로 약한 접착제를 만든 결과 → (C) 'however'로 실버의 믿음 → (A) 'Years later'로 프라이의 활용 순서입니다.",
+    "translation": "어떤 동굴에는 천장에 매달린 뾰족한 것과 바닥에서 솟은 기둥으로 된 돌의 숲이 있다. 방문객은 어떤 큰 힘이 이곳을 깎았다고 상상하곤 하지만, 일은 대부분 물이 조금씩 해냈다. (B) 이야기는 비에서 시작한다. 비는 공기에서, 그리고 훨씬 많이 흙에서 이산화 탄소를 머금는다. 이로써 물은 약한 산성이 되어 석회암을 아주 천천히 녹일 수 있다. 석회암은 대부분 약한 산에도 녹는 광물로 되어 있다. (C) 약한 산은 바위틈으로 스며 틈을 넓힌다. 수만 년에 걸쳐 작은 구멍이 이어져 통로와 방이 되는데, 특히 지하수가 계속 흘러 지나는 곳에서 그렇다. (A) 나중에 수위가 내려가 방이 공기로 찬다. 천장을 스며 나오는 물방울은 이제 품은 기체의 일부를 내놓고, 각각 돌의 흔적을 남긴다. 수백 년 쌓이면 이 흔적이 매달린 뾰족한 것과 솟은 기둥이 된다.",
+    "why": "(B) 산성 빗물 → (C) 공간 형성 → (A) 물이 빠진 뒤 돌의 성장 순서입니다.",
     "optionNotes": [
-      "(A)는 몇 년 뒤의 일이라 마지막에 와야 합니다.",
-      "(B)의 Instead가 주어진 글 다음에 바로 이어지는데 (A)가 사이에 오면 흐름이 끊깁니다.",
-      "정답. 약한 접착제 → 실버의 믿음 → 몇 년 뒤의 활용.",
-      "(C)의 'his strange glue'가 가리킬 대상이 앞에 없습니다.",
-      "(C)가 먼저 오면 'his strange glue'가 불분명합니다."
+      "(A)의 'Later'와 'the chambers'가 처음에 올 수 없습니다.",
+      "(A)의 'the chambers'는 (C) 뒤여야 합니다.",
+      "정답. 산성화 → 공간 → 돌 생성입니다.",
+      "(C)의 'The weak acid'가 처음에 올 수 없습니다.",
+      "(C)가 처음에 올 수 없습니다."
     ],
-    "trap": "(B)의 'Instead'는 주어진 글의 '아주 강한 접착제'와 대비되는 결과입니다.",
-    "tip": "Instead → however → Years later의 연결어를 따라가세요."
+    "trap": "(C)의 'The weak acid'는 (B)에서 만들어진 것입니다.",
+    "tip": "'The weak acid', 'Later'를 단서로 삼으세요."
   },
   {
     "id": "m3b-21-37",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Have you ever wondered why the sky is blue? The answer lies in how sunlight travels through the atmosphere before it reaches our eyes.\n(A) As a result, when we look up, we see blue light coming at us from every part of the sky. At sunset, the light must pass through much more air, so most of the blue light is scattered away, and the sky turns red and orange.\n(B) When this light enters the atmosphere, it collides with tiny gas molecules. Blue light has a short wavelength, so it is scattered in all directions much more strongly than red light.\n(C) Sunlight looks white, but it is actually a mixture of all the colors of the rainbow. Each color travels as a wave of a different length.",
+    "passage": "Light crosses a room so quickly that for a long time people could not tell whether it took any time at all. Some thinkers held that it arrived everywhere at once, while others suspected that it was merely very fast.\n(C) Galileo described a test in which two people with covered lamps would stand far apart, each uncovering his lamp on seeing the other's. Over such distances, any delay was far too small to be noticed.\n(B) A much larger distance came to the rescue. In 1676 the Danish astronomer Ole Rømer observed that eclipses of one of Jupiter's moons came earlier or later than expected, depending on how far the earth was from Jupiter. He reasoned that the light needed extra minutes to cross the extra distance.\n(A) Rømer's work showed that light has a finite speed, but it was not until the nineteenth century that it was measured on the ground, using a rapidly turning toothed wheel that cut a beam into flashes.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 4,
-    "translation": "하늘이 왜 파란지 궁금했던 적이 있는가? 답은 햇빛이 우리 눈에 닿기 전에 대기를 통과하는 방식에 있다. (C) 햇빛은 하얗게 보이지만 사실은 무지개의 모든 색이 섞인 것이다. 각 색은 서로 다른 길이의 파동으로 이동한다. (B) 이 빛이 대기에 들어가면 아주 작은 기체 분자와 충돌한다. 파란빛은 파장이 짧아서 붉은빛보다 모든 방향으로 훨씬 더 강하게 흩어진다. (A) 그 결과 우리가 올려다보면 하늘 모든 곳에서 파란빛이 우리에게 온다. 해질 무렵에는 빛이 훨씬 더 많은 공기를 지나야 해서 파란빛 대부분이 흩어져 사라지고 하늘은 붉고 주황색이 된다.",
-    "why": "(C) 햇빛의 구성 → (B) 'this light'가 대기와 충돌 → (A) 'As a result' 하늘이 파랗게 보임 순서입니다.",
+    "translation": "빛은 방을 너무 빨리 건너 오랫동안 사람들은 조금이라도 시간이 걸리는지 알 수 없었다. 어떤 사상가는 빛이 모든 곳에 한꺼번에 닿는다고 여겼고, 다른 이는 단지 매우 빠를 뿐이라고 짐작했다. (C) 갈릴레이는 덮개 있는 등을 든 두 사람이 멀리 떨어져 서서 상대의 빛을 보면 각자 등을 여는 시험을 묘사했다. 그런 거리에서는 어떤 지연도 너무 작아 알아챌 수 없었다. (B) 훨씬 큰 거리가 구원이 되었다. 1676년 덴마크 천문학자 올레 뢰머는 목성의 한 위성의 식이 지구가 목성에서 얼마나 먼지에 따라 예상보다 일찍 또는 늦게 옴을 관찰했다. 그는 빛이 더 먼 거리를 건너는 데 몇 분이 더 필요하다고 추론했다. (A) 뢰머의 연구는 빛의 속도가 유한함을 보였지만, 땅에서 측정한 것은 19세기에야 빠르게 도는 톱니바퀴로 빛줄기를 번쩍임으로 잘라서였다.",
+    "why": "(C) 등불 시험의 실패 → (B) 천문 관측 → (A) 이후 지상 측정 순서입니다.",
     "optionNotes": [
-      "(A)의 결과가 원인보다 먼저 나올 수 없습니다.",
-      "(B)의 'this light'가 가리킬 빛이 앞에 없습니다.",
-      "(B)가 먼저 오면 'this light'가 불분명합니다.",
-      "(A)의 결과가 (B)의 원인보다 먼저 나올 수 없습니다.",
-      "정답. 햇빛의 구성 → 대기와의 충돌 → 결과."
+      "(A)의 'Rømer's work'가 처음에 올 수 없습니다.",
+      "(B)의 'A much larger distance'는 짧은 거리의 실패 뒤여야 합니다.",
+      "(B)가 처음에 올 수 없습니다.",
+      "(A)가 (B)보다 앞설 수 없습니다.",
+      "정답. 실패 → 관측 → 지상 측정입니다."
     ],
-    "trap": "(B)의 'this light'는 (C)의 햇빛을 가리킵니다.",
-    "tip": "this light → As a result의 지시어와 연결어를 따라가세요."
+    "trap": "(B)의 'much larger'는 (C)의 거리와 비교하는 말입니다.",
+    "tip": "'A much larger distance'와 'Rømer's work'를 보세요."
   },
   {
     "id": "m3b-21-38",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThat is why more and more cities are investing in bike-sharing programs.\n\n[글]\n( ① ) Bike-sharing systems, which first appeared in Europe decades ago, allow people to rent a bicycle at one station and return it at another station near their destination. ( ② ) Users can unlock a bike with a smartphone app, and the first thirty minutes are usually very cheap, so short trips cost almost nothing. ( ③ ) For cities, fewer cars on the road means less traffic, less noise, and cleaner air. ( ④ ) Studies also show that people who ride bikes regularly are healthier, happier, and less stressed than those who do not. ( ⑤ ) Last year alone, more than fifty new programs started in cities around the world, from small towns to huge capitals.",
+    "passage": "[주어진 문장]\nSpreading salt on an icy road works by exactly this means, though it fails when the air is far below freezing.\n\n[글]\nPure water turns to ice at zero degrees Celsius, but water with something dissolved in it behaves differently. ( ① ) Ice is not as still as it looks: at its surface, molecules are constantly leaving for the liquid and others are returning to join the solid. We cannot see this traffic, because the particles are far too small and the two streams often cancel each other. ( ② ) At the freezing point the two movements balance. ( ③ ) Particles of salt in the liquid take up room among the water molecules, so fewer of these reach the ice and rejoin it in a given time. ( ④ ) The departures continue as before, and the ice therefore shrinks unless the temperature is lowered enough to restore the balance. ( ⑤ ) Sea water, for the same reason, must be colder than a pond before it begins to freeze. This is one reason why a harbor may stay open while nearby lakes are solid.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 그래서 점점 더 많은 도시가 자전거 공유 프로그램에 투자하고 있다. [글] 수십 년 전 유럽에서 처음 나타난 자전거 공유 체계는 사람들이 한 정거장에서 자전거를 빌려 목적지 근처의 다른 정거장에 반납하게 해 준다. 이용자는 스마트폰 앱으로 자전거의 잠금을 풀 수 있고 처음 30분은 보통 아주 저렴해서 짧은 이동에는 거의 돈이 들지 않는다. 도시의 입장에서는 도로의 자동차가 줄면 교통 체증과 소음이 줄고 공기가 더 깨끗해진다. 연구에 따르면 자전거를 규칙적으로 타는 사람은 그렇지 않은 사람보다 더 건강하고 행복하며 스트레스를 덜 받는다. 작년 한 해에만 작은 마을에서 대도시에 이르기까지 전 세계 도시에서 오십 개가 넘는 새 프로그램이 시작되었다.",
-    "why": "여러 이점을 설명한 뒤 'That is why'로 도시들의 투자가 이어지고, 다음 문장이 투자의 구체적 사례이므로 ⑤에 들어갑니다.",
+    "translation": "[주어진 문장] 얼어붙은 길에 소금을 뿌리는 것은 바로 이 방법으로 통하지만, 공기가 어는점보다 훨씬 낮으면 실패한다. [글] 순수한 물은 섭씨 0도에 얼음이 되지만 무언가 녹아 있는 물은 다르게 행동한다. 얼음은 보이는 만큼 정지해 있지 않다. 표면에서 분자는 끊임없이 액체로 떠나고 다른 분자는 고체에 합류하러 돌아온다. 입자가 너무 작고 두 흐름이 서로 상쇄될 때가 많아 우리는 이 오감을 볼 수 없다. 어는점에서 두 움직임은 균형을 이룬다. 액체 속 소금 입자는 물 분자 사이에 자리를 차지해, 주어진 시간에 얼음에 닿아 다시 합류하는 분자가 적어진다. 떠남은 전처럼 계속되므로, 균형을 되찾을 만큼 온도를 낮추지 않으면 얼음이 줄어든다. 같은 까닭으로 바닷물은 연못보다 차가워야 얼기 시작한다. 가까운 호수가 꽁꽁 얼어도 항구가 열려 있을 수 있는 한 가지 까닭이다.",
+    "why": "원리 설명이 끝난 뒤에 'exactly this means'로 적용 사례를 들고, 이어 'for the same reason'으로 바닷물을 말하므로 ⑤입니다.",
     "optionNotes": [
-      "'That'이 가리킬 이유가 아직 없습니다.",
-      "앱 이용 설명 앞이라 이릅니다.",
-      "이점을 말하는 도중이라 이유가 부족합니다.",
-      "건강 이점의 설명 중에 끼어 흐름이 끊깁니다.",
-      "정답. 이점 뒤에 투자가 이어지고 사례가 나옵니다."
+      "원리가 아직 나오지 않았습니다.",
+      "균형 설명 전입니다.",
+      "소금의 작용을 말하기 전입니다.",
+      "얼음이 줄어드는 결과를 말하기 전이라 이릅니다.",
+      "정답. 원리 → 도로 적용 → 바닷물입니다."
     ],
-    "trap": "④의 건강 이점 뒤에도 어울려 보이지만, 바로 뒤의 'Last year alone ~'은 투자의 사례여야 합니다.",
-    "tip": "That is why는 이유(이점) 직후에 놓이고, 뒤에 그 결과의 사례가 이어집니다."
+    "trap": "④는 소금의 효과가 아직 다 설명되지 않은 곳입니다.",
+    "tip": "'exactly this means'가 받는 원리가 끝나는 곳을 찾으세요."
   },
   {
     "id": "m3b-21-39",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nMany students feel nervous when they have to speak in front of the whole class.\n\n[글]\n( ① ) Some of them are afraid that their opinions might sound silly or wrong to their classmates, so they prefer to stay silent. ( ② ) Others worry about making mistakes in front of so many people and being laughed at afterward. ( ③ ) Teachers can help these students by offering small-group discussions before a whole-class discussion, because talking to three or four peers feels much less frightening. ( ④ ) In a small group, students share ideas with only a few peers and gain confidence step by step as they notice that no one laughs at them. ( ⑤ ) Eventually, they feel much more comfortable speaking up in front of the entire class, even when the topic is difficult.",
+    "passage": "[주어진 문장]\nBarbara McClintock, an American scientist, spent many years studying the colored kernels on ears of corn.\n\n[글]\nIdeas that later seem obvious can wait a long time to be heard. The history of genetics offers a well-known example. ( ① ) She noticed that the patterns of spots could not be explained if every gene stayed in a fixed place. Each kernel grows from its own fertilized egg, so a single ear can display hundreds of results side by side. ( ② ) From careful breeding experiments she concluded in the 1940s that certain pieces of genetic material can move from one position to another and switch other genes on or off. This did not fit the usual picture of genes as beads fixed on a string. ( ③ ) When she presented the results, many colleagues found them puzzling or doubtful. ( ④ ) She continued her work largely without recognition, until researchers using new molecular methods found moving elements in bacteria and other living things. ( ⑤ ) In 1983, when she was eighty-one, she received a Nobel Prize for the discovery.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 많은 학생은 반 전체 앞에서 말해야 할 때 긴장한다. [글] 그중 일부는 자신의 의견이 반 친구들에게 어리석거나 틀리게 들릴까 봐 두려워서 조용히 있는 편을 택한다. 다른 학생들은 그렇게 많은 사람 앞에서 실수하고 나중에 웃음거리가 될까 봐 걱정한다. 교사는 학급 전체 토론에 앞서 소집단 토론을 제공함으로써 이런 학생들을 도울 수 있는데 서너 명의 또래에게 말하는 것은 훨씬 덜 무섭게 느껴지기 때문이다. 소집단에서 학생들은 몇 명의 또래와만 생각을 나누고 아무도 자신을 비웃지 않는다는 것을 알아채면서 단계적으로 자신감을 얻는다. 결국 그들은 주제가 어려울 때에도 학급 전체 앞에서 말하는 것이 훨씬 더 편해진다.",
-    "why": "'Some of them'이 가리키는 '긴장하는 학생들'이 먼저 소개되어야 하므로 주어진 문장은 ①에 들어갑니다.",
+    "translation": "[주어진 문장] 미국 과학자 바버라 매클린톡은 옥수수 이삭의 색깔 낟알을 연구하며 여러 해를 보냈다. [글] 나중에 당연해 보이는 생각도 들리기까지 오래 기다릴 수 있다. 유전학의 역사에 잘 알려진 예가 있다. 그녀는 모든 유전자가 고정된 자리에 머문다면 반점의 양상을 설명할 수 없음을 알아챘다. 낟알마다 각자의 수정란에서 자라므로 이삭 하나가 수백 가지 결과를 나란히 보여 줄 수 있다. 세심한 교배 실험에서 1940년대에 어떤 유전 물질 조각이 한 자리에서 다른 자리로 움직여 다른 유전자를 켜고 끌 수 있다고 결론지었다. 이는 유전자가 실에 고정된 구슬 같다는 통상의 그림에 맞지 않았다. 결과를 발표하자 많은 동료가 어리둥절해하거나 의심했다. 새 분자 방법을 쓴 연구자가 세균 등에서 움직이는 요소를 찾을 때까지 거의 인정받지 못한 채 연구를 이어 갔다. 1983년 81세에 그 발견으로 노벨상을 받았다.",
+    "why": "뒤의 'She'가 주어진 문장의 매클린톡을 받으므로 ①입니다.",
     "optionNotes": [
-      "정답. 'Some of them'이 가리킬 대상을 먼저 소개합니다.",
-      "'Some of them'이 가리킬 대상이 앞에 없습니다.",
-      "두 가지 두려움을 설명한 뒤에 오면 어색합니다.",
-      "해결책 설명 도중이라 흐름이 끊깁니다.",
-      "결론 앞에 오면 어색합니다."
+      "정답. 인물 소개 → 관찰입니다.",
+      "'She'가 나온 뒤에 인물을 소개할 수 없습니다.",
+      "결론까지 말한 뒤라 늦습니다.",
+      "반응을 말한 뒤라 늦습니다.",
+      "수상 부분 앞이라 맞지 않습니다."
     ],
-    "trap": "'Others worry ~'는 'Some ~'과 짝이므로 둘 사이를 끊을 수 없습니다.",
-    "tip": "Some of them / Others 같은 대명사의 앞에는 지시 대상이 먼저 나와야 합니다."
+    "trap": "처음 나오는 'She'보다 앞에 인물이 있어야 합니다.",
+    "tip": "'She noticed'의 She가 누구인지 확인하세요."
   },
   {
     "id": "m3b-21-40",
     "level": "m3",
     "set": "mock-21",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In an experiment, researchers asked one group of people to build simple furniture boxes from kits. A second group received the same boxes already assembled. Afterward, both groups were asked how much they would pay for the box. People who had built the box themselves offered about sixty-three percent more than those who received it fully assembled. The researchers call this tendency the effort effect. Even when the boxes looked clumsy, the builders still valued them highly, because the effort made them feel proud of and attached to what they had created. The effect also appears in cooking, crafts, and even software projects, which suggests that giving people a chance to take part in making something can make them love it more.\n\n▶ People tend to (A) things more highly when they have (B) their own effort in creating them.",
+    "passage": "Imagine watching a short video in which two teams pass basketballs around. Your job is to count the passes made by the players in white shirts. Partway through, a person in a gorilla costume walks into the middle of the group, faces the camera, thumps its chest, and walks out. Would you see it? When the psychologists Daniel Simons and Christopher Chabris ran this experiment, about half of those who were counting reported no gorilla at all. Many were astonished when the video was played again, and some insisted that it must be a different one. People who simply watched without counting almost always noticed the animal. The eyes of those who missed it were not closed or turned away. Attention is limited, and what is not selected may never reach awareness, even when it is in plain view. The finding has obvious lessons for anyone who drives while thinking about something else.\n\n▶ People who are (A) on one task may (B) even a striking event that happens in front of them.",
     "options": [
-      "(A) ignore — (B) saved",
-      "(A) dislike — (B) wasted",
-      "(A) lend — (B) avoided",
-      "(A) value — (B) invested",
-      "(A) sell — (B) borrowed"
+      "(A) resting — (B) imagine",
+      "(A) sleeping — (B) enjoy",
+      "(A) talking — (B) cause",
+      "(A) concentrating — (B) miss",
+      "(A) laughing — (B) record"
     ],
     "answer": 3,
-    "translation": "한 실험에서 연구자들은 한 집단에게 키트로 간단한 가구 상자를 조립하게 했다. 두 번째 집단은 같은 상자를 이미 조립된 상태로 받았다. 그런 다음 두 집단 모두에게 그 상자에 얼마를 낼지 물었다. 직접 상자를 만든 사람들은 완전히 조립된 상자를 받은 사람들보다 약 63퍼센트 더 높은 금액을 불렀다. 연구자들은 이 경향을 노력 효과라고 부른다. 상자가 서툴러 보여도 만든 사람들은 여전히 높이 평가했는데 노력 때문에 자신이 만든 것에 자부심과 애착을 느꼈기 때문이다. 이 효과는 요리, 공예, 심지어 소프트웨어 프로젝트에서도 나타나며 무언가를 만드는 데 참여할 기회를 주면 사람들이 그것을 더 사랑하게 될 수 있음을 시사한다. ▶ 사람들은 자신의 노력을 (B) 만든 것을 더 높게 (A) 경향이 있다.",
-    "why": "직접 만든 상자에 더 높은 값을 매겼으므로 자신의 노력을 투자한(invested) 것을 더 높이 평가한다(value)는 요약이 알맞습니다.",
+    "translation": "두 팀이 농구공을 주고받는 짧은 영상을 본다고 상상해 보라. 할 일은 흰 셔츠 선수의 패스를 세는 것이다. 중간에 고릴라 옷을 입은 사람이 무리 한가운데로 걸어 들어와 카메라를 보고 가슴을 두드리고 나간다. 당신은 볼까? 심리학자 대니얼 사이먼스와 크리스토퍼 차브리스가 이 실험을 하자, 세던 사람의 약 절반이 고릴라를 전혀 보고하지 않았다. 영상을 다시 틀자 많은 이가 놀랐고 어떤 이는 다른 영상이 틀림없다고 우겼다. 세지 않고 보기만 한 사람은 거의 늘 알아챘다. 놓친 사람의 눈이 감기거나 딴 데를 본 것은 아니었다. 주의는 한정되어 있고, 선택되지 않은 것은 훤히 보여도 의식에 닿지 않을 수 있다. 이 발견은 딴생각을 하며 운전하는 이에게 분명한 교훈이 있다. ▶ 한 과제에 집중하는 사람은 눈앞에서 벌어지는 눈에 띄는 일조차 놓칠 수 있다.",
+    "why": "세는 데 집중한 사람이 고릴라를 못 봤으므로 (A) concentrating, (B) miss인 ④입니다.",
     "optionNotes": [
-      "ignore와 saved는 글과 맞지 않습니다.",
-      "dislike와 wasted는 글과 반대입니다.",
-      "lend와 avoided는 글에 나오지 않습니다.",
-      "정답. 노력을 투자한 것을 더 높이 평가합니다.",
-      "sell과 borrowed는 글에 나오지 않습니다."
+      "쉬는 상태가 아닙니다.",
+      "잠이 아닙니다.",
+      "말하는 상태가 아닙니다.",
+      "정답. 집중, 놓침입니다.",
+      "웃음은 나오지 않습니다."
     ],
-    "trap": "'clumsy'라는 표현을 보고 부정적 평가(dislike)라고 오해하지 마세요.",
-    "tip": "요약문은 실험 결과(직접 만들면 더 높이 평가)를 일반화하세요."
+    "trap": "①의 imagine은 없는 것을 떠올리는 것이라 반대입니다.",
+    "tip": "세던 사람과 보기만 한 사람의 차이를 보세요."
   }
 ]
