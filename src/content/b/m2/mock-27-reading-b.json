@@ -3,10 +3,11 @@
     "id": "m2b-27-29",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "{1|Despite} they live in the ocean, dolphins are not fish. They are mammals, so they breathe air and feed their babies with milk. A dolphin breathes through a hole on the top of its head, called a blowhole. Dolphins communicate by {2|making} clicks and whistles, and each dolphin has its own signature whistle, much like a name. They also live in groups called pods, and the members {3|help} one another when one of them is hurt. Some dolphins have been seen {4|lifting} injured friends to the surface so that they can breathe. Scientists are still trying to understand how these clever animals {5|think}.",
+    "passage": "{1|Move} a block of stone weighing more than a car across a desert would be hard even today, yet the builders of ancient Egypt did it again and again without engines. One wall painting offers a clue. It shows a huge statue {2|resting} on a wooden sled, which teams of workers are pulling with ropes. In front of the sled stands a man pouring water onto the ground. For a long time many people took this to be a religious act. In 2014, however, a group of physicists tested {3|what} happens when a sled is dragged across sand. Dry sand piles up in front of it and makes pulling difficult. When the sand is made slightly damp, the grains stick together and the surface becomes {4|much} firmer. The sled then needs far less force. Too much water, on the other hand, {5|makes} the task harder again. The man in the painting may have been doing a very practical job.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "돌고래는 바다에 살지만 물고기가 아니다. 포유류여서 공기로 숨을 쉬고 새끼에게 젖을 먹인다. 돌고래는 머리 위의 분기공이라는 구멍으로 숨을 쉰다. 돌고래는 딸깍 소리와 휘파람으로 의사소통하며 각 돌고래는 이름과 같은 고유한 휘파람 소리를 가지고 있다. 또 무리라고 하는 집단을 이루어 살며 구성원 하나가 다치면 서로 돕는다. 일부 돌고래는 다친 친구가 숨을 쉴 수 있도록 수면으로 밀어 올리는 모습이 목격되었다. 과학자들은 이 영리한 동물들이 어떻게 생각하는지 여전히 이해하려고 한다.",
-    "why": "Despite는 전치사라 뒤에 절(they live in the ocean)이 올 수 없으므로 Although 등의 접속사여야 합니다.",
+    "translation": "자동차보다 무거운 돌덩이를 사막 너머로 옮기는 것은 오늘날에도 힘들 텐데, 고대 이집트의 건축가들은 기관 없이 거듭 해냈다. 한 벽화가 단서를 준다. 일꾼들이 밧줄로 끄는 나무 썰매 위에 놓인 거대한 조각상을 보여 준다. 썰매 앞에는 땅에 물을 붓는 사람이 서 있다. 오랫동안 많은 사람이 이를 종교 행위로 여겼다. 그러나 2014년 물리학자들이 모래 위로 썰매를 끌 때 일어나는 일을 시험했다. 마른 모래는 썰매 앞에 쌓여 끌기 어렵게 한다. 모래를 살짝 축축하게 하면 알갱이가 서로 붙어 표면이 훨씬 단단해진다. 그러면 썰매에 훨씬 적은 힘이 든다. 반면 물이 너무 많으면 일이 다시 어려워진다. 그림 속 사람은 아주 실용적인 일을 하고 있었을지 모른다.",
+    "why": "문장의 주어가 되어야 하므로 ① Move는 'Moving'이어야 합니다.",
     "optionNotes": [
-      "정답(틀린 것). 절 앞이므로 Although여야 합니다.",
-      "전치사 by 뒤의 동명사 making입니다.",
-      "복수 주어 members에 맞는 help입니다.",
-      "see + 목적어 + -ing의 수동태 뒤 lifting입니다.",
-      "간접의문문의 동사 think입니다."
+      "정답. 주어 자리이므로 동명사 Moving(또는 To move)이어야 합니다.",
+      "statue를 꾸미는 현재분사 resting은 맞습니다.",
+      "tested의 목적어절을 이끌며 happens의 주어가 되는 what은 맞습니다.",
+      "비교급 firmer를 강조하는 much는 맞습니다.",
+      "주어 Too much water(단수)에 맞춘 makes는 맞습니다."
     ],
-    "trap": "Despite와 Although의 뜻이 같아서 품사 차이를 놓치기 쉽습니다.",
-    "tip": "Despite는 전치사(+명사), Although는 접속사(+절)입니다."
+    "trap": "②의 'resting'은 조각상을 꾸미는 분사입니다.",
+    "tip": "첫 문장의 동사 would be의 주어가 무엇인지 찾으세요."
   },
   {
     "id": "m2b-27-30",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Many people feel nervous before speaking in front of others. Their hearts beat faster, their hands shake, and their mouths become dry. This reaction is called stage fright. It happens because the body prepares to face a {1|threat}, even though there is no real danger. To {2|increase} stage fright, you can take slow, deep breaths and practice your speech several times. Imagining a successful speech also helps. Remember that most audience members want you to {3|succeed}, and small mistakes are usually not noticed. With enough practice, even the most nervous speakers can become {4|confident}. In fact, a little nervousness can sometimes help you focus and {5|perform} better.",
+    "passage": "If you look carefully along a road, you may notice that it is not perfectly flat. The middle is usually a little {1|higher} than the two sides. The slope is so gentle that drivers hardly feel it, but it does an important job. When rain falls, gravity makes the water {2|collect} in the center and flow toward the edges, where drains carry it away. Without this shape, shallow pools would form on the surface. Water lying on a road is {3|dangerous}, since a fast-moving tire may ride on top of it and lose its grip. Water can also seep into small cracks. If it freezes there, it expands and makes the cracks {4|larger}, and the surface soon breaks up. Engineers must therefore choose the slope with care. Too little leaves water standing, while too much would make vehicles drift sideways and feel {5|unstable}. The curve that seems like an accident of construction is in fact a quiet piece of design.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "많은 사람이 다른 사람들 앞에서 말하기 전에 긴장한다. 심장이 더 빨리 뛰고 손이 떨리며 입이 마른다. 이 반응을 무대 공포증이라고 한다. 실제 위험이 없는데도 몸이 위협에 맞설 준비를 하기 때문에 생긴다. 무대 공포증을 늘리려면 천천히 심호흡하고 연설을 여러 번 연습할 수 있다. 성공적인 연설을 상상하는 것도 도움이 된다. 대부분의 청중은 당신이 성공하기를 바라며 작은 실수는 보통 알아채지 못한다는 것을 기억하라. 충분히 연습하면 가장 긴장하는 연사도 자신감 있어질 수 있다. 사실 약간의 긴장은 때로는 집중하고 더 잘 해내도록 도울 수 있다.",
-    "why": "심호흡과 연습은 무대 공포증을 '줄이기(reduce)' 위한 방법이므로 increase는 부적절합니다.",
+    "translation": "길을 따라 자세히 보면 완전히 평평하지 않다는 것을 알아챌 수 있다. 가운데가 대개 양옆보다 조금 높다. 경사가 아주 완만해 운전자는 거의 느끼지 못하지만 중요한 일을 한다. 비가 오면 중력이 물을 가운데에 모아(→ 가운데에서 흘러 나가게 해) 가장자리로 흐르게 하고, 거기서 배수구가 실어 간다. 이 모양이 없으면 표면에 얕은 웅덩이가 생긴다. 도로에 고인 물은 위험한데, 빠르게 도는 타이어가 그 위에 떠서 접지력을 잃을 수 있기 때문이다. 물은 작은 틈에 스며들 수도 있다. 거기서 얼면 팽창해 틈을 크게 만들고 표면은 곧 부서진다. 그러므로 기술자는 경사를 세심히 골라야 한다. 너무 적으면 물이 고이고, 너무 크면 차가 옆으로 밀려 불안정하게 느껴진다. 공사의 우연처럼 보이는 곡선은 사실 조용한 설계다.",
+    "why": "가운데가 높으면 물은 가운데에 모이지 않고 벗어나야 하므로 ② collect는 leave여야 합니다.",
     "optionNotes": [
-      "위협에 맞선다는 의미로 threat이 알맞습니다.",
-      "정답(부적절). 심호흡과 연습은 공포증을 줄이는 방법이므로 reduce여야 합니다.",
-      "청중이 성공하기를 바란다는 의미로 succeed가 알맞습니다.",
-      "자신감 있어진다는 의미로 confident가 알맞습니다.",
-      "더 잘 해낸다는 의미로 perform이 알맞습니다."
+      "가장자리로 흐르려면 가운데가 높아야 하므로 higher가 맞습니다.",
+      "정답. 물이 가운데에 모이지 않고 빠져나가야 하므로 leave(run off)여야 합니다.",
+      "타이어가 접지력을 잃으므로 dangerous가 맞습니다.",
+      "얼면 팽창해 틈이 커지므로 larger가 맞습니다.",
+      "옆으로 밀리면 불안정하므로 unstable이 맞습니다."
     ],
-    "trap": "뒤의 'you can take slow, deep breaths'와 호응하는 방향을 놓치기 쉽습니다.",
-    "tip": "방법(심호흡, 연습)의 목적에 맞는 동사인지 확인하세요."
+    "trap": "①의 higher가 맞아야 물의 흐름이 설명됩니다.",
+    "tip": "'and flow toward the edges'와 함께 읽으세요."
   },
   {
     "id": "m2b-27-31",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Many of us learned in school that different parts of the tongue are responsible for different tastes. For example, the tip is for sweet, and the back is for bitter. This tongue map has been shown to be a myth. Scientists have found that taste buds that detect sweet, sour, salty, bitter, and savory flavors are spread across the whole tongue. Although some areas may be slightly more sensitive to certain tastes, the differences are very small. The map came from a mistaken translation of a German study from 1901. In fact, __________.",
+    "passage": "You have just finished your first long talk with a new classmate. Walking home, you replay it. You remember the joke that fell flat, the moment when you could not find a word, and the story that went on too long. The other person was probably just being polite, you decide. A group of psychologists led by Erica Boothby studied exactly this moment. They had pairs of strangers chat and then asked each one two questions: how much did you like your partner, and how much do you think your partner liked you? On average, people believed that they had been liked less than they really had been. The researchers called this difference the liking gap. One likely reason is that during and after a conversation we are busy judging our own performance, while the other person has not even noticed most of the things that trouble us. So the next time you feel sure that you made a poor impression, remember that __________.",
     "options": [
-      "the tip of the tongue cannot taste anything at all",
-      "the back of the tongue only tastes sweet food",
-      "the edges of the tongue are not used for eating",
-      "taste buds exist only on the roof of the mouth",
-      "the whole tongue can taste every flavor"
+      "a long story is always the best way to make new friends",
+      "strangers rarely pay any attention to what is being said",
+      "you should practice every joke before you meet anyone",
+      "the first talk decides whether a friendship is possible",
+      "the other person probably liked you more than you think"
     ],
     "answer": 4,
-    "translation": "우리 중 많은 사람이 학교에서 혀의 부위마다 다른 맛을 담당한다고 배웠다. 예를 들어 끝은 단맛, 뒤는 쓴맛을 담당한다. 이 혀 지도는 근거 없는 믿음으로 밝혀졌다. 과학자들은 단맛, 신맛, 짠맛, 쓴맛, 감칠맛을 감지하는 맛봉오리가 혀 전체에 퍼져 있음을 발견했다. 일부 부위가 특정한 맛에 약간 더 민감할 수는 있지만 차이는 아주 작다. 이 지도는 1901년 독일 연구의 잘못된 번역에서 나왔다. 사실 혀 전체가 모든 맛을 느낄 수 있다.",
-    "why": "맛봉오리가 혀 전체에 퍼져 있어 혀 전체가 모든 맛을 느낄 수 있습니다.",
+    "translation": "새 반 친구와 처음으로 긴 이야기를 막 마쳤다. 집에 걸어가며 되감아 본다. 썰렁했던 농담, 말을 못 찾은 순간, 너무 길게 이어진 이야기가 떠오른다. 상대는 아마 예의를 차렸을 뿐이라고 결론 내린다. 에리카 부스비가 이끈 심리학자들이 바로 이 순간을 연구했다. 낯선 사람 짝에게 이야기를 나누게 하고 각자에게 두 가지를 물었다. 상대가 얼마나 마음에 들었는가, 상대가 당신을 얼마나 좋아했다고 생각하는가? 평균적으로 사람은 실제보다 덜 호감을 샀다고 믿었다. 연구자는 이 차이를 호감 격차라고 불렀다. 한 가지 그럴듯한 이유는, 대화 중에도 후에도 우리는 자기 행동을 평가하느라 바쁘지만 상대는 우리를 괴롭히는 것들 대부분을 알아채지도 못했다는 것이다. 그러니 다음에 나쁜 인상을 남겼다고 확신할 때는, 상대는 아마 생각보다 당신을 더 좋아했다는 것을 기억하라.",
+    "why": "사람은 실제보다 덜 호감을 샀다고 믿는다는 결과이므로 ⑤입니다.",
     "optionNotes": [
-      "혀끝이 맛을 못 느낀다는 내용은 나오지 않습니다.",
-      "뒤쪽이 단맛만 느낀다는 내용은 글과 반대입니다.",
-      "가장자리를 안 쓴다는 내용은 나오지 않습니다.",
-      "입천장에만 있다는 내용은 글과 반대입니다.",
-      "정답. 혀 전체가 모든 맛을 느낄 수 있습니다."
+      "긴 이야기는 걱정거리로 나왔습니다.",
+      "상대가 듣지 않는다는 말이 아닙니다.",
+      "농담 연습은 나오지 않습니다.",
+      "첫 대화가 결정한다는 말은 없습니다.",
+      "정답. 상대는 생각보다 당신을 더 좋아했을 것입니다."
     ],
-    "trap": "혀 지도라는 통념을 정답으로 착각하지 마세요. 글은 그것을 부정합니다.",
-    "tip": "'This tongue map has been shown to be a myth' 뒤의 설명이 정답의 근거입니다."
+    "trap": "'not even noticed'를 아무것도 듣지 않았다는 뜻으로 읽지 마세요.",
+    "tip": "'liking gap'의 뜻을 설명한 문장을 보세요."
   },
   {
     "id": "m2b-27-32",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Why do we often dislike our own photographs? When we look in the mirror, we see a flipped version of ourselves. We get used to this version because we see it every day. A photograph shows us the way other people see us, which feels unfamiliar. Psychologists call the liking for familiar things the mere exposure effect. People generally prefer faces and objects that they have seen many times. Interestingly, our friends often prefer the photograph, while we prefer the mirror image. We prefer the mirror image because it is __________.",
+    "passage": "Benjamin Franklin once wanted to win over a member of an assembly who seemed to dislike him. He might have offered a gift or paid compliments. Instead, as he tells the story, he wrote to ask whether he could borrow a rare book from the man's library. The book was sent at once. Franklin returned it a week later with a warm note of thanks, and at their next meeting the man spoke to him in a friendly way for the first time. The two remained friends until the man's death. Psychologists have since explored the idea with small experiments. One explanation is that people like their actions and feelings to agree. Someone who has just taken trouble to help you may conclude, without much thought, that you must be a person worth helping. This does not mean that we should make heavy demands on strangers. It does suggest that we may come to like a person more by __________.",
     "options": [
-      "taken with a much better camera than phones",
-      "brighter than any other photograph we could take",
-      "the version that we are used to seeing every day",
-      "more beautiful than our real appearance in life",
-      "shown to us by famous artists in a museum"
+      "receiving an expensive present from them",
+      "hearing them praise our own abilities",
+      "doing something to help that person",
+      "competing with them for the same prize",
+      "keeping a polite distance for a long time"
     ],
     "answer": 2,
-    "translation": "우리는 왜 자기 사진을 싫어하는 경우가 많을까? 거울을 볼 때 우리는 좌우가 뒤집힌 자신의 모습을 본다. 매일 보기 때문에 우리는 이 모습에 익숙해진다. 사진은 다른 사람들이 우리를 보는 모습을 보여 주는데 이는 낯설게 느껴진다. 심리학자들은 익숙한 것을 좋아하는 이런 성향을 단순 노출 효과라고 부른다. 사람들은 대체로 여러 번 본 얼굴과 물건을 더 좋아한다. 흥미롭게도 우리 친구들은 흔히 사진을 더 좋아하는 반면 우리는 거울 속 모습을 더 좋아한다. 우리가 거울 속 모습을 더 좋아하는 것은 그것이 매일 보는 데 익숙한 모습이기 때문이다.",
-    "why": "매일 보는 익숙한 모습이므로 거울 속 모습을 더 좋아합니다(단순 노출 효과).",
+    "translation": "벤저민 프랭클린은 자기를 싫어하는 듯한 의회의 한 의원을 자기편으로 만들고 싶었다. 선물을 주거나 칭찬할 수도 있었다. 대신 그가 전하는 바로는, 그 사람의 서재에 있는 희귀한 책을 빌릴 수 있는지 편지로 물었다. 책은 곧바로 왔다. 프랭클린은 일주일 뒤 따뜻한 감사 쪽지와 함께 돌려주었고, 다음 만남에서 그 사람은 처음으로 친근하게 말을 걸었다. 둘은 그가 죽을 때까지 친구였다. 심리학자들은 이후 작은 실험으로 이 생각을 탐구했다. 한 가지 설명은 사람은 자기 행동과 감정이 맞기를 좋아한다는 것이다. 방금 수고를 들여 당신을 도운 사람은 별생각 없이 당신이 도울 만한 사람임에 틀림없다고 결론 내릴 수 있다. 낯선 사람에게 무거운 요구를 하라는 뜻은 아니다. 사람이 누군가를 도와줌으로써 그를 더 좋아하게 될 수 있음을 시사한다.",
+    "why": "책을 빌려준 쪽이 프랭클린을 좋아하게 되었으므로 도와줌으로써 좋아하게 된다는 ③입니다.",
     "optionNotes": [
-      "카메라 성능은 나오지 않습니다.",
-      "밝기는 나오지 않습니다.",
-      "정답. 매일 보는 데 익숙한 모습이기 때문입니다.",
-      "더 아름답다는 내용은 나오지 않습니다.",
-      "예술가는 나오지 않습니다."
+      "선물을 받는 이야기가 아닙니다.",
+      "칭찬을 듣는 것이 아닙니다.",
+      "정답. 그 사람을 돕는 일을 하는 것입니다.",
+      "경쟁은 나오지 않습니다.",
+      "거리 두기는 나오지 않습니다."
     ],
-    "trap": "'prefer'를 외모가 더 낫다는 뜻(④)으로 착각하지 마세요.",
-    "tip": "mere exposure effect(익숙한 것을 선호)가 정답의 근거입니다."
+    "trap": "누가 누구를 도왔는지 뒤바꾸지 마세요.",
+    "tip": "'Someone who has just taken trouble to help you may conclude'를 보세요."
   },
   {
     "id": "m2b-27-33",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "When you look at the night sky, you are looking into the past. Light travels very fast, about three hundred thousand kilometers per second, but the stars are extremely far away. Light from the Sun takes about eight minutes to reach the Earth. Light from the next nearest star takes more than four years. Light from some stars has been traveling for thousands of years. This means that what we see in the sky is not the star as it is now. Some of the stars we see may even have disappeared already. The stars we see tonight are shown to us by __________.",
+    "passage": "An oak that grows alone in the middle of a field often has a short, thick trunk and long branches that spread widely, some of them almost touching the ground. An oak of the same kind that grows in a crowded forest can look like a different tree. Its trunk rises straight and slender, with few branches on the lower part and a small crown at the very top. The difference does not have to come from the seed. In the open, light arrives from all sides, and a leaf near the ground can earn its keep. Among close neighbors, the lower branches stand in shade, produce little food, and gradually die and drop off. The tree puts its resources into reaching upward before others close the space above it. A forester reading these shapes can even tell that a wide old tree in a dense wood probably started life in a clearing. A tree's form, in short, records __________.",
     "options": [
-      "powerful telescopes that are placed in space",
-      "the Moon's light reflected on the water",
-      "light that left them a very long time ago",
-      "clouds that hold sunlight during the day",
-      "mirrors that are placed on the Earth's surface"
+      "the exact day on which its seed was first planted",
+      "the number of animals that have lived in its trunk",
+      "the kind of surroundings in which it has grown",
+      "the taste of the water that its roots have taken in",
+      "the skill of the person who chose to cut it down"
     ],
     "answer": 2,
-    "translation": "밤하늘을 보면 당신은 과거를 보고 있다. 빛은 초속 약 삼십만 킬로미터로 매우 빠르게 이동하지만 별은 극도로 멀리 있다. 태양의 빛은 지구에 닿는 데 약 팔 분이 걸린다. 그다음으로 가까운 별의 빛은 사 년이 넘게 걸린다. 일부 별의 빛은 수천 년 동안 이동해 왔다. 이는 우리가 하늘에서 보는 것이 지금의 별이 아님을 뜻한다. 우리가 보는 일부 별은 이미 사라졌을 수도 있다. 오늘 밤 우리가 보는 별은 아주 오래전에 별을 떠난 빛이 우리에게 보여 주는 것이다.",
-    "why": "별빛이 오랜 시간 이동해 오므로 오늘 보는 별은 아주 오래전에 떠난 빛이 보여 주는 것입니다.",
+    "translation": "들판 한가운데 홀로 자라는 참나무는 흔히 짧고 굵은 줄기와 넓게 퍼진 긴 가지를 지니며, 어떤 가지는 거의 땅에 닿는다. 빽빽한 숲에서 자라는 같은 종의 참나무는 다른 나무처럼 보일 수 있다. 줄기는 곧고 가늘게 솟고, 아래쪽에는 가지가 거의 없으며 맨 꼭대기에 작은 수관이 있다. 차이가 반드시 씨에서 오는 것은 아니다. 트인 곳에서는 빛이 사방에서 와서 땅 가까운 잎도 제값을 한다. 가까운 이웃 사이에서는 아래 가지가 그늘에 있어 양분을 거의 만들지 못하고 차츰 죽어 떨어진다. 나무는 남이 위 공간을 닫기 전에 위로 뻗는 데 자원을 쓴다. 이런 모양을 읽는 산림 전문가는 빽빽한 숲의 넓게 퍼진 늙은 나무가 아마 빈터에서 삶을 시작했으리라고도 알 수 있다. 요컨대 나무의 형태는 그것이 어떤 이웃 속에서 자랐는지를 기록한다.",
+    "why": "트인 곳과 빽빽한 곳에서 모양이 달라지므로 ③입니다.",
     "optionNotes": [
-      "우주 망원경은 나오지 않습니다.",
-      "달빛은 나오지 않습니다.",
-      "정답. 아주 오래전에 별을 떠난 빛입니다.",
-      "구름은 나오지 않습니다.",
-      "거울은 나오지 않습니다."
+      "심은 날짜는 알 수 없습니다.",
+      "동물 수와 무관합니다.",
+      "정답. 어떤 환경에서 자랐는가입니다.",
+      "물맛과 무관합니다.",
+      "벌목과 무관합니다."
     ],
-    "trap": "'Light from the Sun takes about eight minutes'를 결론으로 착각하지 마세요.",
-    "tip": "앞 문장(has been traveling for thousands of years)이 정답의 근거입니다."
+    "trap": "씨의 차이 때문이라는 생각은 글에서 부정합니다.",
+    "tip": "두 참나무의 모양이 왜 다른지 정리하세요."
   },
   {
     "id": "m2b-27-34",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A cat's whiskers are not just decoration. They are thick hairs with roots deep in the skin, and each root is connected to many nerves. When the whiskers touch an object or feel a small movement of the air, they send signals to the cat's brain. Because of this, a cat can tell whether a gap is wide enough for its body to pass through. Whiskers also help the cat to find its way in the dark. Without them, a cat would have a hard time moving around at night. A cat uses its whiskers to __________.",
+    "passage": "A teacher asks a group of six to think of ways to raise money for new library books. Someone says, \"A bake sale,\" and soon the others are suggesting what to bake, where to put the table, and what to charge. Ten minutes later the group has a fine plan for a bake sale and no other idea at all. The first suggestion spoken aloud tends to set the direction. In addition, only one person can talk at a time, so the others wait, forget their thoughts, or decide that they are not worth mentioning. A simple change often helps. Before any talking, each member writes down as many ideas as possible alone. Then all the lists are put on the table and discussed together. Studies comparing the two methods have often found that people working this way produce more and more varied ideas than a group that starts by talking. The secret is to let each person __________.",
     "options": [
-      "keep its body warm during the cold winter",
-      "clean its fur carefully after every meal",
-      "make loud noises to scare away its enemies",
-      "show other cats how happy it feels today",
-      "sense objects and air movement around it"
+      "speak as loudly and as often as possible from the start",
+      "agree with the first idea that is offered",
+      "prepare food to sell on the following day",
+      "wait until the teacher gives the answer",
+      "think before being influenced by the others"
     ],
     "answer": 4,
-    "translation": "고양이의 수염은 단순한 장식이 아니다. 수염은 뿌리가 피부 깊이 있는 굵은 털이고 각 뿌리는 많은 신경과 연결되어 있다. 수염이 물체에 닿거나 공기의 작은 움직임을 느끼면 고양이의 뇌로 신호를 보낸다. 이 때문에 고양이는 틈이 몸이 지나갈 만큼 넓은지 알 수 있다. 수염은 고양이가 어둠 속에서 길을 찾도록 돕기도 한다. 수염이 없으면 고양이는 밤에 움직이기 어려울 것이다. 고양이는 수염으로 주변의 물체와 공기의 움직임을 감지한다.",
-    "why": "수염이 물체와 공기의 움직임을 감지해 뇌로 신호를 보내므로 주변을 감지하는 데 씁니다.",
+    "translation": "선생님이 여섯 명 모둠에게 새 도서관 책을 살 돈을 모을 방법을 생각하라고 한다. 누가 \"빵 판매\"라고 하자 곧 다른 이들이 무엇을 구울지, 탁자를 어디 둘지, 얼마를 받을지 제안한다. 10분 뒤 모둠에게는 빵 판매의 훌륭한 계획이 있고 다른 생각은 전혀 없다. 처음 소리 내어 나온 제안이 방향을 정하곤 한다. 게다가 한 번에 한 사람만 말할 수 있어, 다른 이는 기다리다 생각을 잊거나 말할 가치가 없다고 판단한다. 간단한 변화가 흔히 도움이 된다. 말하기 전에 각자 혼자 되도록 많은 생각을 적는다. 그런 다음 모든 목록을 탁자에 놓고 함께 논의한다. 두 방법을 비교한 연구는 이렇게 일한 사람이 말로 시작한 모둠보다 더 많고 다양한 생각을 내는 것을 자주 발견했다. 비결은 각자가 남의 영향을 받기 전에 생각하게 하는 것이다.",
+    "why": "말하기 전에 각자 적는 방식이 더 많은 생각을 냈으므로 ⑤입니다.",
     "optionNotes": [
-      "보온은 나오지 않습니다.",
-      "털 손질은 나오지 않습니다.",
-      "큰 소리는 나오지 않습니다.",
-      "기분 표현은 나오지 않습니다.",
-      "정답. 물체와 공기의 움직임을 감지합니다."
+      "크게 말하기가 아닙니다.",
+      "첫 생각에 따르면 다양성이 줄어듭니다.",
+      "빵 판매는 예일 뿐입니다.",
+      "교사의 답을 기다리지 않습니다.",
+      "정답. 남의 영향을 받기 전에 생각하는 것입니다."
     ],
-    "trap": "'not just decoration'을 보고 장식 외의 다른 용도 중 엉뚱한 것을 고르지 마세요.",
-    "tip": "앞 문장(send signals to the brain)이 정답의 근거입니다."
+    "trap": "'bake sale'은 문제를 보여 주는 예입니다.",
+    "tip": "'Before any talking' 문장을 보세요."
   },
   {
     "id": "m2b-27-35",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "It is not easy to stay focused while studying, especially when there are many things around us that can distract us. Here are some tips for better concentration. ① Put your phone in another room so that you are not tempted to check it. ② Mount Fuji is the highest mountain in Japan, and it is covered with snow in winter. ③ Break your study time into short sessions with small breaks in between. ④ Set a clear goal for each session, such as finishing five pages. ⑤ Keep your desk clean and put away anything that you do not need.",
+    "passage": "A short walk after dinner is one of the easiest habits for a family to try. It needs no equipment or planning, only a pair of shoes and a willingness to step outside. ① Gentle movement after a meal gives the body something better to do than sink into the sofa. ② Many shoe companies release new styles each season to encourage customers to buy another pair. ③ Side by side and with no screens, children often mention things that never come up across a table. Parents, for their part, find it easier to listen when nothing else is waiting to be done. ④ Passing the same streets week after week, the walkers also begin to notice small changes in their neighborhood. ⑤ Even fifteen minutes can mark a clear line between the busy part of the day and the quiet part. Not every evening will allow it, and a walk that is sometimes skipped is still worth keeping as a habit.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "공부하는 동안 집중을 유지하기란 쉽지 않은데 특히 주위에 주의를 흩뜨릴 것이 많을 때 그렇다. 더 잘 집중하는 몇 가지 요령이 있다. ① 확인하고 싶은 유혹을 느끼지 않도록 휴대전화를 다른 방에 두어라. ② 후지산은 일본에서 가장 높은 산이며 겨울에는 눈으로 덮인다. ③ 공부 시간을 짧은 시간으로 나누고 그 사이에 짧게 쉬어라. ④ 다섯 쪽을 끝내기처럼 시간마다 분명한 목표를 세워라. ⑤ 책상을 깨끗이 하고 필요 없는 것은 치워라.",
-    "why": "글은 집중하는 요령을 이야기하는데 ②는 후지산에 관한 별개의 이야기입니다.",
+    "translation": "저녁 식사 뒤의 짧은 산책은 가족이 시도하기 가장 쉬운 습관의 하나다. 장비도 계획도 필요 없고, 신발 한 켤레와 밖으로 나설 마음만 있으면 된다. ① 식후의 가벼운 움직임은 몸에게 소파에 파묻히는 것보다 나은 할 일을 준다. ② 많은 신발 회사는 손님이 또 한 켤레 사도록 계절마다 새 모양을 내놓는다. ③ 화면 없이 나란히 걸으면 아이는 식탁에서는 나오지 않는 이야기를 자주 꺼낸다. 부모도 다른 할 일이 기다리지 않을 때 더 잘 듣게 된다. ④ 몇 주 동안 같은 길을 지나며 걷는 이들은 동네의 작은 변화도 알아채기 시작한다. ⑤ 15분만으로도 하루의 바쁜 부분과 조용한 부분 사이에 분명한 선을 그을 수 있다. 매일 저녁 할 수 있는 것은 아니며, 가끔 거르는 산책도 습관으로 지킬 가치가 있다.",
+    "why": "글은 식후 산책이 주는 것을 말하는데 ②는 신발 회사의 판매 이야기라 흐름에서 벗어납니다.",
     "optionNotes": [
-      "휴대전화를 치우는 요령입니다.",
-      "정답(무관). 후지산 이야기라 관계가 없습니다.",
-      "짧게 나누어 공부하는 요령입니다.",
-      "목표를 세우는 요령입니다.",
-      "책상을 정리하는 요령입니다."
+      "몸에 주는 도움입니다.",
+      "정답. 신발 회사의 판매 전략은 산책의 이로움과 무관합니다.",
+      "대화에 주는 도움입니다.",
+      "동네를 알게 됩니다.",
+      "하루의 구분입니다."
     ],
-    "trap": "앞뒤가 모두 요령이므로 중간에 낀 별개 주제를 놓치기 쉽습니다.",
-    "tip": "각 문장이 '집중 요령'인지 확인하세요."
+    "trap": "'shoes'가 첫 부분에 나와도 신발 판매는 관계없습니다.",
+    "tip": "각 문장이 산책이 주는 것인지 확인하세요."
   },
   {
     "id": "m2b-27-36",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Pizza is loved all over the world, but its history is surprisingly long. People in ancient times already ate flat bread with toppings.\n(A) The modern pizza began in Naples, Italy, in the eighteenth century. Poor workers needed cheap food that they could eat quickly.\n(B) Later, Italian immigrants took pizza to the United States, where it spread to every corner of the country. Today, you can find pizza restaurants in almost every country.\n(C) In 1889, a baker made a pizza with tomato, mozzarella cheese, and basil to honor the queen. Its colors matched the Italian flag, and the pizza became famous.",
+    "passage": "The glass in an ordinary window is so flat that we look straight through it without seeing it. Producing such a surface used to require long and costly grinding, until a clever method was developed in the 1950s.\n(A) First, sand and a few other materials are heated in a furnace until they melt into a glowing liquid. This liquid glass is then allowed to flow out of the furnace onto a long bath of melted tin.\n(B) As the ribbon moves along, it cools enough to hold its shape and is lifted off the tin. It then passes through a long oven where it cools slowly, to prevent cracking, and is finally cut into sheets.\n(C) Being lighter than the metal, the glass floats on top and spreads into a wide ribbon. The surface of a liquid at rest is perfectly level, so both faces of the ribbon become smooth and flat.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 0,
-    "translation": "피자는 전 세계에서 사랑받지만 그 역사는 놀랄 만큼 길다. 고대 사람들도 이미 토핑을 올린 납작한 빵을 먹었다. (A) 현대의 피자는 18세기 이탈리아 나폴리에서 시작되었다. 가난한 노동자들은 빨리 먹을 수 있는 값싼 음식이 필요했다. (C) 1889년 한 제빵사가 여왕을 기리려고 토마토, 모차렐라 치즈, 바질을 올린 피자를 만들었다. 그 색은 이탈리아 국기와 같았고 피자는 유명해졌다. (B) 나중에 이탈리아 이민자들이 피자를 미국으로 가져갔고 피자는 전국 곳곳으로 퍼졌다. 오늘날에는 거의 모든 나라에서 피자 가게를 볼 수 있다.",
-    "why": "(A) 18세기 나폴리에서 시작 → (C) 1889년 유명해짐 → (B) 나중에 미국으로 퍼짐 순서입니다.",
+    "translation": "보통 창의 유리는 아주 평평해서 우리는 유리를 보지 않고 곧장 그 너머를 본다. 그런 면을 만들려면 1950년대에 영리한 방법이 개발되기 전까지 길고 비싼 연마가 필요했다. (A) 먼저 모래와 몇 가지 재료를 용광로에서 빛나는 액체로 녹을 때까지 데운다. 이 액체 유리를 용광로에서 녹은 주석이 담긴 긴 욕조 위로 흘려 보낸다. (C) 금속보다 가벼운 유리는 위에 떠서 넓은 띠로 퍼진다. 가만히 있는 액체의 표면은 완전히 수평이므로 띠의 양면이 매끄럽고 평평해진다. (B) 띠가 나아가며 모양을 지킬 만큼 식으면 주석에서 들어 올린다. 그런 다음 금이 가지 않도록 천천히 식히는 긴 가마를 지나 마침내 판으로 자른다.",
+    "why": "유리를 녹여 주석 위에 흘림 → 'the metal' 위에 떠서 평평해짐 → 'As the ribbon moves along' 식혀 자르는 순서입니다. 따라서 (A) → (C) → (B) 순서입니다.",
     "optionNotes": [
-      "정답. 시작 → 유명해짐 → 미국으로 확산.",
-      "(B)의 'Later'가 앞의 사건 없이 올 수 없습니다.",
-      "(B)가 먼저 오면 확산의 기준이 없습니다.",
-      "(C)가 (A)의 시작보다 먼저 올 수 없습니다.",
-      "(C)가 (A)보다 먼저 올 수 없습니다."
+      "정답. 이야기 흐름과 지시어가 맞습니다.",
+      "(B)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(B)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다."
     ],
-    "trap": "(C)의 1889년은 (A)의 18세기 이후의 사건입니다.",
-    "tip": "eighteenth century → 1889 → Later의 연대 순서를 따라가세요."
+    "trap": "(B)의 'the ribbon'은 띠가 만들어진 뒤입니다.",
+    "tip": "'Being lighter than the metal', 'the ribbon'을 연결하세요."
   },
   {
     "id": "m2b-27-37",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Yena went to the beach with her family for the first time in two years. She wanted to build the biggest sandcastle on the shore.\n(A) Next, she shaped the walls with a spoon and decorated them with shells and small stones.\n(B) When the waves began to rise in the evening, the castle finally collapsed. But Yena smiled and took a photo to remember it.\n(C) First, she chose a spot far from the waves and dug a deep hole and piled up wet sand to make a high tower. Her brother helped by bringing water in a bucket.",
+    "passage": "No one can yet say exactly when an earthquake will strike. Some countries can nevertheless send a warning a few seconds before the strongest shaking arrives, by making use of the way the ground moves.\n(A) Instruments placed near fault lines pick up that early, weak wave. Computers at once estimate where the quake began and how large it is, and if it appears serious, they send an alert to places farther away.\n(B) Because the alert travels much faster than the shaking, people there may have a short time to get under a desk. Trains can begin to slow, and doors of fire stations can be opened before they jam. A few seconds can matter a great deal.\n(C) When rock suddenly breaks underground, it sends out more than one kind of wave. The first to travel outward is a fast, weak one that usually does little damage. A slower and stronger one follows behind.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 3,
-    "translation": "예나는 이 년 만에 처음으로 가족과 해변에 갔다. 그녀는 해안에서 가장 큰 모래성을 짓고 싶었다. (C) 먼저 그녀는 파도에서 먼 곳을 골라 깊은 구덩이를 파고 젖은 모래를 쌓아 높은 탑을 만들었다. 오빠가 양동이로 물을 가져와 도왔다. (A) 다음으로 그녀는 숟가락으로 벽의 모양을 다듬고 조개껍데기와 작은 돌로 장식했다. (B) 저녁에 파도가 높아지기 시작하자 성은 마침내 무너졌다. 그러나 예나는 미소 지으며 기억하려고 사진을 찍었다.",
-    "why": "(C) First, 탑 쌓기 → (A) Next, 벽과 장식 → (B) 저녁에 무너짐 순서입니다.",
+    "translation": "지진이 언제 일어날지 정확히 말할 수 있는 사람은 아직 없다. 그래도 어떤 나라는 땅이 움직이는 방식을 이용해 가장 강한 흔들림이 오기 몇 초 전에 경보를 보낼 수 있다. (C) 땅속 암석이 갑자기 부서지면 한 가지 이상의 파동을 내보낸다. 먼저 퍼져 나가는 것은 빠르고 약한 파동으로 대개 피해가 거의 없다. 더 느리고 강한 파동이 뒤따른다. (A) 단층 가까이에 둔 기기가 그 이른 약한 파동을 잡는다. 컴퓨터가 곧바로 지진이 어디서 시작했고 얼마나 큰지 추정해, 심각해 보이면 더 먼 곳에 경보를 보낸다. (B) 경보는 흔들림보다 훨씬 빨리 가므로 그곳 사람은 책상 밑에 들어갈 짧은 시간을 얻을 수 있다. 기차는 속도를 줄이기 시작하고, 소방서 문은 끼이기 전에 열 수 있다. 몇 초가 아주 중요할 수 있다.",
+    "why": "두 가지 파동 → 'that early, weak wave'를 기기가 잡아 경보 → 'the alert'가 먼저 닿아 대비하는 순서입니다. 따라서 (C) → (A) → (B) 순서입니다.",
     "optionNotes": [
-      "(A)의 'the walls'가 가리킬 대상이 앞에 없습니다.",
-      "(B)의 무너짐이 맨 앞에 올 수 없습니다.",
-      "(B)가 (C)보다 먼저 올 수 없습니다.",
-      "정답. 탑 쌓기 → 장식 → 무너짐.",
-      "(B)의 결과는 마지막에 와야 합니다."
+      "(A)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(B)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(B)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "정답. 이야기 흐름과 지시어가 맞습니다.",
+      "뒤 두 단락의 순서가 뒤바뀌었습니다."
     ],
-    "trap": "(A)의 'the walls'는 (C)에서 쌓은 탑의 벽을 가리킵니다.",
-    "tip": "First → Next → evening의 순서 표현을 따라가세요."
+    "trap": "(A)의 'that early, weak wave'는 파동을 소개한 뒤에 와야 합니다.",
+    "tip": "'that early, weak wave'와 'the alert'를 단서로 삼으세요."
   },
   {
     "id": "m2b-27-38",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nAs a result, many cities are planting more trees along their streets.\n\n[글]\n( ① ) Trees do more than make cities beautiful, and they offer many benefits to people. ( ② ) They provide shade and lower the temperature on hot summer days. ( ③ ) They also clean the air by absorbing dust and harmful gases. ( ④ ) Studies have also shown that people who live near trees feel less stressed. ( ⑤ ) Citizens can help by taking care of the trees near their homes.",
+    "passage": "[주어진 문장]\nSo when a fingertip comes close to the glass, a little of this charge is drawn toward it at that one spot.\n\n[글]\nWe tap and slide our fingers across phone screens all day, usually without asking how a flat piece of glass knows where we have touched it. ( ① ) Many screens do not depend on how hard we press. ( ② ) Instead, the glass is covered with an extremely thin layer of material that is clear but can carry electricity, and a small charge is kept across it. ( ③ ) Your body happens to be a conductor of electricity as well, because it contains a great deal of water with salts dissolved in it. ( ④ ) Sensors around the screen notice the change and calculate its position in a tiny fraction of a second. ( ⑤ ) This explains a common winter annoyance. Ordinary gloves do not let the charge move in the same way, so the screen ignores them, while special gloves with conducting thread at the tips work well.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 그 결과 많은 도시가 거리를 따라 나무를 더 많이 심고 있다. [글] 나무는 도시를 아름답게 하는 것 이상으로 사람들에게 많은 이점을 준다. 나무는 그늘을 드리우고 더운 여름날 온도를 낮춘다. 또 먼지와 해로운 가스를 흡수해 공기를 깨끗하게 한다. 연구에 따르면 나무 가까이 사는 사람은 스트레스를 덜 받기도 한다. 시민들은 집 근처의 나무를 돌보면서 도울 수 있다.",
-    "why": "나무의 여러 이점을 설명한 뒤 'As a result'로 도시들의 식목이 이어지고, 다음 문장이 시민의 역할을 말하므로 ④에 들어갑니다.",
+    "translation": "[주어진 문장] 그래서 손끝이 유리에 가까이 오면, 이 전하의 일부가 바로 그 한 지점에서 손끝 쪽으로 끌려간다. [글] 우리는 평평한 유리 조각이 어떻게 만진 곳을 아는지 묻지도 않고 하루 종일 휴대전화 화면을 두드리고 민다. 많은 화면은 얼마나 세게 누르느냐에 기대지 않는다. 대신 유리는 투명하면서 전기를 나를 수 있는 아주 얇은 물질 층으로 덮여 있고, 거기에 작은 전하가 유지된다. 몸도 마침 전기가 통하는 도체인데, 염분이 녹은 물이 많이 들어 있기 때문이다. 화면 둘레의 감지기가 변화를 알아채고 아주 짧은 순간에 위치를 계산한다. 이것은 겨울의 흔한 짜증을 설명해 준다. 보통 장갑은 전하가 같은 방식으로 움직이게 하지 않아 화면이 무시하고, 끝에 전기가 통하는 실을 넣은 특별한 장갑은 잘 작동한다.",
+    "why": "'this charge'는 앞에서 유지한 전하이고, 'a fingertip' 앞에 몸이 전기를 통한다는 설명이 있어야 하며 뒤의 'the change'를 주어진 문장이 만들므로 ④입니다.",
     "optionNotes": [
-      "'As a result'의 원인이 아직 없습니다.",
-      "이점을 설명하는 도중이라 이릅니다.",
-      "이점이 더 나열되기 전이라 결과가 이릅니다.",
-      "정답. 이점 뒤에 결과가 이어지고 시민의 역할이 나옵니다.",
-      "시민의 역할 뒤에 오면 인과가 어색합니다."
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "정답. 앞뒤 문장과 이어집니다.",
+      "이미 다음 내용으로 넘어간 뒤라 늦습니다."
     ],
-    "trap": "스트레스 연구(④ 문장)도 이점이므로 그 앞에 주어진 문장이 오면 이점이 덜 소개됩니다.",
-    "tip": "As a result는 원인(이점)이 모두 제시된 직후에 놓입니다."
+    "trap": "③ 자리에는 아직 몸이 전기를 통한다는 설명이 없고 뒤 문장이 이어지지 않습니다.",
+    "tip": "뒤의 'the change'가 무엇의 변화인지 찾으세요."
   },
   {
     "id": "m2b-27-39",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThat is why it is important to wash your hands before eating.\n\n[글]\n( ① ) Our hands touch many things during the day, such as doorknobs, phones, and money. ( ② ) Germs from these objects stay on our hands. ( ③ ) If we touch our mouth, nose, or eyes, the germs can enter our body. ( ④ ) Some of these germs can cause serious illnesses like colds and stomachaches. ( ⑤ ) Washing with soap for twenty seconds removes most of them.",
+    "passage": "[주어진 문장]\nAll this water, from inside and outside, is more than the nose can hold, and what is left over runs out of the front.\n\n[글]\nMany people find that their noses begin to drip as soon as they step outside on a cold day, even though they are perfectly healthy. ( ① ) The cause lies in one of the main jobs of the nose, which is to warm and moisten the air before it reaches the lungs. ( ② ) Cold winter air usually holds very little water. ( ③ ) To make it comfortable for the lungs, the lining inside the nose has to supply more moisture and heat than usual, and its glands produce extra fluid. ( ④ ) At the same time, the warm, damp air that we breathe out meets the chilled tip of the nose, where some of its water turns back into drops. ( ⑤ ) The result is the familiar sniffing at the bus stop. It usually stops soon after we return indoors, which is one way to tell it apart from the runny nose of a cold.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 그래서 먹기 전에 손을 씻는 것이 중요하다. [글] 우리 손은 하루 동안 문고리, 휴대전화, 돈 같은 많은 것을 만진다. 이런 물건의 세균이 손에 남는다. 입, 코, 눈을 만지면 세균이 몸에 들어올 수 있다. 이런 세균 중 일부는 감기나 배탈 같은 심각한 병을 일으킬 수 있다. 비누로 이십 초 동안 씻으면 대부분 제거된다.",
-    "why": "세균이 병을 일으킨다는 이유 뒤에 'That is why'로 손 씻기의 중요성이 이어지고, 다음 문장이 방법을 말하므로 ⑤에 들어갑니다.",
+    "translation": "[주어진 문장] 안팎에서 온 이 모든 물은 코가 담을 수 있는 것보다 많아, 남은 것이 앞으로 흘러나온다. [글] 많은 사람이 완전히 건강한데도 추운 날 밖에 나서자마자 콧물이 나기 시작하는 것을 안다. 원인은 코의 주된 일의 하나, 즉 공기가 폐에 닿기 전에 데우고 적시는 데 있다. 차가운 겨울 공기에는 대개 물이 아주 적다. 폐에 편하게 하려고 코 안쪽 막은 평소보다 많은 습기와 열을 대야 하고, 분비샘은 액체를 더 만든다. 동시에 우리가 내쉬는 따뜻하고 습한 공기가 차가워진 코끝을 만나, 그 물의 일부가 다시 방울이 된다. 그 결과가 버스 정류장의 익숙한 훌쩍임이다. 대개 실내로 돌아오면 곧 멈추는데, 감기의 콧물과 구별하는 한 방법이다.",
+    "why": "'from inside and outside'는 분비샘의 액체와 코끝에 맺힌 물 두 가지를 받으며, 뒤의 'The result'가 흘러나옴을 받으므로 ⑤입니다.",
     "optionNotes": [
-      "'That'이 가리킬 이유가 아직 없습니다.",
-      "세균이 남는다는 설명 전이라 이릅니다.",
-      "세균이 몸에 들어오는 설명 직후지만 질병 이유가 아직 없습니다.",
-      "질병 설명 문장 앞이라 이유가 부족합니다.",
-      "정답. 이유 뒤에 중요성이 오고 방법이 이어집니다."
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "정답. 앞뒤 문장과 이어집니다."
     ],
-    "trap": "④ 바로 뒤에 어울려 보이지만 다음 문장이 손 씻기의 방법이어야 합니다.",
-    "tip": "That is why는 이유가 모두 제시된 직후에 놓입니다."
+    "trap": "④ 자리에는 아직 바깥에서 맺히는 물이 나오지 않았습니다.",
+    "tip": "'from inside and outside'가 가리키는 두 가지를 모두 찾으세요."
   },
   {
     "id": "m2b-27-40",
     "level": "m2",
     "set": "mock-27",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In a middle school, older students were asked to tutor younger students in math once a week. At first, the older students thought that they would only be helping others. However, to explain a problem clearly, they had to understand it deeply themselves. As a result, their own math scores improved. The younger students also enjoyed learning from someone close to their age, and they felt less afraid of asking questions. After one semester, both groups reported higher confidence in math. Teachers said that teaching others is one of the best ways to learn.\n\n▶ Teaching others helps (A) understand the subject better and builds (B) in both groups.",
+    "passage": "In the 1950s the psychologist Solomon Asch asked people to do something very easy. They saw one line and then three others, and had to say which of the three was the same length. Each participant sat in a group in which, without knowing it, he was the only real subject; the others were helping the researcher. On certain rounds those helpers all calmly gave the same wrong answer. When people judged alone, they almost never made a mistake. In the group, however, about three quarters of them went along with the wrong answer at least once. Asch then changed one detail. If just one of the helpers broke ranks and gave the correct answer, the share of wrong answers fell dramatically. The real subject no longer had to stand entirely alone. The experiment shows both the pull that a united group can have and how much difference a single other voice can make.\n▶ People may give an answer that they can see is wrong in order to (A) a group, but the presence of even one (B) can greatly weaken this pressure.",
     "options": [
-      "(A) nobody — (B) fear",
-      "(A) teachers — (B) noise",
-      "(A) strangers — (B) debt",
-      "(A) tutors — (B) confidence",
-      "(A) parents — (B) anger"
+      "(A) lead — (B) rival",
+      "(A) leave — (B) judge",
+      "(A) test — (B) stranger",
+      "(A) match — (B) ally",
+      "(A) match — (B) rule"
     ],
     "answer": 3,
-    "translation": "한 중학교에서 상급생들이 일주일에 한 번 하급생에게 수학을 가르치도록 요청받았다. 처음에 상급생들은 남을 돕기만 한다고 생각했다. 그러나 문제를 분명히 설명하려면 스스로 깊이 이해해야 했다. 그 결과 그들 자신의 수학 점수도 올랐다. 하급생들도 비슷한 나이의 사람에게서 배우는 것을 즐겼고 질문하는 것을 덜 두려워했다. 한 학기 뒤 두 집단 모두 수학에 대한 자신감이 높아졌다고 답했다. 교사들은 남을 가르치는 것이 배우는 가장 좋은 방법 중 하나라고 말했다. ▶ 남을 가르치는 것은 (A)가 과목을 더 잘 이해하도록 돕고 두 집단 모두에게 (B)을 키워 준다.",
-    "why": "가르치는 상급생(tutors)이 더 잘 이해하게 되고 두 집단 모두 자신감(confidence)이 높아졌으므로 ④가 알맞습니다.",
+    "translation": "1950년대에 심리학자 솔로몬 애시는 사람들에게 아주 쉬운 일을 시켰다. 선 하나를 본 뒤 다른 셋을 보고 셋 중 길이가 같은 것을 말해야 했다. 참가자는 각자 자기도 모르게 유일한 진짜 피험자인 집단에 앉았고, 나머지는 연구자를 돕고 있었다. 어떤 회에서는 조력자 모두가 태연히 같은 틀린 답을 했다. 혼자 판단할 때는 거의 실수하지 않았다. 그러나 집단에서는 약 4분의 3이 적어도 한 번은 틀린 답을 따랐다. 그러자 애시는 한 가지를 바꾸었다. 조력자 가운데 단 한 명이 대열을 깨고 맞는 답을 하면 틀린 답의 비율이 극적으로 떨어졌다. 진짜 피험자는 더 이상 완전히 홀로 서지 않아도 되었다. 이 실험은 뭉친 집단이 지닐 수 있는 끌림과, 단 하나의 다른 목소리가 얼마나 큰 차이를 만드는지 보여 준다. ▶ 사람은 집단에 맞추려고 틀린 줄 아는 답을 할 수 있지만, 지지자가 한 명만 있어도 이 압박은 크게 약해질 수 있다.",
+    "why": "집단의 틀린 답을 따랐고 맞는 답을 하는 한 사람이 있자 크게 줄었으므로 ④입니다.",
     "optionNotes": [
-      "nobody와 fear는 글에 나오지 않습니다.",
-      "teachers와 noise는 글에 나오지 않습니다.",
-      "strangers와 debt는 글에 나오지 않습니다.",
-      "정답. 가르치는 학생이 더 잘 이해하고 자신감이 커집니다.",
-      "parents와 anger는 글에 나오지 않습니다."
+      "이끌거나 경쟁자가 핵심이 아닙니다.",
+      "떠나려는 것이 아닙니다.",
+      "시험하려는 것이 아닙니다.",
+      "정답. 집단에 맞추려고, 한 명의 같은 편입니다.",
+      "(B)가 규칙이면 맞지 않습니다."
     ],
-    "trap": "하급생만 이득을 본다고 오해하지 마세요. 상급생의 점수도 올랐습니다.",
-    "tip": "요약문은 두 집단에 모두 나타난 결과를 반영하세요."
+    "trap": "(A)만 맞는 '(A) match — (B) rule'에 주의하세요.",
+    "tip": "'just one of the helpers broke ranks'를 (B)에 연결하세요."
   }
 ]
