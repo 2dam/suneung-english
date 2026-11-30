@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "On a hot day, people crossing a city often choose the side of the street that has trees. The relief is not imagined. A leafy crown blocks much of the sunlight before it reaches the ground, so the pavement beneath stays {1|cooler} and gives off less heat in the evening. Trees also release water through their leaves, and as this water evaporates it takes {2|warmth} from the surrounding air. A street lined with mature trees can feel noticeably more {3|comfortable} than a bare one. Planting them is not as simple as digging holes, however. Roots need space and soil, and if they are squeezed under hard paving, they may lift the stones or the tree may die young. Young trees also require regular watering for several years. Cities that plant thousands of saplings but {4|continue} to care for them often find that many are gone within a few summers. The shade that people enjoy today is the result of someone's patience long ago, and it should be {5|protected}.",
+    "passage": "A greenhouse can be pleasantly warm on a clear winter day although no heater is running inside it. The explanation lies in the way that glass treats different kinds of energy. Sunlight passes {1|easily} through the glass and falls on the soil, the plants, and the floor. These surfaces absorb the light and become warmer. They then give off energy again, mostly as an invisible kind of radiation that we feel as heat. Glass does not let this radiation pass through nearly so {2|freely}. Even more important, the walls and roof stop the warm air from rising and drifting away. Outdoors, air heated by the ground moves upward and is {3|replaced} by cooler air, but inside the closed building it has nowhere to go. As long as the sun shines, energy keeps coming in faster than it can get out, so the temperature {4|falls}. This is why gardeners open windows near the roof on bright days. Without them, the air could become so hot that the very plants the building was meant to {5|protect} would be damaged.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "더운 날 도시를 걷는 사람은 흔히 나무가 있는 쪽 길을 고른다. 그 시원함은 상상이 아니다. 잎이 무성한 수관은 햇빛의 많은 부분이 땅에 닿기 전에 막아 아래 포장이 더 서늘하게 유지되고 저녁에 열을 덜 낸다. 나무는 잎으로 물도 내보내며 이 물이 증발하면서 주위 공기의 온기를 가져간다. 다 자란 나무가 늘어선 거리는 맨 거리보다 눈에 띄게 편안하게 느껴질 수 있다. 그러나 심기는 구멍 파기만큼 간단하지 않다. 뿌리는 공간과 흙이 필요하며, 단단한 포장 아래 눌리면 돌을 들어 올리거나 나무가 일찍 죽을 수 있다. 어린나무는 몇 해 동안 정기적으로 물을 주어야 한다. 묘목 수천 그루를 심지만 계속 돌보는 도시는 몇 번의 여름 안에 많은 수가 사라진 것을 흔히 발견한다. 오늘 즐기는 그늘은 오래전 누군가의 인내의 결과이며 보호되어야 한다.",
-    "why": "심기만 하고 돌보지 '않는' 도시에서 나무가 사라지므로 continue는 부적절합니다. fail(neglect)이어야 합니다.",
+    "translation": "온실은 안에 난방기가 돌지 않아도 맑은 겨울날 쾌적하게 따뜻할 수 있다. 설명은 유리가 서로 다른 에너지를 대하는 방식에 있다. 햇빛은 유리를 쉽게 지나 흙, 식물, 바닥에 닿는다. 이 표면은 빛을 흡수해 따뜻해진다. 그런 다음 주로 우리가 열로 느끼는 보이지 않는 복사로 에너지를 다시 내보낸다. 유리는 이 복사를 그만큼 자유롭게 통과시키지 않는다. 더 중요한 것은 벽과 지붕이 따뜻한 공기가 올라가 흩어지는 것을 막는다는 점이다. 밖에서는 땅에 데워진 공기가 올라가고 찬 공기로 바뀌지만, 닫힌 건물 안에서는 갈 곳이 없다. 해가 비치는 한 에너지는 빠져나가는 것보다 빨리 들어와 온도가 내려간다(→ 오른다). 그래서 정원사는 맑은 날 지붕 가까운 창을 연다. 창이 없으면 공기가 너무 뜨거워져, 건물이 보호하려던 바로 그 식물이 상할 수 있다.",
+    "why": "에너지가 나가는 것보다 빨리 들어오면 온도는 올라야 하므로 ④ falls는 rises여야 합니다.",
     "optionNotes": [
-      "그늘 밑이 '더 서늘하다'는 cooler입니다.",
-      "증발하며 '온기'를 가져간다는 warmth입니다.",
-      "더 '편안하게' 느껴진다는 comfortable입니다.",
-      "정답(부적절). 돌보지 않는(fail to care) 경우여야 합니다.",
-      "그늘은 '보호되어야' 한다는 protected입니다."
+      "햇빛은 유리를 쉽게 지나므로 easily가 맞습니다.",
+      "복사는 그만큼 자유롭게 지나지 못하므로 freely가 맞습니다.",
+      "찬 공기로 바뀌므로 replaced가 맞습니다.",
+      "정답. 들어오는 에너지가 더 많으면 온도는 올라야 하므로 rises여야 합니다.",
+      "건물이 지키려던 식물이므로 protect가 맞습니다."
     ],
-    "trap": "'continue to care'는 좋은 말이라 'but'의 대조를 놓치기 쉽습니다.",
-    "tip": "but 뒤의 행동이 결과(many are gone)와 맞는지 확인하세요."
+    "trap": "②의 freely는 앞에 not이 있어 복사가 잘 못 지난다는 뜻입니다.",
+    "tip": "'coming in faster than it can get out'의 결과를 생각하세요."
   },
   {
     "id": "m2b-16-31",

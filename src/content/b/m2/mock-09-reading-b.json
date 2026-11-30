@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Many people assume that a bright night sky has always been normal, but in much of the world it is a recent change. Artificial light has grown so quickly that most children in large cities have never seen the Milky Way. Astronomers were the first to {1|complain}, since the glow hides faint stars from their telescopes. Later, biologists noticed that the problem reaches far beyond science. Moths that circle street lamps become easy prey, and the plants that they would have visited receive fewer visits. Newly hatched sea turtles, which should crawl toward the {2|brighter} horizon over the ocean, may head toward hotel lights instead. Human sleep can also be disturbed. Fortunately, solutions are not expensive. Lamps with covers send light downward, where it is {3|needed}, and warmer colors disturb wildlife less than blue-white light. Some towns now dim their lamps after midnight, which also {4|saves} money. In places that have taken such steps, residents report that the return of the stars has been an unexpected {5|loss}.",
+    "passage": "Many homes stay at a comfortable temperature through a cold night without anyone getting up to adjust the heat. The device that makes this possible is called a thermostat. Its task is simple to describe. You choose the temperature that you {1|want}, and a sensor keeps measuring how warm the room actually is. When the room falls below the chosen level, the thermostat switches the heater on. Once the room has become warm enough, it switches the heater {2|off}. The room then slowly loses heat, and the cycle begins again. Engineers call this kind of arrangement feedback, because the result of an action is sent back to control the action itself. A well-made thermostat does not react to the {3|slightest} change. If it did, the heater would start and stop every few seconds and soon wear out. Instead, it allows a small {4|gap} between the point at which it turns on and the point at which it turns off. Our own bodies work in a similar way: when we grow too hot, we sweat, and the cooling that follows {5|worsens} the problem that started it.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "많은 사람이 밝은 밤하늘이 늘 정상이었다고 생각하지만 세계 상당 부분에서 그것은 최근의 변화이다. 인공 빛이 너무 빨리 늘어 대도시 아이 대부분은 은하수를 본 적이 없다. 빛이 흐린 별을 망원경에서 가리므로 천문학자가 가장 먼저 불평했다. 나중에 생물학자들은 문제가 과학을 훨씬 넘어선다는 것을 알아챘다. 가로등을 맴도는 나방은 쉬운 먹이가 되고 그들이 찾아갔을 식물은 방문을 덜 받는다. 바다 위의 더 밝은 수평선을 향해 기어가야 할 갓 부화한 바다거북은 대신 호텔 불빛을 향할 수 있다. 사람의 잠도 방해받을 수 있다. 다행히 해결책은 비싸지 않다. 갓이 있는 등은 필요한 아래로 빛을 보내고 따뜻한 색은 청백색 빛보다 야생 동물을 덜 방해한다. 일부 마을은 이제 자정 뒤 가로등을 어둡게 하는데 돈도 아낀다. 그런 조치를 한 곳에서 주민들은 별이 돌아온 것이 예상치 못한 손실이었다고 말한다.",
-    "why": "별이 돌아온 것은 긍정적인 결과이므로 '손실(loss)'이 아니라 '선물/이득(gift, pleasure)'이어야 합니다.",
+    "translation": "많은 집은 누가 일어나 난방을 조절하지 않아도 추운 밤 내내 쾌적한 온도를 유지한다. 이를 가능하게 하는 장치를 온도 조절기라 한다. 하는 일은 설명하기 간단하다. 원하는 온도를 고르면 감지기가 방이 실제로 얼마나 따뜻한지 계속 잰다. 방이 고른 온도 아래로 내려가면 조절기가 난방기를 켠다. 방이 충분히 따뜻해지면 난방기를 끈다. 그러면 방은 천천히 열을 잃고 순환이 다시 시작한다. 공학자는 행동의 결과가 되돌아가 그 행동을 조절하므로 이런 장치를 되먹임이라 부른다. 잘 만든 조절기는 아주 작은 변화에는 반응하지 않는다. 그렇다면 난방기가 몇 초마다 켜지고 꺼져 곧 닳을 것이다. 대신 켜지는 지점과 꺼지는 지점 사이에 작은 틈을 둔다. 우리 몸도 비슷하게 작동한다. 너무 더우면 땀을 흘리고, 이어지는 냉각이 처음의 문제를 악화시킨다(→ 줄인다).",
+    "why": "되먹임은 결과가 원인을 바로잡는 것이므로 땀의 냉각은 더위를 줄입니다. ⑤ worsens는 reduces여야 합니다.",
     "optionNotes": [
-      "천문학자가 먼저 '불평했다'는 complain입니다.",
-      "더 '밝은' 수평선을 향한다는 brighter입니다.",
-      "빛이 '필요한' 곳이라는 needed입니다.",
-      "돈을 '아낀다'는 saves입니다.",
-      "정답(부적절). 별이 돌아온 것은 loss가 아니라 gift 등이어야 합니다."
+      "원하는 온도를 고르는 것이므로 want가 맞습니다.",
+      "충분히 따뜻하면 끄므로 off가 맞습니다.",
+      "아주 작은 변화에는 반응하지 않으므로 slightest가 맞습니다.",
+      "켜짐과 꺼짐 사이에 틈을 두므로 gap이 맞습니다.",
+      "정답. 땀으로 식으면 더위가 줄어드므로 reduces여야 합니다."
     ],
-    "trap": "'unexpected ___'만 보면 loss도 자연스러워 보이지만 앞의 해결책 흐름은 긍정적입니다.",
-    "tip": "글의 마무리가 긍정인지 부정인지 확인하고 낱말의 방향을 맞추세요."
+    "trap": "③의 slightest는 잦은 작동을 막는다는 흐름에 맞습니다.",
+    "tip": "마지막 예가 앞의 되먹임과 같은 방향인지 확인하세요."
   },
   {
     "id": "m2b-09-31",
