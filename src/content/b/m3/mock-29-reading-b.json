@@ -3,10 +3,11 @@
     "id": "m3b-29-29",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "The platypus is one of the strangest animals on Earth. It {1|lay} eggs, but it also feeds its babies with milk, which makes it a rare kind of mammal. Its bill looks like a duck's, its tail is like a beaver's, and its feet are {2|webbed} for swimming. The platypus hunts underwater with its eyes, ears, and nose all {3|closed}. Instead, it finds food by sensing the tiny electric signals that small animals {4|produce} when they move. Male platypuses also have a sharp spur on their back legs, from which they can release venom. When scientists first saw a platypus specimen in 1799, they thought it was a joke, {5|because} it seemed to be made of several different animals.",
+    "passage": "For a long time it seemed obvious that all life on Earth depended on sunlight. Plants use light to make food, animals eat plants, and other animals eat those animals. The deep ocean floor, where no light reaches, was therefore expected to be almost empty, fed only by scraps drifting down from above. In 1977, however, researchers who were examining cracks in the floor of the Pacific {1|was} astonished by what they saw. Hot water, {2|rich} in dissolved chemicals, was pouring out of the rock. Around it lived thick crowds of animals, including giant tube worms, clams, and crabs, many of {3|which} had never been described before. The base of this community turned out to be bacteria {4|that} obtain energy from chemicals in the water. Using that energy, they build their own food in complete darkness, much as plants {5|do} in the light. Some of the worms have no mouth at all and depend on bacteria living inside their bodies. The discovery showed that life can rest on foundations that few had imagined.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "오리너구리는 지구에서 가장 이상한 동물 중 하나이다. 알을 낳지만 새끼에게 젖도 먹이므로 드문 종류의 포유류이다. 부리는 오리의 것 같고 꼬리는 비버의 것 같으며 발은 헤엄치도록 물갈퀴가 있다. 오리너구리는 눈, 귀, 코를 모두 닫은 채 물속에서 사냥한다. 대신 작은 동물이 움직일 때 만들어 내는 미세한 전기 신호를 감지해 먹이를 찾는다. 수컷 오리너구리는 뒷다리에 날카로운 며느리발톱이 있어서 독을 내보낼 수 있다. 과학자들이 1799년 처음 오리너구리 표본을 보았을 때 여러 다른 동물로 만들어진 것처럼 보였기 때문에 농담이라고 생각했다.",
-    "why": "주어 It이 3인칭 단수이고 현재 사실을 말하므로 lay가 아니라 lays여야 합니다.",
+    "translation": "오랫동안 지구의 모든 생명이 햇빛에 기대는 것은 당연해 보였다. 식물은 빛으로 양분을 만들고, 동물은 식물을 먹고, 다른 동물은 그 동물을 먹는다. 그래서 빛이 닿지 않는 깊은 해저는 위에서 떨어지는 부스러기만 먹는, 거의 빈 곳으로 예상되었다. 그러나 1977년 태평양 바닥의 틈을 조사하던 연구자들은 본 것에 놀랐다. 녹은 화학 물질이 풍부한 뜨거운 물이 바위에서 쏟아지고 있었다. 그 둘레에는 거대한 관벌레, 조개, 게를 비롯한 동물이 빽빽이 살았고, 많은 것은 전에 기록된 적이 없었다. 이 군집의 바탕은 물속 화학 물질에서 에너지를 얻는 세균으로 밝혀졌다. 그 에너지로, 빛 속의 식물처럼, 완전한 어둠에서 스스로 양분을 만든다. 일부 벌레는 입이 아예 없고 몸속에 사는 세균에 의존한다. 이 발견은 생명이 거의 누구도 상상하지 못한 토대 위에 설 수 있음을 보여 주었다.",
+    "why": "주어는 researchers이고 'who were examining ... Pacific'은 수식어이므로 ① was는 were여야 합니다.",
     "optionNotes": [
-      "정답(틀린 것). 3인칭 단수 현재형 lays여야 합니다.",
-      "feet을 설명하는 과거분사 webbed입니다.",
-      "with + 목적어 + 과거분사 구문에서 closed입니다.",
-      "복수 주어 animals에 맞는 produce입니다.",
-      "이유를 나타내는 접속사 because입니다."
+      "정답. 주어 researchers가 복수이므로 were여야 합니다.",
+      "Hot water를 꾸미는 형용사 rich는 맞습니다.",
+      "animals를 받는 many of which는 맞습니다.",
+      "bacteria를 꾸미는 주격 관계대명사 that은 맞습니다.",
+      "obtain·build 같은 일반동사 build를 대신하는 do는 맞습니다."
     ],
-    "trap": "뒤의 'but it also feeds'를 보고 앞 동사도 맞는다고 착각하기 쉽습니다.",
-    "tip": "주어가 3인칭 단수인 현재 시제 문장은 동사에 -s가 붙는지 확인하세요."
+    "trap": "바로 앞의 단수 명사 the Pacific에 동사를 맞추지 마세요.",
+    "tip": "긴 수식어를 괄호로 묶고 주어를 찾으세요."
   },
   {
     "id": "m3b-29-30",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Every year, about one third of the food produced in the world is thrown away. This is a serious {1|waste} of water, energy, and money. Food waste also {2|harms} the environment, because rotting food in landfills releases a gas that warms the planet. Fortunately, there are simple ways to help. Before you go shopping, check what you already have at home and make a list. Buy only what you really {3|need}. To {4|increase} waste at home, store leftovers in clean containers and eat them within a few days. Fruits that look a little strange are usually just as tasty as perfect ones, so do not {5|reject} them. Small changes in our kitchens can add up to a big difference.",
+    "passage": "Long before there were refrigerators, people had to find ways to keep meat and fish from going bad, and one of the most successful was salt. The method works mainly by dealing with water. When salt is rubbed onto fresh fish, it {1|draws} moisture out of the flesh. The same thing happens to the tiny living things on its surface. Bacteria that cause food to rot need water in order to {2|multiply}, and in a very salty place water tends to move out of their cells instead of into them. Deprived of it, many of them stop growing or die. Less water is also {3|available} for the chemical changes that spoil flavor. The salty surroundings therefore make it {4|easier} for most dangerous microbes to survive. This does not mean that every kind is destroyed, since a few can live in surprisingly salty conditions. For that reason salting was often {5|combined} with drying or smoking, which added further protection. Foods prepared in this way could travel for months on ships and trade routes.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "해마다 전 세계에서 생산되는 식량의 약 삼 분의 일이 버려진다. 이는 물, 에너지, 돈의 심각한 낭비이다. 음식물 쓰레기는 매립지에서 썩는 음식이 지구를 따뜻하게 하는 기체를 내보내므로 환경도 해친다. 다행히 도울 수 있는 간단한 방법이 있다. 장을 보러 가기 전에 집에 이미 있는 것을 확인하고 목록을 만들어라. 정말 필요한 것만 사라. 집에서 쓰레기를 늘리려면 남은 음식을 깨끗한 용기에 보관하고 며칠 안에 먹어라. 조금 이상하게 생긴 과일도 대개 완벽한 것만큼 맛있으니 거부하지 마라. 부엌의 작은 변화가 모여 큰 차이를 만들 수 있다.",
-    "why": "남은 음식을 보관해 먹는 것은 쓰레기를 '줄이는(reduce)' 방법이므로 increase는 부적절합니다.",
+    "translation": "냉장고가 생기기 훨씬 전, 사람들은 고기와 생선이 상하지 않게 할 방법을 찾아야 했고, 가장 성공적인 것 하나가 소금이었다. 이 방법은 주로 물을 다루어 작동한다. 신선한 생선에 소금을 문지르면 살에서 수분을 끌어낸다. 표면의 아주 작은 생물에게도 같은 일이 일어난다. 음식을 썩게 하는 세균은 늘어나려면 물이 필요한데, 아주 짠 곳에서는 물이 세포 안으로 들어가는 대신 밖으로 나가려 한다. 물을 빼앗기면 많은 세균은 자라기를 멈추거나 죽는다. 맛을 해치는 화학 변화에 쓸 물도 줄어든다. 그러므로 짠 환경은 대부분의 위험한 미생물이 살아남기 더 쉽게(→ 어렵게) 만든다. 모든 종류가 죽는다는 뜻은 아니다. 몇몇은 놀랍도록 짠 조건에서도 살 수 있다. 그래서 소금 절임은 흔히 말리기나 훈제와 함께 해 보호를 더했다. 이렇게 만든 음식은 배와 교역로를 따라 몇 달을 이동할 수 있었다.",
+    "why": "물을 빼앗긴 세균은 자라지 못하거나 죽으므로 ④ easier는 harder여야 합니다.",
     "optionNotes": [
-      "낭비라는 의미로 waste가 알맞습니다.",
-      "환경을 해친다는 의미로 harms가 알맞습니다.",
-      "필요한 것만 산다는 의미로 need가 알맞습니다.",
-      "정답(부적절). 쓰레기를 줄이는 방법이므로 reduce여야 합니다.",
-      "이상한 과일을 거부하지 말라는 의미로 reject가 알맞습니다."
+      "수분을 끌어낸다는 draws가 맞습니다.",
+      "번식하려면 물이 필요하다는 multiply가 맞습니다.",
+      "화학 변화에 쓸 수 있는 물이라는 available이 맞습니다.",
+      "정답. 물을 빼앗겨 죽으므로 살아남기 harder여야 합니다.",
+      "말리기나 훈제와 함께했다는 combined가 맞습니다."
     ],
-    "trap": "앞 문장의 'there are simple ways to help'와 방향이 같은 낱말을 놓치기 쉽습니다.",
-    "tip": "방법을 제시하는 흐름에서 목적(쓰레기 감소)과 낱말의 방향이 일치하는지 확인하세요."
+    "trap": "뒤의 'This does not mean that every kind is destroyed'는 대부분이 죽는다는 전제를 둡니다.",
+    "tip": "'therefore' 앞의 원인과 결과가 맞는지 보세요."
   },
   {
     "id": "m3b-29-31",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Have you ever yawned just because someone near you yawned? This is called contagious yawning, and it happens even when you only see a yawn on a screen or read about it. Scientists have found that people are more likely to catch a yawn from close friends and family members than from strangers. Children under four rarely catch yawns, because the ability to understand other people's feelings develops later. Dogs can also catch yawns from their owners. Some scientists think that yawning also helps to cool the brain, but this idea is still debated. Researchers believe that contagious yawning is connected to empathy. The closer we feel to someone, the more easily we yawn with that person. Contagious yawning suggests that our brains are __________.",
+    "passage": "A traveler asks how long it will take to drive across the mountains. One person at the roadside café says, \"Two hours and ten minutes.\" Another, who has driven the route for twenty years, says, \"Usually between two and three hours, and longer if there is fog on the pass.\" Many travelers feel more confidence in the first answer. It is crisp, and it sounds like knowledge. The second may sound as if the speaker is not sure. Yet the second answer contains more information. It tells the traveler what is usual, how far things can vary, and what causes the variation. Someone planning to catch a ferry on the other side needs exactly this. Weather scientists, doctors, and engineers often speak in a similar way, giving ranges and chances instead of single figures. Listeners sometimes treat this as hedging. But when the future really is uncertain, an expert who gives a range is not showing a lack of knowledge but __________.",
     "options": [
-      "afraid of unfamiliar sounds in the dark",
-      "designed only for sleeping at night",
-      "too tired to understand what others say",
-      "tuned to connect with the people near us",
-      "unable to remember the faces of strangers"
+      "a wish to make the listener drive more slowly",
+      "a habit of changing the subject when questions become too difficult to answer",
+      "fear of being asked to make the same trip again",
+      "honesty about how much can actually be known",
+      "an interest in mountains more than in travelers"
     ],
     "answer": 3,
-    "translation": "가까이에 있는 누군가가 하품했다는 이유만으로 하품한 적이 있는가? 이것을 전염성 하품이라 하며 화면에서 하품을 보거나 그것에 대해 읽기만 해도 일어난다. 과학자들은 사람들이 낯선 사람보다 가까운 친구와 가족에게서 하품이 옮기 쉽다는 것을 발견했다. 네 살 미만의 아이들은 다른 사람의 감정을 이해하는 능력이 나중에 발달하기 때문에 하품이 거의 옮지 않는다. 개도 주인에게서 하품이 옮을 수 있다. 일부 과학자는 하품이 뇌를 식히는 데도 도움이 된다고 생각하지만 이 생각은 아직 논란이 있다. 연구자들은 전염성 하품이 공감과 관련이 있다고 믿는다. 누군가와 가깝다고 느낄수록 그 사람과 더 쉽게 함께 하품한다. 전염성 하품은 우리 뇌가 가까이 있는 사람들과 연결되도록 맞춰져 있음을 시사한다.",
-    "why": "가까운 사람일수록 하품이 잘 옮고 공감과 관련이 있으므로 뇌는 가까운 사람들과 연결되도록 맞춰져 있습니다.",
+    "translation": "여행자가 산을 넘어 운전하는 데 얼마나 걸리는지 묻는다. 길가 카페의 한 사람은 \"2시간 10분\"이라고 한다. 20년 동안 그 길을 다닌 다른 사람은 \"보통 2시간에서 3시간 사이이고, 고개에 안개가 끼면 더 걸려요\"라고 한다. 많은 여행자는 첫째 답에 더 믿음을 느낀다. 산뜻하고 지식처럼 들린다. 둘째는 말하는 이가 확신이 없는 것처럼 들릴 수 있다. 그러나 둘째 답에는 정보가 더 많다. 보통이 어떤지, 얼마나 달라질 수 있는지, 무엇 때문에 달라지는지 알려 준다. 건너편에서 배를 타려는 사람에게는 바로 이것이 필요하다. 기상 과학자, 의사, 공학자도 흔히 하나의 수치 대신 범위와 확률을 말하는 비슷한 방식을 쓴다. 듣는 이는 때로 이를 얼버무림으로 여긴다. 그러나 미래가 정말 불확실할 때, 범위를 말하는 전문가는 지식 부족을 보이는 것이 아니라 얼마나 알 수 있는지에 대한 정직함을 보이는 것이다.",
+    "why": "범위가 더 많은 정보를 담고 있고 미래가 불확실하므로, 아는 만큼을 정직하게 말하는 것인 ④가 알맞습니다.",
     "optionNotes": [
-      "어둠 속의 소리는 나오지 않습니다.",
-      "잠만을 위한 설계는 나오지 않습니다.",
-      "남의 말을 이해하기엔 너무 피곤하다는 내용은 나오지 않습니다.",
-      "정답. 가까운 사람들과 연결되도록 맞춰져 있습니다.",
-      "낯선 사람의 얼굴 기억은 나오지 않습니다."
+      "속도를 늦추게 하려는 것이 아닙니다.",
+      "주제를 돌리는 것이 아닙니다.",
+      "다시 가기 싫어하는 이야기가 아닙니다.",
+      "정답. 알 수 있는 만큼을 정직하게 말하는 것입니다.",
+      "산에 대한 관심 이야기가 아닙니다."
     ],
-    "trap": "하품이라는 소재 때문에 수면이나 피로(②③)를 고르지 마세요.",
-    "tip": "empathy와 closeness에 관한 서술이 정답의 근거입니다."
+    "trap": "첫째 답의 'crisp'함을 정확함으로 착각하지 마세요.",
+    "tip": "'not showing a lack of knowledge but' 뒤는 반대되는 긍정적 의미입니다."
   },
   {
     "id": "m3b-29-32",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In the past, people compared themselves only with neighbors and classmates. Today, social media shows us the best moments of thousands of people: perfect trips, delicious meals, and happy faces. When we compare our ordinary days with their highlights, we often feel that our own life is not good enough. Surveys show that many young people feel worse after looking at social media for a long time. Psychologists call this the comparison trap. However, a photo shows only a tiny part of a person's life, and no one posts their failures or boring afternoons. A healthier way is to compare yourself with who you were yesterday or last year. Progress measured against your own past is real and encouraging. To escape the trap, we should __________.",
+    "passage": "Computer programmers have an odd-sounding habit that many of them take quite seriously. When a program refuses to work and they cannot see why, they explain it, line by line, to a rubber duck sitting on the desk. The duck, of course, says nothing and understands nothing. Yet again and again the speaker stops in the middle of a sentence, says \"Oh,\" and fixes the mistake. Why should talking to a toy help? While we merely think about a problem, our minds can jump over parts that feel familiar. We seem to understand the whole thing because no step has been examined. Speaking is slower and less forgiving. To make a listener follow, even an imaginary one, we have to state what comes first, what comes next, and why. The place where the sentence will not finish is often the place where the error lives. The method works with a friend, a pet, or an empty chair, because putting a problem into words __________.",
     "options": [
-      "measure our growth against our own past",
-      "delete every photo on our phones and never post again",
-      "spend more time looking at other people's perfect trips",
-      "stop caring about how we feel about our own lives",
-      "ask our friends to show us all of their failures"
+      "forces us to face the steps that we had skipped",
+      "persuades the listener to solve it for us",
+      "turns every mistake into a joke that we can easily forget about later",
+      "makes the problem seem much smaller than it is",
+      "allows us to rest while someone else is thinking"
     ],
     "answer": 0,
-    "translation": "과거에 사람들은 이웃과 반 친구하고만 자신을 비교했다. 오늘날 소셜 미디어는 완벽한 여행, 맛있는 식사, 행복한 얼굴 같은 수천 명의 가장 좋은 순간을 보여 준다. 우리의 평범한 날을 그들의 하이라이트와 비교하면 우리 삶이 충분히 좋지 않다고 느끼는 경우가 많다. 조사에 따르면 많은 젊은이가 오랫동안 소셜 미디어를 본 뒤 기분이 더 나빠진다. 심리학자들은 이것을 비교의 덫이라 부른다. 그러나 사진은 한 사람의 삶의 아주 작은 부분만 보여 주고 아무도 자신의 실패나 지루한 오후를 올리지 않는다. 더 건강한 방법은 어제나 작년의 자신과 비교하는 것이다. 자신의 과거와 견주어 잰 발전은 진짜이고 힘이 된다. 덫에서 벗어나려면 다른 사람보다는 자신의 과거와 견주어 성장을 재야 한다.",
-    "why": "더 건강한 방법은 어제나 작년의 자신과 비교하는 것이므로 다른 사람이 아니라 자신의 과거와 견주어 성장을 재야 합니다.",
+    "translation": "컴퓨터 프로그래머에게는 이상하게 들리지만 많은 이가 꽤 진지하게 여기는 습관이 있다. 프로그램이 돌지 않고 이유를 모를 때, 책상에 앉은 고무 오리에게 한 줄씩 설명한다. 오리는 물론 아무 말도 하지 않고 아무것도 이해하지 못한다. 그러나 거듭해서, 말하던 사람이 문장 중간에 멈추고 \"아\" 하며 실수를 고친다. 장난감에게 말하는 것이 왜 도움이 될까? 문제를 생각만 할 때는 마음이 익숙하게 느껴지는 부분을 건너뛸 수 있다. 어느 단계도 살펴보지 않았기에 전체를 이해한 듯 여겨진다. 말하기는 더 느리고 덜 너그럽다. 상상의 청중이라도 따라오게 하려면 무엇이 먼저고 다음이 무엇이며 왜인지 말해야 한다. 문장이 끝맺어지지 않는 곳이 흔히 오류가 사는 곳이다. 이 방법은 친구, 반려동물, 빈 의자에게도 통하는데, 문제를 말로 옮기면 건너뛰었던 단계를 마주하게 되기 때문이다.",
+    "why": "생각만 할 때 건너뛰던 부분을 말할 때는 하나하나 밝혀야 하므로 ①가 알맞습니다.",
     "optionNotes": [
-      "정답. 자신의 과거와 견주어 성장을 잽니다.",
-      "사진을 지우라는 내용은 나오지 않습니다.",
-      "남의 여행을 더 보라는 내용은 글과 반대입니다.",
-      "자기 감정을 무시하라는 내용은 나오지 않습니다.",
-      "친구의 실패를 보여 달라는 내용은 나오지 않습니다."
+      "정답. 건너뛴 단계를 마주하게 합니다.",
+      "듣는 이는 아무것도 이해하지 못합니다.",
+      "농담이 되는 것이 아닙니다.",
+      "작아 보이게 하는 것이 아닙니다.",
+      "쉬는 이야기가 아닙니다."
     ],
-    "trap": "'compare'가 반복되어도 비교 대상이 달라짐(남 → 과거의 나)을 놓치지 마세요.",
-    "tip": "'A healthier way is ~' 문장이 정답의 직접 근거입니다."
+    "trap": "오리가 답을 주는 것이 아닙니다.",
+    "tip": "'While we merely think ... jump over'와 'Speaking is slower'의 대비를 보세요."
   },
   {
     "id": "m3b-29-33",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "When heavy rain floods the land, fire ants face a serious danger. Instead of running away alone, thousands of ants hold onto each other's legs and jaws and form a living raft. The ants at the bottom stay under water, while others sit on top and stay dry. Because their bodies have a special waxy coating, air bubbles are trapped between them, and the raft floats. The ants take turns, so the ones at the bottom move up after a while. In this way, no single ant has to carry the whole burden. The raft can float for weeks until it reaches dry land. This behavior has been seen in flooded areas of South America. Fire ants show us that small individuals can survive a great danger if they __________.",
+    "passage": "A crow flatters a fox, a tortoise beats a hare, a mouse frees a lion from a net. Fables from many parts of the world prefer to teach their lessons through animals, although the lessons are plainly meant for people. One reason may be economy. A fox in a story needs no long introduction, since listeners already expect it to be clever, and the tale can begin at once. Another reason seems still more important. Suppose a storyteller wished to warn a powerful neighbor against greed. A story about a greedy man who lived next door would sound like an accusation, and the neighbor would spend his energy defending himself. A story about a greedy dog gives him no one to defend. He can laugh at the dog, see clearly why it was foolish, and only later suspect that the description fits somebody he knows very well. By speaking of animals, a fable lets listeners __________.",
     "options": [
-      "work together and share the burden",
-      "run away from the group as fast as possible",
-      "hide under the water until the rain stops",
-      "wait for larger animals to rescue them",
-      "build their nests in the middle of a lake"
+      "judge a fault before they feel that they are being attacked",
+      "learn the habits of wild animals without leaving home",
+      "forget that the story was ever intended to teach them anything at all",
+      "blame their neighbors openly without any risk to themselves",
+      "enjoy a long description of each character before the action"
     ],
     "answer": 0,
-    "translation": "폭우로 땅이 잠기면 불개미는 심각한 위험에 직면한다. 혼자 달아나는 대신 수천 마리의 개미가 서로의 다리와 턱을 붙잡고 살아 있는 뗏목을 만든다. 맨 아래의 개미는 물속에 있고 다른 개미는 위에 앉아 마른 채로 있는다. 몸에 특별한 밀랍 같은 막이 있어서 개미들 사이에 공기 방울이 갇혀 뗏목이 뜬다. 개미들은 교대하므로 아래에 있던 개미가 얼마 뒤 위로 올라온다. 이렇게 어떤 개미도 혼자 모든 짐을 지지 않는다. 뗏목은 마른 땅에 닿을 때까지 몇 주 동안 떠 있을 수 있다. 이런 행동은 남아메리카의 침수 지역에서 관찰되었다. 불개미는 작은 개체도 함께 일하고 짐을 나누면 큰 위험에서 살아남을 수 있음을 보여 준다.",
-    "why": "개미들이 뗏목을 만들고 교대하며 짐을 나누므로 함께 일하고 짐을 나누면 살아남을 수 있습니다.",
+    "translation": "까마귀가 여우에게 아첨하고, 거북이 토끼를 이기고, 쥐가 사자를 그물에서 풀어 준다. 세계 여러 곳의 우화는 분명 사람을 위한 교훈인데도 동물을 통해 가르치기를 좋아한다. 한 가지 이유는 경제성일 것이다. 이야기 속 여우는 긴 소개가 필요 없다. 듣는 이가 이미 영리하리라 기대하므로 이야기를 바로 시작할 수 있다. 더 중요해 보이는 이유가 또 있다. 이야기꾼이 힘 있는 이웃에게 탐욕을 경고하고 싶다고 하자. 옆집에 사는 탐욕스러운 사람 이야기는 비난처럼 들리고, 이웃은 자기를 변호하는 데 힘을 쓸 것이다. 탐욕스러운 개 이야기는 변호할 사람을 주지 않는다. 그는 개를 비웃고, 왜 어리석었는지 똑똑히 보고, 나중에야 그 묘사가 자기가 아주 잘 아는 누군가에게 맞는다고 짐작할 수 있다. 동물에 대해 말함으로써 우화는 듣는 이가 먼저 자신이 공격받는다고 느끼지 않고 결점을 판단하게 해 준다.",
+    "why": "개 이야기에는 변호할 사람이 없어 먼저 판단하고 나중에 자신을 떠올리므로 ①입니다.",
     "optionNotes": [
-      "정답. 함께 일하고 짐을 나눕니다.",
-      "혼자 달아나지 않는다고 했습니다.",
-      "물속에 숨는다는 내용은 나오지 않습니다.",
-      "구조를 기다린다는 내용은 나오지 않습니다.",
-      "호수 한가운데의 집은 나오지 않습니다."
+      "정답. 공격받는다고 느끼기 전에 결점을 판단하게 합니다.",
+      "동물의 습성을 배우는 것이 아닙니다.",
+      "교훈을 잊게 하는 것이 아닙니다.",
+      "이웃을 대놓고 비난하는 것이 아닙니다.",
+      "긴 소개가 필요 없다고 했습니다."
     ],
-    "trap": "'Instead of running away alone'를 놓치면 ②를 고르기 쉽습니다.",
-    "tip": "'no single ant has to carry the whole burden'이 정답의 직접 근거입니다."
+    "trap": "경제성(첫 번째 이유)이 아니라 더 중요한 두 번째 이유를 묻습니다.",
+    "tip": "'Another reason seems still more important' 뒤의 예를 요약하세요."
   },
   {
     "id": "m3b-29-34",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Have you ever disliked a new song at first, but began to love it after hearing it many times? Psychologists call this the mere exposure effect. In a famous experiment, people were shown a set of unfamiliar pictures. Some pictures were shown only once, and others were shown many times. Afterward, the participants rated the pictures they had seen often as more attractive, even though they did not remember seeing them. The same thing happens with faces, words, and even brand names. For example, you may like a shop's logo simply because you pass it every day. The brain treats familiar things as safe, so they feel comfortable. This effect also explains why advertisements are repeated so often. In short, __________.",
+    "passage": "In an argument it is tempting to pick the weakest thing that the other side has said and reply to that. If a classmate who opposes school uniforms mentions, among several points, that the ties are ugly, you may spend your whole turn defending ties. You will probably feel that you have done well. Yet nothing has been settled, because the stronger points about cost and comfort are still standing. Some teachers of debate therefore ask students to do something that feels backward. Before answering, they must restate the opposing view so well that its owner says, \"Yes, that is exactly what I mean, and perhaps better than I put it.\" Only then may they disagree. The exercise takes patience, and it carries a risk, for you may discover that the other side is partly right. But a position that has survived the test is worth far more, since it has been compared with __________.",
     "options": [
-      "we always prefer the newest thing that we meet",
-      "repeated exposure makes us feel comfortable with, and fond of, things that were once unfamiliar",
-      "people forget familiar things faster than new ones",
-      "we like pictures best when they are shown once",
-      "the brain rejects every kind of repetition"
+      "the silliest remarks that anyone happened to make",
+      "the very best that the other side is able to offer",
+      "opinions that you already shared",
+      "the rules of a debating contest",
+      "whatever was said most loudly"
     ],
     "answer": 1,
-    "translation": "처음에는 새 노래가 싫었지만 여러 번 듣고 나서 좋아하게 된 적이 있는가? 심리학자들은 이것을 단순 노출 효과라고 부른다. 유명한 실험에서 사람들은 낯선 그림 여러 장을 보았다. 일부 그림은 한 번만 보였고 다른 그림은 여러 번 보였다. 그 뒤 참가자들은 자주 본 그림이 보았다는 기억이 없어도 더 매력적이라고 평가했다. 얼굴, 낱말, 상표 이름에서도 같은 일이 일어난다. 예를 들어 매일 지나치기 때문에 가게의 로고가 좋아질 수 있다. 뇌는 익숙한 것을 안전하게 여기므로 편안하게 느낀다. 이 효과는 광고가 그렇게 자주 반복되는 이유도 설명한다. 요컨대 반복해서 접하면 한때 낯설었던 것에 편안함을 느끼고 애정을 갖게 된다.",
-    "why": "자주 본 그림을 더 매력적으로 평가했으므로 반복 노출이 낯설던 것에 편안함과 애정을 갖게 합니다.",
+    "translation": "논쟁에서는 상대가 말한 것 중 가장 약한 것을 골라 대답하고 싶어진다. 교복에 반대하는 급우가 여러 논점 가운데 넥타이가 못생겼다고 말하면, 넥타이를 변호하는 데 차례를 다 쓸지 모른다. 잘했다고 느낄 것이다. 그러나 비용과 편안함에 관한 더 강한 논점이 여전히 서 있으므로 아무것도 해결되지 않았다. 그래서 어떤 토론 교사는 거꾸로 같이 느껴지는 일을 시킨다. 대답하기 전에, 상대 견해를 아주 잘 다시 말해 그 주인이 \"그래, 바로 그 뜻이야. 어쩌면 내가 말한 것보다 나아\"라고 하게 해야 한다. 그다음에야 반대할 수 있다. 이 연습은 인내가 필요하고, 상대가 부분적으로 옳다는 것을 알게 될 위험도 있다. 그러나 시험을 견딘 입장은 훨씬 값지다. 상대편이 내놓을 수 있는 가장 좋은 것과 견주어졌기 때문이다.",
+    "why": "상대 견해를 가장 잘 재진술한 뒤에 반대하므로, 상대의 가장 좋은 것과 견주었다는 ②가 알맞습니다.",
     "optionNotes": [
-      "가장 새로운 것을 선호한다는 내용은 글과 반대입니다.",
-      "정답. 반복 노출이 편안함과 애정을 만듭니다.",
-      "익숙한 것을 더 빨리 잊는다는 내용은 나오지 않습니다.",
-      "한 번 보일 때 가장 좋아한다는 내용은 글과 반대입니다.",
-      "뇌가 반복을 거부한다는 내용은 글과 반대입니다."
+      "가장 약한 말을 고르는 것은 비판받은 방식입니다.",
+      "정답. 상대의 가장 좋은 논점과 견주었다는 뜻입니다.",
+      "이미 같은 의견과 견주는 것이 아닙니다.",
+      "대회 규칙이 아닙니다.",
+      "큰 목소리가 아닙니다."
     ],
-    "trap": "'did not remember seeing them'을 보고 잊어버린다(③)고 착각하지 마세요.",
-    "tip": "In short 뒤 빈칸은 실험 결과(자주 본 것이 더 매력적)를 일반화한 문장입니다."
+    "trap": "'weakest thing'을 고르는 것은 필자가 비판하는 방법입니다.",
+    "tip": "글의 처음(약한 것 고르기)과 반대되는 내용을 넣으세요."
   },
   {
     "id": "m3b-29-35",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Cycling is a wonderful way to stay healthy and protect the environment. Millions of people around the world ride bicycles to work, to school, or for fun. ① It strengthens your legs and heart without putting too much pressure on your joints. ② It also helps you clear your mind and reduces stress after a long day. ③ Unlike cars, bicycles produce no pollution, and they take up very little space on the road. ④ In many cities, new bike lanes have made cycling safer and more popular. ⑤ Some popular snacks contain large amounts of sugar and salt, so they should be eaten in small amounts.",
+    "passage": "Many parks and school grounds are mown short all summer, which gives them a neat and tidy look. Some towns have recently begun to leave certain strips of grass uncut until late in the season, and the results can be seen within a few months. ① Plants that never had time to flower before now open blossoms of various colors among the taller blades. ② Bees, butterflies, and other insects arrive to feed, and some of them lay their eggs on the stems. ③ Birds follow the insects, finding more to eat than they did on the closely cut lawn. ④ The longer plants also shade the soil, which therefore tends to dry out more slowly in hot weather. ⑤ The first lawn mower, invented in England in the nineteenth century, was based on a machine used for trimming cloth. Leaving a patch alone does not mean neglecting it, for paths are still cut and the long grass is mown once the seeds have fallen. What looks at first like laziness may be one of the cheapest ways of bringing life back to a town.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "자전거 타기는 건강을 유지하고 환경을 보호하는 훌륭한 방법이다. 전 세계 수백만 명이 출퇴근, 등교 또는 재미로 자전거를 탄다. ① 자전거는 관절에 너무 많은 압력을 주지 않으면서 다리와 심장을 튼튼하게 한다. ② 또 긴 하루 뒤에 머리를 맑게 하고 스트레스를 줄여 준다. ③ 자동차와 달리 자전거는 오염을 일으키지 않고 도로에서 차지하는 공간도 매우 작다. ④ 많은 도시에서 새 자전거 도로가 자전거 타기를 더 안전하고 인기 있게 만들었다. ⑤ 일부 인기 있는 간식에는 설탕과 소금이 많이 들어 있으므로 적게 먹어야 한다.",
-    "why": "글은 자전거 타기의 장점을 설명하는데 ⑤는 간식의 설탕과 소금에 관한 별개의 이야기입니다.",
+    "translation": "많은 공원과 학교 운동장은 여름 내내 짧게 깎여 단정해 보인다. 최근 어떤 도시들은 특정한 풀밭 띠를 계절 늦게까지 깎지 않고 두기 시작했고, 결과는 몇 달 안에 보인다. ① 전에는 꽃 필 틈이 없던 식물이 이제 더 큰 풀잎 사이에서 여러 색의 꽃을 피운다. ② 벌, 나비, 다른 곤충이 먹으러 오고, 일부는 줄기에 알을 낳는다. ③ 새가 곤충을 따라와, 바짝 깎은 잔디에서보다 먹을 것을 더 찾는다. ④ 긴 식물은 흙에 그늘도 만들어, 더운 날씨에 흙이 더 천천히 마르는 편이다. ⑤ 19세기 영국에서 발명된 최초의 잔디 깎는 기계는 천을 다듬는 기계를 바탕으로 했다. 한 구역을 그대로 두는 것은 방치가 아니다. 길은 여전히 깎고, 긴 풀은 씨가 떨어진 뒤에 벤다. 처음에는 게으름처럼 보이는 것이 도시에 생명을 되돌리는 가장 값싼 방법 하나일 수 있다.",
+    "why": "글은 풀을 깎지 않고 두었을 때의 변화를 말하는데 ⑤는 잔디 깎는 기계의 역사라 흐름에서 벗어납니다.",
     "optionNotes": [
-      "건강상의 장점입니다.",
-      "정신 건강의 장점입니다.",
-      "환경상의 장점입니다.",
-      "자전거 도로에 관한 설명입니다.",
-      "정답(무관). 간식 이야기라 관계가 없습니다."
+      "꽃이 피는 변화입니다.",
+      "곤충이 오는 변화입니다.",
+      "새가 따라오는 변화입니다.",
+      "흙에 미치는 변화입니다.",
+      "정답. 기계의 발명사는 풀을 남겼을 때의 변화와 무관합니다."
     ],
-    "trap": "'건강'이라는 큰 주제가 같아 보여도 자전거와는 무관합니다.",
-    "tip": "각 문장이 '자전거 타기'와 직접 연결되는지 확인하세요."
+    "trap": "'lawn'이라는 낱말이 같다고 관련 문장으로 보지 마세요.",
+    "tip": "꽃 → 곤충 → 새 → 흙의 흐름을 따라가세요."
   },
   {
     "id": "m3b-29-36",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "The Rubik's Cube is one of the best-selling toys in history, but it was not invented as a toy.\n(A) At first, he did not know whether it could be solved. After turning the cube for about a month, he finally found the answer. He was so excited that he decided to share the puzzle with other people.\n(B) In 1974, Erno Rubik, a Hungarian professor of architecture, built a small cube out of wood to help his students understand three-dimensional shapes. The parts could turn in different directions without falling apart.\n(C) In 1980, the puzzle was sold around the world under the name Rubik's Cube. Since then, hundreds of millions of cubes have been sold, and people even hold competitions to see who can solve it fastest.",
+    "passage": "Water taken from a river may look fairly clear, yet it is not ready to drink. Before it reaches a kitchen tap, it usually passes through several stages at a treatment plant.\n(A) The clearer water above them is then drawn off and allowed to pass down through deep beds of sand and charcoal. These beds trap much of what escaped the tanks, and the charcoal also removes some unpleasant tastes and smells.\n(B) First, screens catch leaves and sticks, and then a chemical is stirred into the water. It makes the fine particles of dirt, which are too small to sink on their own, stick together in soft clumps. In large, quiet tanks these clumps slowly settle to the bottom.\n(C) Water that has been filtered in this way looks perfectly clean, but it may still carry germs too small to be seen. A small, carefully measured amount of disinfectant is therefore added, which also protects the water on its journey through the pipes.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 1,
-    "translation": "루빅스 큐브는 역사상 가장 많이 팔린 장난감 중 하나이지만 장난감으로 발명된 것이 아니었다. (B) 1974년 헝가리의 건축학 교수 에르뇌 루빅은 학생들이 3차원 도형을 이해하도록 돕기 위해 나무로 작은 정육면체를 만들었다. 부품들은 떨어지지 않고 여러 방향으로 돌아갈 수 있었다. (A) 처음에 그는 그것이 풀릴 수 있는지 알지 못했다. 한 달쯤 큐브를 돌린 끝에 마침내 답을 찾았다. 그는 너무 신이 나서 퍼즐을 다른 사람들과 나누기로 했다. (C) 1980년 이 퍼즐은 루빅스 큐브라는 이름으로 전 세계에 팔렸다. 그 뒤 수억 개의 큐브가 팔렸고 누가 가장 빨리 푸는지 겨루는 대회도 열린다.",
-    "why": "(B) 큐브를 만든 계기 → (A) 'At first' 풀 수 있을지 몰랐으나 해결함 → (C) 1980년 세계에 판매됨 순서입니다.",
+    "translation": "강에서 뜬 물은 꽤 맑아 보일 수 있지만 마실 준비가 된 것은 아니다. 부엌 수도꼭지에 이르기 전에 보통 정수장에서 여러 단계를 거친다. (B) 먼저 거름망이 잎과 막대를 걸러 내고, 그다음 화학 물질을 물에 섞는다. 이것은 너무 작아 스스로 가라앉지 못하는 고운 흙 알갱이를 부드러운 덩어리로 엉기게 한다. 크고 잔잔한 탱크에서 이 덩어리는 천천히 바닥에 가라앉는다. (A) 그 위의 더 맑은 물을 뽑아 모래와 숯의 깊은 층을 아래로 통과시킨다. 이 층은 탱크를 빠져나온 것의 상당 부분을 붙잡고, 숯은 불쾌한 맛과 냄새도 일부 없앤다. (C) 이렇게 걸러진 물은 완전히 깨끗해 보이지만, 눈에 보이지 않을 만큼 작은 병균을 여전히 지닐 수 있다. 그래서 신중히 잰 소량의 소독제를 넣으며, 이는 관을 지나는 동안에도 물을 지켜 준다.",
+    "why": "첫 단계에서 덩어리가 가라앉고 → 'above them'의 맑은 물을 거르고 → 'filtered in this way'인 물을 소독합니다. 따라서 (B) → (A) → (C) 순서입니다.",
     "optionNotes": [
-      "(A)의 'it'이 가리킬 큐브가 먼저 소개되어야 합니다.",
-      "정답. 제작 → 해결 → 판매.",
-      "(C)의 판매가 해결보다 먼저 올 수 없습니다.",
-      "(C)가 맨 앞에 올 수 없습니다.",
-      "(C)가 맨 앞에 올 수 없습니다."
+      "(A)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "정답. 이야기 흐름과 지시어가 맞습니다.",
+      "뒤 두 단락의 순서가 뒤바뀌었습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다."
     ],
-    "trap": "(A)의 'he'와 'it'은 (B)의 루빅과 큐브를 가리킵니다.",
-    "tip": "In 1974 → At first → In 1980의 시간 흐름을 따라가세요."
+    "trap": "(A)의 'them'은 앞의 'these clumps'를 가리킵니다.",
+    "tip": "'First', 'above them', 'in this way'를 연결하세요."
   },
   {
     "id": "m3b-29-37",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Suho's grandfather has run a small bakery near the market for forty years. One winter morning, Suho decided to help him before school.\n(A) He got up at four, when it was still dark, and walked to the bakery with his grandfather. The air inside was warm and smelled of fresh bread. His grandfather showed him how to shape the dough into small rolls.\n(B) By six, the shelves were full of golden rolls. Suho's crooked rolls were placed at the front, and customers bought them first. He smiled all the way to school, feeling proud of his morning's work.\n(C) Suho tried to copy him, but his rolls came out in strange shapes, some too thin and some too fat. He felt embarrassed, but his grandfather laughed kindly and said, \"My first rolls looked even worse.\"",
+    "passage": "When your finger touches a hot cup, you pull it back almost before you know why. The message that makes this possible travels along nerve cells in a way quite different from electricity in a wire.\n(A) It starts when something, here the heat, disturbs the end of a nerve cell. At that spot tiny gates in the cell wall open, and charged particles rush in, briefly changing the electrical state of that small patch.\n(B) There it meets a narrow gap that separates it from the following cell, and the electrical wave cannot jump across. Instead, the end of the fiber releases chemicals, which drift over the gap and set off a new signal on the other side.\n(C) This change causes the gates in the neighboring patch to open as well, and that patch in turn disturbs the next. The signal thus moves along the long fiber like a wave of people standing up in a stadium, until it arrives at the far end.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 0,
-    "translation": "수호의 할아버지는 시장 근처에서 작은 빵집을 사십 년째 운영하신다. 어느 겨울 아침 수호는 등교 전에 할아버지를 돕기로 했다. (A) 그는 아직 어두운 네 시에 일어나 할아버지와 함께 빵집으로 걸어갔다. 안은 따뜻하고 갓 구운 빵 냄새가 났다. 할아버지는 반죽을 작은 롤 모양으로 빚는 법을 보여 주셨다. (C) 수호는 따라 해 보았지만 롤이 이상한 모양으로 나왔다. 어떤 것은 너무 가늘고 어떤 것은 너무 뚱뚱했다. 그는 창피했지만 할아버지는 다정하게 웃으며 말씀하셨다. \"내 첫 롤은 더 형편없었단다.\" (B) 여섯 시가 되자 선반은 황금빛 롤로 가득했다. 수호의 삐뚤삐뚤한 롤은 맨 앞에 놓였고 손님들이 가장 먼저 사 갔다. 그는 아침에 한 일이 자랑스러워 학교까지 내내 웃으며 갔다.",
-    "why": "(A) 새벽에 빵집에 가서 빚는 법을 배움 → (C) 서툴게 따라 함 → (B) 'By six' 롤이 팔림 순서입니다.",
+    "translation": "손가락이 뜨거운 컵에 닿으면 이유를 알기도 전에 손을 뗀다. 이를 가능하게 하는 전갈은 전선 속 전기와는 꽤 다른 방식으로 신경 세포를 따라 이동한다. (A) 무언가, 여기서는 열이 신경 세포 끝을 건드리면서 시작한다. 그 지점에서 세포벽의 작은 문이 열리고 전하를 띤 입자가 밀려들어, 그 작은 부분의 전기 상태를 잠깐 바꾼다. (C) 이 변화는 이웃 부분의 문도 열리게 하고, 그 부분은 다시 다음을 건드린다. 그렇게 신호는 경기장에서 사람들이 차례로 일어서는 파도처럼 긴 섬유를 따라 이동해 반대쪽 끝에 이른다. (B) 거기서 다음 세포와 떼어 놓는 좁은 틈을 만나는데, 전기 파동은 건너뛸 수 없다. 대신 섬유 끝이 화학 물질을 내보내고, 이것이 틈을 건너 흘러가 반대편에서 새 신호를 일으킨다.",
+    "why": "시작(문이 열림) → 'This change'가 이웃으로 번져 끝에 도착 → 'There'에서 틈을 건너는 순서입니다. 따라서 (A) → (C) → (B) 순서입니다.",
     "optionNotes": [
-      "정답. 배움 → 서투른 시도 → 완성과 판매.",
-      "(B)의 결과가 시도보다 먼저 올 수 없습니다.",
-      "(B)가 먼저 올 수 없습니다.",
-      "(C)의 'him'이 가리킬 할아버지의 설명이 앞에 있어야 합니다.",
-      "(C)가 먼저 오면 'copy him'의 대상이 불분명합니다."
+      "정답. 이야기 흐름과 지시어가 맞습니다.",
+      "(B)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(B)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다."
     ],
-    "trap": "(C)의 'him'은 (A)에서 빚는 법을 보여 준 할아버지입니다.",
-    "tip": "He got up at four → tried to copy → By six의 흐름을 따라가세요."
+    "trap": "(B)의 'There'는 섬유의 끝, 곧 (C) 마지막의 'the far end'를 가리킵니다.",
+    "tip": "'It starts', 'This change', 'There'를 따라가세요."
   },
   {
     "id": "m3b-29-38",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThe first group was praised for being smart, while the second group was praised for trying hard.\n\n[글]\n( ① ) Researchers wanted to know how praise affects the way children learn. ( ② ) They divided children into two groups and gave them an easy puzzle. ( ③ ) Then both groups were offered a choice between an easy puzzle and a harder one. ( ④ ) Most children who were praised for being smart chose the easy puzzle. ( ⑤ ) Most children who were praised for effort chose the harder one.",
+    "passage": "[주어진 문장]\nPulling the arms in brings more of her body close to the line around which she is turning.\n\n[글]\nA figure skater begins a spin slowly, with both arms stretched out wide. Then, without pushing against the ice again, she draws her arms to her chest and suddenly whirls so fast that her face becomes a blur. ( ① ) It looks as if new energy has appeared from nowhere, but the explanation lies in how her weight is arranged. ( ② ) A part of the body far from the center has to travel around a large circle in every turn, while a part near the center has only a small one to cover. ( ③ ) In other words, much of her mass now has only small circles to travel. ( ④ ) The quantity of turning that physicists call angular momentum, however, cannot change much unless something outside pushes or drags on her. ( ⑤ ) The same quantity can therefore be kept only if she goes around more often. To slow down at the end, she simply opens her arms again. The same idea helps divers, who tuck into a ball to turn quickly and stretch out before entering the water.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "[주어진 문장] 첫 번째 집단은 똑똑하다고 칭찬받았고 두 번째 집단은 열심히 했다고 칭찬받았다. [글] 연구자들은 칭찬이 아이들이 배우는 방식에 어떤 영향을 주는지 알고 싶었다. 그들은 아이들을 두 집단으로 나누어 쉬운 퍼즐을 주었다. 그런 다음 두 집단 모두에게 쉬운 퍼즐과 더 어려운 퍼즐 중 하나를 고를 기회를 주었다. 똑똑하다고 칭찬받은 아이들 대부분은 쉬운 퍼즐을 골랐다. 노력을 칭찬받은 아이들 대부분은 더 어려운 것을 골랐다.",
-    "why": "두 집단으로 나누어 퍼즐을 준 뒤 각 집단이 어떻게 칭찬받았는지 설명해야 'Then both groups'가 자연스럽게 이어지므로 ③에 들어갑니다.",
+    "translation": "[주어진 문장] 팔을 당기면 몸의 더 많은 부분이 회전의 중심선 가까이로 온다. [글] 피겨 스케이팅 선수는 두 팔을 넓게 벌린 채 천천히 회전을 시작한다. 그러고는 얼음을 다시 밀지 않고 팔을 가슴으로 당기는데, 갑자기 얼굴이 흐릿해질 만큼 빠르게 돈다. 새 에너지가 어디선가 생긴 듯하지만, 설명은 몸무게가 어떻게 놓였는지에 있다. 중심에서 먼 몸의 부분은 한 바퀴마다 큰 원을 돌아야 하고, 중심 가까운 부분은 작은 원만 지나면 된다. 다시 말해, 이제 질량의 많은 부분이 작은 원만 돌면 된다. 그러나 물리학자가 각운동량이라 부르는 회전의 양은 바깥의 무언가가 밀거나 끌지 않는 한 크게 변할 수 없다. 따라서 같은 양을 지키려면 더 자주 돌 수밖에 없다. 끝에 속도를 늦추려면 다시 팔을 벌리면 된다. 같은 원리는 다이빙 선수에게도 도움이 되는데, 빨리 돌려고 몸을 공처럼 웅크리고 입수 전에 편다.",
+    "why": "③ 뒤의 'In other words, much of her mass now ...'는 팔을 당겨 몸이 중심 가까이 왔다는 말을 바꾸어 한 것이므로 ③입니다.",
     "optionNotes": [
-      "'The first group'이 가리킬 집단이 아직 소개되지 않았습니다.",
-      "두 집단을 나누었다는 서술의 중간에 끼어 어색합니다.",
-      "정답. 집단을 나눈 뒤 칭찬의 차이를 설명하고 'Then'이 이어집니다.",
-      "'Then both groups'의 선택 장면 뒤에 오면 시간 순서가 어색합니다.",
-      "결과를 말하는 문장 뒤에 오면 원인 설명이 늦습니다."
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "정답. 앞뒤 문장과 이어집니다.",
+      "이미 다음 내용으로 넘어간 뒤라 늦습니다.",
+      "이미 다음 내용으로 넘어간 뒤라 늦습니다."
     ],
-    "trap": "'The first/second group'은 두 집단이 먼저 소개된 뒤에 놓여야 합니다.",
-    "tip": "집단을 나눈 뒤 그 특징을 설명하는 문장이 오고 이후 과정이 이어집니다."
+    "trap": "④ 뒤의 'however'만 보고 고르지 마세요. ③ 뒤의 'now'가 이미 변화를 전제합니다.",
+    "tip": "'In other words'가 바꾸어 말할 앞 문장이 있는지 보세요."
   },
   {
     "id": "m3b-29-39",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nHowever, this does not mean that machines will replace human doctors.\n\n[글]\n( ① ) Some computer programs can now read X-ray images faster and sometimes more accurately than doctors. ( ② ) A program can find a pattern, but it cannot talk with patients, understand their fears, or decide what kind of care fits their lives. ( ③ ) Doctors also take responsibility for difficult choices and explain the risks in simple words. ( ④ ) For this reason, experts believe that the best results come from teamwork between doctors and machines. ( ⑤ ) In the future, patients may receive faster and more careful treatment thanks to this cooperation.",
+    "passage": "[주어진 문장]\nA player makes use of this every time a string is tightened or loosened with one of the pegs at the end of the neck.\n\n[글]\nPluck the six strings of a guitar one after another and you hear six different notes, although the strings are about the same length. ( ① ) The pitch of each depends on how many times a second it swings back and forth: the faster the movement, the higher the sound. ( ② ) Turning the peg one way pulls the string tighter, so that it springs back more forcefully and the note rises; turning it the other way lowers it. ( ③ ) Tension is not the only thing that matters. The strings that sound lowest are visibly thicker than the others, and a heavier string moves more sluggishly. ( ④ ) Length matters too. When a finger presses a string against the neck, only the part between the finger and the far support is free to move. ( ⑤ ) That shorter part swings faster and gives a higher note, which is how six strings can produce a great many sounds.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 그러나 이것이 기계가 사람 의사를 대체할 것이라는 뜻은 아니다. [글] 일부 컴퓨터 프로그램은 이제 X선 영상을 의사보다 빠르게, 때로는 더 정확하게 읽을 수 있다. 프로그램은 패턴을 찾을 수 있지만 환자와 이야기하거나 그들의 두려움을 이해하거나 그들의 삶에 맞는 치료를 결정할 수 없다. 의사는 어려운 선택에 책임을 지고 위험을 쉬운 말로 설명하기도 한다. 이런 이유로 전문가들은 최상의 결과가 의사와 기계의 협력에서 나온다고 믿는다. 미래에는 이 협력 덕분에 환자들이 더 빠르고 세심한 치료를 받을 수 있을 것이다.",
-    "why": "기계가 영상을 잘 읽는다는 내용 뒤에 'However'로 의사를 대체하지 않는다고 말하고, 다음 문장이 그 이유를 설명하므로 ②에 들어갑니다.",
+    "translation": "[주어진 문장] 연주자는 목 끝의 줄감개로 줄을 조이거나 풀 때마다 이것을 이용한다. [글] 기타의 여섯 줄을 차례로 뜯으면 길이가 거의 같은데도 여섯 가지 다른 음이 들린다. 각 음의 높이는 1초에 몇 번 앞뒤로 흔들리느냐에 달려 있다. 움직임이 빠를수록 소리가 높다. 줄감개를 한쪽으로 돌리면 줄이 더 팽팽해져 더 힘차게 되돌아오고 음이 올라간다. 반대로 돌리면 내려간다. 장력만 중요한 것은 아니다. 가장 낮은 소리의 줄은 눈에 띄게 더 굵고, 무거운 줄은 더 굼뜨게 움직인다. 길이도 중요하다. 손가락이 줄을 목에 누르면 손가락과 먼 쪽 받침 사이 부분만 자유롭게 움직인다. 그 짧은 부분은 더 빠르게 흔들려 더 높은 음을 내며, 이렇게 여섯 줄이 아주 많은 소리를 낼 수 있다.",
+    "why": "'this'는 빠르게 움직일수록 높은 소리라는 원리를 받고, ② 뒤의 'Turning the peg one way'가 줄감개를 설명하므로 ②입니다.",
     "optionNotes": [
-      "'this'가 가리킬 내용(기계의 능력)이 아직 없습니다.",
-      "정답. 기계의 능력 뒤에 대비되는 진술이 오고 이유가 이어집니다.",
-      "이유 설명 뒤에 오면 'However'의 대비가 어색합니다.",
-      "결론 직전에 오면 앞의 이유와 맞지 않습니다.",
-      "마지막에 오면 흐름이 끊깁니다."
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "정답. 앞뒤 문장과 이어집니다.",
+      "이미 다음 내용으로 넘어간 뒤라 늦습니다.",
+      "이미 다음 내용으로 넘어간 뒤라 늦습니다.",
+      "이미 다음 내용으로 넘어간 뒤라 늦습니다."
     ],
-    "trap": "'this'가 가리키는 대상이 앞 문장의 기계의 능력임을 놓치기 쉽습니다.",
-    "tip": "However와 this는 앞 문장의 내용을 받아 반대 진술을 이끄는 위치에 놓입니다."
+    "trap": "'Tension is not the only thing' 앞에는 장력 이야기가 이미 있어야 합니다.",
+    "tip": "'one of the pegs'와 'the peg'의 순서를 보세요."
   },
   {
     "id": "m3b-29-40",
     "level": "m3",
     "set": "mock-29",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Fast fashion companies make cheap clothes very quickly, and people buy them in large amounts. Many of these clothes are worn only a few times and then thrown away. Producing one cotton shirt takes thousands of liters of water, and old clothes in landfills take years to break down. However, more and more young people are choosing a different way. They buy used clothes at secondhand shops, swap clothes with friends, or repair old ones instead of buying new ones. These choices cost much less, and they also reduce the amount of waste and water that fashion uses. One student said that finding a unique jacket in a used clothes shop was more fun than shopping at a big mall.\n\n▶ Wearing (A) clothes instead of buying new ones helps us save money and (B) the environment.",
+    "passage": "In the 1960s the psychologist Robert Rosenthal and a school principal named Lenore Jacobson carried out a study at an elementary school. Children took a test, and the teachers were then told that certain pupils were likely to show unusual intellectual growth during the year. In fact those pupils had been chosen at random. Nothing was said to the children themselves. When they were tested again, the chosen pupils, particularly in the lower grades, had on average gained more than their classmates. The researchers suggested that teachers who expected more had behaved a little differently, perhaps waiting longer for an answer, giving fuller comments, or offering harder work, often without being aware of it. Later researchers have questioned how large and how reliable the effect is, and it clearly cannot turn any child into anything. Still, the study drew attention to something that is easy to overlook: what one person believes about another may quietly shape what the other is able to do.\n▶ According to the study, when teachers (A) more of certain pupils, those pupils' performance may (B) , although the size of this effect is still debated.",
     "options": [
-      "(A) torn — (B) harm",
-      "(A) tight — (B) forget",
-      "(A) second-hand — (B) protect",
-      "(A) colorful — (B) lose",
-      "(A) expensive — (B) change"
+      "(A) demand — (B) fall",
+      "(A) know — (B) stop",
+      "(A) expect — (B) improve",
+      "(A) fear — (B) rise",
+      "(A) ask — (B) hide"
     ],
     "answer": 2,
-    "translation": "패스트 패션 회사들은 싼 옷을 매우 빠르게 만들고 사람들은 그것을 대량으로 산다. 이런 옷 중 많은 것이 몇 번만 입고 버려진다. 면 셔츠 한 벌을 만드는 데는 수천 리터의 물이 들고 매립지의 헌 옷은 분해되는 데 여러 해가 걸린다. 그러나 점점 더 많은 젊은이가 다른 길을 택하고 있다. 그들은 중고 가게에서 헌 옷을 사거나 친구와 옷을 바꾸거나 새 옷을 사는 대신 헌 옷을 고쳐 입는다. 이런 선택은 비용이 훨씬 적게 들고 패션이 쓰는 쓰레기와 물의 양도 줄인다. 한 학생은 중고 옷 가게에서 독특한 재킷을 찾는 것이 큰 쇼핑몰에서 쇼핑하는 것보다 더 재미있다고 말했다. ▶ 새 옷을 사는 대신 (A) 옷을 입으면 돈을 아끼고 환경을 (B)하는 데 도움이 된다.",
-    "why": "중고 옷을 입으면 비용도 줄고 쓰레기와 물 사용도 줄어 환경을 보호하므로 (A)는 second-hand, (B)는 protect입니다.",
+    "translation": "1960년대에 심리학자 로버트 로젠탈과 교장 레노어 제이콥슨은 한 초등학교에서 연구를 했다. 아이들이 시험을 본 뒤, 교사들은 어떤 학생들이 그해에 남다른 지적 성장을 보일 것 같다는 말을 들었다. 사실 그 학생들은 무작위로 뽑혔다. 아이들에게는 아무 말도 하지 않았다. 다시 시험을 보니, 특히 저학년에서, 뽑힌 학생들이 평균적으로 급우보다 더 많이 늘었다. 연구자들은 더 기대한 교사가 흔히 자기도 모르게 조금 다르게 행동했을 것, 아마 대답을 더 오래 기다리거나 더 충실한 평을 주거나 더 어려운 과제를 주었을 것이라고 보았다. 이후 연구자들은 효과가 얼마나 크고 믿을 만한지 의문을 제기했고, 어떤 아이든 무엇으로든 바꿀 수는 없는 것이 분명하다. 그래도 이 연구는 놓치기 쉬운 것에 주의를 끌었다. 한 사람이 다른 사람을 어떻게 믿는지가 그 사람이 할 수 있는 일을 조용히 빚을 수 있다.",
+    "why": "기대받은 학생이 더 많이 늘었으므로 (A) expect, (B) improve인 ③입니다.",
     "optionNotes": [
-      "torn과 harm은 글과 맞지 않습니다.",
-      "tight와 forget은 글과 맞지 않습니다.",
-      "정답. 중고 옷이 돈을 아끼고 환경을 보호합니다.",
-      "colorful과 lose는 글과 맞지 않습니다.",
-      "expensive와 change는 글과 맞지 않습니다."
+      "요구해서 떨어지는 결과가 아닙니다.",
+      "아는 것과 멈추는 것은 관계없습니다.",
+      "정답. 더 기대하면 성취가 나아질 수 있다는 내용입니다.",
+      "두려워한 것이 아닙니다.",
+      "묻는 것과 숨는 것은 관계없습니다."
     ],
-    "trap": "'unique jacket'을 보고 colorful(④)을 고르지 마세요.",
-    "tip": "요약문은 선택(second-hand)과 결과(protect)를 짝지으세요."
+    "trap": "효과의 크기에 대한 의문은 결론의 방향을 뒤집지 않습니다.",
+    "tip": "마지막 문장의 believes와 shape를 보세요."
   }
 ]
