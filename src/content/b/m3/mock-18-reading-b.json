@@ -239,7 +239,7 @@
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Many illnesses strike a person hard once and then rarely or never again, a fact that people noticed long before anyone understood it. A child who has had chickenpox, for example, seldom catches it again.\n(A) Should the same germ return, these waiting cells recognize it at once. They multiply so quickly that the invader is often destroyed before the person feels ill at all, which is also the principle behind vaccination. A vaccine shows the body a harmless sample, so that the record exists before any real attack.\n(B) When a germ enters for the first time, the body must search among a vast variety of defense cells for the few that happen to fit it. It is rather like trying thousands of keys in a single lock. This takes days, during which the germ spreads and the person becomes sick.\n(C) Once found, those cells make countless copies of themselves and attack. After the battle is won, most of them die, but some remain in the body, sometimes for many years. These survivors form a kind of record of the enemy.",
+    "passage": "A sneeze seems to be over almost before it has begun. In that brief moment, however, the body carries out a carefully ordered series of actions whose purpose is to clear the inside of the nose.\n(A) When the passage suddenly opens again, the trapped air rushes out through the mouth and nose, carrying tiny drops with it and, with luck, the thing that caused the trouble. This is why covering a sneeze with the elbow matters.\n(B) It usually starts when something such as dust, pepper, or a virus irritates the lining of the nose. Nerve endings there send a warning to a region at the base of the brain.\n(C) That region responds by organizing the muscles. We draw in a deep breath, the passage at the vocal cords closes for an instant, and the muscles of the chest and belly squeeze hard, so that pressure builds up in the lungs.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -248,17 +248,17 @@
       "(C)-(B)-(A)"
     ],
     "answer": 2,
-    "translation": "많은 병은 사람을 한 번 심하게 앓게 하고 그 뒤로는 드물게 오거나 다시 오지 않는데, 사람들은 누가 이해하기 훨씬 전부터 이를 알아챘다. 예컨대 수두를 앓은 아이는 좀처럼 다시 걸리지 않는다. (B) 균이 처음 들어오면 몸은 아주 다양한 방어 세포 중에서 우연히 맞는 소수를 찾아야 한다. 자물쇠 하나에 열쇠 수천 개를 맞춰 보는 것과 비슷하다. 며칠이 걸리고 그동안 균이 퍼져 사람이 아프게 된다. (C) 일단 찾으면 그 세포는 수없이 자기를 복제해 공격한다. 싸움에 이긴 뒤 대부분은 죽지만 일부는 때로 여러 해 몸에 남는다. 이 생존자들은 적에 대한 일종의 기록이 된다. (A) 같은 균이 돌아오면 이 대기 세포가 즉시 알아본다. 너무 빠르게 늘어 사람이 아프다고 느끼기도 전에 침입자가 파괴되는 일이 흔하며, 이것이 예방 접종의 원리이기도 하다. 백신은 해 없는 견본을 몸에 보여 실제 공격 전에 기록이 있게 한다.",
-    "why": "(B) 첫 침입과 탐색 → (C) 증식과 일부 잔류 → (A) 재침입 순서입니다.",
+    "translation": "재채기는 시작하기도 전에 끝나는 듯하다. 그러나 그 짧은 순간에 몸은 코 안을 치우려는 목적의, 순서가 잘 짜인 일련의 동작을 해낸다. (B) 대개 먼지, 후추, 바이러스 같은 것이 코의 안쪽 막을 자극할 때 시작한다. 거기의 신경 끝이 뇌 밑부분의 한 영역에 경고를 보낸다. (C) 그 영역은 근육을 조직해 대응한다. 숨을 깊이 들이쉬고, 성대의 통로가 한순간 닫히고, 가슴과 배의 근육이 세게 조여 폐 안의 압력이 높아진다. (A) 통로가 갑자기 다시 열리면 갇힌 공기가 입과 코로 몰려 나가며 작은 방울과, 운이 좋으면 말썽을 일으킨 것을 함께 실어 간다. 팔꿈치로 재채기를 가리는 것이 중요한 까닭이다.",
+    "why": "자극과 경고 → 'That region'이 근육을 조직해 압력을 높임 → 'the passage'가 열리며 공기가 나가는 순서입니다. 따라서 (B) → (C) → (A) 순서입니다.",
     "optionNotes": [
-      "(A)의 'these waiting cells'가 처음에 올 수 없습니다.",
-      "(A)의 'these waiting cells'는 (C) 뒤여야 합니다.",
-      "정답. 탐색 → 공격과 잔류 → 재침입입니다.",
-      "(C)의 'Once found'가 처음에 올 수 없습니다.",
-      "(C)가 (B)보다 앞설 수 없습니다."
+      "(A)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "뒤 두 단락의 순서가 뒤바뀌었습니다.",
+      "정답. 이야기 흐름과 지시어가 맞습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다."
     ],
-    "trap": "(C)의 'Once found'는 (B)에서 찾던 세포를 받습니다.",
-    "tip": "처음, 찾은 뒤, 다시 왔을 때의 순서를 따라가세요."
+    "trap": "(A)의 'the trapped air'는 통로가 닫혀 압력이 높아진 뒤입니다.",
+    "tip": "'That region'과 'opens again'을 단서로 삼으세요."
   },
   {
     "id": "m3b-18-38",
@@ -326,25 +326,25 @@
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Two psychologists, Elizabeth Loftus and John Palmer, showed students short films of traffic accidents and then asked them to estimate how fast the cars had been going. The question was not the same for everyone. Some were asked how fast the cars were going when they \"smashed\" into each other; others heard \"hit\" or \"contacted\" instead. Those who heard \"smashed\" gave the highest estimates, and those who heard \"contacted\" the lowest, although all of them had watched the same events. In a further experiment, participants were asked a week later whether they had seen any broken glass. There had been none in the film. Yet people who had heard \"smashed\" were more likely to say that they had. The studies used short films, not real accidents witnessed in fear, but they have made investigators far more careful about how they put their questions.\n\n▶ The (A) of a question can influence what people later (B) about an event they have seen.",
+    "passage": "Some lectures are a pleasure to sit through. The speaker looks at the audience, never loses the thread, and moves from point to point without a glance at the notes. It is natural to leave such a talk feeling that one has learned a great deal. A study by Shana Carpenter and her colleagues put this feeling to the test. Students watched one of two short videos in which the same instructor delivered the same explanation. In one, she stood upright and spoke smoothly. In the other, she slumped, read from her notes, and spoke haltingly. Those who watched the smooth version predicted that they would remember considerably more. When they were actually tested, however, the two groups performed at nearly the same level. A confident delivery had changed what students believed about their learning far more than it had changed the learning itself. This does not mean that good speaking is worthless, since it may help to hold attention over a long course. It does suggest that the comfortable feeling of following along is a poor measure of what will stay.\n▶ A (A) presentation can raise students' (B) in what they have learned without raising how much they actually remember.",
     "options": [
-      "(A) length — (B) forget",
-      "(A) wording — (B) report",
-      "(A) wording — (B) dream",
-      "(A) speed — (B) draw",
-      "(A) price — (B) buy"
+      "(A) difficult — (B) boredom",
+      "(A) polished — (B) confidence",
+      "(A) lengthy — (B) anger",
+      "(A) clumsy — (B) interest",
+      "(A) silent — (B) doubt"
     ],
     "answer": 1,
-    "translation": "심리학자 엘리자베스 로프터스와 존 파머는 학생들에게 교통사고의 짧은 영상을 보여 주고 차가 얼마나 빨랐는지 추정하게 했다. 질문은 모두에게 같지 않았다. 어떤 이는 차가 서로 '박살 낼 듯 들이받았을' 때의 속도를 물었고 다른 이는 대신 '부딪혔을' 또는 '접촉했을'을 들었다. 모두 같은 장면을 보았는데도 '들이받았다'를 들은 이가 가장 높게, '접촉했다'를 들은 이가 가장 낮게 추정했다. 추가 실험에서는 일주일 뒤 깨진 유리를 보았는지 물었다. 영상에는 없었다. 그러나 '들이받았다'를 들은 사람이 보았다고 말할 가능성이 더 컸다. 이 연구는 두려움 속에 목격한 실제 사고가 아니라 짧은 영상을 썼지만, 조사관이 질문 방식에 훨씬 조심하게 만들었다. ▶ 질문의 표현은 사람들이 본 사건에 대해 나중에 보고하는 것에 영향을 줄 수 있다.",
-    "why": "낱말 선택이 속도 추정과 유리 목격 진술에 영향을 주었으므로 (A) wording, (B) report인 ②입니다.",
+    "translation": "어떤 강의는 듣기가 즐겁다. 강연자는 청중을 보고, 흐름을 놓치지 않으며, 원고를 한 번도 보지 않고 요점에서 요점으로 넘어간다. 그런 강연을 듣고 나면 많이 배웠다고 느끼는 것이 자연스럽다. 셰이나 카펜터와 동료들의 연구가 이 느낌을 시험했다. 학생들은 같은 강사가 같은 설명을 하는 두 짧은 영상 중 하나를 보았다. 하나에서 그녀는 곧게 서서 매끄럽게 말했다. 다른 하나에서는 구부정하게 원고를 읽으며 더듬거렸다. 매끄러운 영상을 본 학생은 훨씬 더 많이 기억할 것이라고 예측했다. 그러나 실제로 시험하니 두 집단의 성적은 거의 같았다. 자신 있는 전달은 학습 자체를 바꾼 것보다 배움에 관한 학생의 믿음을 훨씬 더 바꾸었다. 말을 잘하는 것이 쓸모없다는 뜻은 아니다. 긴 과정에서 주의를 붙드는 데 도움이 될 수 있다. 따라가고 있다는 편안한 느낌이 무엇이 남을지의 나쁜 잣대임을 시사한다. ▶ 매끄러운 발표는 학생이 실제로 기억하는 양을 늘리지 않으면서 배웠다는 자신감을 높일 수 있다.",
+    "why": "매끄럽게 말한 영상이 기억할 것이라는 믿음만 높였으므로 ②입니다.",
     "optionNotes": [
-      "질문 길이가 아닙니다.",
-      "정답. 표현, 보고입니다.",
-      "(B)가 맞지 않습니다.",
-      "속도는 추정 대상이었습니다.",
-      "가격은 나오지 않습니다."
+      "어려운 발표나 지루함이 핵심이 아닙니다.",
+      "정답. 매끄러운 발표, 자신감입니다.",
+      "길이와 분노는 나오지 않습니다.",
+      "서툰 발표가 믿음을 높인 것이 아닙니다.",
+      "침묵과 의심은 나오지 않습니다."
     ],
-    "trap": "③은 (A)만 맞습니다.",
-    "tip": "두 실험에서 달라진 것과 영향을 받은 것을 찾으세요."
+    "trap": "실제 성적까지 높아졌다고 읽으면 안 됩니다.",
+    "tip": "'predicted'와 'actually tested'의 결과를 대비하세요."
   }
 ]

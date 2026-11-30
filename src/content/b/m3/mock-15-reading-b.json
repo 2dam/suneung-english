@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Beneath its surface the ocean is far from silent. Waves, rain, snapping shrimp, and singing whales have filled it with sound for ages. Because sound travels {1|farther} in water than light does, many sea animals depend on their ears to find mates, hunt, and avoid danger. In the last century a new source was added: the engines and propellers of ships. In busy waters this low rumble can {2|cover} the calls that animals use to find one another. Some whales have been recorded calling louder or longer, much as people raise their voices at a noisy party. Such efforts have a price in energy. The encouraging part is that noise, unlike many kinds of pollution, does not {3|linger}. When a ship slows down, it usually becomes quieter at once, and better propeller designs can cut the sound further. Slower speeds also save fuel, although journeys take longer. Where ports have asked vessels to reduce speed, measurements have shown the water growing noticeably {4|louder}. Protecting the sound of the sea may thus be one of the more {5|achievable} tasks in caring for it.",
+    "passage": "An astronomer who wants to study a faint galaxy must collect its light over many hours. The task would be {1|simple} if the sky around it were perfectly black. It never is. Even in remote places the air glows very weakly by natural processes, and near cities the lamps of streets and buildings send light upward, where it is {2|scattered} back down. This brightness forms a haze in front of everything that the telescope sees. A faint object is not made any weaker by it, but it becomes harder to {3|distinguish} from its background, much as a whisper is lost in a noisy room. Collecting light for longer helps, though the cost in time rises {4|slower} as the sky grows brighter. For this reason large observatories are built on high, dry mountains far from towns. Some nearby communities also agree to shield their lamps and point them downward. Such measures save energy as well, and they let residents see a sky that many city dwellers have {5|never} seen.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "바다는 수면 아래에서 조용함과 거리가 멀다. 파도, 비, 딱딱거리는 새우, 노래하는 고래가 오랜 세월 소리로 채웠다. 소리는 물속에서 빛보다 멀리 가므로 많은 바다 동물은 짝 찾기, 사냥, 위험 피하기에 귀에 의존한다. 지난 세기에 새 원천이 더해졌다. 배의 엔진과 프로펠러이다. 붐비는 바다에서 이 낮은 웅웅거림은 동물이 서로를 찾는 소리를 덮을 수 있다. 어떤 고래는 시끄러운 파티에서 사람이 목소리를 높이듯 더 크게 또는 길게 부르는 것이 녹음되었다. 그런 노력에는 에너지 대가가 있다. 고무적인 것은 많은 오염과 달리 소음은 남아 있지 않는다는 점이다. 배가 속도를 줄이면 대개 바로 조용해지고 더 나은 프로펠러 설계는 소리를 더 줄인다. 느린 속도는 항해가 길어지지만 연료도 아낀다. 항구가 선박에 감속을 요청한 곳에서 측정은 물이 눈에 띄게 더 시끄러워짐을 보였다. 바다의 소리를 지키는 것은 바다를 돌보는 일 중 더 달성 가능한 과제일 수 있다.",
-    "why": "감속하면 조용해지므로 louder는 부적절합니다. quieter여야 합니다.",
+    "translation": "희미한 은하를 연구하려는 천문학자는 여러 시간에 걸쳐 그 빛을 모아야 한다. 주위 하늘이 완전히 검다면 일은 간단할 것이다. 결코 그렇지 않다. 외딴곳에서도 공기는 자연 현상으로 아주 약하게 빛나고, 도시 근처에서는 거리와 건물의 등이 빛을 위로 보내 다시 아래로 흩어진다. 이 밝음은 망원경이 보는 모든 것 앞에 안개를 이룬다. 희미한 천체가 그것 때문에 더 약해지는 것은 아니지만, 시끄러운 방에서 속삭임이 묻히듯 배경과 구별하기 어려워진다. 더 오래 모으면 도움이 되지만, 하늘이 밝아질수록 시간 비용은 더 천천히(→ 가파르게) 오른다. 그래서 큰 천문대는 마을에서 먼 높고 건조한 산에 짓는다. 가까운 일부 마을은 등에 갓을 씌워 아래를 향하게 하기로 합의하기도 한다. 이런 조치는 에너지도 아끼고, 많은 도시 사람이 한 번도 본 적 없는 하늘을 주민이 보게 해 준다.",
+    "why": "밝은 하늘에서는 시간 비용이 더 빠르게 늘어야 하므로 ④ slower는 faster여야 합니다.",
     "optionNotes": [
-      "소리가 빛보다 '멀리' 간다는 farther입니다.",
-      "부르는 소리를 '덮는다'는 cover입니다.",
-      "소음은 '남지' 않는다는 linger입니다.",
-      "정답(부적절). 감속하면 조용해집니다.",
-      "'달성할 수 있는' 과제라는 achievable입니다."
+      "하늘이 검다면 일이 간단할 것이므로 simple이 맞습니다.",
+      "위로 간 빛이 흩어져 내려오므로 scattered가 맞습니다.",
+      "배경과 구별하기 어렵다는 distinguish가 맞습니다.",
+      "정답. 하늘이 밝을수록 비용은 가파르게 오르므로 faster(steeply)여야 합니다.",
+      "도시 사람이 본 적 없는 하늘이므로 never가 맞습니다."
     ],
-    "trap": "앞의 소음 이야기에 이끌려 louder를 자연스럽게 읽기 쉽습니다.",
-    "tip": "'When a ship slows down, it becomes quieter'와 대조하세요."
+    "trap": "③의 distinguish는 속삭임 비유와 맞습니다.",
+    "tip": "'the cost in time rises'를 꾸미는 말로 자연스러운지 보세요."
   },
   {
     "id": "m3b-15-31",

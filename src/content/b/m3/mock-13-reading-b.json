@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "On a summer afternoon, a black roof can become hot enough to be painful to touch. A white one beside it stays far {1|warmer}, because it reflects much of the sunlight instead of soaking it up. Some cities have therefore encouraged owners to paint their roofs white or cover them with pale materials. The rooms underneath become more comfortable, and in buildings with air conditioners, less electricity is {2|required}. When many roofs in a district are changed, the streets around them may cool a little as well. The measure is attractive because it is cheap and quick. Its {3|limits} should be noted, however. In places with long cold winters, a dark roof's warmth is welcome, and a white one can increase the need for {4|heating}. Dirt also gradually dulls the surface, so the coating must be cleaned or renewed. White roofs are thus a useful tool whose value depends on where they are {5|used}.",
+    "passage": "Stand near an old window with a single sheet of glass on a winter evening, and you can feel cold coming from it. Glass is thin and lets heat pass {1|poorly} from the warm room to the freezing air outside. The surprising improvement is not simply to make the glass very thick. Many modern windows instead use two sheets with a narrow space between them. The space is filled with dry air or another gas and sealed. Gas that is {2|still} carries heat poorly, so this hidden layer slows the loss considerably. The width of the space matters. If it is too narrow, heat crosses it {3|easily}; if it is too wide, the gas begins to circulate, carrying warmth from the inner sheet to the outer one. Builders therefore choose a width that {4|balances} these two effects. A very thin metallic coating is often added as well. It lets daylight in but reflects part of the room's heat back inside. As a result, the inner surface stays warmer, and people sitting beside the window feel more {5|comfortable} even when the thermostat is set lower.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "여름 오후 검은 지붕은 만지면 아플 만큼 뜨거워질 수 있다. 옆의 흰 지붕은 햇빛을 흡수하는 대신 많이 반사하므로 훨씬 더 따뜻하게 유지된다. 그래서 일부 도시는 지붕을 희게 칠하거나 옅은 재료로 덮으라고 권했다. 아래의 방은 더 쾌적해지고, 냉방기가 있는 건물에서는 전기가 덜 필요하다. 한 지역의 많은 지붕을 바꾸면 주변 거리도 조금 시원해질 수 있다. 싸고 빠르므로 매력적인 조치이다. 그러나 한계에 주목해야 한다. 겨울이 길고 추운 곳에서는 어두운 지붕의 온기가 반갑고, 흰 지붕은 난방의 필요를 늘릴 수 있다. 때가 표면을 점차 흐리게 하므로 도장을 닦거나 새로 해야 한다. 흰 지붕은 이렇게 어디에 쓰느냐에 따라 가치가 달라지는 유용한 도구이다.",
-    "why": "햇빛을 반사하는 흰 지붕은 훨씬 '시원하게' 유지되므로 warmer는 부적절합니다. cooler여야 합니다.",
+    "translation": "겨울 저녁 홑유리 낡은 창 가까이 서면 창에서 나오는 냉기를 느낄 수 있다. 유리는 얇아 따뜻한 방의 열이 얼어붙은 바깥 공기로 잘 지나가지 못하게(→ 쉽게 지나가게) 한다. 놀라운 개선은 단지 유리를 아주 두껍게 하는 것이 아니다. 많은 현대식 창은 대신 좁은 틈을 둔 유리 두 장을 쓴다. 틈은 마른 공기나 다른 기체로 채워 밀봉한다. 가만히 있는 기체는 열을 잘 나르지 않으므로 이 숨은 층이 손실을 상당히 늦춘다. 틈의 너비가 중요하다. 너무 좁으면 열이 쉽게 건너고, 너무 넓으면 기체가 순환하기 시작해 안쪽 유리의 온기를 바깥 유리로 나른다. 그래서 건축업자는 두 효과가 균형을 이루는 너비를 고른다. 아주 얇은 금속막도 흔히 더한다. 햇빛은 들이면서 방의 열 일부를 안으로 되비춘다. 그 결과 안쪽 표면이 더 따뜻하게 남고, 창가에 앉은 사람은 온도 조절기를 낮춰 두어도 더 편안하게 느낀다.",
+    "why": "홑유리 창에서 냉기가 느껴지는 것은 열이 잘 빠져나가기 때문이므로 ① poorly는 readily여야 합니다.",
     "optionNotes": [
-      "정답(부적절). 흰 지붕은 더 시원합니다.",
-      "전기가 덜 '필요하다'는 required입니다.",
-      "'한계'에 주목해야 한다는 limits입니다.",
-      "'난방' 필요가 늘 수 있다는 heating입니다.",
-      "어디에 '쓰이는지'라는 used입니다."
+      "정답. 방의 열이 바깥으로 잘 빠져나가므로 readily여야 합니다.",
+      "가만히 있는 기체라는 still이 맞습니다.",
+      "틈이 좁으면 열이 쉽게 건너므로 easily가 맞습니다.",
+      "두 효과의 균형을 맞추므로 balances가 맞습니다.",
+      "안쪽 면이 따뜻해 편안하므로 comfortable이 맞습니다."
     ],
-    "trap": "첫 부분의 낱말은 because 이하를 끝까지 읽고 판단하세요.",
-    "tip": "'reflects much of the sunlight'의 결과를 생각하세요."
+    "trap": "③의 easily는 틈이 너무 좁을 때의 설명이라 맞습니다.",
+    "tip": "첫 문장의 'you can feel cold coming from it'의 원인을 생각하세요."
   },
   {
     "id": "m3b-13-31",
