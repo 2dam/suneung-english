@@ -3,10 +3,11 @@
     "id": "m2b-28-29",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Koalas live in eucalyptus forests in Australia. They eat only eucalyptus leaves, which are poisonous to most animals. Koalas can {1|digest} them because of special bacteria in their stomachs. The leaves provide little energy, so koalas {2|sleep} up to twenty hours a day to save it. Their gray fur helps them stay warm in cool weather. A baby koala, called a joey, stays in its mother's pouch for about six months, and then it {3|rides} on her back. Koalas get most of their water from the leaves, so they rarely {4|drinking} water. Sadly, forest fires and the loss of trees have {5|reduced} their numbers.",
+    "passage": "A snake has no arms or legs, but it can cross sand, climb trees, and swim. People who watch one for the first time often wonder {1|how} it moves at all. The answer lies in its long body and the scales on its underside. In the most familiar style, the body bends into a series of curves. Each curve pushes against stones or stems, {2|driving} the animal forward. On a smooth floor, {3|where} there is nothing to push against, the same snake struggles. Large snakes sometimes use another method. They creep in a straight line, with muscles lifting small sections of belly skin and pulling them ahead one after another. The edges of the scales catch on the ground and keep the body from {4|move} backward. In loose desert sand, some kinds throw their bodies sideways, touching the hot surface at only a few points. Having several ways of moving {5|allows} snakes to live in very different places.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "코알라는 호주의 유칼립투스 숲에 산다. 코알라는 대부분의 동물에게 독이 되는 유칼립투스 잎만 먹는다. 코알라는 위 속의 특별한 세균 덕분에 그것을 소화할 수 있다. 잎은 에너지를 거의 주지 않아서 코알라는 에너지를 아끼려고 하루에 최대 스무 시간을 잔다. 회색 털은 서늘한 날씨에 몸을 따뜻하게 유지하도록 돕는다. 조이라고 불리는 아기 코알라는 약 여섯 달 동안 어미의 주머니에 머문 뒤 어미의 등에 올라탄다. 코알라는 물 대부분을 잎에서 얻어서 물을 거의 마시지 않는다. 슬프게도 산불과 나무의 감소가 그 수를 줄였다.",
-    "why": "조동사처럼 쓰인 빈도부사 rarely 뒤에는 동사원형이 와야 하므로 drinking이 아니라 drink여야 합니다.",
+    "translation": "뱀은 팔도 다리도 없지만 모래를 건너고, 나무를 오르고, 헤엄칠 수 있다. 처음 지켜보는 사람은 흔히 대체 어떻게 움직이는지 궁금해한다. 답은 긴 몸과 배 쪽의 비늘에 있다. 가장 익숙한 방식에서는 몸이 잇따른 굽이를 이룬다. 각 굽이가 돌이나 줄기를 밀어 동물을 앞으로 나아가게 한다. 밀 것이 없는 매끄러운 바닥에서는 같은 뱀이 애를 먹는다. 큰 뱀은 때로 다른 방법을 쓴다. 근육이 배 껍질의 작은 부분을 들어 하나씩 앞으로 당기며 직선으로 긴다. 비늘 가장자리가 땅에 걸려 몸이 뒤로 가지 않게 한다. 푸석한 사막 모래에서 어떤 종은 몸을 옆으로 던져 뜨거운 표면에 몇 점만 닿게 한다. 여러 이동 방법이 있어 뱀은 아주 다른 곳에서 살 수 있다.",
+    "why": "'keep the body from' 뒤에는 동명사가 와야 하므로 ④ move는 'moving'이어야 합니다.",
     "optionNotes": [
-      "조동사 can 뒤의 동사원형 digest입니다.",
-      "주어 koalas에 맞는 현재형 sleep입니다.",
-      "3인칭 단수 주어 it에 맞는 rides입니다.",
-      "정답(틀린 것). rarely 뒤 동사원형 drink여야 합니다.",
-      "현재완료 have reduced입니다."
+      "wonder의 목적어인 간접의문문을 이끄는 how는 맞습니다.",
+      "부수적 결과를 나타내는 분사 driving은 맞습니다.",
+      "장소 a smooth floor를 받는 관계부사 where는 맞습니다.",
+      "정답. keep A from -ing이므로 moving이어야 합니다.",
+      "동명사 주어 Having(단수)에 맞춘 allows는 맞습니다."
     ],
-    "trap": "앞의 'so'와 'they rarely'를 보고 진행형을 떠올리기 쉽습니다.",
-    "tip": "주어 + 빈도부사 + 일반동사 구조에서 동사는 주어에 맞게 씁니다."
+    "trap": "⑤의 allows는 Having이 주어이므로 단수가 맞습니다.",
+    "tip": "keep A from 뒤의 형태를 확인하세요."
   },
   {
     "id": "m2b-28-30",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Using a smartphone for a long time can harm your body. When you look down at your phone, your head moves forward, and your neck must {1|support} extra weight. Over time, this can cause pain in the neck and shoulders. Many people also {2|blink} less when they look at a screen, so their eyes become dry and tired. To protect yourself, hold your phone at eye level and take a short break every thirty minutes. Stretching your neck and shoulders regularly is also {3|harmful}. Doctors say that small changes in habit can {4|prevent} big problems later. It is never too early to {5|care} about your posture.",
+    "passage": "Many people have put a favorite wool sweater into the washing machine and taken out something that would only fit a child. The reason lies in the surface of the fibers. Each hair of wool is covered with tiny scales that all {1|point} in one direction, a little like tiles on a roof. Because of them, a fiber slides easily one way but catches when pulled the other. In warm water the scales stand out more, and the tumbling of the machine {2|rubs} the fibers against one another again and again. They creep along and become tangled, and since they cannot easily slide back, the knitted cloth grows {3|looser} and thicker. This is the same process by which felt is made. It is very hard to {4|reverse} once it has happened. Washing wool in cool water with gentle movement, and laying it flat to dry, helps to {5|prevent} the problem.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "스마트폰을 오래 쓰면 몸을 해칠 수 있다. 휴대전화를 내려다보면 머리가 앞으로 나가고 목이 추가 무게를 지탱해야 한다. 시간이 지나면 목과 어깨에 통증이 생길 수 있다. 많은 사람이 화면을 볼 때 눈을 덜 깜빡여서 눈이 마르고 피곤해진다. 자신을 보호하려면 휴대전화를 눈높이로 들고 삼십 분마다 잠깐 쉬어라. 목과 어깨를 규칙적으로 스트레칭하는 것도 해롭다. 의사들은 작은 습관의 변화가 나중의 큰 문제를 예방할 수 있다고 말한다. 자세에 신경 쓰는 데 너무 이르다는 법은 없다.",
-    "why": "스트레칭은 몸을 보호하는 방법이므로 '도움이 된다(helpful)'가 알맞고 harmful은 부적절합니다.",
+    "translation": "많은 사람이 아끼는 양모 스웨터를 세탁기에 넣었다가 아이에게나 맞을 것을 꺼낸 적이 있다. 이유는 섬유의 표면에 있다. 양털 한 가닥마다 지붕의 기와처럼 모두 한 방향을 향한 아주 작은 비늘이 덮여 있다. 그 때문에 섬유는 한쪽으로는 쉽게 미끄러지지만 반대로 당기면 걸린다. 따뜻한 물에서는 비늘이 더 일어서고, 세탁기의 뒤척임이 섬유를 거듭 서로 비빈다. 섬유는 기어가며 엉키고, 쉽게 되미끄러질 수 없어 짠 천은 더 헐거워지고(→ 촘촘해지고) 두꺼워진다. 펠트를 만드는 과정이 이와 같다. 한번 일어나면 되돌리기가 아주 어렵다. 양모를 찬물에서 살살 빨고 평평하게 눕혀 말리면 문제를 막는 데 도움이 된다.",
+    "why": "스웨터가 줄어들려면 천이 촘촘해져야 하므로 ③ looser는 tighter여야 합니다.",
     "optionNotes": [
-      "추가 무게를 지탱한다는 의미로 support가 알맞습니다.",
-      "눈을 덜 깜빡인다는 의미로 blink가 알맞습니다.",
-      "정답(부적절). 보호하는 방법이므로 helpful이어야 합니다.",
-      "문제를 예방한다는 의미로 prevent가 알맞습니다.",
-      "자세에 신경 쓴다는 의미로 care가 알맞습니다."
+      "비늘이 한 방향을 향하므로 point가 맞습니다.",
+      "뒤척임이 섬유를 비비므로 rubs가 맞습니다.",
+      "정답. 엉켜 줄어드는 것이므로 tighter(denser)여야 합니다.",
+      "되돌리기 어렵다는 reverse가 맞습니다.",
+      "문제를 막는 방법이므로 prevent가 맞습니다."
     ],
-    "trap": "앞 문장의 'To protect yourself'와 같은 방향의 방법임을 놓치기 쉽습니다.",
-    "tip": "보호 방법을 나열하는 흐름에서 방향이 일치하는지 확인하세요."
+    "trap": "③ 뒤의 'thicker'만 보면 자연스러워 보일 수 있습니다.",
+    "tip": "첫 문장의 결과(작아진 옷)와 맞는 말을 찾으세요."
   },
   {
     "id": "m2b-28-31",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Eyebrows may look like simple decoration, but they have important jobs. Their curved shape and slanted hairs direct sweat and rain to the sides of the face, so the liquid does not run into the eyes. Without eyebrows, our eyes would sting more often, and we would have trouble seeing clearly in the rain. Eyebrows also help us to communicate. A small movement of the eyebrows can show surprise, anger, or worry, even without words. People who cannot move their eyebrows often find it difficult to express their feelings. Eyebrows are useful because they __________.",
+    "passage": "A young swimmer finishes a length of the pool and climbs out. Her coach has noticed five things: her head is too high, her left arm crosses over, her kick is uneven, she breathes late, and her turn is slow. He could tell her all of them at once, and everything he said would be true. Instead he says, \"On the next length, think only about keeping your head low.\" Experienced coaches often work this way. While a movement is still new, a learner has to pay attention to it deliberately, and attention can hold only so much. A swimmer who tries to fix five things together usually fixes none, and may even lose the parts that were going well. Once the first change has become a habit and needs little thought, there is room for the next. Good coaching, then, depends not only on seeing what is wrong but also on __________.",
     "options": [
-      "make our faces look heavier and older",
-      "keep our eyes warm during the cold winter",
-      "help us hear sounds from far away places",
-      "protect our eyes and show our feelings",
-      "give us a sense of direction in the dark"
+      "pointing out every error at the same time",
+      "making the swimmer practice for longer hours",
+      "praising the swimmer even when it is not true",
+      "choosing which one thing to work on now",
+      "comparing her with the fastest member of the team"
     ],
     "answer": 3,
-    "translation": "눈썹은 단순한 장식처럼 보일 수 있지만 중요한 역할을 한다. 굽은 모양과 비스듬한 털은 땀과 빗물을 얼굴 옆으로 보내 액체가 눈으로 흘러들지 않게 한다. 눈썹이 없다면 눈이 더 자주 따갑고 빗속에서 또렷하게 보기 어려울 것이다. 눈썹은 의사소통도 돕는다. 눈썹의 작은 움직임은 말없이도 놀람, 화, 걱정을 보여 줄 수 있다. 눈썹을 움직이지 못하는 사람은 감정을 표현하기 어려운 경우가 많다. 눈썹은 눈을 보호하고 감정을 보여 주기 때문에 유용하다.",
-    "why": "땀과 빗물이 눈에 들어가지 않게 막고 움직임으로 감정을 보여 주므로 눈을 보호하고 감정을 드러냅니다.",
+    "translation": "어린 수영 선수가 수영장을 한 번 헤엄치고 올라온다. 코치는 다섯 가지를 알아챘다. 머리가 너무 높고, 왼팔이 가로지르고, 발차기가 고르지 않고, 숨이 늦고, 회전이 느리다. 한꺼번에 다 말할 수 있었고 말한 것은 모두 옳았을 것이다. 대신 그는 \"다음 번에는 머리를 낮게 두는 것만 생각해\"라고 말한다. 경험 많은 코치는 흔히 이렇게 한다. 동작이 아직 새로울 때 배우는 이는 의식적으로 주의를 기울여야 하고, 주의가 담을 수 있는 양에는 한계가 있다. 다섯 가지를 함께 고치려는 선수는 대개 아무것도 못 고치고, 잘되던 부분까지 잃을 수 있다. 첫 변화가 습관이 되어 거의 생각이 필요 없어지면 다음 것의 자리가 생긴다. 그러므로 좋은 지도는 무엇이 틀렸는지 보는 것뿐 아니라 지금 무엇 하나에 집중할지 고르는 데 달려 있다.",
+    "why": "다섯 가지 중 하나만 말하는 까닭이 주의의 한계이므로 ④입니다.",
     "optionNotes": [
-      "얼굴을 더 늙어 보이게 한다는 내용은 나오지 않습니다.",
-      "눈을 따뜻하게 한다는 내용은 나오지 않습니다.",
-      "소리를 듣게 돕는다는 내용은 나오지 않습니다.",
-      "정답. 눈을 보호하고 감정을 보여 줍니다.",
-      "방향 감각은 나오지 않습니다."
+      "한꺼번에 말하지 않는다고 했습니다.",
+      "연습 시간 이야기가 아닙니다.",
+      "거짓 칭찬은 나오지 않습니다.",
+      "정답. 지금 어느 하나를 다룰지 고르는 것입니다.",
+      "비교는 나오지 않습니다."
     ],
-    "trap": "'simple decoration'이라는 첫 문장을 결론으로 착각하지 마세요.",
-    "tip": "두 가지 역할(보호, 의사소통)을 모두 담은 선택지를 고르세요."
+    "trap": "모든 오류를 지적하는 선택지는 글과 반대입니다.",
+    "tip": "'think only about keeping your head low'를 일반화하세요."
   },
   {
     "id": "m2b-28-32",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Geese often fly in a V-shaped formation when they migrate. The bird at the front flies through still air and pushes the air aside. The birds behind it fly in the rising air created by the bird in front, which helps to carry them upward. This makes flying easier for them. When the leader becomes tired, it moves to the back, and another bird takes its place. Scientists have measured that the birds in formation use much less energy than a bird flying alone. Geese fly in a V shape because it helps them to __________.",
+    "passage": "Walk across almost any campus or park and you will find a thin brown line cutting over the grass, a few meters away from a perfectly good paved walk. Such lines are sometimes called desire paths. No one sits down to design them. Each person who takes the shorter way presses the grass down a little, and the next person, seeing a faint track, is more likely to follow. The usual response is to put up a sign or a low fence. Some planners try another approach. After a new building opens, they leave the ground around it as grass for a few months and simply watch. Where clear tracks appear, they lay the paving. The lines on a drawing show where a designer expects people to go. The lines in the grass show something the designer could only guess at. In that sense, a worn path is not just damage but __________.",
     "options": [
-      "avoid meeting other kinds of birds in the sky",
-      "save energy during their long journey",
-      "see the ground more clearly from above",
-      "make a very loud sound all together",
-      "keep warm in the freezing cold air"
+      "a sign that the grass was badly planted there",
+      "a record of where people really want to go",
+      "proof that fences are the only useful answer",
+      "a mistake made by the person who drew the plan",
+      "a way of saving the money spent on new paving"
     ],
     "answer": 1,
-    "translation": "기러기는 이동할 때 흔히 V자 대형으로 난다. 맨 앞의 새는 정지한 공기 속을 날며 공기를 옆으로 밀어낸다. 뒤의 새들은 앞의 새가 만든 상승 기류 속을 날아 그것이 위로 실어 나르는 데 도움이 된다. 이것이 비행을 더 쉽게 한다. 선두가 지치면 뒤로 가고 다른 새가 자리를 대신한다. 과학자들은 대형으로 나는 새가 혼자 나는 새보다 에너지를 훨씬 적게 쓴다는 것을 측정했다. 기러기가 V자로 나는 것은 긴 여행 동안 에너지를 아끼는 데 도움이 되기 때문이다.",
-    "why": "앞 새가 만든 상승 기류를 타서 에너지를 훨씬 적게 쓰므로 긴 여행 동안 에너지를 아낍니다.",
+    "translation": "거의 어느 캠퍼스나 공원을 걸어도 멀쩡한 포장길에서 몇 미터 떨어져 잔디를 가로지르는 가는 갈색 선을 보게 된다. 이런 선은 때로 욕망의 길이라 불린다. 아무도 설계하지 않았다. 지름길로 가는 사람마다 풀을 조금 눌러 놓고, 다음 사람은 희미한 자국을 보고 따라갈 가능성이 커진다. 흔한 대응은 팻말이나 낮은 울타리를 세우는 것이다. 어떤 설계자는 다른 방법을 쓴다. 새 건물이 문을 연 뒤 몇 달 동안 둘레의 땅을 잔디로 두고 그냥 지켜본다. 뚜렷한 자국이 나타난 곳에 포장을 깐다. 도면의 선은 설계자가 사람이 갈 것이라 예상하는 곳을 보여 준다. 잔디의 선은 설계자가 짐작만 할 수 있던 것을 보여 준다. 그런 뜻에서 닳은 길은 단지 손상이 아니라 사람들이 실제로 어디로 가고 싶어 하는지의 기록이다.",
+    "why": "자국이 난 곳에 포장을 깐다고 했으므로 길이 사람의 실제 바람을 보여 준다는 ②입니다.",
     "optionNotes": [
-      "다른 새를 피한다는 내용은 나오지 않습니다.",
-      "정답. 긴 여행 동안 에너지를 아낍니다.",
-      "지면을 본다는 내용은 나오지 않습니다.",
-      "큰 소리는 나오지 않습니다.",
-      "추위는 나오지 않습니다."
+      "잔디를 잘못 심은 것이 아닙니다.",
+      "정답. 사람들이 실제로 가고 싶은 곳의 기록입니다.",
+      "울타리만이 답이라는 말이 아닙니다.",
+      "설계자의 실수를 탓하는 글이 아닙니다.",
+      "비용 절감이 요지가 아닙니다."
     ],
-    "trap": "선두가 지치면 교대한다는 부분을 결론으로 착각하지 마세요.",
-    "tip": "측정 결과(much less energy)가 정답의 근거입니다."
+    "trap": "길을 손상으로만 보는 흔한 대응을 답으로 고르지 마세요.",
+    "tip": "'The lines in the grass show ...' 문장을 보세요."
   },
   {
     "id": "m2b-28-33",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "When you want to remember something, reading it aloud works better than reading silently. Researchers call this the production effect. When you read aloud, you use your mouth to speak and your ears to hear, so more parts of the brain are involved. The words also become more distinctive in your memory, because you have actually said them. In one study, people remembered about ten percent more words when they read them aloud. Students can use this method when they study vocabulary for a test or prepare a speech. Reading aloud is useful because __________.",
+    "passage": "Animals that become cut off on small islands sometimes turn into strange versions of their relatives on the mainland. Elephants no taller than a small horse once lived on islands in the Mediterranean Sea, while some islands have produced rats and lizards far larger than usual. The pattern has been given a name, the island rule, although there are many exceptions to it. One explanation concerns what an island lacks. A large animal needs a great deal of food, which a small piece of land may not supply, so smaller individuals have an advantage. A small animal, on the other hand, often stays small partly because that helps it hide from hunters or because larger competitors take the best food. On an island where those hunters and competitors are missing, being bigger may suddenly pay. In both directions, the change shows that the size of a body is not fixed once and for all but is shaped by __________.",
     "options": [
-      "more parts of the brain are used",
-      "it helps you finish reading much faster",
-      "it makes your voice sound very beautiful",
-      "it uses less energy than silent reading",
-      "other people can read along with you easily"
+      "the conditions that a creature meets around it",
+      "the age of the island on which its parents lived",
+      "the color of the water that surrounds the land",
+      "the number of years that scientists have studied it",
+      "the wishes of each animal to grow or to shrink"
     ],
     "answer": 0,
-    "translation": "무언가를 기억하고 싶을 때는 소리 내어 읽는 것이 조용히 읽는 것보다 더 효과적이다. 연구자들은 이를 산출 효과라고 부른다. 소리 내어 읽으면 입으로 말하고 귀로 들으므로 뇌의 더 많은 부분이 관여한다. 낱말을 실제로 말했기 때문에 기억 속에서 더 뚜렷해지기도 한다. 한 연구에서 사람들은 소리 내어 읽은 낱말을 약 10퍼센트 더 많이 기억했다. 학생들은 시험을 위해 어휘를 공부하거나 발표를 준비할 때 이 방법을 쓸 수 있다. 소리 내어 읽기가 유용한 것은 뇌의 더 많은 부분이 쓰이기 때문이다.",
-    "why": "입으로 말하고 귀로 들으므로 뇌의 더 많은 부분이 관여해 기억이 좋아집니다.",
+    "translation": "작은 섬에 갇힌 동물은 때때로 본토 친척의 이상한 모습이 된다. 작은 말보다 크지 않은 코끼리가 한때 지중해의 섬에 살았고, 어떤 섬은 보통보다 훨씬 큰 쥐와 도마뱀을 낳았다. 예외가 많지만 이 양상에는 섬 법칙이라는 이름이 붙었다. 한 가지 설명은 섬에 없는 것과 관계있다. 큰 동물은 많은 먹이가 필요한데 작은 땅은 대지 못할 수 있어 작은 개체가 유리하다. 반면 작은 동물은 사냥꾼에게서 숨기 좋아서, 또는 더 큰 경쟁자가 좋은 먹이를 차지해서 작게 머무는 경우가 많다. 그런 사냥꾼과 경쟁자가 없는 섬에서는 큰 것이 갑자기 이득이 될 수 있다. 두 방향 모두에서 변화는 몸의 크기가 영원히 정해진 것이 아니라 둘레에서 마주치는 조건에 의해 빚어짐을 보여 준다.",
+    "why": "먹이, 사냥꾼, 경쟁자에 따라 커지거나 작아지므로 ①입니다.",
     "optionNotes": [
-      "정답. 뇌의 더 많은 부분이 쓰입니다.",
-      "읽는 속도는 나오지 않습니다.",
-      "목소리의 아름다움은 나오지 않습니다.",
-      "에너지 사용량은 나오지 않습니다.",
-      "함께 읽기는 나오지 않습니다."
+      "정답. 둘레에서 마주치는 조건입니다.",
+      "섬의 나이는 나오지 않습니다.",
+      "물의 색과 무관합니다.",
+      "연구 기간과 무관합니다.",
+      "동물의 바람이 아닙니다."
     ],
-    "trap": "실험 결과(10퍼센트)를 이유(②)로 착각하지 마세요.",
-    "tip": "앞 문장(more parts of the brain are involved)이 정답의 근거입니다."
+    "trap": "'wishes'처럼 의지로 바뀐다고 보면 안 됩니다.",
+    "tip": "두 방향의 원인을 묶어 보세요."
   },
   {
     "id": "m2b-28-34",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "The mimosa plant, also known as the sensitive plant, closes its leaves when someone touches them. Within a few seconds, the leaves fold inward and the stem droops. This movement happens because water quickly leaves the cells at the base of each leaf. A few minutes later, the leaves open again. Scientists think that the quick movement scares away insects that want to eat the plant. It may also make the plant look less attractive to hungry animals. Because of this quick reaction, the mimosa is a popular plant in school science classes. Mimosa plants close their leaves when touched to __________.",
+    "passage": "Someone tells a joke at lunch, and everyone laughs except one friend, who asks what was so funny. The teller explains: the word has two meanings, you see, and the listener is supposed to think of the first one until the very end. The friend nods and says, \"Oh, I get it.\" Nobody laughs. Nothing has been left out; in fact, the friend now knows more than the others needed to be told. Why does the humor disappear? Many jokes depend on a sudden shift. The listener follows one reading of the situation and then, in an instant, discovers that another was possible all along. The pleasure lies in making that jump oneself. An explanation walks slowly across the gap that was meant to be crossed in a single leap. This suggests that what we enjoy in a joke is not only the meaning that we arrive at but also __________.",
     "options": [
-      "welcome visitors with a beautiful flower",
-      "get more sunlight on cloudy days in summer",
-      "drink water from the rain that falls on them",
-      "sing songs to the insects around the garden",
-      "protect themselves from animals"
+      "the length of time that the teller spends on it",
+      "the number of friends who have heard it before",
+      "the careful explanation that always follows at the end",
+      "the skill of remembering every word exactly",
+      "the moment of getting there suddenly by ourselves"
     ],
     "answer": 4,
-    "translation": "미모사는 함수초라고도 하며 누군가 건드리면 잎을 닫는다. 몇 초 안에 잎이 안쪽으로 접히고 줄기가 처진다. 이 움직임은 각 잎 밑동의 세포에서 물이 재빨리 빠져나가기 때문에 일어난다. 몇 분 뒤 잎은 다시 열린다. 과학자들은 이 빠른 움직임이 식물을 먹으려는 곤충을 놀라게 해 쫓는다고 생각한다. 배고픈 동물에게 식물이 덜 매력적으로 보이게 할 수도 있다. 이런 빠른 반응 때문에 미모사는 학교 과학 수업에서 인기 있는 식물이다. 미모사가 건드리면 잎을 닫는 것은 자신을 먹는 동물로부터 스스로를 보호하기 위해서이다.",
-    "why": "빠른 움직임이 곤충을 놀라게 해 쫓으므로 자신을 먹는 동물로부터 보호하려는 것입니다.",
+    "translation": "누가 점심에 농담을 하자 한 친구만 빼고 모두 웃고, 그 친구는 뭐가 그리 웃기냐고 묻는다. 말한 사람이 설명한다. 그 낱말에는 뜻이 둘 있고, 듣는 사람은 맨 끝까지 첫째 뜻을 생각해야 한다고. 친구는 끄덕이며 \"아, 알겠어\"라고 말한다. 아무도 웃지 않는다. 빠진 것은 없다. 사실 친구는 이제 다른 이들이 들어야 했던 것보다 더 많이 안다. 왜 웃음이 사라질까? 많은 농담은 갑작스러운 전환에 기댄다. 듣는 이는 상황의 한 가지 해석을 따라가다가, 순간 다른 해석도 내내 가능했음을 발견한다. 즐거움은 그 도약을 스스로 하는 데 있다. 설명은 한 번의 도약으로 건너야 할 틈을 천천히 걸어서 건넌다. 이는 우리가 농담에서 즐기는 것이 도착하는 뜻만이 아니라 스스로 거기에 불쑥 닿는 순간이기도 함을 시사한다.",
+    "why": "즐거움이 스스로 도약하는 데 있다고 했으므로 ⑤입니다.",
     "optionNotes": [
-      "꽃은 나오지 않습니다.",
-      "햇빛은 나오지 않습니다.",
-      "빗물을 마신다는 내용은 나오지 않습니다.",
-      "노래는 나오지 않습니다.",
-      "정답. 자신을 먹는 동물로부터 보호하려는 것입니다."
+      "말하는 시간과 무관합니다.",
+      "들은 사람 수와 무관합니다.",
+      "설명이 웃음을 없앴습니다.",
+      "암기와 무관합니다.",
+      "정답. 스스로 불쑥 닿는 순간입니다."
     ],
-    "trap": "'water leaves the cells'를 물을 마시는 것(③)으로 오해하지 마세요.",
-    "tip": "Scientists think 이후의 설명이 정답의 근거입니다."
+    "trap": "설명이 있어야 즐겁다는 선택지는 사례와 반대입니다.",
+    "tip": "'The pleasure lies in making that jump oneself'를 보세요."
   },
   {
     "id": "m2b-28-35",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Having a pet is fun, but it also requires responsibility. Here are some basic ways to take good care of your pet. ① Give your pet fresh water every day so that it stays healthy. ② The first Olympic Games were held in ancient Greece. ③ Take dogs for a walk at least once a day to give them exercise. ④ Brush your pet's fur regularly to keep it clean and soft. ⑤ Visit the veterinarian for regular check-ups.",
+    "passage": "Sewing a button back onto a shirt takes only a few minutes, yet many young people have never tried it. A shirt with one missing button is often pushed to the back of the closet. Learning such a simple repair is worth more than the button. ① Clothes that would otherwise lie unused in a drawer can go straight back into use. ② Fashion magazines often announce which colors are expected to be popular in the coming season. ③ Working a needle through small holes also trains the fingers to move with care and patience. The first attempt may be untidy, but the second is usually better. ④ Someone who has fixed one thing often starts to wonder what else might be repaired instead of thrown away. ⑤ There is also a quiet pleasure in wearing something that you have put right with your own hands. A small tin with a needle, some thread, and a few spare buttons is all that is needed to begin.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "반려동물을 키우는 것은 즐겁지만 책임도 따른다. 반려동물을 잘 돌보는 몇 가지 기본 방법이 있다. ① 건강하게 지내도록 날마다 신선한 물을 주어라. ② 최초의 올림픽 경기는 고대 그리스에서 열렸다. ③ 개에게 운동을 시키려면 적어도 하루에 한 번 산책시켜라. ④ 깨끗하고 부드럽게 유지하도록 털을 규칙적으로 빗겨라. ⑤ 정기 검진을 위해 수의사를 찾아가라.",
-    "why": "글은 반려동물을 돌보는 방법을 이야기하는데 ②는 올림픽에 관한 별개의 이야기입니다.",
+    "translation": "셔츠에 단추를 다시 다는 데는 몇 분이면 되지만, 많은 젊은이는 해 본 적이 없다. 단추 하나 빠진 셔츠는 흔히 옷장 뒤로 밀려난다. 이런 간단한 수선을 배우는 것은 단추보다 값지다. ① 그러지 않으면 서랍에 묵힐 옷이 곧바로 다시 쓰일 수 있다. ② 패션 잡지는 흔히 다가올 계절에 어떤 색이 유행할지 발표한다. ③ 작은 구멍으로 바늘을 놀리는 일은 손가락이 조심스럽고 참을성 있게 움직이도록 훈련한다. 첫 시도는 엉성할 수 있지만 두 번째는 대개 낫다. ④ 하나를 고친 사람은 버리지 않고 고칠 수 있는 것이 또 무엇일지 궁금해지기 시작하는 경우가 많다. ⑤ 자기 손으로 바로잡은 것을 입는 데에는 조용한 즐거움도 있다. 바늘, 실 조금, 여분 단추 몇 개가 든 작은 통이면 시작하기에 충분하다.",
+    "why": "글은 단추 달기를 배우면 얻는 것을 말하는데 ②는 유행 색 이야기라 흐름에서 벗어납니다.",
     "optionNotes": [
-      "물을 주는 방법입니다.",
-      "정답(무관). 올림픽 이야기라 관계가 없습니다.",
-      "산책시키는 방법입니다.",
-      "털을 빗기는 방법입니다.",
-      "검진을 받는 방법입니다."
+      "옷을 다시 입습니다.",
+      "정답. 유행 색 발표는 단추 수선 배우기와 무관합니다.",
+      "손의 조심성이 늡니다.",
+      "고치는 마음이 생깁니다.",
+      "만족감을 줍니다."
     ],
-    "trap": "앞뒤가 모두 방법이므로 중간에 낀 별개 주제를 놓치기 쉽습니다.",
-    "tip": "각 문장이 '반려동물 돌보는 방법'인지 확인하세요."
+    "trap": "옷 이야기라고 해서 패션 잡지가 어울리는 것은 아닙니다.",
+    "tip": "각 문장이 수선을 배워 얻는 것인지 확인하세요."
   },
   {
     "id": "m2b-28-36",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "The Eiffel Tower is the symbol of Paris, yet many Parisians hated it when it was first built. It was designed for the World's Fair of 1889.\n(A) Gustave Eiffel's company built the tower in just over two years using more than eighteen thousand pieces of iron.\n(B) Later, it was found useful as a radio antenna, so it was saved. Today, millions of people visit it every year.\n(C) Many artists and writers protested, saying that the iron tower was ugly and did not suit the beautiful city. However, the tower was supposed to be taken down after twenty years.",
+    "passage": "A carton of orange juice in a store may look as if the fruit had just been squeezed into it. Between the tree and the shelf, however, the juice usually goes on quite a journey.\n(A) Ripe oranges are picked and carried by truck to a processing plant, often on the same day. There they are washed with great care and sorted, and any damaged fruit is removed. One bad orange could affect the taste of a whole batch.\n(B) Next the filtered juice is heated briefly to kill microbes that could spoil it, and then cooled quickly. Finally it is sealed in clean containers and kept cold on its way to shops.\n(C) The sound fruit then passes into machines that press out the juice while separating it from the peel and seeds. The liquid is filtered to remove some of the pulp. How much is left in depends on the kind of juice being made.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 0,
-    "translation": "에펠탑은 파리의 상징이지만 처음 지어졌을 때는 많은 파리 시민이 싫어했다. 그것은 1889년 만국 박람회를 위해 설계되었다. (A) 귀스타브 에펠의 회사는 만 팔천 개가 넘는 철 부품으로 이 년 남짓 만에 탑을 지었다. (C) 많은 예술가와 작가가 철탑이 흉하고 아름다운 도시에 어울리지 않는다며 항의했다. 그러나 탑은 이십 년 뒤 철거되기로 되어 있었다. (B) 나중에 그것이 무선 안테나로 유용하다는 것이 알려져 보존되었다. 오늘날 해마다 수백만 명이 방문한다.",
-    "why": "(A) 탑을 짓는 과정 → (C) 항의와 철거 예정 → (B) 'Later' 안테나로 보존됨 순서입니다.",
+    "translation": "가게의 오렌지 주스 한 팩은 과일을 막 짜 넣은 것처럼 보일 수 있다. 그러나 나무와 선반 사이에서 주스는 대개 꽤 긴 여정을 거친다. (A) 익은 오렌지를 따서 흔히 같은 날 트럭으로 가공 공장에 나른다. 거기서 정성껏 씻어 고르고, 상한 과일은 빼낸다. 상한 오렌지 하나가 한 묶음 전체의 맛에 영향을 줄 수 있다. (C) 성한 과일은 껍질과 씨를 가려내며 즙을 눌러 짜는 기계로 들어간다. 액체는 과육 일부를 없애려고 거른다. 얼마나 남기는지는 만들려는 주스의 종류에 달려 있다. (B) 다음에 거른 주스를 상하게 할 수 있는 미생물을 죽이려고 잠깐 데운 뒤 재빨리 식힌다. 마지막으로 깨끗한 용기에 봉해 차게 두며 가게로 보낸다.",
+    "why": "수확해 씻고 고름 → 'The sound fruit'를 짜고 거름 → 'the filtered juice'를 살균해 포장하는 순서입니다. 따라서 (A) → (C) → (B) 순서입니다.",
     "optionNotes": [
-      "정답. 건설 → 반대와 철거 예정 → 보존과 오늘날.",
-      "(B)의 'Later'가 앞의 사건 없이 올 수 없습니다.",
-      "(B)가 먼저 오면 'it was saved'의 맥락이 빠집니다.",
-      "(C)의 'the iron tower'가 건설 설명 없이 올 수 없습니다.",
-      "(C)가 먼저 오면 'the tower'의 건설 설명이 빠집니다."
+      "정답. 이야기 흐름과 지시어가 맞습니다.",
+      "(B)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(B)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다."
     ],
-    "trap": "(B)의 'it was saved'는 (C)의 철거 예정에 대한 반전입니다.",
-    "tip": "built → protested → Later saved의 사건 순서를 따라가세요."
+    "trap": "(B)의 'the filtered juice'는 거른 뒤에 와야 합니다.",
+    "tip": "'The sound fruit', 'the filtered juice'를 연결하세요."
   },
   {
     "id": "m2b-28-37",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Doha wanted to make a birthday card for his little sister, Hana. He wanted to make it as special as possible. Hana had been sick for a week, and he hoped the card would cheer her up. He had a piece of white paper and some colored pencils.\n(A) First, he folded the paper in half and drew a big cake on the front.\n(B) Finally, he wrote a short message inside and hid the card under his sister's pillow. In the morning, Hana found it and hugged him.\n(C) Next, he wrote \"Happy Birthday, Hana!\" in colorful letters and drew candles on the cake.",
+    "passage": "A lump of wet clay can be shaped by hand into a bowl, but in that state it would soon fall apart if you filled it with soup. Several more steps turn it into something that lasts.\n(A) First the shaped bowl is set aside to dry slowly for several days. If it dries too fast, one part shrinks before another and cracks appear. Potters often cover it loosely to slow things down.\n(B) After this first firing, the bowl is hard but still lets water soak in. It is therefore coated with a liquid glaze and fired once more, which leaves a smooth, glassy surface. Only then is the bowl ready for soup.\n(C) Once it is completely dry, it is placed in a special oven called a kiln and heated to a high temperature. The heat drives out the last of the water and joins the tiny particles, so the clay can no longer turn soft.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 0,
-    "translation": "도하는 여동생 하나에게 줄 생일 카드를 만들고 싶었다. 그는 그것을 최대한 특별하게 만들고 싶었다. 하나는 일주일 동안 아팠고 그는 카드가 그녀를 기운 나게 하길 바랐다. 그에게는 흰 종이 한 장과 색연필 몇 자루가 있었다. (A) 먼저 그는 종이를 반으로 접고 앞면에 큰 케이크를 그렸다. (C) 다음으로 그는 알록달록한 글씨로 \"생일 축하해, 하나야!\"라고 쓰고 케이크에 초를 그렸다. (B) 마지막으로 그는 안쪽에 짧은 메시지를 쓰고 카드를 동생의 베개 밑에 숨겼다. 아침에 하나가 그것을 발견하고 그를 안아 주었다.",
-    "why": "(A) First, 접고 케이크 그리기 → (C) Next, 글씨와 초 → (B) Finally, 메시지 쓰고 숨김 순서입니다.",
+    "translation": "젖은 점토 덩어리는 손으로 그릇 모양을 낼 수 있지만, 그 상태에서 국을 담으면 곧 흩어질 것이다. 몇 단계를 더 거쳐야 오래가는 것이 된다. (A) 먼저 모양을 낸 그릇을 며칠 동안 천천히 말리게 둔다. 너무 빨리 마르면 한 부분이 다른 부분보다 먼저 줄어 금이 간다. 도공은 속도를 늦추려고 흔히 헐겁게 덮어 둔다. (C) 완전히 마르면 가마라 불리는 특별한 화덕에 넣어 높은 온도로 달군다. 열이 마지막 물을 몰아내고 작은 알갱이를 이어, 점토는 더 이상 물러질 수 없다. (B) 이 첫 번째 구이 뒤에 그릇은 단단하지만 아직 물이 스며든다. 그래서 유약이라는 액체를 입혀 한 번 더 굽고, 그러면 매끄러운 유리 같은 표면이 남는다. 그제야 그릇은 국을 담을 준비가 된다.",
+    "why": "천천히 말림 → 'Once it is completely dry' 가마에서 구움 → 'After this first firing' 유약을 입혀 다시 굽는 순서입니다. 따라서 (A) → (C) → (B) 순서입니다.",
     "optionNotes": [
-      "정답. 케이크 → 글씨와 초 → 메시지와 숨기기.",
-      "(B)의 Finally가 맨 앞에 올 수 없습니다.",
-      "(B)가 먼저 올 수 없습니다.",
-      "(C)의 'the cake'가 가리킬 케이크가 앞에 없습니다.",
-      "(C)의 'the cake'가 앞에서 소개되어야 합니다."
+      "정답. 이야기 흐름과 지시어가 맞습니다.",
+      "(B)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(B)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다.",
+      "(C)는 앞 내용이 필요해 처음에 올 수 없습니다."
     ],
-    "trap": "(C)의 'the cake'는 (A)에서 그린 케이크입니다.",
-    "tip": "First → Next → Finally의 순서 표현을 따라가세요."
+    "trap": "(C)의 'this first firing'은 가마에서 구운 뒤입니다.",
+    "tip": "'First', 'completely dry', 'this first firing'을 따라가세요."
   },
   {
     "id": "m2b-28-38",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nFor this reason, many schools now teach students how to manage their time.\n\n[글]\n( ① ) Many students feel that they never have enough time. ( ② ) They rush from school to private academies and then spend the rest of the evening doing homework. ( ③ ) As a result, they have little time to rest or enjoy hobbies. ( ④ ) Teachers say that planning each day carefully can help students use their time better. ( ⑤ ) Students who use a daily planner finish their work earlier and feel less stressed.",
+    "passage": "[주어진 문장]\nLight that has passed through the sensing cells without being caught therefore strikes it, bounces back, and gets a second chance to be detected.\n\n[글]\nDrive along a country road at night and you may see two bright points shining from the roadside, which turn out to belong to a cat. The animal is not producing light of its own. ( ① ) At the back of each eye are sensing cells that catch light and send signals to the brain. ( ② ) Not every bit of light is caught by them, however, and some of it slips past. ( ③ ) Behind the sensing cells a cat has an extra layer. ( ④ ) This layer is packed with tiny crystals, so that it acts very much like a mirror. ( ⑤ ) This helps the animal to see when there is very little light, which is useful for a hunter that is active at dusk and in the dark. Whatever is still not caught on the way back leaves the eye again, and that is the shine that the driver sees.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 이런 이유로 많은 학교가 이제 학생들에게 시간을 관리하는 법을 가르친다. [글] 많은 학생이 시간이 결코 충분하지 않다고 느낀다. 그들은 학교에서 학원으로 서둘러 가고 저녁 나머지는 숙제를 하며 보낸다. 그 결과 쉬거나 취미를 즐길 시간이 거의 없다. 교사들은 하루를 신중히 계획하면 학생들이 시간을 더 잘 쓸 수 있다고 말한다. 일정표를 쓰는 학생은 숙제를 더 일찍 끝내고 스트레스를 덜 받는다.",
-    "why": "시간 부족의 문제와 계획의 도움을 설명한 뒤 'For this reason'으로 학교의 교육이 이어지고, 다음 문장이 그 효과를 말하므로 ⑤에 들어갑니다.",
+    "translation": "[주어진 문장] 그러므로 감지 세포를 잡히지 않고 지나간 빛은 그것에 부딪혀 되튀고, 감지될 두 번째 기회를 얻는다. [글] 밤에 시골길을 달리면 길가에서 빛나는 밝은 점 둘을 볼 수 있는데, 알고 보면 고양이의 것이다. 그 동물이 스스로 빛을 내는 것은 아니다. 눈마다 뒤쪽에는 빛을 잡아 뇌에 신호를 보내는 감지 세포가 있다. 그러나 모든 빛이 잡히는 것은 아니고 일부는 빠져나간다. 감지 세포 뒤에 고양이는 층이 하나 더 있다. 이 층은 작은 결정으로 빽빽해 거울과 아주 비슷하게 작용한다. 이것은 빛이 아주 적을 때 보는 데 도움이 되며, 해 질 녘과 어둠 속에서 활동하는 사냥꾼에게 쓸모 있다. 돌아가는 길에도 잡히지 않은 것은 다시 눈을 빠져나가는데, 그것이 운전자가 보는 빛남이다.",
+    "why": "'strikes it'의 it은 거울처럼 작용하는 층이고 'therefore'는 그 결과이므로, 층의 성질을 말한 뒤인 ⑤입니다.",
     "optionNotes": [
-      "'this reason'이 가리킬 이유가 아직 없습니다.",
-      "문제를 나열하는 도중이라 이릅니다.",
-      "결과를 설명하는 문장 앞이라 이유가 부족합니다.",
-      "계획의 도움 설명 직전이라 이유가 모두 나오지 않았습니다.",
-      "정답. 이유 뒤에 학교의 교육이 오고 효과가 이어집니다."
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "정답. 앞뒤 문장과 이어집니다."
     ],
-    "trap": "④ 뒤에 놓아도 그럴듯하지만 다음 문장이 교육의 효과여야 합니다.",
-    "tip": "For this reason은 이유가 모두 제시된 직후에 놓입니다."
+    "trap": "④ 자리는 층이 거울처럼 작용한다는 설명 전이라 빛이 되튀는 까닭이 없습니다.",
+    "tip": "'therefore'의 원인이 되는 문장을 찾으세요."
   },
   {
     "id": "m2b-28-39",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nA robin's song, for example, sounds very different from that of a sparrow.\n\n[글]\n( ① ) Bird watchers can recognize many birds by their songs alone, even when they cannot see them. ( ② ) Each species has a unique song that is different from those of other species. ( ③ ) Some birds also sing different songs at different times of the day. ( ④ ) In the early morning, males sing loudly to protect their territory. ( ⑤ ) In the evening, their songs become softer and shorter.",
+    "passage": "[주어진 문장]\nSalt dissolved in this thin layer gets in the way of that return.\n\n[글]\nBefore a snowstorm, trucks in many cities spread salt on the roads. The salt does not warm the road at all, so its effect can seem puzzling. ( ① ) The explanation begins with the surface of ice, which usually carries an extremely thin film of liquid water. ( ② ) At that surface, tiny particles are all the time leaving the ice to join the water and leaving the water to join the ice. ( ③ ) Particles still escape from the ice as before, but fewer of them can find their way back, so the ice gradually melts. ( ④ ) The result is that salty water stays liquid at temperatures where pure water would freeze. ( ⑤ ) There are limits, however. When the air is extremely cold, ordinary salt works very slowly or not at all, and road crews may spread sand instead, which melts nothing but gives tires something to grip.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "[주어진 문장] 예를 들어 울새의 노래는 참새의 노래와 매우 다르게 들린다. [글] 새 관찰자는 새가 보이지 않을 때에도 노래만으로 많은 새를 알아볼 수 있다. 각 종은 다른 종과 구별되는 고유한 노래를 가진다. 일부 새는 하루 중 시간대에 따라 다른 노래를 부르기도 한다. 이른 아침 수컷은 자기 영역을 지키려고 크게 노래한다. 저녁에는 노래가 더 부드럽고 짧아진다.",
-    "why": "각 종의 고유한 노래를 설명한 문장 뒤에 'for example'로 구체적 비교가 이어지고, 다음 문장이 'also'로 다른 사실을 더하므로 ③에 들어갑니다.",
+    "translation": "[주어진 문장] 이 얇은 층에 녹은 소금은 그 돌아감을 방해한다. [글] 눈보라가 오기 전에 많은 도시의 트럭이 도로에 소금을 뿌린다. 소금은 도로를 전혀 데우지 않으므로 그 효과가 알쏭달쏭해 보일 수 있다. 설명은 얼음 표면에서 시작하는데, 거기에는 대개 아주 얇은 액체 물의 막이 있다. 그 표면에서는 작은 알갱이가 끊임없이 얼음을 떠나 물에 합류하고, 물을 떠나 얼음에 합류한다. 알갱이는 전처럼 얼음에서 빠져나가지만 돌아갈 길을 찾는 것은 적어져 얼음이 차츰 녹는다. 결과적으로 소금물은 순수한 물이 얼 온도에서도 액체로 남는다. 그러나 한계가 있다. 공기가 극히 차면 보통 소금은 아주 느리게 작용하거나 전혀 작용하지 않아, 도로 작업자는 대신 모래를 뿌리기도 한다. 모래는 아무것도 녹이지 않지만 타이어에 붙잡을 것을 준다.",
+    "why": "'that return'은 물을 떠나 얼음에 합류하는 움직임을 받고, 뒤의 'fewer of them can find their way back'이 주어진 문장의 결과이므로 ③입니다.",
     "optionNotes": [
-      "'for example'의 앞 진술이 아직 없습니다.",
-      "고유한 노래를 설명하기 전이라 이릅니다.",
-      "정답. 고유한 노래 뒤에 예시가 오고 'also'로 이어집니다.",
-      "시간대별 노래를 설명하는 도중에 끼면 어색합니다.",
-      "저녁 노래 설명 뒤에 오면 흐름이 맞지 않습니다."
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "정답. 앞뒤 문장과 이어집니다.",
+      "이미 다음 내용으로 넘어간 뒤라 늦습니다.",
+      "이미 다음 내용으로 넘어간 뒤라 늦습니다."
     ],
-    "trap": "④⑤는 시간대별 노래 설명이므로 종 간 비교 예시가 들어갈 수 없습니다.",
-    "tip": "for example은 일반적 진술 직후에 놓입니다."
+    "trap": "② 자리에는 돌아가는 움직임이 아직 설명되지 않았습니다.",
+    "tip": "'that return'이 가리키는 말을 찾으세요."
   },
   {
     "id": "m2b-28-40",
     "level": "m2",
     "set": "mock-28",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A school in a rural town started a breakfast program because many students came to class hungry. Every morning, volunteers served bread, milk, and fruit in the cafeteria for free. After three months, teachers noticed that students were more active in class and paid better attention. Attendance also improved, and the number of students visiting the nurse because of stomachaches decreased. Parents were grateful, and local shops began to donate food. The school decided to continue the program next year.\n\n▶ A free (A) program helped students concentrate and (B) school more regularly.",
+    "passage": "A line has formed at a library photocopier. Someone walks up and asks to go first. In a study led by the psychologist Ellen Langer, researchers tried different ways of putting this request. Some simply asked, \"May I use the machine?\" Others added a real reason: \"because I'm in a rush.\" A third group added words that sounded like a reason but explained nothing: \"because I have to make copies.\" When the request was for only five pages, about six in ten people agreed to the plain version, while more than nine in ten agreed when either kind of reason was added. The empty reason worked almost as well as the real one. When the request was for twenty pages, however, the empty reason lost its power and did little better than no reason at all. It appears that when little is at stake, people often respond to the form of a request without examining its content.\n▶ For a (A) favor, simply giving something that sounds like a (B) can make people agree, even if it explains nothing.",
     "options": [
-      "(A) music — (B) skip",
-      "(A) sports — (B) leave",
-      "(A) gift — (B) forget",
-      "(A) breakfast — (B) attend",
-      "(A) uniform — (B) avoid"
+      "(A) large — (B) promise",
+      "(A) secret — (B) threat",
+      "(A) paid — (B) joke",
+      "(A) small — (B) reason",
+      "(A) small — (B) question"
     ],
     "answer": 3,
-    "translation": "한 시골 마을의 학교는 많은 학생이 배고픈 채 등교해서 아침 식사 프로그램을 시작했다. 날마다 아침 자원봉사자들이 급식실에서 빵, 우유, 과일을 무료로 제공했다. 석 달 뒤 교사들은 학생들이 수업에서 더 활동적이고 주의를 더 잘 기울인다는 것을 알아챘다. 출석도 좋아졌고 배탈로 보건실을 찾는 학생 수도 줄었다. 학부모들은 고마워했고 지역 가게들이 음식을 기부하기 시작했다. 학교는 다음 해에도 이 프로그램을 계속하기로 했다. ▶ 무료 (A) 프로그램은 학생들이 집중하고 더 규칙적으로 학교에 (B)하도록 도왔다.",
-    "why": "무료 아침 식사 프로그램으로 집중력이 좋아지고 출석이 개선되었으므로 (A)는 breakfast, (B)는 attend입니다.",
+    "translation": "도서관 복사기 앞에 줄이 섰다. 누가 다가와 먼저 써도 되느냐고 묻는다. 심리학자 엘런 랭어가 이끈 연구에서 연구자들은 이 부탁을 여러 방식으로 해 보았다. 어떤 이는 그냥 \"복사기를 써도 될까요?\"라고 물었다. 다른 이는 \"급해서요\"라는 진짜 이유를 붙였다. 세 번째 집단은 이유처럼 들리지만 아무것도 설명하지 않는 \"복사를 해야 해서요\"를 붙였다. 겨우 다섯 장을 부탁할 때, 맨 부탁에는 열에 여섯쯤이 응했고, 어느 쪽 이유든 붙이면 열에 아홉 넘게 응했다. 빈 이유는 진짜 이유만큼이나 통했다. 그러나 스무 장을 부탁할 때는 빈 이유가 힘을 잃어 이유가 없는 것보다 별로 낫지 않았다. 걸린 것이 적을 때 사람은 내용을 살피지 않고 부탁의 형식에 반응하는 듯하다. ▶ 작은 부탁에는, 아무것도 설명하지 않아도 이유처럼 들리는 말을 붙이면 사람이 응하게 할 수 있다.",
+    "why": "다섯 장처럼 작은 부탁에서만 빈 이유가 통했으므로 ④입니다.",
     "optionNotes": [
-      "music과 skip은 글에 나오지 않습니다.",
-      "sports와 leave는 글에 나오지 않습니다.",
-      "gift와 forget은 글에 나오지 않습니다.",
-      "정답. 아침 식사가 집중과 출석을 도왔습니다.",
-      "uniform과 avoid는 글에 나오지 않습니다."
+      "큰 부탁에서는 빈 이유가 힘을 잃었습니다.",
+      "비밀이나 위협이 아닙니다.",
+      "돈이나 농담이 아닙니다.",
+      "정답. 작은 부탁, 이유처럼 들리는 말입니다.",
+      "(B)는 이유처럼 들리는 말입니다."
     ],
-    "trap": "학부모와 가게의 기부를 프로그램의 목적으로 착각하지 마세요.",
-    "tip": "요약문은 제도(무료 아침)와 결과(집중, 출석)를 짝지으세요."
+    "trap": "(A)만 맞는 '(A) small — (B) question'에 주의하세요.",
+    "tip": "'When the request was for only five pages'와 'twenty pages'를 비교하세요."
   }
 ]
