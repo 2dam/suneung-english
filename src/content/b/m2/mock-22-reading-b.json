@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThat is why catching a small ball becomes noticeably harder when one of your eyes is covered.\n\n[글]\nWhy do we have two eyes when a single one is enough to see? ( ① ) Try holding a finger in front of your face and closing one eye and then the other. Keep your finger still and look past it at something on the far side of the room. ( ② ) The finger seems to jump from side to side against the wall behind it. ( ③ ) Because your eyes are a few centimeters apart, each of them receives a slightly different picture of the same scene. The difference is large for objects that are close to you and very small for objects far away. ( ④ ) Your brain compares the two pictures and uses the difference between them to judge how far away things are. ( ⑤ ) Even so, one eye is not helpless, since it can still use clues such as size and shadows to guess distance. People who see with only one eye often learn to move their heads a little to gather more information.",
+    "passage": "[주어진 문장]\nOnce the two water levels are equal, the upper gate can be opened and the boat can sail on.\n\n[글]\nA boat cannot climb a hill, yet some canals carry ships over land that is much higher than the sea. They manage this with a lock, which is a short section of canal with a gate at each end. ( ① ) Suppose a boat wants to go up. It first enters the lock from the lower side, and the gate behind it is closed. ( ② ) Now the boat sits in a kind of long box filled with water. ( ③ ) Workers then open small gaps that let water from the higher part of the canal flow in. ( ④ ) As the lock fills, the boat rises slowly with the water, without needing any engine to lift it. ( ⑤ ) To go down, the same steps are simply done in the opposite order, and water is let out instead of in. A series of several locks can raise a ship step by step over high ground.",
     "options": [
       "①",
       "②",
@@ -277,17 +277,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 그래서 한쪽 눈을 가리면 작은 공 잡기가 눈에 띄게 어려워진다. [글] 하나만 있어도 보는데 왜 눈이 둘일까? 얼굴 앞에 손가락을 들고 한 눈씩 번갈아 감아 보라. 손가락은 가만히 두고 그 너머 방 건너편의 것을 보라. 손가락이 뒤의 벽에 대해 좌우로 뛰는 것 같다. 두 눈은 몇 센티미터 떨어져 있어 각각 같은 장면의 조금 다른 그림을 받는다. 그 차이는 가까운 물체에서는 크고 먼 물체에서는 아주 작다. 뇌는 두 그림을 비교해 그 차이로 물건이 얼마나 먼지 판단한다. 그렇다 해도 눈 하나가 속수무책은 아닌데, 크기와 그림자 같은 단서로 거리를 짐작할 수 있기 때문이다. 한 눈으로만 보는 사람은 흔히 정보를 더 모으려고 머리를 조금 움직이는 법을 익힌다.",
-    "why": "거리 판단 원리를 말한 뒤 결과를 들고, 'Even so'로 한 눈의 보완을 말하므로 ⑤입니다.",
+    "translation": "[주어진 문장] 두 수면의 높이가 같아지면 위쪽 문을 열 수 있고 배는 계속 나아갈 수 있다. [글] 배는 언덕을 오를 수 없지만 어떤 운하는 바다보다 훨씬 높은 땅 위로 배를 나른다. 갑문 덕분인데, 갑문은 양 끝에 문이 있는 짧은 운하 구간이다. 배가 올라가려 한다고 하자. 먼저 아래쪽에서 갑문으로 들어가고 뒤의 문이 닫힌다. 이제 배는 물이 담긴 긴 상자 같은 곳에 있다. 그러면 작업자가 작은 구멍을 열어 운하의 높은 쪽 물이 흘러들게 한다. 갑문이 차면 배는 어떤 기관으로 들어 올릴 필요 없이 물과 함께 천천히 올라간다. 내려갈 때는 같은 단계를 반대 순서로 하고 물을 넣는 대신 뺀다. 여러 갑문을 이으면 배를 높은 땅 위로 한 단계씩 올릴 수 있다.",
+    "why": "'the two water levels are equal'은 물이 차서 배가 올라온 뒤의 일이고, 이어지는 'To go down'은 올라가는 과정이 끝난 뒤이므로 ⑤입니다.",
     "optionNotes": [
-      "원리가 아직 나오지 않았습니다.",
-      "실험 결과를 말하기 전입니다.",
-      "그림 차이를 말하기 전입니다.",
-      "거리 판단을 말하기 전이라 'That is why'가 이어지지 않습니다.",
-      "정답. 원리 → 결과 → 한 눈의 보완입니다."
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "필요한 내용이 아직 나오기 전이라 이릅니다.",
+      "정답. 앞뒤 문장과 이어집니다."
     ],
-    "trap": "③은 손가락 실험 직후라 거리 판단과 연결되지 않습니다.",
-    "tip": "'That is why'의 That이 받을 원리를 찾으세요."
+    "trap": "물이 흘러들기 시작한 직후에는 아직 수면이 같아지지 않았습니다.",
+    "tip": "올라가는 과정을 순서대로 그려 보고, 마지막 단계를 찾으세요."
   },
   {
     "id": "m2b-22-39",
