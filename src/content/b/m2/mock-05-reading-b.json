@@ -7,7 +7,7 @@
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Tardigrades, also known as water bears, are microscopic animals that are less than a millimeter long. They live almost everywhere, from mountain moss to the bottom of the ocean, and they are famous for {1|surviving} conditions that would kill nearly any other creature. When their environment dries out, they shrink into a tiny dry ball called a tun and {2|stop} almost all of their metabolism. In this state, they can survive temperatures from near absolute zero to well above the boiling point of water, and doses of radiation that would be deadly {3|to} humans. Scientists have even exposed tardigrades to the vacuum of outer space, and many of them revived after they were returned to Earth. Researchers believe that a special protein, {4|which} protects their DNA from damage, is partly responsible. Because the protein may someday help to protect astronauts or to preserve medicines without refrigeration, the animal that once seemed useless has become an object {5|of which} scientists study with great interest.",
+    "passage": "Among most animals that care for their young, it is the mother who carries them before they are born. The seahorse does things the other way round. The male has a pouch on the front of his body, and it is into this pouch {1|that} the female places her eggs. There he fertilizes them, and for the next few weeks he carries them wherever he goes. The pouch is far more than a simple bag. Its lining supplies oxygen to the developing young and helps {2|to control} the saltiness of the fluid around them, gradually making it more like seawater. This prepares them for the world outside. When the time comes, the father bends and stretches his body, sometimes for hours, {3|until} dozens or even hundreds of tiny seahorses are pushed out. They receive no further care and must find food {4|on their own} at once. Few of them survive to become adults, which may explain why the parents produce so {5|much}.",
     "options": [
       "①",
       "②",
@@ -16,17 +16,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "물곰이라고도 하는 완보동물은 길이가 1밀리미터도 안 되는 미세한 동물이다. 이들은 산의 이끼부터 바다 밑바닥까지 거의 모든 곳에 살며, 거의 다른 어떤 생물이라도 죽일 조건에서 살아남는 것으로 유명하다. 환경이 마르면 그들은 튠이라는 작은 마른 공으로 오그라들어 신진대사를 거의 멈춘다. 이 상태에서 그들은 절대 영도에 가까운 온도부터 물의 끓는점보다 훨씬 높은 온도까지, 그리고 사람에게는 치명적일 방사선 양에서도 살아남을 수 있다. 과학자들은 심지어 완보동물을 우주의 진공에 노출했고 많은 개체가 지구로 돌아온 뒤 되살아났다. 연구자들은 DNA를 손상에서 보호하는 특별한 단백질이 부분적으로 그 원인이라고 믿는다. 그 단백질이 언젠가 우주 비행사를 보호하거나 냉장 없이 의약품을 보존하는 데 도움이 될 수 있으므로 한때 쓸모없어 보이던 이 동물은 과학자들이 큰 관심으로 연구하는 대상이 되었다.",
-    "why": "'전치사 + 관계대명사' 뒤에는 빠진 성분이 없는 완전한 절이 와야 합니다. 여기서는 study의 목적어가 빠져 있으므로 of which가 아니라 which(that)여야 합니다.",
+    "translation": "새끼를 돌보는 대부분의 동물에서는 태어나기 전의 새끼를 품는 쪽이 어미이다. 해마는 반대로 한다. 수컷은 몸 앞쪽에 주머니가 있고, 암컷이 알을 넣는 곳이 바로 이 주머니이다. 수컷은 거기서 알을 수정시키고 다음 몇 주 동안 어디를 가든 지니고 다닌다. 주머니는 단순한 자루보다 훨씬 대단하다. 안벽은 자라는 새끼에게 산소를 대 주고, 주변 액체의 짠 정도를 조절하며 점차 바닷물에 가깝게 만든다. 이것이 바깥세상을 준비시킨다. 때가 되면 아비는 때때로 몇 시간 동안 몸을 굽혔다 폈다 하여 수십에서 수백 마리의 작은 해마를 밀어낸다. 새끼는 더 이상의 보살핌을 받지 않고 곧바로 스스로 먹이를 찾아야 한다. 어른까지 살아남는 것은 적은데, 이것이 부모가 그렇게 많이 낳는 까닭을 설명할지 모른다.",
+    "why": "낳는 대상은 셀 수 있는 새끼들이므로 ⑤ much는 many여야 합니다.",
     "optionNotes": [
-      "전치사 for 뒤의 동명사 surviving입니다.",
-      "주어 they에 이어지는 shrink와 병렬되는 stop입니다.",
-      "deadly to humans의 전치사 to입니다.",
-      "a special protein을 보충 설명하는 계속적 용법의 which입니다.",
-      "정답(틀린 것). 'scientists study ~'에 목적어가 없으므로 which(that)여야 합니다."
+      "it is ~ that 강조 구문의 that은 맞습니다.",
+      "helps 뒤의 to부정사는 맞습니다.",
+      "결과까지의 시간을 나타내는 until은 맞습니다.",
+      "'스스로'를 뜻하는 on their own은 맞습니다.",
+      "정답. 셀 수 있는 새끼를 가리키므로 so much는 so many여야 합니다."
     ],
-    "trap": "'an object of'만 보고 of which가 맞다고 넘기기 쉽습니다. 뒤 절에서 study의 목적어가 빠졌는지 확인해야 합니다.",
-    "tip": "관계절은 안에서 빠진 성분(목적어)이 있는지 확인해 관계대명사의 형태를 정하세요."
+    "trap": "'so ~' 뒤에서 빠진 명사가 무엇인지 확인하지 않으면 놓칩니다.",
+    "tip": "수량 형용사는 가리키는 명사가 셀 수 있는지 확인하세요."
   },
   {
     "id": "m2b-05-30",
