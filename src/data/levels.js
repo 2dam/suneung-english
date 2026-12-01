@@ -2,10 +2,10 @@
 //
 // 코스
 //   a  A코스: 기본. 수능 형식에 익숙해지는 것이 목표. (현재 제작 중)
-//   b  B코스: 심화. 같은 형식에서 지문·어휘·추론 난도를 한 단계 높인다. (A코스 완성 후 제작)
+//   b  B코스: 심화. 같은 형식에서 지문·어휘·추론 난도를 한 단계 높인다. (중2·중3 30회씩 공개, 중1은 제작 전)
 export const COURSES = [
   { id: 'a', name: 'A코스', desc: '기본 · 수능 형식에 익숙해지기', ready: true },
-  { id: 'b', name: 'B코스', desc: '심화 · 더 긴 지문과 어려운 추론', ready: false },
+  { id: 'b', name: 'B코스', desc: '심화 · 더 긴 지문과 어려운 추론', ready: true },
 ]
 
 export const getCourse = (id) => COURSES.find((course) => course.id === id) || COURSES[0]
