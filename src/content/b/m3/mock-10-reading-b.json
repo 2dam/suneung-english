@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThis difference in speed is what makes a warning possible.\n\n[글]\n( ① ) A great earthquake under the sea can lift part of the ocean floor within seconds and push up the water above it. This disturbance spreads outward in every direction. ( ② ) The result is a tsunami, a series of waves that crosses the deep ocean about as fast as a passenger jet, although it may be hardly noticeable to a ship. As the waves reach shallow water, they slow down and grow much taller. ( ③ ) The shaking of the quake, however, travels through the solid Earth many times faster than the water waves do. ( ④ ) Instruments detect the quake within minutes, and sensors on the seabed and at sea then check whether large waves have actually formed. Only then can officials send reliable alerts to the places that lie in the path of the waves. ( ⑤ ) Coasts far away may gain hours to move people to higher ground, but towns near the source have very little time and should leave as soon as they feel strong shaking.",
+    "passage": "[주어진 문장]\nBecause the animals are so light, they can walk across such a field without setting anything off.\n\n[글]\nLong after a war has ended, buried landmines can make farmland too dangerous to use. Families may know that a field is rich and still be unable to plant it. ( ① ) Searching with metal detectors is slow, since every nail and scrap of old wire makes the machine sound and must be checked by hand. ( ② ) An organization called APOPO trains African giant pouched rats to help with the work. ( ③ ) The rats have an excellent sense of smell and learn to scratch the ground when they detect the scent of explosive, ignoring ordinary metal. ( ④ ) A rat can therefore examine in a short time an area that would take a person with a detector far longer. ( ⑤ ) People then carefully remove what the animals have found. The rats are not harmed in the work, and when they grow old they are allowed to retire.",
     "options": [
       "①",
       "②",
@@ -277,17 +277,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 이 속도 차이가 경보를 가능하게 한다. [글] 바다 밑의 큰 지진은 몇 초 만에 해저 일부를 들어 올리고 그 위의 물을 밀어 올릴 수 있다. 이 교란은 모든 방향으로 퍼져 나간다. 그 결과가 지진 해일인데, 배에서는 거의 알아채기 어려울 수 있지만 여객기만큼 빠르게 깊은 바다를 건너는 일련의 파도이다. 파도는 얕은 물에 닿으면 느려지고 훨씬 높아진다. 그러나 지진의 흔들림은 물결보다 몇 배 빠르게 단단한 지구를 통해 이동한다. 계측기는 몇 분 안에 지진을 감지하고, 해저와 바다의 감지기가 큰 파도가 실제로 생겼는지 확인한다. 그제야 당국은 파도의 경로에 놓인 곳에 믿을 만한 경보를 보낼 수 있다. 먼 해안은 사람들을 높은 곳으로 옮길 몇 시간을 벌 수 있지만 진원 가까운 마을은 시간이 거의 없어 강한 흔들림을 느끼자마자 떠나야 한다.",
-    "why": "해일 속도(②)와 지진파 속도(③) 비교 뒤에 '이 속도 차이'가 오고 감지 과정이 이어지므로 ④입니다.",
+    "translation": "[주어진 문장] 이 동물은 아주 가볍기 때문에 아무것도 터뜨리지 않고 그런 밭을 가로질러 걸을 수 있다. [글] 전쟁이 끝난 지 오래 지나도 묻힌 지뢰는 농지를 쓰기에 너무 위험하게 만들 수 있다. 가족들은 밭이 비옥한 줄 알면서도 심지 못할 수 있다. 금속 탐지기로 찾는 일은 느린데, 못과 낡은 철사 조각마다 기계가 울려 손으로 확인해야 하기 때문이다. APOPO라는 단체는 이 일을 돕도록 아프리카 큰볼주머니쥐를 훈련한다. 이 쥐는 후각이 뛰어나 폭약 냄새를 맡으면 땅을 긁고 보통의 금속은 무시하는 법을 배운다. 그래서 쥐는 탐지기를 든 사람이 훨씬 오래 걸릴 넓이를 짧은 시간에 살필 수 있다. 그런 다음 사람이 동물이 찾은 것을 조심스럽게 제거한다. 쥐는 이 일에서 다치지 않으며 늙으면 은퇴한다.",
+    "why": "쥐의 후각을 말한 뒤 가벼워 안전하게 걷는다고 하고, 'therefore'로 짧은 시간에 넓게 살핀다는 결과가 이어지므로 ④입니다.",
     "optionNotes": [
-      "비교할 속도가 없습니다.",
-      "해일 속도도 아직 나오지 않았습니다.",
-      "지진파 속도가 나오기 전이라 'difference'가 없습니다.",
-      "정답. 두 속도를 말한 직후입니다.",
-      "감지 설명 뒤에는 늦습니다."
+      "쥐가 소개되기 전입니다.",
+      "금속 탐지기의 문제를 말하는 중입니다.",
+      "쥐의 후각과 신호를 말하기 전입니다.",
+      "정답. 냄새를 맡는 능력 뒤에 가벼워서 안전하다는 점이 오고, 'therefore'로 빠른 조사가 이어집니다.",
+      "속도의 결과를 이미 말한 뒤입니다."
     ],
-    "trap": "②에서 속도가 언급되지만 '차이'는 두 속도가 모두 나와야 합니다.",
-    "tip": "'This difference'가 가리키는 두 대상이 앞에 모두 있는지 확인하세요."
+    "trap": "쥐를 소개하자마자 넣으면 신호를 내는 능력 설명이 뒤로 밀립니다.",
+    "tip": "'such a field'와 뒤의 'therefore'를 함께 확인하세요."
   },
   {
     "id": "m3b-10-39",
