@@ -179,6 +179,14 @@ for (const q of questions) {
     }
   }
 
+  // 단락 표시는 (A)(B)(C) 순으로 인쇄해야 한다. 앱은 줄 순서대로 보여 주므로, 뒤섞어 쓰면 인쇄 순서가 정답이 된다
+  if (q.passage) {
+    const labels = [...q.passage.matchAll(/^\s*\(([A-D])\)/gm)].map((m) => m[1]).join('')
+    if (labels.length >= 3 && labels !== 'ABCD'.slice(0, labels.length)) {
+      err(id, `단락이 (A)부터 차례로 인쇄되지 않았습니다(${labels})`)
+    }
+  }
+
   // 지문/대본 중복 (같은 group이면 공유 허용)
   const text = info.section === 'listening' ? (q.script || []).map((l) => l.text).join(' ') : q.passage || ''
   if (text) {
