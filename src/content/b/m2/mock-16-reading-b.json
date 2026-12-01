@@ -7,7 +7,7 @@
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Why does February sometimes have twenty-nine days? The answer lies in the fact {1|that} the Earth does not take a whole number of days to go around the sun. One trip lasts about 365 days and a quarter. If every year {2|had been counted} as exactly 365 days from now on, the calendar would slowly drift away from the seasons. After a few centuries, dates that now fall in summer would arrive in autumn. Adding one day every four years makes up for most of the difference. This was the rule {3|introduced} under Julius Caesar. It was slightly too generous, however, because the extra time is a little less than a quarter of a day. By the sixteenth century the error had grown to about ten days. A new rule was therefore adopted, {4|according to which} years ending in two zeros are not leap years unless they can be divided by 400. The system is not perfect, but it is accurate enough {5|to last} for thousands of years before another day needs to be adjusted.",
+    "passage": "Open an old book and you may notice a sweet, slightly musty smell that new books do not have. It is not simply dust. Paper is made largely from plant fibers, {1|which} contain substances called cellulose and lignin. Over the years these materials slowly {2|breaks} down, reacting with oxygen and moisture in the air. As they do so, they release many kinds of small molecules that drift into our noses. Some of these smell like vanilla or almonds, {3|while} others are sharp or sour. The mixture depends on how the paper was made and where the book {4|has been kept}. Cheap paper with a great deal of lignin tends to turn yellow quickly, especially in sunlight. Researchers have studied these odors with sensitive instruments, hoping to judge the condition of old documents without {5|damaging} them. A librarian cannot cut a piece from every rare page, but the air around it carries information for free. The smell that many readers love is therefore, in a sense, the scent of a book slowly growing old.",
     "options": [
       "①",
       "②",
@@ -16,17 +16,17 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "2월은 왜 가끔 29일일까? 답은 지구가 태양을 도는 데 날수가 딱 떨어지지 않는다는 사실에 있다. 한 바퀴는 약 365일과 4분의 1이다. 이제부터 모든 해를 정확히 365일로 센다면 달력은 계절에서 서서히 벗어날 것이다. 몇 세기 뒤에는 지금 여름인 날짜가 가을에 올 것이다. 4년마다 하루를 더하면 차이의 대부분이 메워진다. 이것이 율리우스 카이사르 때 도입된 규칙이었다. 그러나 남는 시간이 4분의 1일보다 조금 적어 약간 후했다. 16세기에는 오차가 약 10일로 커졌다. 그래서 새 규칙이 채택되었는데, 그에 따르면 00으로 끝나는 해는 400으로 나뉘지 않으면 윤년이 아니다. 이 체계는 완벽하지 않지만 하루를 더 조정해야 하기까지 수천 년 갈 만큼 정확하다.",
-    "why": "현재나 미래의 일을 가정하는 가정법 과거이므로 had been counted가 아니라 were counted여야 합니다(주절 would slowly drift).",
+    "translation": "오래된 책을 펼치면 새 책에는 없는 달콤하고 약간 퀴퀴한 냄새를 느낄 수 있다. 단순한 먼지 냄새가 아니다. 종이는 주로 식물 섬유로 만들며 셀룰로스와 리그닌이라는 물질이 들어 있다. 해가 지나면 이 물질들은 공기 중의 산소와 수분에 반응하며 천천히 분해된다. 그러면서 여러 종류의 작은 분자를 내놓고 그것이 코로 떠온다. 일부는 바닐라나 아몬드 같은 냄새가 나고, 다른 것은 톡 쏘거나 시다. 그 조합은 종이를 어떻게 만들었고 책을 어디에 두었는지에 달려 있다. 리그닌이 많은 값싼 종이는 특히 햇빛 속에서 빨리 누레지는 편이다. 연구자들은 오래된 문서를 상하게 하지 않고 상태를 판단하기를 바라며 민감한 기구로 이 냄새를 연구해 왔다. 사서는 희귀한 쪽마다 조각을 잘라 낼 수 없지만, 그 주변 공기는 공짜로 정보를 실어 나른다. 그러므로 많은 독자가 좋아하는 그 냄새는 어떤 의미에서 책이 천천히 늙어 가며 풍기는 향이다.",
+    "why": "주어 these materials가 복수이므로 ② breaks는 break여야 합니다.",
     "optionNotes": [
-      "the fact와 동격인 접속사 that입니다.",
-      "정답(틀린 것). 주절이 would drift이므로 were counted여야 합니다.",
-      "the rule을 꾸미는 과거분사입니다.",
-      "'그에 따르면'의 전치사 + 관계대명사입니다.",
-      "enough + to부정사입니다."
+      "plant fibers를 받는 계속적 용법의 which는 맞습니다.",
+      "정답. 주어 these materials가 복수이므로 breaks는 break여야 합니다.",
+      "대조를 이끄는 접속사 while은 맞습니다.",
+      "지금까지 보관되어 온 상태를 말하는 현재완료 수동태는 맞습니다.",
+      "without 뒤의 동명사 damaging은 맞습니다."
     ],
-    "trap": "'had been'은 과거 사실의 반대일 때 쓰며 이때 주절은 would have p.p.입니다.",
-    "tip": "가정법은 if절과 주절의 시제를 짝지어 확인하세요."
+    "trap": "'Over the years'의 years에 끌리지 말고 동사의 주어를 찾으세요.",
+    "tip": "부사구를 괄호로 묶고 주어와 동사의 수를 맞춰 보세요."
   },
   {
     "id": "m2b-16-30",
