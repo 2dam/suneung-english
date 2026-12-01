@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Many cities have begun to remove highways that once seemed essential. The idea sounds {1|strange}, because we assume that fewer roads must mean worse traffic. Yet studies of such removals have often found that the expected chaos does not occur. Part of the traffic simply {2|increases}: some drivers choose other routes, some travel at different times, some switch to buses or bicycles, and some trips are no longer made at all. This is the reverse of a well-known effect, in which new roads {3|attract} new drivers until they are as crowded as before. Meanwhile, the land that the highway occupied can be used for parks, housing, and shops, and neighborhoods that had been cut in two are {4|joined} again. Removal is not a cure for every city, and it works best where other ways of travel are available. Still, the evidence challenges the {5|assumption} that the only answer to crowded roads is to build more of them.",
+    "passage": "For much of the twentieth century, most players in the great orchestras of the world were men, and many conductors insisted that this simply reflected who played best. Some orchestras then changed the way in which they held auditions. Candidates performed behind a screen, so that the judges could hear the music but could not {1|see} the player. Names were replaced by numbers. In some halls a carpet was laid on the floor, because the sound of high heels could {2|conceal} who was walking out. Over the following decades the share of women in these orchestras rose considerably. Researchers who studied the records concluded that the screen was one of the reasons, although they noted that the size of the effect was {3|uncertain} and other changes in society were at work too. The judges had not necessarily intended to be unfair. Expectations about what a fine musician looks like can enter a judgment without being {4|noticed}. A screen does not make the listeners better people. It simply {5|removes} information that has nothing to do with the music, leaving them to judge what they claim to be judging.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "많은 도시가 한때 필수적으로 보이던 고속 도로를 철거하기 시작했다. 우리는 도로가 줄면 교통이 나빠진다고 가정하므로 그 생각은 이상하게 들린다. 그러나 그런 철거에 대한 연구는 예상한 혼란이 일어나지 않는 경우가 많음을 발견했다. 교통의 일부는 그냥 늘어난다. 일부 운전자는 다른 길을 택하고, 일부는 다른 시간에 다니며, 일부는 버스나 자전거로 바꾸고, 어떤 이동은 아예 하지 않게 된다. 이는 새 도로가 이전만큼 붐빌 때까지 새 운전자를 끌어들이는 잘 알려진 효과의 반대이다. 한편 고속 도로가 차지하던 땅은 공원, 주택, 상점으로 쓸 수 있고 둘로 갈라졌던 동네가 다시 이어진다. 철거가 모든 도시의 해법은 아니며 다른 이동 수단이 있는 곳에서 가장 잘 통한다. 그래도 증거는 붐비는 도로의 유일한 답이 도로를 더 짓는 것이라는 가정에 도전한다.",
-    "why": "교통의 일부가 다른 길·시간·수단으로 옮겨 가거나 사라진다고 했으므로 increases가 아니라 '사라진다(disappears)'여야 합니다.",
+    "translation": "20세기의 상당 기간 동안 세계의 큰 관현악단 단원 대부분은 남성이었고, 많은 지휘자는 이것이 그저 누가 가장 잘 연주하는지를 반영한다고 주장했다. 그 뒤 일부 악단은 오디션 방식을 바꾸었다. 지원자는 가림막 뒤에서 연주해, 심사자는 음악은 듣지만 연주자를 볼 수 없었다. 이름은 번호로 바꾸었다. 어떤 연주장에는 바닥에 카펫을 깔았는데, 높은 구두 소리가 누가 걸어 나오는지 드러낼 수 있었기 때문이다. 이후 수십 년 동안 이 악단들의 여성 비율은 상당히 올랐다. 기록을 연구한 사람들은 가림막이 이유 중 하나라고 결론지었지만, 효과의 크기는 불확실하고 사회의 다른 변화도 작용했다고 덧붙였다. 심사자들이 반드시 불공정하려 한 것은 아니었다. 훌륭한 음악가가 어떻게 생겼는지에 대한 기대는 알아채지 못한 채 판단에 들어올 수 있다. 가림막은 듣는 이를 더 나은 사람으로 만들지 않는다. 음악과 상관없는 정보를 없애, 판단한다고 말하는 것을 판단하게 할 뿐이다.",
+    "why": "카펫을 깐 것은 구두 소리가 성별을 알려 주지 않게 하려는 것이므로 ② conceal은 reveal이어야 합니다.",
     "optionNotes": [
-      "직관에 어긋나 '이상하게' 들린다는 strange입니다.",
-      "정답(부적절). 뒤의 설명은 교통이 줄어든다는 내용입니다.",
-      "새 도로가 운전자를 '끌어들인다(attract)'는 문맥에 맞습니다.",
-      "갈라진 동네가 다시 '이어진다(joined)'는 문맥에 맞습니다.",
-      "유일한 답이라는 '가정(assumption)'입니다."
+      "가림막 뒤이므로 볼 수 없다는 see는 맞습니다.",
+      "정답. 구두 소리는 누구인지 드러낼 수 있으므로 conceal은 reveal이어야 합니다.",
+      "효과의 크기를 확정하기 어렵다는 uncertain은 맞습니다.",
+      "알아채지 못한 채 들어온다는 noticed는 맞습니다.",
+      "음악과 무관한 정보를 없앤다는 removes는 맞습니다."
     ],
-    "trap": "'chaos does not occur' 뒤에서 교통의 일부가 어떻게 되는지 콜론 뒤의 설명으로 확인해야 합니다.",
-    "tip": "콜론(:) 뒤의 구체적 설명이 앞 낱말의 의미를 결정합니다."
+    "trap": "가림막의 목적(숨김)에 끌려 conceal이 맞다고 보기 쉽습니다.",
+    "tip": "낱말의 주어(구두 소리)가 하는 일을 따져 보세요."
   },
   {
     "id": "m3b-07-31",
@@ -326,25 +326,25 @@
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Researchers once asked two groups of people to rate a series of paintings. Before seeing each one, the first group was told that it had been made by a famous artist, while the second was told that it was the work of an amateur. In fact, both groups saw exactly the same pictures. Those who believed they were looking at a famous artist's work rated the paintings as more beautiful and more meaningful, and brain scans showed greater activity in areas associated with reward. Similar effects have been found with wine: when people are told that a wine is expensive, they report that it tastes better, and the reward areas respond more strongly, even though the liquid in the glass is unchanged. These results do not mean that taste and beauty are pure illusion, since people can still learn to notice real differences. They do show that the information that surrounds an object enters into the experience of it. We do not first taste and then judge; expectation shapes what we taste.\n\n▶ People's experience of an object is (A) by what they are told about it, even when the object itself is (B).",
+    "passage": "One would expect an athlete who wins a silver medal to be happier than one who wins bronze, since second place is better than third. The psychologists Victoria Medvec, Scott Madey, and Thomas Gilovich looked at video of medal winners at the 1992 Olympic Games in Barcelona. They asked people who did not know the results, with the sound turned off and the order of finish hidden, to rate how happy each athlete appeared, both at the moment of finishing and later on the podium. On average the bronze medalists looked happier than the silver medalists. The researchers suggested that the two groups were comparing themselves with different alternatives. For a silver medalist, the vivid thought is that gold was only a step away. For a bronze medalist, the nearest alternative is often finishing fourth and going home with nothing. Interviews pointed in the same direction. Satisfaction, it seems, depends not only on what happened but on what we imagine could easily have happened instead.\n\n▶ Bronze medalists appeared happier than silver medalists because they compared their result with a (A) outcome rather than a (B) one.",
     "options": [
-      "(A) shaped — (B) identical",
-      "(A) shaped — (B) different",
-      "(A) unaffected — (B) identical",
-      "(A) reduced — (B) expensive",
-      "(A) hidden — (B) famous"
+      "(A) worse — (B) better",
+      "(A) better — (B) worse",
+      "(A) past — (B) future",
+      "(A) public — (B) private",
+      "(A) rare — (B) common"
     ],
     "answer": 0,
-    "translation": "연구자들이 두 집단에게 일련의 그림을 평가하게 했다. 각 그림을 보기 전에 첫 집단에는 유명 화가가 그렸다고, 둘째에는 아마추어의 작품이라고 말했다. 사실 두 집단은 정확히 같은 그림을 보았다. 유명 화가의 작품을 본다고 믿은 사람들은 그림을 더 아름답고 의미 있다고 평가했고 뇌 촬영은 보상과 관련된 영역의 활동이 더 큼을 보여 주었다. 와인에서도 비슷한 효과가 발견되었다. 와인이 비싸다고 들으면 더 맛있다고 보고하고 잔 속의 액체가 그대로인데도 보상 영역이 더 강하게 반응한다. 이 결과는 맛과 아름다움이 순전한 착각이라는 뜻이 아니다. 사람들은 여전히 실제 차이를 알아채는 법을 배울 수 있다. 다만 대상을 둘러싼 정보가 그 경험에 들어옴을 보여 준다. 우리는 먼저 맛보고 그다음 판단하는 것이 아니라 기대가 맛을 형성한다. ▶ 대상에 대한 사람들의 경험은 대상 자체가 동일할 때에도 그것에 대해 들은 것에 의해 형성된다.",
-    "why": "같은 그림·같은 와인인데 들은 정보에 따라 경험이 달라졌으므로, 경험은 정보로 형성되며(shaped) 대상은 동일(identical)합니다.",
+    "translation": "2등이 3등보다 낫으므로 은메달을 딴 선수가 동메달 선수보다 행복할 것이라 예상하게 된다. 심리학자 빅토리아 메드벡, 스콧 메이디, 토머스 길로비치는 1992년 바르셀로나 올림픽 메달 수상자의 영상을 살폈다. 결과를 모르는 사람들에게 소리를 끄고 순위를 가린 채, 결승 순간과 시상대에서 선수마다 얼마나 행복해 보이는지 평가하게 했다. 평균적으로 동메달 선수가 은메달 선수보다 행복해 보였다. 연구자들은 두 집단이 서로 다른 대안과 자신을 비교했다고 보았다. 은메달 선수에게 생생한 생각은 금메달이 한 걸음 앞이었다는 것이다. 동메달 선수에게 가장 가까운 대안은 흔히 4등이 되어 아무것도 없이 돌아가는 것이다. 면담도 같은 방향을 가리켰다. 만족은 일어난 일뿐 아니라 대신 쉽게 일어날 수 있었다고 상상하는 것에도 달려 있는 듯하다. ▶ 동메달 선수가 은메달 선수보다 행복해 보인 것은 자기 결과를 더 나은 결과가 아니라 더 나쁜 결과와 비교했기 때문이다.",
+    "why": "동메달은 4등(더 나쁨), 은메달은 금(더 나음)과 비교했으므로 (A) worse, (B) better인 ①입니다.",
     "optionNotes": [
-      "정답. 대상이 같아도 들은 정보가 경험을 형성합니다.",
-      "대상이 달랐다는 것은 틀립니다.",
-      "영향을 받지 않았다는 것은 반대입니다.",
-      "경험이 줄었다는 내용은 없습니다.",
-      "대상이 유명했다는 것이 아니라 그렇게 들었을 뿐입니다."
+      "정답. 더 나쁜 결과, 더 나은 결과입니다.",
+      "순서가 거꾸로입니다.",
+      "시간 비교가 아닙니다.",
+      "공개 여부가 아닙니다.",
+      "흔함의 비교가 아닙니다."
     ],
-    "trap": "④의 'expensive'와 ⑤의 'famous'는 사례의 소재일 뿐 요약의 핵심이 아닙니다.",
-    "tip": "요약문의 'even when'은 '대상은 같은데도'라는 대비를 요구합니다."
+    "trap": "①처럼 두 비교의 방향을 뒤바꾼 보기에 주의하세요.",
+    "tip": "요약문의 주어가 어느 메달인지 확인하고 순서대로 넣으세요."
   }
 ]

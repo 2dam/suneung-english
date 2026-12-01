@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Farmers have long planted a single crop across wide fields because it is simple to manage with machines. Some are now trying an older idea called agroforestry, in which trees are grown in {1|rows} among crops or around grazing animals. At first sight the trees seem to be a nuisance. They take up space, and their shade may {2|reduce} the harvest close to the trunks. Measured over the whole field and over many years, however, the picture can change. Deep roots draw up water and nutrients that shallow crops cannot reach, and fallen leaves return them to the surface. The trees slow the wind, which keeps soil from blowing away, and they offer animals {3|relief} from heat. Fruit, nuts, or timber provide a second source of income. Establishing such a system requires patience, since the benefits arrive {4|immediately} while the costs come first. Where governments or buyers help farmers through the early years, agroforestry may prove a {5|sound} investment in the land.",
+    "passage": "A thermometer seems to be the simplest of instruments, yet measuring the temperature of the air is surprisingly {1|tricky}. Leave a thermometer in bright sunshine and it will soon show a figure far above that of the air around it, because the instrument itself is {2|absorbing} the sun's rays. For this reason weather stations traditionally keep their thermometers in a white box with slatted sides, standing about the height of a person's chest above grass. The white paint reflects sunlight, and the slats let air flow {3|through} while keeping out rain and direct rays. Where the box stands matters too. One placed beside a wall or on a paved surface may report the warmth stored in stone and tar, which makes the reading {4|reliable} for describing the weather of the district. Scientists who study long records must therefore ask whether a station has been moved or whether buildings have grown up around it. A change in the figures may reflect a change in the weather, or only a change in the {5|surroundings} of the box.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "농부들은 기계로 관리하기 간단해서 오랫동안 넓은 밭에 한 가지 작물을 심었다. 일부는 이제 작물 사이나 방목 동물 주위에 나무를 줄지어 심는 혼농임업이라는 옛 생각을 시도한다. 얼핏 보면 나무는 성가신 것 같다. 공간을 차지하고 그늘이 줄기 가까운 곳의 수확을 줄일 수 있다. 그러나 밭 전체와 여러 해에 걸쳐 재면 그림이 바뀔 수 있다. 깊은 뿌리는 얕은 작물이 닿지 못하는 물과 영양분을 끌어 올리고 떨어진 잎은 그것을 표면에 돌려준다. 나무는 바람을 늦춰 흙이 날아가지 않게 하고 동물에게 더위를 식힐 곳을 준다. 과일, 견과, 목재는 두 번째 소득원이 된다. 그런 체계를 세우려면 인내가 필요한데, 비용이 먼저 오는 반면 이득은 즉시 도착하기 때문이다. 정부나 구매자가 초기 몇 해를 도우면 혼농임업은 땅에 대한 건전한 투자가 될 수 있다.",
-    "why": "비용이 먼저 들고 이득은 '나중에(later, slowly)' 오므로 인내가 필요합니다. immediately는 부적절합니다.",
+    "translation": "온도계는 가장 단순한 기구처럼 보이지만, 공기의 온도를 재는 것은 놀랄 만큼 까다롭다. 밝은 햇빛에 온도계를 두면 곧 주위 공기보다 훨씬 높은 수치를 보이는데, 기구 자체가 햇빛을 흡수하기 때문이다. 그래서 기상 관측소는 전통적으로 옆면이 비늘판인 흰 상자에 온도계를 넣어, 잔디 위 사람 가슴 높이쯤에 둔다. 흰 칠은 햇빛을 반사하고, 비늘판은 비와 직사광선은 막으면서 공기가 지나가게 한다. 상자가 어디에 있는지도 중요하다. 벽 옆이나 포장면 위에 둔 상자는 돌과 타르에 저장된 온기를 알릴 수 있어, 지역의 날씨를 설명하기에 믿을 만한 수치가 된다. 그러므로 오랜 기록을 연구하는 과학자는 관측소가 옮겨졌는지, 주변에 건물이 들어섰는지 물어야 한다. 수치의 변화는 날씨의 변화일 수도, 상자 주변의 변화일 뿐일 수도 있다.",
+    "why": "돌과 타르의 열이 섞인 수치는 지역 날씨를 대표하지 못하므로 ④ reliable은 unreliable이어야 합니다.",
     "optionNotes": [
-      "줄지어 심는다는 rows입니다.",
-      "줄기 가까이의 수확을 '줄일' 수 있다는 reduce입니다.",
-      "더위를 '식혀 준다'는 relief입니다.",
-      "정답(부적절). 이득은 늦게 와야 하므로 later 등이어야 합니다.",
-      "건전한 투자라는 sound입니다."
+      "재기가 쉽지 않다는 tricky는 맞습니다.",
+      "햇빛을 흡수하므로 absorbing은 맞습니다.",
+      "공기가 지나가게 하므로 through는 맞습니다.",
+      "정답. 돌의 온기를 알리면 지역 날씨를 설명하기에 믿을 수 없으므로 reliable은 unreliable(useless)여야 합니다.",
+      "상자 주변이라는 surroundings는 맞습니다."
     ],
-    "trap": "'the benefits arrive ___'를 뒤의 'the costs come first'와 대조해야 합니다.",
-    "tip": "'requires patience'의 이유와 낱말이 맞는지 확인하세요."
+    "trap": "'report the warmth'만 보고 정확히 잰다고 읽지 마세요.",
+    "tip": "위치 때문에 생기는 문제를 설명하는 흐름인지 확인하세요."
   },
   {
     "id": "m3b-09-31",
@@ -65,26 +65,26 @@
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "We often assume that experts make fewer errors because they know more. Knowledge helps, but in some professions a humble tool has made a surprising difference: the checklist. Airline pilots have used checklists for decades, even for tasks that they have performed thousands of times. When a World Health Organization team introduced a short surgical checklist in eight hospitals, the rates of death and serious complications fell noticeably. The items were not difficult. They included confirming the patient's name, checking for allergies, and having each team member introduce himself or herself. Surgeons did not lack this knowledge. What they could lack, in a busy and tense room, was the certainty that every step had actually been done, and a moment in which a junior colleague felt able to speak. Later studies show that the benefit depends on how seriously the list is used. A checklist works, then, not by teaching experts something new but by __________.",
+    "passage": "In one of the stories of Sherlock Holmes, a valuable racehorse is taken from its stable at night. The police search for tracks, strangers, and signs of force. Holmes draws attention to something else: the curious incident of the dog in the night-time. The dog, he is told, did nothing in the night-time. That, says Holmes, was the curious incident, for a dog that stayed silent must have known the visitor. The story is fiction, but it points to a real feature of skill. A beginner notices what is present: a noise, a stain, an unusual reading. Someone with long experience also notices what should be there and is not. A mechanic hears that an engine no longer makes a certain small sound. A nurse sees that a patient who always asks for tea has not asked today. Nothing has happened that a camera would record. The expert can see it only because experience has built a detailed expectation. Much of what it means to know something well, then, is __________.",
     "options": [
-      "replacing the careful judgment of experienced doctors with fixed rules",
-      "making sure that what is already known is reliably done",
-      "reducing the number of people needed in the room",
-      "allowing operations to be finished in less time",
-      "recording who should be blamed for each error"
+      "collecting every object found at a scene",
+      "noticing that something expected is missing",
+      "trusting a camera rather than one's eyes",
+      "reading as many detective stories as one can",
+      "ignoring small details that seem unimportant"
     ],
     "answer": 1,
-    "translation": "우리는 흔히 전문가가 더 많이 알기 때문에 실수가 적다고 가정한다. 지식은 도움이 되지만 어떤 직업에서는 소박한 도구가 놀라운 차이를 만들었다. 점검표이다. 항공 조종사는 수천 번 해 본 일에 대해서도 수십 년 동안 점검표를 써 왔다. 세계 보건 기구 팀이 여덟 병원에 짧은 수술 점검표를 도입하자 사망률과 심각한 합병증 비율이 눈에 띄게 떨어졌다. 항목은 어렵지 않았다. 환자 이름 확인, 알레르기 확인, 팀원 각자의 자기소개가 있었다. 외과 의사에게 이 지식이 부족했던 것은 아니다. 바쁘고 긴장된 방에서 부족할 수 있었던 것은 모든 단계가 실제로 이루어졌다는 확신과 하급 동료가 말할 수 있다고 느끼는 순간이었다. 이후 연구는 이득이 점검표를 얼마나 진지하게 쓰느냐에 달려 있음을 보여 준다. 그러므로 점검표는 전문가에게 새것을 가르쳐서가 아니라 이미 아는 것이 확실히 실행되게 함으로써 효과를 낸다.",
-    "why": "지식은 있었고 부족했던 것은 실행의 확실성이므로, 이미 아는 것을 확실히 실행하게 한다는 ②가 알맞습니다.",
+    "translation": "셜록 홈스 이야기 하나에서 값비싼 경주마가 밤에 마구간에서 사라진다. 경찰은 발자국, 낯선 사람, 억지로 연 흔적을 찾는다. 홈스는 다른 것에 주의를 돌린다. 밤중에 개에게 일어난 이상한 일이다. 개는 밤중에 아무것도 하지 않았다는 말을 듣는다. 홈스는 바로 그것이 이상한 일이라고 말한다. 조용히 있었던 개는 방문자를 알았음이 틀림없기 때문이다. 이야기는 허구지만 기술의 실제 특징을 가리킨다. 초보자는 있는 것, 곧 소음, 얼룩, 특이한 수치를 알아챈다. 오랜 경험이 있는 사람은 있어야 하는데 없는 것도 알아챈다. 정비사는 엔진이 어떤 작은 소리를 더는 내지 않는 것을 듣는다. 간호사는 늘 차를 청하던 환자가 오늘은 청하지 않은 것을 본다. 카메라가 기록할 일은 아무것도 일어나지 않았다. 전문가가 볼 수 있는 것은 경험이 자세한 기대를 만들어 놓았기 때문이다. 그러니 무언가를 잘 안다는 것의 상당 부분은 있어야 할 것이 빠졌음을 알아채는 것이다.",
+    "why": "있어야 하는데 없는 것을 알아채는 예들이므로 ②가 알맞습니다.",
     "optionNotes": [
-      "판단을 대체하지 않습니다.",
-      "정답. 이미 아는 것이 확실히 실행되게 합니다.",
-      "인원 감소는 나오지 않습니다.",
-      "시간 단축이 목적이 아닙니다.",
-      "책임 추궁은 나오지 않습니다."
+      "모두 모으는 것이 아닙니다.",
+      "정답. 기대한 것이 빠졌음을 알아채는 것입니다.",
+      "카메라는 기록하지 못한다고 했습니다.",
+      "탐정 소설 읽기가 아닙니다.",
+      "작은 것을 무시하지 않습니다."
     ],
-    "trap": "①은 점검표를 판단의 대체로 오해한 것입니다.",
-    "tip": "'Surgeons did not lack this knowledge. What they could lack ...'가 근거입니다."
+    "trap": "탐정 이야기만 보고 증거 수집을 고르지 마세요.",
+    "tip": "'also notices what should be there and is not'가 빈칸의 근거입니다."
   },
   {
     "id": "m3b-09-32",
