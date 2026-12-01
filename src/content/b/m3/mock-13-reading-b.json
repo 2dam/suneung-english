@@ -7,7 +7,7 @@
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Vending machines feel like a product of modern city life, but the idea of a device that gives something in return for a coin is very old. An engineer {1|living} in Alexandria about two thousand years ago described a machine for temples. A worshipper dropped a coin through a slot, and the coin landed on one end of a small beam. The weight pushed that end down, {2|opening} a valve that let holy water flow out. As the beam tilted further, the coin slid off, and the valve closed again. The design was clever because it needed no one {3|to watch} over it. Machines of this general kind did not become common until the nineteenth century, {4|when} they began selling postcards and chewing gum at railway stations. Today some of them sell hot meals, umbrellas, or even fresh eggs. What they all share with the ancient one is a simple promise: {5|that} you put in will bring something out.",
+    "passage": "A hovercraft looks like a boat, yet it can drive straight out of the sea and onto a beach. The secret is that it hardly touches the surface at all. Large fans push air downward into the space beneath the craft, {1|where} it is held by a flexible rubber skirt around the edge. The trapped air builds up enough pressure {2|to lift} the whole vehicle a little above the ground. Because there is so little contact, there is also very little friction to resist its motion, and separate propellers at the back are enough to drive it forward. The skirt matters more than one might expect. Without it, the air would escape so quickly {3|that} far more power would be needed to stay up, and a small bump could strike the hard body. The design has drawbacks. Hovercraft are noisy, they use a lot of fuel, and a strong side wind can push them off course. Yet they remain valuable in places {4|where} mud, ice, or shallow water would stop both boats and wheeled vehicles, {5|make} them useful to rescue teams.",
     "options": [
       "①",
       "②",
@@ -16,17 +16,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "자판기는 현대 도시 생활의 산물처럼 느껴지지만 동전을 받고 무언가를 주는 장치라는 생각은 아주 오래되었다. 약 2천 년 전 알렉산드리아에 살던 한 기술자가 신전용 기계를 묘사했다. 참배자가 구멍에 동전을 넣으면 동전은 작은 막대의 한쪽 끝에 떨어졌다. 그 무게가 그쪽을 눌러 성수가 흘러나오는 밸브를 열었다. 막대가 더 기울면 동전이 미끄러져 떨어지고 밸브는 다시 닫혔다. 지켜볼 사람이 필요 없어 설계가 영리했다. 이런 종류의 기계는 19세기에야 흔해졌는데, 그때 기차역에서 엽서와 껌을 팔기 시작했다. 오늘날 어떤 것은 따뜻한 식사, 우산, 심지어 신선한 달걀도 판다. 모두가 고대의 것과 공유하는 것은 간단한 약속이다. 당신이 넣는 것이 무언가를 내놓게 하리라는 것이다.",
-    "why": "put in의 목적어 역할을 하면서 선행사가 없으므로 that이 아니라 what이어야 합니다.",
+    "translation": "호버크라프트는 배처럼 보이지만 바다에서 곧장 해변으로 올라설 수 있다. 비결은 표면에 거의 닿지 않는다는 데 있다. 큰 송풍기가 선체 밑의 공간으로 공기를 아래로 밀어 넣고, 거기서 가장자리를 두른 유연한 고무 치마가 공기를 붙잡는다. 갇힌 공기는 차체 전체를 지면에서 약간 띄우기에 충분한 압력을 만든다. 접촉이 아주 적으므로 움직임을 막는 마찰도 아주 적어, 뒤쪽의 별도 프로펠러만으로 앞으로 나아갈 수 있다. 치마는 생각보다 중요하다. 치마가 없으면 공기가 너무 빨리 빠져 떠 있는 데 훨씬 큰 동력이 필요하고, 작은 돌기가 단단한 몸체를 칠 수 있다. 이 설계에는 단점이 있다. 호버크라프트는 시끄럽고 연료를 많이 쓰며 센 옆바람에 진로를 벗어날 수 있다. 그래도 진흙, 얼음, 얕은 물이 배와 바퀴 달린 차를 모두 멈추게 할 곳에서는 여전히 값져서 구조대에 쓸모가 있다.",
+    "why": "주절의 동사 remain이 이미 있고 접속사가 없으므로 ⑤ make는 분사 making이어야 합니다.",
     "optionNotes": [
-      "An engineer를 꾸미는 현재분사입니다.",
-      "결과를 나타내는 분사구문입니다.",
-      "need + 사람 + to V의 형태입니다.",
-      "시간을 받는 관계부사 when입니다.",
-      "정답(틀린 것). 선행사를 포함하는 what이어야 합니다."
+      "the space를 받는 계속적 용법의 관계부사 where는 맞습니다.",
+      "enough 뒤의 to부정사는 맞습니다.",
+      "so ~ that 구문의 that은 맞습니다.",
+      "places를 받고 뒤가 완전한 절이므로 where는 맞습니다.",
+      "정답. 앞 절 전체의 결과를 덧붙이는 분사구문이어야 하므로 make는 making이어야 합니다."
     ],
-    "trap": "콜론 뒤라서 접속사 that이 자연스러워 보이지만 put in의 목적어가 비어 있습니다.",
-    "tip": "뒤 절에 목적어가 빠졌고 앞에 선행사가 없으면 what입니다."
+    "trap": "긴 where절 뒤에 오는 동사를 where절의 두 번째 동사로 읽지 마세요.",
+    "tip": "접속사 없이 쉼표 뒤에 동사가 오면 분사구문을 의심하세요."
   },
   {
     "id": "m3b-13-30",

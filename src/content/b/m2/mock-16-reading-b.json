@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThis rising air leaves a gap behind it, and cooler air from over the water slides in to fill it.\n\n[글]\nAnyone who has spent a summer afternoon at the beach knows the pleasant wind that blows in from the sea. On some coasts it arrives at nearly the same hour every afternoon. ( ① ) It begins with the sun, which heats the land much faster than it heats the water, so the air above the sand grows warm, expands, becomes lighter, and starts to rise. ( ② ) That moving air is what we feel on our faces as a sea breeze. It can make a coastal town several degrees cooler than places far inland. ( ③ ) At night the process often turns around. ( ④ ) The land loses its heat quickly while the sea stays warm for longer. ( ⑤ ) A gentle wind then blows from the shore out toward the water, and fishing boats once used it to set off before dawn.",
+    "passage": "[주어진 문장]\nMoving air, however, keeps carrying that warmed layer away before it can build up.\n\n[글]\nA day that is only a little below freezing can feel bitterly cold if a strong wind happens to be blowing. ( ① ) On a calm day your body heats the thin layer of air next to your skin, and this layer acts like a very light blanket. ( ② ) Fresh cold air takes its place, and your body must warm that as well, again and again. ( ③ ) You therefore lose heat much faster, and exposed parts such as the ears, the nose, and the fingers cool quickly. ( ④ ) Weather reports often give a wind chill figure to express how cold the air feels to a person under these conditions. ( ⑤ ) The figure does not mean that objects will become colder than the air itself. A water pipe in a wind will cool faster, but it will not fall below the temperature that the thermometer shows. For people, though, the warning is worth taking seriously, since frostbite can arrive much sooner than expected.",
     "options": [
       "①",
       "②",
@@ -277,17 +277,17 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 이 올라가는 공기는 뒤에 빈자리를 남기고 물 위의 더 서늘한 공기가 미끄러져 들어와 채운다. [글] 여름 오후를 해변에서 보낸 사람은 바다에서 불어오는 기분 좋은 바람을 안다. 어떤 해안에서는 오후마다 거의 같은 시각에 온다. 그것은 해에서 시작된다. 해는 물보다 땅을 훨씬 빨리 데우므로 모래 위 공기는 따뜻해지고 팽창해 가벼워지며 올라가기 시작한다. 그 움직이는 공기가 얼굴에 느끼는 바닷바람이다. 그것은 해안 마을을 내륙 깊은 곳보다 몇 도 서늘하게 만들 수 있다. 밤에는 과정이 흔히 뒤집힌다. 땅은 열을 빨리 잃지만 바다는 더 오래 따뜻하다. 그러면 부드러운 바람이 해안에서 물 쪽으로 불고, 고깃배는 한때 그것을 이용해 새벽 전에 나섰다.",
-    "why": "공기가 올라간다는 설명(① 뒤 문장) 다음에 'This rising air'가 오고, 들어오는 공기를 'That moving air'가 받으므로 ②입니다.",
+    "translation": "[주어진 문장] 그러나 움직이는 공기는 그 데워진 층이 쌓이기 전에 계속 실어 가 버린다. [글] 영하보다 겨우 조금 낮은 날도 센 바람이 불면 매섭게 춥게 느껴질 수 있다. 바람 없는 날에는 몸이 피부 곁의 얇은 공기층을 데우고, 이 층은 아주 가벼운 담요처럼 작용한다. 신선한 찬 공기가 그 자리를 차지하고, 몸은 그것도 거듭거듭 데워야 한다. 그래서 열을 훨씬 빨리 잃고, 귀, 코, 손가락처럼 드러난 부분은 금방 식는다. 일기 예보는 이런 조건에서 사람에게 공기가 얼마나 차게 느껴지는지 나타내는 체감 온도를 흔히 알려 준다. 이 수치는 물체가 공기 자체보다 차가워진다는 뜻은 아니다. 바람 속의 수도관은 더 빨리 식지만, 온도계가 가리키는 온도 아래로 내려가지는 않는다. 그러나 사람에게 이 경고는 진지하게 받아들일 만하다. 동상이 예상보다 훨씬 빨리 올 수 있기 때문이다.",
+    "why": "'that warmed layer'는 앞의 담요 같은 공기층이고, 뒤의 'its place'는 실려 간 층의 자리이므로 ②입니다.",
     "optionNotes": [
-      "올라가는 공기가 아직 없습니다.",
-      "정답. 상승 → 빈자리 채움 → 그 바람입니다.",
-      "'That moving air'가 먼저 나와 가리킬 대상이 없습니다.",
-      "밤 이야기 중간에는 어색합니다.",
-      "밤바람 설명 앞에는 어색합니다."
+      "데워진 층이 아직 나오기 전입니다.",
+      "정답. 'that warmed layer'가 앞의 담요 같은 층을 받고, 'Fresh cold air takes its place'가 이어집니다.",
+      "'its place'가 가리킬 것이 이미 필요하므로 늦습니다.",
+      "열 손실의 결과를 말한 뒤입니다.",
+      "체감 온도 설명으로 넘어간 뒤입니다."
     ],
-    "trap": "①에 넣으면 'This rising air'가 가리킬 공기가 없습니다.",
-    "tip": "This와 That이 가리키는 것을 앞 문장에서 찾으세요."
+    "trap": "'You therefore lose heat' 앞에 넣기 쉽지만 'its place'가 먼저 이 문장을 필요로 합니다.",
+    "tip": "'its place'처럼 앞 문장 없이는 뜻이 통하지 않는 표현을 찾으세요."
   },
   {
     "id": "m2b-16-39",

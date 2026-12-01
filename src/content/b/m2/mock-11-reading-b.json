@@ -7,7 +7,7 @@
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "A pencil is such a cheap and ordinary tool that few people wonder how it came to be. In the sixteenth century, a large deposit of an unusually pure black mineral was found in northern England. Local people noticed that it left a clear mark, {1|which} made it useful for labeling sheep. Because the material was soft and dirty, users began {2|wrapping} it in string or holding it in wooden cases. People at that time thought it was a kind of lead, and the center of a pencil {3|is still calling} lead today, although it contains none. The pure mineral was rare, so makers elsewhere had to find another way. In the 1790s, a French inventor mixed powdered graphite with clay and baked the mixture. This method allowed pencils {4|to be made} harder or softer by changing the amount of clay. The wooden pencil that students sharpen today is not very {5|different} from those early ones, apart from the machines that now produce them by the billion.",
+    "passage": "The famous tower of Pisa was meant to stand straight. Work on it began in 1173, and by the time the builders {1|had reached} the third floor, one side had started to sink. The ground beneath the tower is soft, made largely of clay and sand, and it could not support the weight evenly. Construction then stopped for nearly a century, partly because of wars. That long pause was lucky, since it gave the soil time {2|to settle} and become firmer. When work resumed, the builders tried to correct the lean by making the upper floors slightly taller on one side, which {3|giving} the tower a gentle curve. The lean continued to grow over the centuries. By 1990 it was so serious {4|that} the tower was closed to visitors. Engineers then removed small amounts of soil from beneath the higher side, allowing the building to tip back a little. They did not try to make it upright, because the lean is what makes it {5|famous}. Today it is considered safe for a long time to come.",
     "options": [
       "①",
       "②",
@@ -16,17 +16,17 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "연필은 너무 싸고 평범한 도구라 어떻게 생겨났는지 궁금해하는 사람이 거의 없다. 16세기에 잉글랜드 북부에서 유난히 순수한 검은 광물의 큰 매장지가 발견되었다. 지역 사람들은 그것이 선명한 자국을 남긴다는 것을 알아챘고, 이 때문에 양에 표시하는 데 쓸모 있었다. 재료가 무르고 지저분해 사용자들은 끈으로 감거나 나무 통에 끼우기 시작했다. 당시 사람들은 그것을 납의 일종이라 생각했고, 납이 전혀 들어 있지 않은데도 연필심은 오늘날에도 여전히 lead라 불린다. 순수한 광물은 드물어 다른 곳의 제조자는 다른 방법을 찾아야 했다. 1790년대에 한 프랑스 발명가가 흑연 가루를 점토와 섞어 구웠다. 이 방법으로 점토의 양을 바꿔 연필을 더 단단하게 또는 무르게 만들 수 있었다. 오늘날 학생이 깎는 나무 연필은 지금 수십억 개씩 만드는 기계를 빼면 초기의 것과 크게 다르지 않다.",
-    "why": "연필심은 lead라고 '불리는' 대상이므로 능동 진행형 is still calling이 아니라 수동태 is still called여야 합니다.",
+    "translation": "유명한 피사의 탑은 똑바로 서도록 계획되었다. 1173년에 공사가 시작되었고, 건축자들이 3층에 이르렀을 때 한쪽이 가라앉기 시작했다. 탑 아래의 땅은 주로 점토와 모래로 된 무른 땅이라 무게를 고르게 떠받치지 못했다. 그 뒤 부분적으로는 전쟁 때문에 거의 한 세기 동안 공사가 멈췄다. 긴 중단은 다행이었는데, 흙이 다져져 단단해질 시간을 주었기 때문이다. 공사가 재개되자 건축자들은 위층의 한쪽을 약간 높게 만들어 기울기를 바로잡으려 했고, 그 때문에 탑은 완만한 곡선이 되었다. 기울기는 수백 년에 걸쳐 계속 커졌다. 1990년에는 너무 심각해 탑을 방문객에게 닫았다. 그러자 기술자들은 높은 쪽 밑의 흙을 조금씩 빼내 건물이 약간 되돌아가게 했다. 똑바로 세우려 하지는 않았는데, 기울기 때문에 탑이 유명하기 때문이다. 오늘날 탑은 오랫동안 안전할 것으로 여겨진다.",
+    "why": "관계대명사 which 뒤에 동사가 없으므로 ③ giving은 gave여야 합니다.",
     "optionNotes": [
-      "앞 내용을 받는 계속적 용법의 which입니다.",
-      "begin 뒤에는 동명사가 올 수 있습니다.",
-      "정답(틀린 것). 수동태 is still called여야 합니다.",
-      "allow + 목적어 + to be p.p.입니다.",
-      "be different from의 형용사입니다."
+      "주절보다 앞선 일을 나타내는 과거완료 had reached는 맞습니다.",
+      "time을 꾸미는 to부정사는 맞습니다.",
+      "정답. 계속적 용법의 which 뒤에는 동사가 필요하므로 giving은 gave여야 합니다.",
+      "so ~ that 구문의 that은 맞습니다.",
+      "makes + 목적어 + 형용사 보어 famous는 맞습니다."
     ],
-    "trap": "주어가 사물인데 목적어 'lead'가 뒤에 있어 능동처럼 보이지만 call A B의 수동태입니다.",
-    "tip": "주어가 동작을 하는지 당하는지 먼저 판단하세요."
+    "trap": "'by making'의 동명사를 보고 뒤의 giving도 괜찮다고 넘기지 마세요.",
+    "tip": "관계대명사 뒤에 정동사가 있는지 확인하세요."
   },
   {
     "id": "m2b-11-30",
