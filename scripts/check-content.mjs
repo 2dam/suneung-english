@@ -187,6 +187,13 @@ for (const q of questions) {
     }
   }
 
+  // 밑줄 번호는 인쇄된 순서대로 ①→⑤. 사건 순서로 매기면 번호만 따라가도 43번(순서) 답이 나온다
+  const marks = [...(q.passage || '').matchAll(/\{(\d)\|/g)].map((m) => m[1]).join('')
+  if (marks && marks !== '12345'.slice(0, marks.length)) err(id, `밑줄 번호가 인쇄 순서가 아닙니다(${marks})`)
+
+  // 작성 도구의 치환 문자가 화면에 그대로 남지 않았는지
+  if (/\{A\}|\{W\d\}/.test(JSON.stringify(q))) err(id, '치환되지 않은 표시({A}/{W})가 남아 있습니다')
+
   // 지문/대본 중복 (같은 group이면 공유 허용)
   const text = info.section === 'listening' ? (q.script || []).map((l) => l.text).join(' ') : q.passage || ''
   if (text) {

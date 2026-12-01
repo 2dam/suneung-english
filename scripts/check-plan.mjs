@@ -25,6 +25,8 @@ const questions = fs
 const problems = []
 if (questions.length !== 45) problems.push(`문항 수가 ${questions.length}개입니다`)
 for (const q of questions) {
+  // B코스 44번의 정답 번호는 밑줄을 인쇄 순서로 매긴 결과라 계획표로 정할 수 없다
+  if (courseArg === 'b' && q.no === 44) continue
   if (q.answer + 1 !== planAnswers[q.no - 1]) {
     problems.push(`${q.no}번: 정답 ${q.answer + 1} (계획 ${planAnswers[q.no - 1]})`)
   }
