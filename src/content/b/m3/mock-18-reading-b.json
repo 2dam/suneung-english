@@ -297,7 +297,7 @@
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nA Hungarian doctor at the hospital, Ignaz Semmelweis, set out to discover the reason.\n\n[글]\nIn the 1840s a large hospital in Vienna had two clinics where women gave birth, and far more mothers died of fever in the first than in the second. Women in the city knew this, and some begged to be sent to the second. ( ① ) He ruled out one explanation after another, from crowding to the position in which the women lay. ( ② ) He noted, however, that doctors and students often went to the first clinic directly from cutting open dead bodies, while the midwives in the second did not. ( ③ ) Then a colleague was cut with a knife during such work and died with signs much like those of the mothers. ( ④ ) Semmelweis ordered everyone to wash their hands in a chlorine solution before examining patients, and deaths fell sharply. ( ⑤ ) Even so, many in the profession rejected his idea, which was widely accepted only after germs had come to be understood.",
+    "passage": "[주어진 문장]\nUnlike bone or skin, however, this remarkable coating has no way of healing itself once it is badly damaged.\n\n[글]\nThe enamel that covers the crown of a tooth is the hardest material that the human body makes. ( ① ) The cells that built it are lost when the tooth pushes through the gum, so there is nothing left that could repair a hole. ( ② ) This matters because the mouth is a busy chemical environment. Bacteria on the teeth feed on sugar and release acid, which draws minerals out of the surface. ( ③ ) Saliva works against this by washing away acid and by returning some of the lost minerals, and fluoride helps the rebuilt surface to resist the next attack. ( ④ ) This repair has limits. It can strengthen enamel that has merely grown weak, but once the surface has broken into a cavity, the missing material does not grow back. ( ⑤ ) A dentist must then remove the damaged part and fill the space. Small habits that give saliva time to do its work, such as not snacking all day, are therefore worth more than they seem.",
     "options": [
       "①",
       "②",
@@ -306,17 +306,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 그 병원의 헝가리 의사 이그나즈 제멜바이스가 이유를 밝히려 나섰다. [글] 1840년대 빈의 큰 병원에는 여성이 출산하는 병동이 둘 있었는데 첫째에서 둘째보다 훨씬 많은 산모가 열병으로 죽었다. 도시의 여성들은 이를 알았고 어떤 이는 둘째로 보내 달라고 애원했다. 그는 혼잡부터 산모가 눕는 자세까지 설명을 하나씩 배제했다. 그러나 의사와 학생은 흔히 시신을 해부하다 곧장 첫째 병동으로 갔고 둘째의 조산사는 그렇지 않다는 데 주목했다. 그러다 한 동료가 그런 작업 중 칼에 베어 산모들과 매우 비슷한 증상으로 죽었다. 제멜바이스는 환자를 진찰하기 전에 모두 염소 용액에 손을 씻게 했고 사망이 급감했다. 그런데도 업계의 많은 사람이 그의 생각을 거부했고, 세균이 이해된 뒤에야 널리 받아들여졌다.",
-    "why": "사망률 차이를 말한 뒤 그가 이유를 밝히려 나섰다고 해야 하므로 ①이며, 뒤의 'He'가 이를 받습니다.",
+    "translation": "[주어진 문장] 그러나 뼈나 피부와 달리, 이 놀라운 껍질은 심하게 상하면 스스로 낫는 길이 없다. [글] 치아의 머리를 덮는 법랑질은 사람 몸이 만드는 가장 단단한 물질이다. 그것을 만든 세포는 이가 잇몸을 뚫고 나올 때 사라지므로, 구멍을 고칠 것이 아무것도 남지 않는다. 이것이 중요한 까닭은 입안이 바쁜 화학 환경이기 때문이다. 치아의 세균은 당을 먹고 산을 내놓는데, 그 산이 표면에서 무기질을 빼낸다. 침은 산을 씻어 내고 잃은 무기질 일부를 되돌려 이에 맞서며, 불소는 다시 쌓인 표면이 다음 공격을 견디도록 돕는다. 이 복구에는 한계가 있다. 약해지기만 한 법랑질은 강화할 수 있지만, 표면이 깨져 충치 구멍이 되면 없어진 물질은 다시 자라지 않는다. 그러면 치과 의사가 상한 부분을 없애고 자리를 메워야 한다. 하루 종일 간식을 먹지 않는 것처럼 침이 일할 시간을 주는 작은 습관은 그래서 보기보다 값지다.",
+    "why": "'가장 단단하다'는 장점 뒤에 'however'로 낫지 못한다는 약점을 대고, 'The cells that built it are lost'가 까닭을 설명하므로 ①입니다.",
     "optionNotes": [
-      "정답. 문제 → 인물 소개 → 조사입니다.",
-      "'He'가 이미 나온 뒤에 인물을 소개할 수 없습니다.",
-      "조사 결과 뒤라 늦습니다.",
-      "동료의 죽음 뒤라 늦습니다.",
-      "결론 부분이라 맞지 않습니다."
+      "정답. 'this remarkable coating'이 법랑질을 받고, 뒤 문장이 낫지 못하는 까닭을 댑니다.",
+      "낫지 못하는 까닭을 이미 말한 뒤라 늦습니다.",
+      "입안의 산으로 화제가 넘어간 뒤입니다.",
+      "침의 작용 설명 중간입니다.",
+      "복구의 한계를 말하는 중간입니다."
     ],
-    "trap": "인물 소개는 'He'보다 앞에 와야 합니다.",
-    "tip": "처음 나오는 'He'가 누구인지 확인하세요."
+    "trap": "뒤쪽의 복구 한계 부분에 넣으면 같은 말을 다시 꺼내게 됩니다.",
+    "tip": "'this ~ coating'이 가리키는 말과 'however'의 대비를 확인하세요."
   },
   {
     "id": "m3b-18-40",

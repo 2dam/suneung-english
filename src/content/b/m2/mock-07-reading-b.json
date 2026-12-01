@@ -297,7 +297,7 @@
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nAs a result, the two waves cancel each other out, and the listener hears far less of the noise.\n\n[글]\n( ① ) Noise-canceling headphones do much more than block sound with thick, soft padding around the ears. Padding can only weaken some of the sounds that reach us. ( ② ) A tiny microphone on the outside of each earpiece picks up the surrounding noise before it reaches the listener, and it does this thousands of times every second. ( ③ ) A small computer chip then studies the shape of the incoming sound wave within a fraction of a second, comparing it with the sound inside the earpiece. ( ④ ) It creates a second wave that is exactly opposite to the first one: where the noise pushes the air, the new wave pulls it. ( ⑤ ) This method works best with steady sounds, such as the hum of an airplane engine, and less well with sudden noises like a shout or a dog barking, which change too quickly to be predicted.",
+    "passage": "[주어진 문장]\nThe same principle lets a player choose which way the ball will swerve, simply by deciding which way to spin it.\n\n[글]\nIn soccer, a free kick sometimes seems to go around a wall of defenders and bend back into the goal. ( ① ) The path looks impossible, since we expect a ball in flight to move in a fairly straight line apart from falling. ( ② ) The explanation lies in the spin. A rotating ball drags a thin layer of air around with it through its rough surface. ( ③ ) On one side the surface moves with the passing air, and on the other it moves against it, so the air leaves the ball tilted toward one side. ( ④ ) As the ball pushes the air one way, the air pushes the ball the opposite way, and the flight curves. ( ⑤ ) A tennis stroke with the top of the ball rolling forward makes it dip sharply, while the opposite spin helps it to float. Pitchers in baseball use the effect in the same way.",
     "options": [
       "①",
       "②",
@@ -306,17 +306,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 그 결과 두 파동은 서로를 상쇄해 듣는 사람은 소음을 훨씬 적게 듣는다. [글] 소음 차단 헤드폰은 귀 둘레의 두껍고 푹신한 패드로 우리에게 닿는 소리 일부만 약하게 할 수 있는 패드로 막는 것 이상의 일을 한다. 각 이어폰 바깥의 작은 마이크는 소음이 듣는 사람에게 닿기 전에 주변 소음을 포착하며 이 일을 1초에 수천 번 한다. 작은 컴퓨터 칩은 그다음 순식간에 들어오는 음파의 모양을 분석해 이어폰 안의 소리와 비교한다. 그것은 첫 파동과 정확히 반대인 두 번째 파동을 만든다. 소음이 공기를 밀면 새 파동은 당긴다. 이 방법은 비행기 엔진의 웅웅거림 같은 일정한 소리에 가장 잘 통하고 고함이나 개 짖는 소리 같은 갑작스러운 소음에는 덜 통하는데, 이런 소리는 예측하기에는 너무 빨리 변하기 때문이다.",
-    "why": "반대 파동을 만든다는 설명 뒤에 'As a result'로 상쇄 결과를 말하고, 이어서 방법의 한계가 오므로 ⑤입니다.",
+    "translation": "[주어진 문장] 같은 원리 덕분에 선수는 공을 어느 쪽으로 돌릴지만 정하면 공이 휘는 방향을 고를 수 있다. [글] 축구에서는 프리킥이 때때로 수비벽을 돌아 골문 안으로 휘어 들어가는 것처럼 보인다. 날아가는 공은 떨어지는 것 말고는 꽤 곧게 움직일 것이라 예상하므로 그 길은 불가능해 보인다. 설명은 회전에 있다. 회전하는 공은 거친 표면으로 얇은 공기층을 함께 끌고 돈다. 한쪽에서는 표면이 지나가는 공기와 같은 방향으로, 다른 쪽에서는 반대 방향으로 움직여서, 공기는 한쪽으로 기울어져 공을 떠난다. 공이 공기를 한쪽으로 밀면 공기는 공을 반대쪽으로 밀어 비행이 휜다. 공 위쪽이 앞으로 구르는 테니스 타법은 공을 급히 떨어뜨리고, 반대 회전은 공이 떠 있게 돕는다. 야구 투수도 같은 방식으로 이 효과를 쓴다.",
+    "why": "휨의 원리를 다 설명한 뒤 'The same principle'로 방향 선택을 말하고, 이어 테니스의 예가 오므로 ⑤입니다.",
     "optionNotes": [
-      "파동이 만들어지기 전이라 'the two waves'가 없습니다.",
-      "마이크 설명 앞에 오면 두 파동이 없습니다.",
-      "분석 단계라 두 번째 파동이 없습니다.",
-      "두 번째 파동을 만들기 전이라 'the two waves'가 가리킬 대상이 없습니다.",
-      "정답. 반대 파동 설명 뒤 결과를 말합니다."
+      "설명이 시작되기 전입니다.",
+      "회전의 원리를 말하기 전이라 'The same principle'이 없습니다.",
+      "원리를 설명하는 중입니다.",
+      "결과(휨)를 말하기 전입니다.",
+      "정답. 원리를 다 설명한 뒤 'The same principle'로 받고, 테니스와 야구의 예가 이어집니다."
     ],
-    "trap": "④와 ⑤에서 헷갈립니다. 'the two waves'는 두 번째 파동이 만들어진 뒤에만 말할 수 있습니다.",
-    "tip": "'As a result'는 원인 설명이 모두 끝난 뒤에 놓습니다."
+    "trap": "원리 설명 중간에 넣으면 same이 가리킬 원리가 완성되지 않습니다.",
+    "tip": "'The same principle'은 설명이 끝난 뒤에 옵니다."
   },
   {
     "id": "m2b-07-40",
