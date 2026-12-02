@@ -3,10 +3,11 @@
     "id": "m3-07-29",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Having a pet {1|teaches} children important lessons about responsibility. Children who {2|grows} up with animals learn to feed, clean, and care for another living creature. They also learn empathy, {3|because} they have to notice when their pet is sick or sad. Studies show that these children tend {4|to be} more patient and kind. For many families, a pet becomes {5|a close friend}.",
+    "passage": "Having a pet {1|teaches} children important lessons about responsibility. Children who {2|grows} up with animals learn to feed, clean, and care for another living creature, and they quickly understand that a pet cannot wait until they feel like helping. They also learn empathy, {3|because} they have to notice when their pet is sick or sad. Studies show that these children tend {4|to be} more patient and kind toward other people. Even shy children often become more confident when they talk to their pets. In addition, walking a dog every day gives a family a reason to spend time outdoors together. For many families, a pet becomes {5|a close friend} who is always happy to see them when they come home.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "반려동물을 키우는 것은 아이들에게 책임감에 관한 중요한 교훈을 가르쳐 준다. 동물과 함께 자라는 아이들은 다른 생명체를 먹이고, 청소하고, 돌보는 법을 배운다. 그들은 반려동물이 아프거나 슬플 때를 알아차려야 하므로 공감도 배운다. 연구에 따르면 이런 아이들은 더 인내심 있고 친절한 경향이 있다. 많은 가정에서 반려동물은 가까운 친구가 된다.",
-    "why": "관계대명사 who의 선행사 'Children'은 복수이므로 'grows'가 아니라 'grow'여야 합니다.",
+    "translation": "반려동물을 기르는 것은 아이들에게 책임감에 관한 중요한 교훈을 가르친다. 동물과 함께 자라는 아이들은 또 다른 생명체에게 먹이를 주고, 청소하고, 돌보는 법을 배우며, 반려동물이 아이가 도와주고 싶은 기분이 들 때까지 기다려 줄 수 없다는 것을 금방 이해한다. 아이들은 또한 반려동물이 아프거나 슬플 때 알아차려야 하므로 공감 능력도 배운다. 연구에 따르면 이런 아이들은 다른 사람에게도 더 인내심 있고 친절한 경향이 있다. 수줍음이 많은 아이도 반려동물에게 말을 걸며 더 자신감을 갖게 되는 경우가 많다. 게다가 매일 개를 산책시키는 것은 가족이 함께 야외에서 시간을 보낼 이유를 준다. 많은 가족에게 반려동물은 집에 돌아올 때 늘 반갑게 맞아 주는 가까운 친구가 된다.",
+    "why": "선행사 Children은 복수이므로 관계대명사절의 동사도 복수형이어야 합니다. 'who grows'가 아니라 'who grow'가 맞습니다.",
     "optionNotes": [
-      "동명사 주어 Having은 단수이므로 teaches가 맞습니다.",
-      "정답(틀린 것). 선행사가 복수이므로 grow여야 합니다.",
-      "이유를 나타내는 접속사 because가 맞습니다.",
-      "tend to V 구문의 to be가 맞습니다.",
-      "보어 a close friend가 맞습니다."
+      "주어가 동명사구 'Having a pet'(단수)이므로 teaches가 맞습니다.",
+      "정답(틀린 것). 선행사 Children이 복수이므로 who grow여야 합니다.",
+      "이유를 나타내는 접속사 because 뒤에 절(they have to notice ...)이 이어집니다.",
+      "'tend + to부정사' 구문에서 to be가 맞습니다.",
+      "become의 보어로 명사구 a close friend가 맞습니다."
     ],
-    "trap": "바로 앞의 'animals'가 아니라 선행사 'Children'과 수를 일치시켜야 합니다.",
-    "tip": "관계절의 동사는 선행사의 수에 일치시킵니다."
+    "trap": "관계대명사 바로 뒤의 'up with animals'에 단수처럼 보이는 요소가 없는데도, who 뒤라서 단수 동사를 쓰기 쉽습니다. 선행사의 수를 확인하세요.",
+    "tip": "주격 관계대명사절의 동사는 선행사의 수(여기서는 Children, 복수)에 일치시킵니다."
   },
   {
     "id": "m3-07-30",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Many people believe that multitasking makes them more {1|efficient}. However, research shows the opposite. When we switch between tasks, our brain needs time to {2|adjust}, and we often make more {3|mistakes}. In addition, constantly checking messages {4|interrupts} our concentration and increases stress. To work more effectively, experts advise us to focus on one task at a time and to {5|check} the notifications until we finish.",
+    "passage": "Many people believe that multitasking makes them more {1|efficient}. However, research shows the opposite. For example, a student who reads a message while studying often has to read the same page again. When we switch between tasks, our brain needs time to {2|adjust}, and we often make more {3|mistakes}. In addition, constantly checking messages {4|interrupts} our concentration and increases stress. One study found that workers who were interrupted by emails took about twenty minutes to return to their original task. To work more effectively, experts advise us to focus on one task at a time and to {5|check} the notifications until we finish. A short break after each task can also help us restart with a clear mind.",
     "options": [
       "①",
       "②",
@@ -43,54 +45,56 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "많은 사람들은 멀티태스킹이 자신을 더 효율적으로 만든다고 믿는다. 하지만 연구는 반대를 보여 준다. 과제 사이를 전환할 때 뇌는 적응할 시간이 필요하고 우리는 더 많은 실수를 하는 경우가 많다. 게다가 메시지를 계속 확인하는 것은 집중을 방해하고 스트레스를 높인다. 더 효과적으로 일하려면 전문가들은 한 번에 한 가지 일에 집중하고 끝낼 때까지 알림을 계속 확인하라고 조언한다.",
-    "why": "한 번에 한 가지 일에 집중하라는 조언이므로 알림을 끝날 때까지 ‘확인하라(check)’가 아니라 ‘무시하라(ignore)’여야 합니다.",
+    "translation": "많은 사람은 멀티태스킹이 자신을 더 효율적으로 만든다고 믿는다. 그러나 연구는 그 반대임을 보여 준다. 예를 들어 공부하다가 메시지를 읽는 학생은 같은 쪽을 다시 읽어야 하는 경우가 많다. 우리가 과제 사이를 전환할 때 뇌는 적응할 시간이 필요하고, 우리는 흔히 더 많은 실수를 한다. 게다가 메시지를 계속 확인하는 것은 집중을 방해하고 스트레스를 높인다. 한 연구에서는 이메일 때문에 방해받은 직원들이 원래 하던 일로 돌아오는 데 약 20분이 걸렸다. 더 효과적으로 일하려면 전문가들은 한 번에 한 가지 일에 집중하고 끝낼 때까지 알림을 무시하라고 조언한다. 각 일을 마친 뒤의 짧은 휴식도 우리가 맑은 정신으로 다시 시작하도록 도울 수 있다.",
+    "why": "한 번에 한 가지에 집중하라는 조언이므로 알림은 끝낼 때까지 '무시하거나 꺼 두어야(ignore)' 합니다. check(확인하다)는 앞 문장에서 문제로 지적한 행동입니다.",
     "optionNotes": [
-      "효율적이라는 의미로 efficient가 알맞습니다.",
-      "적응할 시간이 필요하다는 의미로 adjust가 알맞습니다.",
-      "더 많은 실수라는 의미로 mistakes가 알맞습니다.",
-      "집중을 방해한다는 의미로 interrupts가 알맞습니다.",
-      "정답(부적절). 집중을 위해서는 알림을 무시하라는 의미로 ignore가 알맞습니다."
+      "효율적이라고 믿는다는 의미로 efficient가 적절합니다.",
+      "전환할 때 뇌가 적응할 시간이 필요하다는 의미로 adjust가 적절합니다.",
+      "더 많은 실수를 한다는 의미로 mistakes가 적절합니다.",
+      "메시지 확인이 집중을 방해한다는 의미로 interrupts가 적절합니다.",
+      "정답(부적절). 한 가지에 집중하려면 알림을 확인하는 것이 아니라 무시(ignore)해야 합니다."
     ],
-    "trap": "check는 일상적인 표현이라 자연스러워 보이지만 ‘집중하라’는 조언과 모순됩니다.",
-    "tip": "앞 문장(focus on one task)의 조언과 낱말이 방향을 같이 하는지 확인하세요."
+    "trap": "check은 'checking messages'와 같은 낱말이라 자연스러워 보입니다. 하지만 앞에서 문제로 지적한 행동을 해결책에 쓸 수는 없습니다.",
+    "tip": "해결책 문장의 낱말은 앞에서 문제로 지적한 행동과 반대 방향이어야 합니다."
   },
   {
     "id": "m3-07-31",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Many people believe that talent is something we are born with, and that only a few lucky people can become experts. However, studies of top musicians and athletes show that the best performers are not necessarily the most naturally gifted ones. They have practiced in a focused way for thousands of hours. They corrected their weaknesses again and again. Naturally gifted beginners often stop improving when they stop practicing. In this sense, high achievement is the result of __________ rather than natural ability.",
+    "passage": "Many people believe that talent is something we are born with, and that only a few lucky people can become experts. However, studies of top musicians and athletes show that the best performers are not necessarily the most naturally gifted ones. They have practiced in a focused way for thousands of hours, often with a teacher who pointed out what to improve. They also recorded their progress so that they could see how far they had come. They corrected their weaknesses again and again instead of repeating what they already did well. Naturally gifted beginners often stop improving when they stop practicing, and they are overtaken by those who keep working. In this sense, high achievement is the result of __________ rather than natural ability.",
     "options": [
-      "sudden inspiration at an early age",
-      "wealth and social position",
+      "sudden inspiration that comes at an early age",
+      "wealth and a high social position in society",
       "deliberate and long-term practice",
-      "luck and favorable weather",
-      "avoiding all mistakes"
+      "luck and favorable weather during training days",
+      "avoiding all mistakes during every practice"
     ],
     "answer": 2,
-    "translation": "많은 사람들은 재능이 타고나는 것이며 운 좋은 소수만 전문가가 될 수 있다고 믿는다. 하지만 최고의 음악가와 운동선수에 관한 연구는 최고의 연주자가 반드시 타고난 재능이 가장 뛰어난 사람은 아니라는 것을 보여 준다. 그들은 수천 시간 동안 집중해서 연습하며 약점을 거듭 고친 사람들이다. 이런 의미에서 높은 성취는 타고난 능력이라기보다 의도적이고 장기적인 연습의 결과이다.",
-    "why": "수천 시간 집중해서 연습하며 약점을 고친 사람이라 했으므로 의도적이고 장기적인 연습이 알맞습니다.",
+    "translation": "많은 사람은 재능이 타고나는 것이며 소수의 운 좋은 사람만이 전문가가 될 수 있다고 믿는다. 그러나 최고의 음악가와 운동선수에 관한 연구는 최고의 수행자가 반드시 가장 타고난 재능이 뛰어난 사람은 아님을 보여 준다. 그들은 개선할 점을 짚어 주는 교사와 함께 수천 시간 동안 집중적으로 연습했다. 또한 얼마나 발전했는지 볼 수 있도록 진행 상황을 기록했다. 그들은 이미 잘하는 것을 반복하는 대신 약점을 거듭 고쳤다. 타고난 재능이 있는 초보자는 연습을 멈추면 발전도 멈추는 경우가 많고, 계속 노력하는 사람들에게 추월당한다. 이런 의미에서 높은 성취는 타고난 능력이 아니라 의도적이고 장기적인 연습의 결과이다.",
+    "why": "최고의 수행자들은 수천 시간 동안 집중적으로 연습하고 약점을 고쳤으므로, 성취는 타고난 능력이 아니라 의도적이고 장기적인 연습의 결과입니다.",
     "optionNotes": [
       "갑작스러운 영감은 글에 나오지 않습니다.",
-      "부와 사회적 지위는 나오지 않습니다.",
-      "정답. 의도적이고 장기적인 연습입니다.",
-      "행운과 날씨는 나오지 않습니다.",
-      "실수를 모두 피한다는 내용은 없습니다."
+      "부와 사회적 지위는 글에 나오지 않습니다.",
+      "정답. 집중적이고 오랜 연습이 높은 성취를 만듭니다.",
+      "운과 날씨는 글에 나오지 않습니다.",
+      "실수를 피하는 것이 아니라 약점을 거듭 고쳤다는 내용입니다."
     ],
-    "trap": "①은 '타고난 재능'을 연상시키는 보기이지만 글은 연습을 강조합니다.",
-    "tip": "'rather than ~' 앞의 빈칸은 글에서 강조하는 쪽을 가리킵니다."
+    "trap": "④와 ⑤는 '연습'과 관련된 낱말이 들어가 있어 헷갈릴 수 있지만, 글의 근거는 집중적인 연습과 약점 교정입니다. 실수를 피하는 것이 아닙니다.",
+    "tip": "rather than 뒤에 부정되는 것(natural ability)이 있으면 빈칸은 글에서 강조된 요인(focused practice)입니다."
   },
   {
     "id": "m3-07-32",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Researchers asked students to learn a list of words. One group studied the list in a single long session, while another group studied the same words in several short sessions spread over a week. When tested later, the second group remembered much more. The researchers explained that the brain needs time between sessions to strengthen new memories. Cramming may feel productive in the short term, but the information fades quickly. Therefore, learning that is spread over time is __________ learning that is crammed into a single session.",
+    "passage": "Researchers asked students to learn a list of words. One group studied the list in a single long session, while another group studied the same words in several short sessions spread over a week. When tested later, the second group remembered much more. The difference was still clear even after a full month. The researchers explained that the brain needs time between sessions to strengthen new memories. Cramming may feel productive in the short term, but the information fades quickly, often within a few days. Students in the first group even believed that they had learned more, because the material felt fresh. Therefore, learning that is spread over time is __________ learning that is crammed into a single session.",
     "options": [
       "much more tiring than",
       "less necessary than",
@@ -99,82 +103,85 @@
       "nearly impossible compared to"
     ],
     "answer": 3,
-    "translation": "연구자들은 학생들에게 낱말 목록을 배우게 했다. 한 집단은 한 번의 긴 시간에 목록을 공부했고 다른 집단은 같은 낱말을 일주일에 걸쳐 여러 번의 짧은 시간에 나누어 공부했다. 나중에 시험을 보았을 때 두 번째 집단이 훨씬 더 많이 기억했다. 연구자들은 뇌가 새로운 기억을 강화하려면 회기 사이에 시간이 필요하다고 설명했다. 벼락치기는 단기적으로는 생산적으로 느껴질 수 있지만 정보는 금세 사라진다. 그러므로 시간에 걸쳐 나누어 하는 학습은 한 번에 몰아서 하는 학습보다 훨씬 더 효과적이고 오래간다.",
-    "why": "나누어 공부한 집단이 더 많이 기억했으므로 몰아서 하는 학습보다 훨씬 더 효과적이고 오래간다는 말이 알맞습니다.",
+    "translation": "연구자들은 학생들에게 단어 목록을 외우게 했다. 한 집단은 한 번의 긴 시간 동안 목록을 공부했고, 다른 집단은 같은 단어를 일주일에 걸쳐 여러 번의 짧은 시간에 나누어 공부했다. 나중에 시험을 보았을 때 두 번째 집단이 훨씬 더 많이 기억했다. 그 차이는 한 달이 지나서도 여전히 뚜렷했다. 연구자들은 뇌가 새 기억을 강화하려면 공부 시간 사이에 시간이 필요하다고 설명했다. 벼락치기는 단기적으로는 생산적으로 느껴질 수 있지만 정보는 흔히 며칠 안에 빠르게 사라진다. 첫 번째 집단의 학생들은 내용이 생생하게 느껴졌기 때문에 오히려 자신들이 더 많이 배웠다고 믿기까지 했다. 그러므로 시간에 걸쳐 나누어 하는 학습은 한 번에 몰아서 하는 학습보다 훨씬 더 효과적이고 오래간다.",
+    "why": "여러 번에 나누어 공부한 집단이 훨씬 더 많이 기억했으므로, 시간에 걸친 학습은 벼락치기보다 훨씬 더 효과적이고 오래갑니다.",
     "optionNotes": [
-      "더 피곤하다는 내용은 없습니다.",
-      "덜 필요하다는 내용은 없습니다.",
-      "가치가 같다는 것은 글과 반대입니다.",
-      "정답. 훨씬 더 효과적이고 오래갑니다.",
-      "거의 불가능하다는 내용은 과장입니다."
+      "더 피곤하다는 내용은 글에 없습니다.",
+      "덜 필요하다는 내용은 글과 맞지 않습니다.",
+      "가치가 같다는 것은 실험 결과와 맞지 않습니다.",
+      "정답. 나누어 공부한 집단이 훨씬 더 많이 기억했다는 결과입니다.",
+      "거의 불가능하다는 것은 과장입니다."
     ],
-    "trap": "③은 두 방식을 비교한다는 점만 반영한 오답입니다. 결과는 한쪽이 더 낫다는 것입니다.",
-    "tip": "비교 구문의 빈칸은 실험 결과(어느 쪽이 더 나은가)를 반영하세요."
+    "trap": "③은 '공부한 시간이 같다'는 사실만 보고 고르기 쉽지만, 결과는 기억량이 다르다는 점입니다.",
+    "tip": "비교 구문의 빈칸은 실험 결과의 방향(어느 쪽이 더 많이 기억했는가)을 기준으로 정하세요."
   },
   {
     "id": "m3-07-33",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In a famous experiment, children were given one marshmallow. They were told that they could eat it right away or wait fifteen minutes to receive a second one. Some children ate it immediately, while others waited. Years later, the children who waited tended to have better grades and healthier lives. However, later studies found that the children's home environment mattered as well. Children who trusted adults to keep promises were more willing to wait. This suggests that self-control depends not only on the individual but also on __________.",
+    "passage": "In a famous experiment, children were given one marshmallow. They were told that they could eat it right away or wait fifteen minutes to receive a second one. Some children ate it immediately, while others waited. A few of them tried to distract themselves by singing or covering their eyes. Years later, the children who waited tended to have better grades and healthier lives. However, later studies found that the children's home environment mattered as well. Children who trusted adults to keep promises were more willing to wait, while those who had often been disappointed ate the marshmallow quickly. This suggests that self-control depends not only on the individual but also on __________.",
     "options": [
-      "the size of the reward that is offered to each child",
+      "the size of the reward that is offered to each child in the test",
       "the surrounding conditions that shape trust",
-      "the time of day when the test begins",
-      "the number of children in the room",
-      "the type of snack that is chosen"
+      "the time of day when the test begins in the morning",
+      "the number of children who are sitting in the room together",
+      "the type of snack that is chosen by the researchers"
     ],
     "answer": 1,
-    "translation": "유명한 실험에서 아이들은 마시멜로 하나를 받고 바로 먹거나 15분을 기다려 하나를 더 받을 수 있다는 말을 들었다. 어떤 아이들은 바로 먹었고 다른 아이들은 기다렸다. 몇 년 뒤 기다린 아이들은 성적이 더 좋고 더 건강한 삶을 사는 경향이 있었다. 그러나 이후 연구는 아이들의 가정 환경도 중요하다는 것을 발견했다. 어른이 약속을 지킨다고 믿는 아이들이 더 기꺼이 기다렸다. 이는 자기 통제가 개인에게만 달린 것이 아니라 신뢰를 형성하는 주변 환경에도 달려 있음을 시사한다.",
-    "why": "약속을 지킨다고 믿는 아이가 더 기다렸다고 했으므로 신뢰를 형성하는 주변 환경이 알맞습니다.",
+    "translation": "한 유명한 실험에서 아이들에게 마시멜로 하나가 주어졌다. 아이들은 그것을 바로 먹거나 15분을 기다려 두 번째를 받을 수 있다는 말을 들었다. 어떤 아이들은 바로 먹었고 다른 아이들은 기다렸다. 일부는 노래를 부르거나 눈을 가리며 스스로 주의를 돌리려 했다. 몇 년 뒤 기다렸던 아이들은 성적이 더 좋고 더 건강한 삶을 사는 경향이 있었다. 그러나 이후 연구는 아이들의 가정 환경도 중요하다는 것을 발견했다. 어른이 약속을 지킨다고 믿는 아이들은 더 기꺼이 기다렸고, 자주 실망했던 아이들은 마시멜로를 빨리 먹었다. 이는 자기 통제가 개인뿐 아니라 신뢰를 형성하는 주변 환경에도 달려 있음을 시사한다.",
+    "why": "어른을 신뢰하는 아이들이 더 기꺼이 기다렸으므로, 자기 통제는 개인뿐 아니라 신뢰를 형성하는 주변 조건에도 달려 있습니다.",
     "optionNotes": [
-      "보상의 크기는 나오지 않습니다.",
-      "정답. 신뢰를 형성하는 주변 환경입니다.",
-      "시험 시각은 나오지 않습니다.",
-      "방의 아이 수는 나오지 않습니다.",
-      "간식 종류는 나오지 않습니다."
+      "보상의 크기는 글에서 다루지 않습니다.",
+      "정답. 신뢰를 형성하는 주변 환경이 자기 통제에 영향을 줍니다.",
+      "시간대는 글에 나오지 않습니다.",
+      "방 안의 아이들 수는 글에 나오지 않습니다.",
+      "간식의 종류는 글에서 다루지 않습니다."
     ],
-    "trap": "마시멜로 실험 자체에 이끌려 ① ④ ⑤를 고르기 쉽지만 빈칸은 'However ~' 이후의 발견입니다.",
-    "tip": "'not only A but also B'에서 B는 However 뒤의 새 발견(환경과 신뢰)입니다."
+    "trap": "실험의 조건(보상 크기, 간식 종류)에 끌려 ①이나 ⑤를 고르기 쉽습니다. 글이 강조하는 것은 신뢰라는 환경 요인입니다.",
+    "tip": "not only A but also B 구조의 빈칸 B는 글의 반전(However 이후의 발견)에서 찾으세요."
   },
   {
     "id": "m3-07-34",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Some cities have started to create \"quiet zones\" in the middle of busy areas. In these zones, the noise level is kept low, and residents can sit and enjoy the sounds of nature. Studies show that spending even a short time in a quiet place lowers blood pressure and improves concentration. As cities grow louder, such places become more precious. In other words, silence is no longer a simple absence of sound, but a valuable __________.",
+    "passage": "Some cities have started to create \"quiet zones\" in the middle of busy areas. In these zones, the noise level is kept low, and residents can sit and enjoy the sounds of nature, such as birds and running water. Studies show that spending even a short time in a quiet place lowers blood pressure and improves concentration. Office workers who visited a quiet garden during lunch reported feeling calmer in the afternoon. As cities grow louder, such places become more precious. Some cities now plan quiet zones in the same way that they plan parks and playgrounds. In other words, silence is no longer a simple absence of sound, but a valuable __________.",
     "options": [
-      "waste of public money",
-      "cause of traffic accidents",
+      "waste of public money that could be used for roads",
+      "cause of traffic accidents in the middle of busy areas",
       "resource that needs to be protected",
-      "habit that spreads disease",
-      "problem that city planners should avoid"
+      "habit that spreads disease among the residents of a city",
+      "problem that city planners should avoid in their plans"
     ],
     "answer": 2,
-    "translation": "일부 도시는 번화한 지역 한가운데에 '조용한 구역'을 만들기 시작했다. 이런 구역에서는 소음 수준이 낮게 유지되고 주민들은 앉아서 자연의 소리를 즐길 수 있다. 연구에 따르면 조용한 곳에서 잠깐만 시간을 보내도 혈압이 낮아지고 집중력이 좋아진다. 도시가 시끄러워질수록 이런 장소는 더 귀해진다. 다시 말해 정적은 더 이상 단순한 소리의 부재가 아니라 보호해야 할 가치 있는 자원이다.",
-    "why": "정적이 혈압과 집중력에 도움이 되고 귀해진다고 했으므로 보호해야 할 자원이라는 말이 알맞습니다.",
+    "translation": "일부 도시는 번잡한 지역 한가운데에 \"조용한 구역\"을 만들기 시작했다. 이 구역에서는 소음 수준이 낮게 유지되고, 주민들은 앉아서 새소리나 흐르는 물소리 같은 자연의 소리를 즐길 수 있다. 연구에 따르면 조용한 곳에서 잠깐만 시간을 보내도 혈압이 낮아지고 집중력이 좋아진다. 점심시간에 조용한 정원을 찾은 사무직 노동자들은 오후에 더 차분하게 느꼈다고 말했다. 도시가 점점 시끄러워질수록 이런 장소는 더 소중해진다. 일부 도시는 이제 공원과 놀이터를 계획하듯 조용한 구역을 계획한다. 다시 말해, 침묵은 더 이상 단순히 소리가 없는 상태가 아니라 보호해야 할 가치 있는 자원이다.",
+    "why": "조용한 곳이 혈압을 낮추고 집중력을 높이며 점점 더 소중해지므로, 침묵은 보호해야 할 가치 있는 자원입니다.",
     "optionNotes": [
-      "공공 자금의 낭비라는 것은 글과 반대입니다.",
-      "교통사고 이야기는 나오지 않습니다.",
-      "정답. 보호해야 할 자원입니다.",
-      "질병 이야기는 나오지 않습니다.",
-      "도시 계획가가 피할 문제라는 것은 글과 반대입니다."
+      "공공 자금의 낭비라는 내용은 글과 반대입니다.",
+      "교통사고의 원인이라는 내용은 글에 없습니다.",
+      "정답. 보호해야 할 가치 있는 자원입니다.",
+      "질병을 퍼뜨리는 습관이라는 내용은 글에 없습니다.",
+      "피해야 할 문제라는 내용은 글과 반대입니다."
     ],
-    "trap": "'absence of sound'라는 표현 때문에 부정적 보기를 고르기 쉽지만 글은 가치를 강조합니다.",
-    "tip": "'not A but B' 구조에서 B가 빈칸이며 글의 긍정적 평가와 일치해야 합니다."
+    "trap": "빈칸 앞의 'valuable'이 긍정적이므로 부정적 선택지(①②④⑤)는 걸러 낼 수 있습니다. 문장의 긍정/부정 방향을 먼저 확인하세요.",
+    "tip": "In other words 뒤의 빈칸은 앞의 연구 결과(혈압, 집중력)를 요약한 긍정적 표현입니다."
   },
   {
     "id": "m3-07-35",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Gardening can improve both physical and mental health. ① Digging and planting provide gentle exercise for the whole body. ② Spending time outdoors in sunlight helps our body produce vitamin D. ③ Many people also find that caring for plants reduces anxiety. ④ The price of electric cars has dropped by about twenty percent in recent years. ⑤ For these reasons, many hospitals now include gardens in their care programs.",
+    "passage": "Gardening can improve both physical and mental health. ① Digging and planting provide gentle exercise for the whole body, even for older people. Many gardeners say that they sleep better after a day of work in the garden. ② Spending time outdoors in sunlight helps our body produce vitamin D, which keeps our bones strong, especially for children and older adults. ③ Many people also find that caring for plants reduces anxiety and helps them relax after a stressful day. ④ Growing flowers in public parks is a tradition in many European cities and attracts many tourists every spring. ⑤ For these reasons, many hospitals now include gardens in their care programs, where patients can walk among flowers and vegetables.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "원예는 신체적, 정신적 건강을 모두 향상시킬 수 있다. ① 땅을 파고 심는 것은 온몸에 가벼운 운동이 된다. ② 햇빛 아래 야외에서 시간을 보내면 몸이 비타민 D를 만드는 데 도움이 된다. ③ 많은 사람들은 식물을 돌보는 것이 불안을 줄인다고 느낀다. ④ 전기 자동차의 가격은 최근 몇 년 동안 약 20퍼센트 하락했다. ⑤ 이런 이유로 많은 병원이 이제 치료 프로그램에 정원을 포함한다.",
-    "why": "글은 원예의 건강상 이점을 설명하는데 ④는 전기 자동차 가격 이야기라 흐름과 관계가 없습니다.",
+    "translation": "정원 가꾸기는 신체 건강과 정신 건강을 모두 향상시킬 수 있다. ① 땅을 파고 심는 일은 노인에게도 온몸을 위한 가벼운 운동이 된다. 많은 정원사는 정원에서 하루 일한 뒤 더 잘 잔다고 말한다. ② 햇빛 속에서 야외 시간을 보내면 몸이 비타민 D를 만드는 데 도움이 되고, 이는 특히 어린이와 노인의 뼈를 튼튼하게 해 준다. ③ 많은 사람은 또한 식물을 돌보는 것이 불안을 줄이고 스트레스 받은 하루 뒤에 긴장을 풀도록 돕는다는 것을 알게 된다. ④ 공공 공원에서 꽃을 가꾸는 것은 많은 유럽 도시의 전통이며 해마다 봄이면 많은 관광객을 끌어들인다. ⑤ 이런 이유로 많은 병원이 이제 환자가 꽃과 채소 사이를 걸을 수 있는 치료 프로그램에 정원을 포함한다.",
+    "why": "글의 중심은 정원 가꾸기가 건강에 주는 이점입니다. ④는 공원의 꽃과 관광객에 관한 내용으로 건강 효과와 관련이 없습니다.",
     "optionNotes": [
-      "원예의 이점(운동)입니다.",
-      "원예의 이점(비타민 D)입니다.",
-      "원예의 이점(불안 감소)입니다.",
-      "정답(무관). 전기 자동차 가격 이야기입니다.",
-      "결론입니다."
+      "정원 일이 가벼운 운동이 된다는 이점입니다.",
+      "햇빛이 비타민 D 생성을 돕는다는 이점입니다.",
+      "식물을 돌보면 불안이 줄어든다는 이점입니다.",
+      "정답(무관). 공원의 꽃과 관광객은 건강 효과와 관련이 없습니다.",
+      "'For these reasons'로 앞의 이점들을 정리합니다."
     ],
-    "trap": "'recent years'와 같은 흔한 표현 때문에 자연스러워 보이지만 주제와 무관합니다.",
-    "tip": "무관한 문장은 소재가 다르고 주제와 이어지지 않습니다."
+    "trap": "④는 '꽃을 가꾸는 것'이라는 같은 주제어가 나와 자연스러워 보이지만, 건강에 대한 이점이 아니라 관광을 설명합니다.",
+    "tip": "무관한 문장은 글의 소재(정원)가 같아도 논점(건강에 대한 이점)을 벗어나면 정답입니다."
   },
   {
     "id": "m3-07-36",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Many people think that bats are blind, but this is not true. This idea is repeated in many stories.\n(A) In fact, all bat species can see, and some can see well even in dim light, and their eyes are as sensitive as human eyes.\n(B) The mistake comes from the fact that most bats use sound to find their way in the dark.\n(C) They send out high-pitched sounds and listen to the echoes that return from objects around them in the dark.",
+    "passage": "Many people think that bats are blind, but this is not true. This idea is repeated in many stories and even in everyday expressions. For example, people say that someone is \"as blind as a bat\" when he cannot see well.\n(A) They send out high-pitched sounds and listen to the echoes that return from objects around them. This method is called echolocation, and it works even in complete darkness.\n(B) The mistake comes from the fact that most bats use sound to find their way at night, so people rarely notice their eyes.\n(C) Even so, bats are not blind. In fact, all bat species can see, and some see well even in dim light, with eyes as sensitive as human eyes.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 1,
-    "translation": "많은 사람들은 박쥐가 눈이 멀었다고 생각하지만 이는 사실이 아니다. 이 생각은 많은 이야기에서 반복된다. (B) 이 오해는 대부분의 박쥐가 어둠 속에서 길을 찾는 데 소리를 이용한다는 사실에서 비롯된다. (A) 사실 모든 박쥐 종은 볼 수 있고 일부는 어두운 빛에서도 잘 볼 수 있다. (C) 그들은 높은 소리를 내고 주변 물체에서 되돌아오는 메아리를 듣는다.",
-    "why": "(B) 'The mistake'가 오해의 원인을 설명 → (A) 'In fact' 사실 → (C) 'They'가 소리를 이용하는 방식 설명 순서입니다.",
+    "translation": "많은 사람은 박쥐가 눈이 멀었다고 생각하지만 이는 사실이 아니다. 이 생각은 많은 이야기와 심지어 일상 표현에서도 반복된다. 예를 들어 사람들은 잘 보지 못하는 사람을 \"박쥐처럼 눈이 멀었다\"고 말한다. (A) 박쥐는 높은 음의 소리를 내고 주변 물체에서 되돌아오는 메아리를 듣는다. 이 방법을 반향정위라고 하며 완전한 어둠 속에서도 작동한다. (B) 이 실수는 대부분의 박쥐가 밤에 길을 찾을 때 소리를 사용하기 때문에 사람들이 박쥐의 눈을 거의 알아채지 못한다는 사실에서 비롯된다. (C) 그렇더라도 박쥐는 눈이 멀지 않았다. 사실 모든 박쥐 종은 볼 수 있으며, 일부는 어두운 빛에서도 사람의 눈만큼 민감한 눈으로 잘 본다.",
+    "why": "(B)가 실수의 원인(대부분의 박쥐가 소리를 쓴다)을 말하고, (A)의 'They'가 박쥐를 받아 그 소리 방식(반향정위)을 설명하며, (C)의 'Even so'가 이를 인정하면서도 박쥐가 볼 수 있다고 반박합니다.",
     "optionNotes": [
-      "(C)의 'They'가 가리킬 박쥐 설명이 (A) 뒤에는 어색합니다.",
-      "정답. 오해의 원인 → 사실 → 소리 이용 방식.",
-      "(C)가 (B) 바로 뒤에 오면 'In fact'(A)의 반박이 뒤로 밀립니다.",
-      "(C)의 'They'가 가리킬 대상이 앞에 없습니다.",
-      "(C)의 'They'가 가리킬 대상이 앞에 없습니다."
+      "(A)의 'They'가 가리킬 박쥐의 소리 사용이 (B)에서 소개되기 전입니다.",
+      "정답. 실수의 원인(B) → 소리를 이용한 방식 설명(A) → 그래도 박쥐는 볼 수 있음(C).",
+      "(C)의 'Even so'는 소리 방식(A)을 인정한 뒤에 쓰여야 합니다.",
+      "(C)가 먼저 오면 'Even so'가 인정할 내용이 없고 (B)의 'The mistake'도 설명이 중복됩니다.",
+      "(C)가 먼저 오면 'Even so'가 가리킬 내용이 없습니다."
     ],
-    "trap": "(B)의 'The mistake'는 첫 문장의 오해를 가리킵니다. (A)보다 앞서 원인을 설명합니다.",
-    "tip": "The mistake가 가리키는 오해와 In fact(반박)의 순서를 확인하세요."
+    "trap": "(C)의 'In fact, all bat species can see'가 주어진 글('not true')과 곧바로 이어질 것 같지만, 'Even so'는 앞에서 소리 방식이 설명되어야 쓸 수 있습니다.",
+    "tip": "Even so, This method 같은 표현은 앞 문장의 내용을 전제로 합니다. 전제가 설명된 문단을 앞에 두세요."
   },
   {
     "id": "m3-07-37",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Paper has a long history, and its invention changed the way people share knowledge, trade, and learn.\n(A) Today, most people read digital text, but paper is still used for books, notes, and packaging. Millions of tons are produced every year.\n(B) Later, around the second century, a Chinese official improved the method. Paper then became cheaper than silk or bamboo.\n(C) The earliest paper was made in ancient China from rags and plant fibers. It was a rare and costly material.",
+    "passage": "Paper has a long history, and its invention changed the way people share knowledge, trade, and learn.\n(A) Today, most people read digital text, but paper is still used for books, notes, and packaging. Millions of tons are produced every year, and much of it is now recycled.\n(B) Later, around the second century, a Chinese official improved this method with new materials. Paper then became cheaper than silk or bamboo, and it spread to other countries along trade routes.\n(C) The earliest paper was made in ancient China from rags and plant fibers. It was a rare and costly material, and only a few people could afford to use it. Scholars copied important books by hand and treated every page with great care.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 4,
-    "translation": "종이는 오랜 역사를 가지고 있고 그 발명은 사람들이 지식을 나누는 방식을 바꾸었다. (C) 가장 오래된 종이는 고대 중국에서 넝마와 식물 섬유로 만들어졌다. (B) 나중인 2세기경 한 중국 관리가 방법을 개선했고 종이는 비단이나 대나무보다 저렴해졌다. (A) 오늘날 대부분의 사람은 디지털 글을 읽지만 종이는 여전히 책, 공책, 포장에 쓰인다.",
-    "why": "시간 순서에 따라 (C) 가장 오래된 종이 → (B) Later 개선 → (A) Today 현재 순서입니다.",
+    "translation": "종이는 긴 역사를 가지고 있으며, 그 발명은 사람들이 지식을 나누고 거래하고 배우는 방식을 바꾸었다. (A) 오늘날 대부분의 사람은 디지털 글을 읽지만 종이는 여전히 책, 메모, 포장에 쓰인다. 해마다 수백만 톤이 생산되며 그중 많은 부분이 지금은 재활용된다. (B) 그 후 2세기경 한 중국 관리가 새로운 재료로 이 방법을 개선했다. 그러자 종이는 비단이나 대나무보다 싸졌고 무역로를 따라 다른 나라로 퍼졌다. (C) 최초의 종이는 고대 중국에서 넝마와 식물 섬유로 만들어졌다. 그것은 희귀하고 비싼 재료여서 소수의 사람만 쓸 수 있었다. 학자들은 중요한 책을 손으로 베껴 썼고 모든 쪽을 정성껏 다루었다.",
+    "why": "(C)가 최초의 종이를 소개하고, (B)의 'this method'와 'Later'가 그 방법의 개선을 말하며, (A)의 'Today'가 현재의 상황을 말합니다.",
     "optionNotes": [
-      "Today가 가장 마지막에 와야 합니다.",
-      "Later(B)가 가장 오래된 종이(C)보다 앞설 수 없습니다.",
-      "Today가 Later 앞에 올 수 없습니다.",
-      "Later가 Today보다 앞에 와야 합니다.",
-      "정답. earliest → Later → Today."
+      "(A)는 현재의 이야기라 (C) 앞에 올 수 없고, (B)의 'Later'는 최초의 종이 뒤여야 합니다.",
+      "(B)의 'Later ... this method'가 가리킬 최초의 방법(C)이 앞에 없습니다.",
+      "(B)가 앞서면 'this method'의 대상이 없고, (A)의 'Today'가 중간에 끼면 시간 순서가 어긋납니다.",
+      "(A)의 'Today'가 시간 순서상 가장 마지막이어야 합니다.",
+      "정답. 최초의 종이(C) → 개선과 확산(B) → 오늘날(A)."
     ],
-    "trap": "(B)의 'the method'가 (C)에서 설명된 제작 방법을 가리키므로 (C)가 먼저입니다.",
-    "tip": "시간 표지(earliest, Later, Today)와 the method의 지시 대상을 확인하세요."
+    "trap": "(A)는 단독으로도 이해되어 앞에 올 수 있다고 생각하기 쉽지만, 'Today'는 시간 순서의 가장 마지막 표지입니다.",
+    "tip": "Later, this method, Today 같은 시간·지시 표현을 연결해 시간순으로 정렬하세요."
   },
   {
     "id": "m3-07-38",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThis, however, does not mean that the quiet people have no leadership ability.\n\n[글]\nIn many group projects, the most talkative member tends to become the leader. ( ① ) The person who speaks the most often appears more confident and capable. ( ② ) Research shows that others tend to trust such people more easily. ( ③ ) However, studies of team performance suggest that the quality of a leader depends on listening and decision-making rather than on talking. ( ④ ) Quiet members who listen carefully can often guide the group better. ( ⑤ )",
+    "passage": "[주어진 문장]\nThis, however, does not mean that the quiet people have no leadership ability.\n\n[글]\nIn many group projects, the most talkative member tends to become the leader. This is true in school clubs, sports teams, and even in companies. ( ① ) The person who speaks the most often appears more confident and capable. ( ② ) Research shows that others tend to trust such people more easily. ( ③ ) Group members also tend to give them more chances to lead the meetings. ( ④ ) In fact, studies of team performance suggest that the quality of a leader depends on listening and decision-making rather than on talking. ( ⑤ ) Quiet members who listen carefully can often guide the group better. They notice problems that others miss, and they give everyone a chance to speak.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 그러나 이것이 조용한 사람들에게 리더십 능력이 없다는 뜻은 아니다. [글] 많은 모둠 프로젝트에서 가장 말이 많은 구성원이 리더가 되는 경향이 있다. 가장 많이 말하는 사람이 더 자신감 있고 유능해 보인다. 연구에 따르면 다른 사람들은 그런 사람을 더 쉽게 신뢰하는 경향이 있다. 그러나 팀 성과에 관한 연구들은 리더의 자질이 말하기가 아니라 경청과 결정에 달려 있음을 시사한다. 주의 깊게 듣는 조용한 구성원이 모둠을 더 잘 이끌 수 있는 경우가 많다.",
-    "why": "주어진 문장의 'This'는 앞 문장들(말이 많은 사람이 리더가 되는 경향과 연구 결과)을 가리키고, 뒤 문장의 '조용한 구성원이 더 잘 이끌 수 있다'로 이어지므로 ④에 들어갑니다.",
+    "translation": "[주어진 문장] 그러나 이것이 조용한 사람들에게 리더십 능력이 없다는 뜻은 아니다. [글] 많은 조별 과제에서 가장 말이 많은 구성원이 리더가 되는 경향이 있다. 이는 학교 동아리, 운동 팀, 심지어 회사에서도 마찬가지이다. ( ① ) 가장 많이 말하는 사람은 흔히 더 자신 있고 유능해 보인다. ( ② ) 연구에 따르면 다른 사람들은 그런 사람을 더 쉽게 신뢰하는 경향이 있다. ( ③ ) 구성원들은 또한 그들에게 회의를 이끌 기회를 더 많이 주는 경향이 있다. ( ④ ) 사실 팀 성과에 관한 연구는 리더의 질이 말하기보다 듣기와 의사 결정에 달려 있다고 시사한다. ( ⑤ ) 주의 깊게 듣는 조용한 구성원이 흔히 집단을 더 잘 이끌 수 있다. 그들은 다른 사람이 놓친 문제를 알아차리고 모두에게 말할 기회를 준다.",
+    "why": "주어진 문장의 'This'는 말이 많은 사람이 리더가 되는 이점(신뢰, 기회)을 가리키고, 뒤의 'In fact, studies ...'가 조용한 사람의 능력을 뒷받침합니다. 따라서 ④입니다.",
     "optionNotes": [
-      "'This'가 가리킬 경향이 설명되기 전입니다.",
-      "경향 설명 도중이라 흐름이 끊깁니다.",
-      "'However'로 반박하기 전이라 이릅니다.",
-      "정답. 반박 근거 뒤에 오며 조용한 사람의 능력으로 이어집니다.",
-      "결론 뒤에 오면 흐름이 맞지 않습니다."
+      "'This'가 가리킬 리더가 되는 이점이 아직 충분히 제시되지 않았습니다.",
+      "'quiet people'이 소개되기 전이고 'This'의 내용이 불충분합니다.",
+      "신뢰 뒤에 반론이 오면 바로 이어지는 '더 많은 기회'가 반론에 이어져 흐름이 끊깁니다.",
+      "정답. 말 많은 사람의 이점이 모두 서술된 뒤 'This, however'로 반론하고 'In fact'로 근거를 댑니다.",
+      "In fact 뒤의 근거와 결론 뒤에 반론이 오면 주어진 문장의 역할이 사라집니다."
     ],
-    "trap": "'However'가 이미 한 번 나온 문장 바로 뒤에 놓여 이중 반박처럼 보이지만, 조용한 사람의 능력이라는 새 논점으로 이어집니다.",
-    "tip": "'This ~ does not mean ...'는 앞 내용을 오해하지 않도록 덧붙이는 문장입니다."
+    "trap": "③도 'however'로 반론할 수 있어 보이지만, 바로 뒤에 같은 이점('Group members also ...')이 이어지므로 흐름이 끊깁니다.",
+    "tip": "주어진 문장의 This는 바로 앞 문장의 내용을 받고, however 뒤에는 반대 방향의 설명이 이어져야 합니다."
   },
   {
     "id": "m3-07-39",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nBut that is only half of the story.\n\n[글]\nWe often hear that sugar is bad for our health. ( ① ) Eating too much of it can certainly cause weight gain and dental problems. ( ② ) Our body, however, actually needs a certain amount of sugar to work properly. ( ③ ) The brain, for example, uses sugar as its main source of energy. ( ④ ) The key is to choose natural sources, such as fruit, and to avoid excessive amounts. ( ⑤ )",
+    "passage": "[주어진 문장]\nBut that is only half of the story.\n\n[글]\nWe often hear that sugar is bad for our health, and many people try to remove it completely from their diet. ( ① ) The other half is that our body actually needs a certain amount of sugar to work properly. ( ② ) The brain, for example, uses sugar as its main source of energy, even while we sleep, and it needs a steady supply to concentrate. ( ③ ) Still, eating too much sugar can certainly cause weight gain and dental problems. Drinks with added sugar are especially harmful. ( ④ ) The key is to choose natural sources, such as fruit, and to avoid excessive amounts. Fruit also provides fiber and vitamins, which sweets do not. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 하지만 그것은 이야기의 절반일 뿐이다. [글] 우리는 흔히 설탕이 건강에 나쁘다고 듣는다. 너무 많이 먹으면 분명히 체중 증가와 치아 문제를 일으킬 수 있다. 그러나 우리 몸은 제대로 작동하려면 실제로 일정량의 당이 필요하다. 예를 들어 뇌는 당을 주된 에너지원으로 쓴다. 핵심은 과일 같은 천연 공급원을 고르고 과도한 양을 피하는 것이다.",
-    "why": "'that'은 첫 문장의 '설탕은 건강에 나쁘다'는 통념을 가리키고, 뒤에서 몸에 필요한 면을 설명하므로 ①에 들어갑니다.",
+    "translation": "[주어진 문장] 그러나 그것은 이야기의 절반일 뿐이다. [글] 우리는 흔히 설탕이 건강에 나쁘다는 말을 듣고, 많은 사람이 식단에서 설탕을 완전히 없애려고 한다. ( ① ) 나머지 절반은 우리 몸이 제대로 기능하려면 실제로 일정량의 설탕이 필요하다는 것이다. ( ② ) 예를 들어 뇌는 잠자는 동안에도 설탕을 주된 에너지원으로 사용하며 집중하려면 꾸준한 공급이 필요하다. ( ③ ) 그래도 설탕을 너무 많이 먹으면 분명히 체중 증가와 치아 문제를 일으킬 수 있다. 설탕이 첨가된 음료는 특히 해롭다. ( ④ ) 핵심은 과일 같은 천연 공급원을 고르고 지나친 양을 피하는 것이다. 과일은 또한 사탕에는 없는 섬유질과 비타민을 제공한다. ( ⑤ )",
+    "why": "주어진 문장은 '설탕이 나쁘다'는 말이 이야기의 절반일 뿐이라고 하고, 다음 문장의 'The other half'가 나머지 절반을 설명합니다. 따라서 ①입니다.",
     "optionNotes": [
-      "정답. 첫 문장의 통념을 받아 이야기의 나머지 절반으로 넘어갑니다.",
-      "설탕의 해로움을 설명한 뒤라 'half'가 어색합니다.",
-      "'however' 이후라 이미 다른 면을 설명한 뒤입니다.",
-      "예시 설명 도중이라 흐름이 끊깁니다.",
-      "결론 뒤라서 어색합니다."
+      "정답. 통념(설탕은 나쁘다)을 반박하고, 다음 문장의 'The other half'로 이어집니다.",
+      "'The other half'가 먼저 나와 'only half'가 가리킬 대상이 없습니다.",
+      "뇌의 사례 뒤에 오면 'The other half'에 해당하는 설명이 이미 끝난 뒤입니다.",
+      "'Still' 앞에서 이미 설탕의 필요성을 서술한 뒤라 '이야기의 절반일 뿐'이 어색합니다.",
+      "결론 문장 뒤에 오면 흐름이 맞지 않습니다."
     ],
-    "trap": "②도 가능해 보이지만 'Eating too much...'가 첫 통념을 뒷받침하는 문장이므로 그 뒤의 'however'와 직접 이어집니다.",
-    "tip": "'that is only half of the story'는 통념을 가리키고 반대 면의 설명을 이끕니다."
+    "trap": "②도 '설탕이 필요하다'는 문장 앞에 놓을 수 있어 보이지만, 'The other half'가 바로 'only half' 뒤에 와야 짝이 맞습니다.",
+    "tip": "only half와 The other half처럼 짝을 이루는 표현은 서로 바로 이어서 놓으세요."
   },
   {
     "id": "m3-07-40",
     "level": "m3",
     "set": "mock-07",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A researcher asked two groups of employees to eat lunch in different ways. One group ate at their desks while working, and the other group took a thirty-minute break away from their desks. By the end of the afternoon, the second group reported less fatigue and made fewer errors. The researcher also found that the employees who rested were more satisfied with their jobs. She concluded that a short break away from work, even during a busy day, improves both well-being and performance.\n\n▶ Taking a (A) break from work helps employees (B) their well-being and performance.",
+    "passage": "A researcher asked two groups of employees to eat lunch in different ways. One group ate at their desks while working, and the other group took a thirty-minute break away from their desks, and many of them went for a walk. By the end of the afternoon, the second group reported less fatigue and made fewer errors. Their afternoon reports were also clearer and more complete. The researcher also found that the employees who rested were more satisfied with their jobs, and they were more willing to help their colleagues. She concluded that a short break away from work, even during a busy day, improves both well-being and performance.\n\n▶ Taking a (A) break from work helps employees (B) their well-being and performance.",
     "options": [
-      "(A) long — (B) lose",
+      "(A) long — (B) damage",
       "(A) noisy — (B) reduce",
-      "(A) lonely — (B) hide",
-      "(A) quick — (B) delay",
+      "(A) lonely — (B) conceal",
+      "(A) quick — (B) postpone",
       "(A) short — (B) improve"
     ],
     "answer": 4,
-    "translation": "한 연구자는 두 집단의 직원에게 서로 다른 방식으로 점심을 먹게 했다. 한 집단은 일하면서 책상에서 먹었고 다른 집단은 책상에서 떨어져 30분 휴식을 취했다. 오후가 끝날 무렵 두 번째 집단은 피로를 덜 느꼈고 실수도 적었다. 연구자는 쉰 직원들이 직무에 더 만족한다는 것도 발견했다. 그녀는 바쁜 날에도 일에서 벗어난 짧은 휴식이 건강과 성과를 모두 높인다고 결론지었다. ▶ 일에서 벗어난 짧은 휴식은 직원들이 건강과 성과를 높이도록 돕는다.",
-    "why": "30분의 짧은 휴식이 피로와 실수를 줄이고 만족도를 높였으므로 (A)는 short, (B)는 improve입니다.",
+    "translation": "한 연구자가 두 집단의 직원에게 서로 다른 방식으로 점심을 먹게 했다. 한 집단은 일하면서 책상에서 먹었고, 다른 집단은 책상을 떠나 30분 동안 쉬었고 많은 직원은 산책을 했다. 오후가 끝날 무렵 두 번째 집단은 피로가 덜했고 실수도 적게 했다. 오후 보고서도 더 명확하고 완성도가 높았다. 연구자는 또한 쉰 직원들이 직무에 더 만족했고 동료를 더 기꺼이 도왔음을 발견했다. 그녀는 바쁜 날에도 일에서 벗어난 짧은 휴식이 행복과 성과를 모두 향상시킨다고 결론지었다. ▶ 일에서 벗어난 짧은 휴식은 직원들의 행복과 성과를 향상시키도록 돕는다.",
+    "why": "일에서 벗어난 짧은 휴식(short)이 행복과 성과를 향상시키므로(improve) ⑤가 알맞습니다.",
     "optionNotes": [
-      "긴 휴식과 잃는다는 내용은 글과 반대입니다.",
-      "시끄러운 휴식과 줄인다는 내용은 글에 나오지 않습니다.",
-      "외로운 휴식과 숨긴다는 내용은 글에 나오지 않습니다.",
-      "빠른 휴식과 미룬다는 내용은 글에 나오지 않습니다.",
-      "정답. 짧은 휴식이 건강과 성과를 높입니다."
+      "(A)의 long은 글에 없고 (B)의 damage는 반대 의미입니다.",
+      "(A)의 noisy와 (B)의 reduce 모두 글과 맞지 않습니다.",
+      "(A)의 lonely와 (B)의 conceal 모두 글과 맞지 않습니다.",
+      "(A)는 비슷해 보이나 (B)의 postpone은 글과 맞지 않습니다.",
+      "정답. 짧은 휴식이 행복과 성과를 향상시킵니다."
     ],
-    "trap": "(A)가 short인 보기는 ⑤뿐이지만 (B)도 글의 결과와 맞아야 합니다.",
-    "tip": "요약문은 조건(short break)과 결과(improve)를 글에서 그대로 찾으세요."
+    "trap": "④의 quick은 short과 비슷해 (A)만 보면 고를 수 있습니다. (B)의 postpone(미루다)이 본문과 맞지 않습니다.",
+    "tip": "요약문은 (A), (B)를 모두 확인하세요. 한쪽이 비슷해 보여도 나머지가 틀리면 오답입니다."
   }
 ]
