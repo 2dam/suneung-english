@@ -3,10 +3,11 @@
     "id": "m2-03-29",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "My sister {1|have} lived in Canada for two years. She {2|has been} learning French since she moved there. Last month, she {3|sent} me a letter, which {4|was written} in French. I was surprised {5|that} I could understand it.",
+    "passage": "The number of students who walk to our school {1|have} grown this year. One reason is a new project called \"Walking Friday.\" Students {2|who} live far away get off the bus two stops early and walk the rest of the way. At first, many of them found it {3|tiring}. After a few weeks, however, they began to enjoy {4|talking} with friends on the way. Some say they feel more awake in the first class. Our principal was so pleased that she decided {5|to join} them. Now she waits at the bus stop every Friday morning in her running shoes.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "내 누나는 캐나다에서 2년 동안 살고 있다. 그녀는 그곳으로 이사한 이후로 프랑스어를 배우고 있다. 지난달 그녀는 나에게 편지를 보냈는데, 그것은 프랑스어로 쓰여 있었다. 나는 그것을 이해할 수 있어서 놀랐다.",
-    "why": "주어 My sister는 3인칭 단수이므로 현재완료는 have가 아니라 has lived여야 합니다.",
+    "translation": "올해 우리 학교에 걸어서 오는 학생의 수가 늘었다. 한 가지 이유는 \"걷는 금요일\"이라는 새 활동이다. 멀리 사는 학생들은 두 정거장 먼저 버스에서 내려 나머지 길을 걷는다. 처음에는 많은 학생이 그것을 힘들게 여겼다. 그러나 몇 주 뒤 그들은 길에서 친구들과 이야기하는 것을 즐기기 시작했다. 어떤 학생들은 첫 수업에 정신이 더 맑다고 말한다. 교장 선생님은 아주 기뻐서 그들과 함께하기로 하셨다. 이제 선생님은 매주 금요일 아침 운동화를 신고 버스 정류장에서 기다리신다.",
+    "why": "'The number of ~'가 주어이면 단수 취급하므로 have가 아니라 has grown이어야 합니다.",
     "optionNotes": [
-      "정답(틀린 것). 3인칭 단수 주어이므로 has lived입니다.",
-      "since와 함께 쓰인 현재완료진행 has been learning이 맞습니다.",
-      "Last month가 있으므로 과거형 sent가 맞습니다.",
-      "편지가 쓰인 것이므로 수동태 was written이 맞습니다.",
-      "감정 형용사 뒤의 that절이 맞습니다."
+      "정답(틀린 것). 주어는 The number이므로 has가 맞습니다.",
+      "사람 선행사 Students를 받는 주격 관계대명사 who가 맞습니다.",
+      "'find + 목적어(it) + 형용사'에서 힘들게 하는 것이므로 tiring이 맞습니다.",
+      "enjoy는 동명사를 목적어로 쓰므로 talking이 맞습니다.",
+      "decide는 to부정사를 목적어로 쓰므로 to join이 맞습니다."
     ],
-    "trap": "'for two years'에서 현재완료만 확인하고 주어의 수를 놓치기 쉽습니다.",
-    "tip": "현재완료는 have/has를 주어의 인칭·수에 맞게 쓰는지 확인하세요."
+    "trap": "바로 앞의 'students'와 'school' 때문에 복수 동사가 맞아 보입니다. 문장의 진짜 주어를 찾으세요.",
+    "tip": "'The number of + 복수명사'는 단수, 'A number of + 복수명사'는 복수 동사를 씁니다."
   },
   {
     "id": "m2-03-30",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Many young people today are {1|addicted} to their smartphones. They check them {2|constantly}, even during meals. Experts say that this habit can {3|improve} sleep quality and concentration. As a result, some schools {4|ban} phones in classrooms. Students are encouraged to {5|focus} on real conversations instead.",
+    "passage": "Many people think that a messy desk is only a matter of looks. However, it can also affect how well we work. When papers, cups, and toys lie everywhere, our eyes keep {1|jumping} from one thing to another. Each object sends a small signal that asks for attention. The brain has to work to {2|ignore} all of them. As a result, we may feel tired and find it harder to {3|forget} what we are doing. Clearing the desk before study removes these extra signals. It does not need to be perfect. Putting away just the things that are not {4|needed} for the task can make a clear {5|difference}.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "오늘날 많은 젊은이들이 스마트폰에 중독되어 있다. 그들은 식사 중에도 끊임없이 확인한다. 전문가들은 이런 습관이 수면의 질과 집중력을 해칠 수 있다고 말한다. 그 결과 일부 학교는 교실에서 휴대전화를 금지한다. 학생들은 대신 실제 대화에 집중하도록 권장된다.",
-    "why": "습관의 문제점을 지적하고 학교가 금지한다는 흐름이므로 수면의 질과 집중력을 '개선하다(improve)'가 아니라 '해치다(harm)'가 알맞습니다.",
+    "translation": "많은 사람은 지저분한 책상이 보기의 문제일 뿐이라고 생각한다. 그러나 그것은 우리가 얼마나 일을 잘하는지에도 영향을 줄 수 있다. 종이, 컵, 장난감이 여기저기 놓여 있으면 눈은 이것에서 저것으로 계속 옮겨 다닌다. 물건 하나하나가 주의를 달라는 작은 신호를 보낸다. 뇌는 그 모두를 무시하려고 애써야 한다. 그 결과 우리는 피곤해지고 하고 있는 일에 집중하기가 더 어려워질 수 있다. 공부 전에 책상을 치우면 이런 불필요한 신호가 없어진다. 완벽할 필요는 없다. 그 과제에 필요하지 않은 물건만 치워도 분명한 차이를 만들 수 있다.",
+    "why": "신호들 때문에 피곤해진다고 했으므로 하는 일에 '집중하기'가 어려워진다는 뜻이어야 합니다. forget이 아니라 focus on이 알맞습니다.",
     "optionNotes": [
-      "스마트폰에 중독되었다는 의미로 addicted가 알맞습니다.",
-      "식사 중에도 계속 확인한다는 의미로 constantly가 알맞습니다.",
-      "정답(부적절). 부정적인 영향을 말하므로 harm이 와야 합니다.",
-      "휴대전화를 금지한다는 의미로 ban이 알맞습니다.",
-      "실제 대화에 집중한다는 의미로 focus가 알맞습니다."
+      "눈이 여기저기 옮겨 다닌다는 흐름에 jumping이 적절합니다.",
+      "신호들을 무시하려고 애쓴다는 흐름에 ignore가 적절합니다.",
+      "정답(부적절). 하는 일을 잊기 어려운 것이 아니라 집중하기 어려워야 합니다.",
+      "과제에 필요하지 않은 물건이라는 뜻에 needed가 적절합니다.",
+      "치우면 차이가 생긴다는 흐름에 difference가 적절합니다."
     ],
-    "trap": "'can improve sleep quality and concentration'이 긍정적으로 읽혀 자연스럽습니다. 문맥은 부정적입니다.",
-    "tip": "문제점을 지적하는 글(As a result ... ban)에서는 영향을 나타내는 동사의 방향을 확인하세요."
+    "trap": "'find it harder to forget'은 문법상 자연스러워 그냥 지나치기 쉽습니다. 앞의 'tired'와 뜻의 방향을 맞춰 보세요.",
+    "tip": "'As a result' 뒤는 앞의 원인에서 나올 수 있는 결과인지 확인하세요."
   },
   {
     "id": "m2-03-31",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Children ask questions all the time: \"Why is the sky blue?\" \"How do birds fly?\" Unfortunately, many adults stop asking such questions as they get older. They are afraid of looking foolish. But the people who make great discoveries are those who never lose their curiosity. A single curious question can open a door to a new idea. In other words, asking questions is __________.",
+    "passage": "A beginner who is learning to draw often looks at a face and draws what he \"knows.\" Eyes are almond shapes, so he draws two almonds near the top of the head. In fact, eyes are usually near the middle. The mistake happens because the picture in his mind is stronger than the one in front of him. Art teachers have an unusual way to solve this. They turn a photo upside down and ask students to copy it. The face no longer looks like a face, only like lines and shapes. Surprisingly, the drawings often improve. This suggests that to draw well, we need to __________.",
     "options": [
-      "a habit that only wastes time",
-      "a sign of weakness in adults",
-      "the starting point of learning",
-      "a skill that only children need",
-      "a way to avoid every mistake"
+      "practice drawing faces from memory every day",
+      "buy better pencils and more expensive paper",
+      "look carefully at what is really there",
+      "hang our finished pictures upside down on the wall",
+      "learn the names of famous painters and their styles"
     ],
     "answer": 2,
-    "translation": "아이들은 끊임없이 질문한다. \"하늘은 왜 파랄까?\" \"새는 어떻게 날까?\" 안타깝게도 많은 어른은 나이가 들면서 그런 질문을 멈춘다. 그들은 어리석어 보일까 봐 두려워한다. 그러나 위대한 발견을 하는 사람은 호기심을 잃지 않는 사람이다. 호기심 어린 질문 하나가 새로운 아이디어로 가는 문을 열 수 있다. 다시 말해 질문하는 것은 배움의 출발점이다.",
-    "why": "호기심을 잃지 않는 사람이 큰 발견을 한다고 했으므로 질문은 배움의 출발점입니다.",
+    "translation": "그림을 배우는 초보자는 흔히 얼굴을 보면서 자기가 \"아는\" 것을 그린다. 눈은 아몬드 모양이니 머리 위쪽 가까이에 아몬드 두 개를 그린다. 사실 눈은 대개 가운데 가까이에 있다. 이 실수는 머릿속의 그림이 눈앞의 것보다 더 강하기 때문에 생긴다. 미술 교사들은 이를 해결하는 특이한 방법을 갖고 있다. 사진을 거꾸로 돌려 놓고 학생들에게 따라 그리라고 한다. 얼굴은 더는 얼굴로 보이지 않고 선과 모양으로만 보인다. 놀랍게도 그림은 흔히 나아진다. 이는 잘 그리려면 실제로 거기에 있는 것을 주의 깊게 보아야 함을 보여 준다.",
+    "why": "머릿속 그림이 눈앞의 것을 방해하며, 거꾸로 놓아 선과 모양만 보게 하면 나아지므로 실제로 있는 것을 보아야 한다는 말이 들어갑니다.",
     "optionNotes": [
-      "시간 낭비라는 내용은 글과 반대입니다.",
-      "어른의 약점이라는 내용은 글과 반대입니다.",
-      "정답. 질문은 배움과 발견의 시작입니다.",
-      "아이에게만 필요하다는 내용은 글과 반대입니다.",
-      "실수를 피하는 방법이라는 내용은 없습니다."
+      "기억으로 그리는 것은 문제의 원인과 같은 방식입니다.",
+      "도구에 관한 내용은 없습니다.",
+      "정답. 아는 것이 아니라 보이는 것을 보아야 합니다.",
+      "거꾸로 놓는 것은 따라 그릴 사진이며 완성작 전시가 아닙니다.",
+      "화가의 이름은 언급되지 않습니다."
     ],
-    "trap": "②는 '어리석어 보일까 봐 두렵다'는 부분에서 가져왔지만 글은 이를 극복하자는 입장입니다.",
-    "tip": "'In other words'는 앞 문장을 다시 말하는 표시입니다. 호기심 = 질문 = 배움의 시작입니다."
+    "trap": "④는 'upside down'을 그대로 옮긴 오답입니다. 거꾸로 놓는 이유를 일반화해야 합니다.",
+    "tip": "문제의 원인(머릿속 그림)과 반대되는 말을 빈칸에서 찾으세요."
   },
   {
     "id": "m2-03-32",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Many people think that buying more things will make them happier. However, research shows that the excitement of a new purchase fades quickly. A new phone may feel exciting for a week, but a trip is remembered for years. In contrast, experiences such as traveling or learning something new give lasting happiness, because we remember and share them. Therefore, spending money on experiences usually brings __________ than spending it on things.",
+    "passage": "When we try to cheer up a sad friend, we often hurry to find an answer. \"You should talk to the teacher.\" \"Just forget about it.\" We mean well, but the friend may feel that we want the conversation to end quickly. Often a person who is upset already knows what could be done. What they lack is someone who will stay with the feeling for a while. Saying \"That sounds really hard\" and then waiting can do more than a list of advice. Once people feel understood, they usually begin to think about solutions on their own. So, with a sad friend, it may be wise to __________.",
     "options": [
-      "less joy and shorter memories",
-      "more lasting happiness",
-      "greater risks and more stress",
-      "weaker friendships and less energy",
-      "fewer chances to learn new things"
+      "give as many solutions as possible at once",
+      "listen and understand before offering advice",
+      "change the subject to something more cheerful",
+      "tell them that your own problem was much bigger",
+      "leave them alone until they stop being sad"
     ],
     "answer": 1,
-    "translation": "많은 사람들은 더 많은 물건을 사면 더 행복해질 것이라고 생각한다. 그러나 연구에 따르면 새 물건을 산 설렘은 빨리 사라진다. 새 휴대전화는 일주일 동안은 신나지만 여행은 몇 년이 지나도 기억된다. 반면 여행이나 새로운 것을 배우는 경험은 우리가 기억하고 나누기 때문에 오래가는 행복을 준다. 그러므로 경험에 돈을 쓰는 것이 물건에 쓰는 것보다 대체로 더 오래가는 행복을 가져다준다.",
-    "why": "경험은 오래가는 행복을 준다고 했으므로 빈칸에는 'more lasting happiness'가 알맞습니다.",
+    "translation": "슬픈 친구를 기운 나게 하려 할 때 우리는 흔히 서둘러 답을 찾는다. \"선생님께 말씀드려.\" \"그냥 잊어버려.\" 좋은 뜻이지만 친구는 우리가 대화를 빨리 끝내고 싶어 한다고 느낄 수 있다. 속상한 사람은 흔히 무엇을 할 수 있는지 이미 알고 있다. 그들에게 부족한 것은 잠시 그 감정과 함께 머물러 줄 사람이다. \"정말 힘들었겠다\"라고 말하고 기다리는 것이 조언 목록보다 더 큰 일을 할 수 있다. 이해받는다고 느끼면 사람들은 대개 스스로 해결책을 생각하기 시작한다. 그러므로 슬픈 친구에게는 조언하기 전에 듣고 이해해 주는 것이 현명할 수 있다.",
+    "why": "이해받으면 스스로 해결책을 생각하게 된다고 했으므로, 조언보다 먼저 듣고 이해하라는 말이 알맞습니다.",
     "optionNotes": [
-      "글과 반대되는 내용입니다.",
-      "정답. 경험이 더 오래가는 행복을 줍니다.",
-      "위험과 스트레스는 언급되지 않았습니다.",
-      "우정은 언급되지 않았습니다.",
-      "배움 기회가 적다는 내용은 글과 반대입니다."
+      "답을 서두르는 것은 글이 경계하는 행동입니다.",
+      "정답. 먼저 듣고 이해해 주는 것이 핵심입니다.",
+      "화제를 바꾸라는 말은 없습니다.",
+      "자기 문제를 비교하라는 내용은 없습니다.",
+      "혼자 두는 것은 감정과 함께 머문다는 내용과 반대입니다."
     ],
-    "trap": "'than spending it on things'를 반대로 읽으면 ①을 고르게 됩니다. 비교 대상을 확인하세요.",
-    "tip": "'A rather than B'의 빈칸은 In contrast 뒤의 긍정적 효과를 가져옵니다."
+    "trap": "③은 'cheer up'이라는 목표에 맞아 보이지만, 글은 감정과 함께 머물러야 한다고 말합니다.",
+    "tip": "'What they lack is ~' 문장이 빈칸의 내용을 미리 알려 줍니다."
   },
   {
     "id": "m2-03-33",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "When we are bored, our minds start to wander. This may sound unproductive, but scientists say that mind-wandering helps us make new connections between ideas. Many writers and inventors report that their best ideas came when they were doing nothing special. A quiet walk or a long shower often gives the brain this space. So, a little boredom can be __________.",
+    "passage": "Some students believe that a test only measures what they have already learned. Researchers have found that it can also help them learn. In one experiment, students read a short science text. Half of them read it again, while the other half closed the book and wrote down everything they could remember. Those who read twice felt more confident. A week later, however, the students who had tried to remember scored much higher. Pulling information out of the head is harder than looking at it again, but that effort makes memory stronger. Therefore, after studying a chapter, a good habit is to __________.",
     "options": [
-      "a sign of laziness in students",
-      "a source of creativity",
-      "a cause of stress at school",
-      "a waste of talent in adults",
-      "a reason to quit a hobby"
+      "read the same page again until it feels familiar",
+      "close the book and try to recall what you read",
+      "underline every sentence with a different color",
+      "take a test only after you feel fully confident",
+      "copy the whole chapter neatly into a notebook"
     ],
     "answer": 1,
-    "translation": "우리가 지루할 때 마음은 방황하기 시작한다. 비생산적으로 들릴 수 있지만 과학자들은 마음이 방황하는 것이 아이디어 사이의 새로운 연결을 만드는 데 도움이 된다고 말한다. 많은 작가와 발명가는 자신의 가장 좋은 아이디어가 특별한 일을 하지 않을 때 떠올랐다고 말한다. 조용한 산책이나 긴 샤워가 뇌에 이런 여유를 주는 경우가 많다. 그러므로 약간의 지루함은 창의성의 원천이 될 수 있다.",
-    "why": "마음의 방황이 새로운 연결을 만들어 좋은 아이디어를 낳는다고 했으므로 지루함은 창의성의 원천입니다.",
+    "translation": "어떤 학생들은 시험이 이미 배운 것을 잴 뿐이라고 믿는다. 연구자들은 시험이 배우는 데에도 도움이 된다는 것을 발견했다. 한 실험에서 학생들은 짧은 과학 글을 읽었다. 절반은 다시 읽었고 다른 절반은 책을 덮고 기억나는 것을 모두 적었다. 두 번 읽은 학생들이 더 자신감을 느꼈다. 그러나 일주일 뒤에는 기억해 내려 했던 학생들의 점수가 훨씬 높았다. 머릿속에서 정보를 끄집어내는 것은 다시 보는 것보다 힘들지만 그 노력이 기억을 더 튼튼하게 만든다. 그러므로 한 단원을 공부한 뒤의 좋은 습관은 책을 덮고 읽은 것을 떠올려 보는 것이다.",
+    "why": "다시 읽기보다 기억해 내기를 한 학생의 점수가 높았으므로, 책을 덮고 떠올려 보라는 말이 알맞습니다.",
     "optionNotes": [
-      "게으름의 표시라는 내용은 글과 반대입니다.",
-      "정답. 창의성의 원천입니다.",
-      "스트레스의 원인이라는 내용은 없습니다.",
-      "재능의 낭비라는 내용은 글과 반대입니다.",
-      "취미를 그만둘 이유라는 내용은 없습니다."
+      "다시 읽기는 자신감만 주고 점수는 낮았습니다.",
+      "정답. 책을 덮고 기억해 내는 것이 기억을 튼튼하게 합니다.",
+      "밑줄 긋기는 실험에 없습니다.",
+      "자신감이 생길 때까지 기다리라는 내용은 없습니다.",
+      "베껴 쓰기는 기억에서 끄집어내는 것이 아닙니다."
     ],
-    "trap": "①④는 'unproductive'라는 통념에서 나온 보기로, 글이 반박하는 쪽입니다.",
-    "tip": "'This may sound ~, but ...' 구조에서 but 뒤가 글의 입장입니다."
+    "trap": "①은 'felt more confident'에 속기 쉬운 오답입니다. 익숙한 느낌과 실제 점수는 달랐습니다.",
+    "tip": "실험에서 점수가 높았던 집단의 행동을 그대로 바꿔 쓴 선택지를 고르세요."
   },
   {
     "id": "m2-03-34",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Fast fashion encourages us to buy cheap clothes and throw them away after a few wears. But each piece requires water, energy, and labor to make. A single cotton shirt can take about 2,700 liters of water to produce. If we repair a torn shirt or wear a jacket for several more years, we reduce this waste. The most sustainable piece of clothing is __________.",
+    "passage": "We usually think that a map shows the world just as it is. But no map can do that. The earth is round like a ball, while a map is flat. If you try to press an orange peel flat on a table, it breaks or stretches. Mapmakers face the same problem. To keep the shapes of countries, they may have to change their sizes. To keep sizes correct, shapes may look pulled or squeezed. For example, on one common world map, Greenland looks about as large as Africa, although Africa is really about fourteen times bigger. So when we read a map, we should remember that __________.",
     "options": [
-      "the one with the lowest price in the store",
-      "the one with the brightest color",
-      "the one you already own and keep using",
-      "the one made in another country",
-      "the one that follows the newest trend"
+      "the newest map is always free from every mistake",
+      "a map of one country cannot be trusted at all",
+      "some parts are changed in order to make it flat",
+      "larger countries on a map are always larger in real life",
+      "a globe and a flat map show exactly the same shapes"
     ],
     "answer": 2,
-    "translation": "패스트 패션은 우리가 싼 옷을 사서 몇 번 입고 버리도록 부추긴다. 하지만 각각의 옷은 만드는 데 물, 에너지, 노동이 든다. 면 셔츠 한 장을 만드는 데 약 2,700리터의 물이 들 수 있다. 찢어진 셔츠를 수선하거나 재킷을 몇 해 더 입으면 이런 낭비를 줄인다. 가장 지속 가능한 옷은 이미 가지고 있으면서 계속 입는 옷이다.",
-    "why": "수선하고 오래 입어 낭비를 줄인다는 내용이므로 이미 가진 옷을 계속 입는 것이 가장 지속 가능합니다.",
+    "translation": "우리는 보통 지도가 세상을 있는 그대로 보여 준다고 생각한다. 그러나 어떤 지도도 그럴 수 없다. 지구는 공처럼 둥근데 지도는 평평하다. 오렌지 껍질을 탁자에 납작하게 누르려 하면 찢어지거나 늘어난다. 지도를 만드는 사람도 같은 문제에 부딪힌다. 나라의 모양을 지키려면 크기를 바꿔야 할 수 있다. 크기를 정확히 지키려면 모양이 잡아당겨지거나 눌려 보일 수 있다. 예를 들어 흔한 한 세계 지도에서 그린란드는 아프리카만큼 커 보이지만 실제로 아프리카가 약 열네 배 더 크다. 그러므로 지도를 읽을 때는 평평하게 만들기 위해 일부가 바뀌었다는 것을 기억해야 한다.",
+    "why": "둥근 지구를 평평하게 옮기려면 모양이나 크기를 바꿔야 한다는 글이므로 ③이 알맞습니다.",
     "optionNotes": [
-      "가격이 낮은 옷은 패스트 패션의 특징입니다.",
-      "색은 언급되지 않았습니다.",
-      "정답. 이미 가진 옷을 계속 입는 것입니다.",
-      "생산 국가는 언급되지 않았습니다.",
-      "유행을 따르는 것은 글이 비판하는 쪽입니다."
+      "어떤 지도도 그대로 보여 줄 수 없다고 했습니다.",
+      "지도를 전혀 믿을 수 없다는 말은 지나친 해석입니다.",
+      "정답. 평평하게 만들려고 일부가 바뀝니다.",
+      "그린란드의 예처럼 지도상 크기는 실제와 다를 수 있습니다.",
+      "지구본과 평면 지도는 모양이 같을 수 없습니다."
     ],
-    "trap": "①④⑤는 패스트 패션을 연상시키는 보기이므로 글의 결론과 반대입니다.",
-    "tip": "마지막 문장의 빈칸은 앞의 해결책(repair, wear longer)을 한 문장으로 일반화하세요."
+    "trap": "②는 '정확하지 않다'를 '전혀 믿을 수 없다'로 과장한 오답입니다.",
+    "tip": "비유(오렌지 껍질)가 말하는 원리를 일반화한 선택지를 고르세요."
   },
   {
     "id": "m2-03-35",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Cycling to school has many benefits. ① Many people enjoy watching movies on weekends. ② It strengthens your legs and heart. ③ It also saves money on bus fares. ④ Since bikes do not release exhaust gas, they help keep the air clean. ⑤ These benefits make cycling a great choice for students.",
+    "passage": "Our eyes work hard when we look at screens and books for a long time. ① Glasses frames now come in many colors and shapes to match different faces. ② When we focus on something close, small muscles inside the eyes stay tight. ③ If they remain tight for hours, the eyes may feel heavy or sore. ④ One easy way to help is to look at something far away every twenty minutes. ⑤ Even a short look out of the window gives those muscles a chance to relax. This small break takes less than a minute.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "자전거로 등교하는 것은 많은 이점이 있다. ① 많은 사람들은 주말에 영화 보기를 즐긴다. ② 다리와 심장을 튼튼하게 해 준다. ③ 버스 요금도 아낄 수 있다. ④ 자전거는 배기가스를 내지 않으므로 공기를 깨끗하게 유지하는 데 도움이 된다. ⑤ 이런 이점들 때문에 자전거는 학생들에게 좋은 선택이다.",
-    "why": "글은 자전거 등교의 이점을 설명하는데 ①은 영화 감상 이야기라 관계가 없습니다.",
+    "translation": "오랫동안 화면과 책을 볼 때 우리 눈은 힘들게 일한다. ① 안경테는 이제 여러 얼굴에 어울리도록 다양한 색과 모양으로 나온다. ② 가까운 것에 초점을 맞출 때 눈 속의 작은 근육은 긴장한 상태를 유지한다. ③ 몇 시간 동안 긴장해 있으면 눈이 무겁거나 아플 수 있다. ④ 도움이 되는 쉬운 방법 하나는 20분마다 먼 곳을 보는 것이다. ⑤ 창밖을 잠깐 보는 것만으로도 그 근육들이 쉴 기회를 얻는다. 이 짧은 휴식은 1분도 걸리지 않는다.",
+    "why": "글은 눈 근육의 피로와 쉬게 하는 방법을 다루는데, ①은 안경테의 색과 모양 이야기이므로 관계가 없습니다.",
     "optionNotes": [
-      "정답(무관). 영화 보기는 자전거 등교와 관계가 없습니다.",
-      "건강상의 이점입니다.",
-      "경제적 이점입니다.",
-      "환경적 이점입니다.",
-      "이점을 정리하는 결론입니다."
+      "정답(무관). 안경테 디자인은 눈의 피로와 관계가 없습니다.",
+      "가까이 볼 때 근육이 긴장한다는 원인 설명입니다.",
+      "긴장이 계속될 때의 결과를 말합니다.",
+      "피로를 줄이는 방법을 제시합니다.",
+      "그 방법이 도움이 되는 이유를 덧붙입니다."
     ],
-    "trap": "'weekends'가 자전거 타기와 연결될 것 같지만 문장의 내용은 영화입니다.",
-    "tip": "무관한 문장은 첫 문장의 논점(benefits of cycling)을 이어 가는지 확인하세요."
+    "trap": "①에도 '눈'과 관련된 안경이 나오지만, 화제는 눈의 근육과 휴식입니다.",
+    "tip": "② 이하가 첫 문장의 work hard를 설명하는 흐름인지 확인하세요."
   },
   {
     "id": "m2-03-36",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "My grandfather has a small garden behind his house.\n(A) He always teaches me that plants need patience, just like people.\n(B) Because of him, I have learned to wait for good things to grow.\n(C) Every summer, I visit him and help him pick tomatoes. He says that the smell of fresh soil is his favorite smell in the world.",
+    "passage": "Last month our class was asked to make a short video that would introduce our town to visitors. None of us had ever made one before.\n(A) After the list was ready, we divided into three teams. Each team took a camera and went to film one of the places on it.\n(B) When all three teams had returned, we put their clips together on the computer. Then we added music and short explanations.\n(C) At first, we sat down together and listed places that visitors might enjoy, such as the old market and the riverside path.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 3,
-    "translation": "할아버지는 집 뒤에 작은 정원을 가지고 계신다. (C) 매년 여름 나는 그를 방문해 토마토를 따는 것을 돕는다. 그는 신선한 흙 냄새가 세상에서 가장 좋아하는 냄새라고 말한다. (A) 그는 늘 식물에게도 사람처럼 인내가 필요하다고 가르쳐 주신다. (B) 그 덕분에 나는 좋은 것이 자라기를 기다리는 법을 배웠다.",
-    "why": "(C)에서 정원을 방문하는 상황을 소개하고, (A)에서 'He'가 가르침을 주며, (B)의 'Because of him'이 그 영향을 정리합니다.",
+    "translation": "지난달 우리 반은 방문객에게 우리 마을을 소개하는 짧은 영상을 만들어 달라는 부탁을 받았다. 우리 중 누구도 전에 만들어 본 적이 없었다. (A) 목록이 준비되자 우리는 세 팀으로 나뉘었다. 각 팀은 카메라를 들고 목록에 있는 장소 하나를 촬영하러 갔다. (B) 세 팀이 모두 돌아오자 우리는 컴퓨터에서 촬영한 영상을 이어 붙였다. 그런 다음 음악과 짧은 설명을 넣었다. (C) 처음에 우리는 함께 앉아 옛 시장과 강변길처럼 방문객이 좋아할 만한 장소를 적었다.",
+    "why": "(C)의 'At first'에서 목록을 만들고, (A)의 'After the list was ready'에서 팀별로 촬영하며, (B)의 'all three teams had returned'에서 편집합니다.",
     "optionNotes": [
-      "(A)의 'He'가 가리킬 사람이 앞에 소개되지 않습니다.",
-      "(B)의 'him'이 가리킬 사람이 앞에 없습니다.",
-      "(B)의 'him'이 가리킬 사람이 앞에 없습니다.",
-      "정답. 방문 → 가르침 → 영향.",
-      "(B)의 영향은 가르침(A) 뒤에 와야 합니다."
+      "(A)의 'the list'는 (C)에서 처음 만들어집니다.",
+      "(B)의 'all three teams'는 (A)에서 팀을 나눈 뒤여야 합니다.",
+      "(B)가 먼저 오면 'all three teams'가 무엇인지 알 수 없습니다.",
+      "정답. 장소 목록(C) → 팀별 촬영(A) → 편집(B).",
+      "(B)가 (A)보다 먼저 오면 촬영하기 전에 편집하게 됩니다."
     ],
-    "trap": "(C)는 새로운 장면 같지만 주어진 글의 '정원'을 이어 받아 상황을 구체화합니다.",
-    "tip": "He, him 같은 대명사가 가리키는 사람이 먼저 소개되었는지 확인하세요."
+    "trap": "(A)의 'After the list was ready'가 첫 문장에 바로 이어지는 것처럼 보일 수 있지만 첫 문장에는 목록이 없습니다.",
+    "tip": "'the list', 'all three teams'처럼 the나 수가 붙은 말이 처음 나온 곳을 찾으세요."
   },
   {
     "id": "m2-03-37",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Many people believe that the Great Wall of China can be seen from space.\n(A) The wall is very long, but it is too narrow to be seen from such a height.\n(B) However, astronauts have said that this is not true.\n(C) In fact, highways and city lights are much easier to see from orbit. Astronauts say that cities at night look like bright maps.",
+    "passage": "A rainbow looks like a painted bridge in the sky, but it is made only of sunlight and water.\n(A) When a ray of sunlight enters one of these drops, it bends. Because each color bends a little differently, the white light spreads into many colors.\n(B) After a shower, countless tiny drops of water are still floating in the air, even though the sun has already come out.\n(C) The separated colors then bounce off the back of the drop and come out toward us. With millions of drops doing this together, we see a bright arch.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 1,
-    "translation": "많은 사람들은 만리장성이 우주에서 보인다고 믿는다. (B) 하지만 우주 비행사들은 그것이 사실이 아니라고 말했다. (A) 장성은 매우 길지만 그런 높이에서 보기에는 너무 좁다. (C) 사실 고속도로와 도시의 불빛이 궤도에서는 훨씬 더 쉽게 보인다. 우주 비행사들은 밤의 도시가 밝은 지도처럼 보인다고 말한다.",
-    "why": "(B)의 'However'가 통념을 반박하고, (A)가 이유를 설명하며, (C)의 'In fact'가 대조적인 사실을 덧붙입니다.",
+    "translation": "무지개는 하늘에 칠해 놓은 다리처럼 보이지만 햇빛과 물만으로 만들어진다. (A) 햇빛 한 줄기가 이 물방울 중 하나에 들어가면 꺾인다. 색마다 꺾이는 정도가 조금씩 달라서 흰빛은 여러 색으로 퍼진다. (B) 소나기가 지나간 뒤 해가 이미 나왔어도 셀 수 없이 많은 작은 물방울이 여전히 공중에 떠 있다. (C) 나뉜 색들은 물방울 뒤쪽에서 튕겨 나와 우리를 향해 온다. 수백만 개의 물방울이 함께 이렇게 하므로 우리는 밝은 활 모양을 본다.",
+    "why": "(B)에서 물방울이 소개되고, (A)의 'one of these drops'에서 빛이 꺾여 색이 나뉘며, (C)의 'The separated colors'가 이를 받습니다.",
     "optionNotes": [
-      "(A)의 이유가 반박(B) 없이 먼저 나옵니다.",
-      "정답. 반박 → 이유 → 덧붙이는 사실.",
-      "(C)의 'In fact'가 가리킬 설명이 앞에 없습니다.",
-      "(C)가 먼저 오면 반박 없이 사실부터 나옵니다.",
-      "(A)가 마지막에 오면 'In fact' 문장이 이유보다 앞섭니다."
+      "(A)의 'these drops'가 가리킬 물방울이 아직 없습니다.",
+      "정답. 물방울이 떠 있음(B) → 빛이 꺾여 나뉨(A) → 반사되어 보임(C).",
+      "(C)의 'The separated colors'는 색이 나뉘는 (A) 뒤여야 합니다.",
+      "(C)가 먼저 오면 'The separated colors'가 무엇인지 알 수 없습니다.",
+      "(C), (B), (A) 순서는 결과가 원인보다 먼저 나옵니다."
     ],
-    "trap": "(A)가 이유 문장이라 (B) 뒤에 와야 하는데, 앞뒤 접속어(However, In fact)를 놓치기 쉽습니다.",
-    "tip": "However는 앞 내용과 반대되는 말을, In fact는 앞 내용을 보충하는 말을 이끕니다."
+    "trap": "(A)를 먼저 고르기 쉽지만 'these drops'는 앞에 물방울이 있어야 합니다. 첫 문장의 'water'만으로는 drops가 되지 않습니다.",
+    "tip": "'these + 명사', 'the + 과거분사 + 명사'가 무엇을 받는지 따라가세요."
   },
   {
     "id": "m2-03-38",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThat is because sound needs a medium, such as air, to travel.\n\n[글]\nThere is no sound in space. ( ① ) If two astronauts are outside a spaceship, they cannot talk to each other directly. ( ② ) Why is that? ( ③ ) Space is almost empty, so there is nothing to carry the sound waves. ( ④ ) That is why astronauts use radios to communicate. ( ⑤ )",
+    "passage": "[주어진 문장]\nAs a result, a piece of ice is lighter than liquid water that takes up the same space.\n\n[글]\nMost solid things sink when they are put into their own liquid. A lump of solid candle wax, for example, goes straight to the bottom of melted wax. ( ① ) Water, however, behaves in an unusual way. ( ② ) When it freezes, its tiny parts arrange themselves in a pattern that leaves more empty space between them. ( ③ ) That is why ice floats in your glass instead of sinking. ( ④ ) This strange habit is good news for fish, because a lake freezes from the top. ( ⑤ ) The ice above works like a lid that keeps the water below from freezing quickly.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "[주어진 문장] 그것은 소리가 이동하려면 공기 같은 매질이 필요하기 때문이다. [글] 우주에는 소리가 없다. 두 우주 비행사가 우주선 밖에 있으면 서로 직접 이야기할 수 없다. 왜 그럴까? 우주는 거의 비어 있어서 음파를 전달할 것이 없다. 그래서 우주 비행사들은 무전기로 의사소통한다.",
-    "why": "주어진 문장의 'That is because ~'는 바로 앞의 질문 'Why is that?'에 대한 답이므로 ③에 들어갑니다.",
+    "translation": "[주어진 문장] 그 결과 얼음 한 조각은 같은 공간을 차지하는 액체 물보다 가볍다. [글] 대부분의 고체는 자기 액체에 넣으면 가라앉는다. 예를 들어 굳은 양초 덩어리는 녹은 촛농 바닥으로 곧장 내려간다. ( ① ) 그러나 물은 특이하게 행동한다. ( ② ) 물이 얼 때 아주 작은 알갱이들은 사이에 빈 공간이 더 많이 남는 모양으로 늘어선다. ( ③ ) 그래서 얼음은 컵 속에서 가라앉지 않고 뜬다. ( ④ ) 이 이상한 버릇은 물고기에게 좋은 소식인데 호수가 위에서부터 얼기 때문이다. ( ⑤ ) 위의 얼음은 아래의 물이 빨리 얼지 않게 하는 뚜껑처럼 작용한다.",
+    "why": "빈 공간이 늘어난다는 설명의 결과(As a result)로 가벼워지고, 그 때문에(That is why) 뜨므로 ③에 와야 합니다.",
     "optionNotes": [
-      "질문이 나오기 전이라 이유를 말할 수 없습니다.",
-      "아직 '왜'라는 질문이 나오지 않았습니다.",
-      "정답. 질문 바로 뒤에 이유를 제시합니다.",
-      "이미 이유를 설명한 뒤라 순서가 맞지 않습니다.",
-      "결론 뒤에 이유가 오면 흐름이 맞지 않습니다."
+      "앞에 가벼워지는 원인이 아직 없어 'As a result'가 이어지지 않습니다.",
+      "빈 공간 설명이 나오기 전이라 결과가 먼저 오게 됩니다.",
+      "정답. 원인(빈 공간) → 결과(가벼움) → 'That is why'(뜸)로 이어집니다.",
+      "이미 뜬다는 결론이 나온 뒤라 이유를 뒤늦게 말하게 됩니다.",
+      "호수와 물고기 이야기로 넘어간 뒤라 어울리지 않습니다."
     ],
-    "trap": "④의 'Space is almost empty'가 이유처럼 보이지만 주어진 문장이 먼저 나와 매질을 설명해야 합니다.",
-    "tip": "'That is because ~'는 앞에 'Why ~?' 질문이나 결과 문장이 있어야 합니다."
+    "trap": "④는 'That is why ice floats' 뒤라 자연스러워 보이지만, 그 문장이 설명하려면 가벼움이 먼저 나와야 합니다.",
+    "tip": "'As a result'와 'That is why' 사이의 원인 → 결과 사슬을 이어 보세요."
   },
   {
     "id": "m2-03-39",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nIn short, small daily habits matter more than occasional big efforts.\n\n[글]\nMany people try to change their lives by making a big effort once in a while. ( ① ) They run ten kilometers one day and then rest for a month. ( ② ) Others set a goal to read a book in one night but give up halfway. ( ③ ) In contrast, people who exercise or read for just fifteen minutes every day gradually improve. ( ④ ) Their progress may seem slow, but it adds up over time. ( ⑤ )",
+    "passage": "[주어진 문장]\nSince then, he has handed out parts of the work on the very first day of every project.\n\n[글]\nHyunwoo was chosen to lead his group's science project, and he wanted it to be perfect. ( ① ) He told the other members that they did not need to do anything. ( ② ) For two weeks, he collected data, made charts, and wrote the report alone every night. ( ③ ) The day before the presentation, he caught a bad cold and lost his voice completely. ( ④ ) His teammates stayed up late to study his work, and one of them gave the talk, though she could not answer some questions. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 요컨대 가끔 하는 큰 노력보다 작은 일상 습관이 더 중요하다. [글] 많은 사람들이 가끔씩 큰 노력을 해서 삶을 바꾸려 한다. 어느 날 10킬로미터를 달리고 한 달을 쉰다. 어떤 사람들은 하룻밤에 책 한 권을 읽겠다는 목표를 세우지만 중간에 포기한다. 반면 하루에 15분만 운동하거나 읽는 사람들은 서서히 나아진다. 그들의 발전은 느려 보일 수 있지만 시간이 지나면 쌓인다.",
-    "why": "'In short'는 앞의 설명을 요약하는 표현이므로 글 맨 마지막인 ⑤에 들어가 결론을 정리합니다.",
+    "translation": "[주어진 문장] 그 뒤로 그는 모든 과제의 첫날에 일을 나누어 맡긴다. [글] 현우는 모둠의 과학 과제를 이끌게 되었고 그것을 완벽하게 만들고 싶었다. ( ① ) 그는 다른 모둠원들에게 아무것도 할 필요가 없다고 말했다. ( ② ) 2주 동안 그는 매일 밤 혼자서 자료를 모으고 도표를 만들고 보고서를 썼다. ( ③ ) 발표 전날 그는 심한 감기에 걸려 목소리가 완전히 나오지 않았다. ( ④ ) 모둠원들은 그의 작업을 공부하느라 늦게까지 깨어 있었고 한 명이 발표했지만 몇몇 질문에는 답하지 못했다. ( ⑤ )",
+    "why": "'Since then'은 혼자 하다가 곤란을 겪은 일이 모두 끝난 뒤를 가리키며, 그 교훈으로 일을 나누게 되었으므로 ⑤에 와야 합니다.",
     "optionNotes": [
-      "예시가 나오기 전이라 요약할 내용이 없습니다.",
-      "하나의 예시만 나온 상태입니다.",
-      "두 번째 예시만 나온 상태라 요약하기 이릅니다.",
-      "반대되는 사례를 소개한 직후라 뒤의 설명이 남아 있습니다.",
-      "정답. 앞의 두 대조 사례를 요약하는 결론입니다."
+      "아직 아무 일도 일어나지 않아 Since then이 가리킬 사건이 없습니다.",
+      "아무것도 하지 말라고 한 직후라 행동과 반대됩니다.",
+      "혼자 일하는 중이라 나누어 맡긴다는 변화가 이릅니다.",
+      "목소리를 잃은 직후이며 그 결과(동료의 발표)가 아직 남았습니다.",
+      "정답. 사건이 모두 끝난 뒤의 변화를 'Since then'으로 마무리합니다."
     ],
-    "trap": "④의 'In contrast' 뒤에 오면 요약처럼 보이지만, 이어지는 'Their progress ...'가 그 사례의 설명입니다.",
-    "tip": "'In short'는 앞의 내용을 정리하는 표현이므로 글의 끝에 놓입니다."
+    "trap": "④는 목이 쉬자마자 교훈을 얻은 것처럼 보이지만, 발표에서 겪은 어려움까지가 하나의 사건입니다.",
+    "tip": "'Since then', 'From that day'처럼 이후의 변화를 말하는 문장은 사건이 끝난 곳에 놓으세요."
   },
   {
     "id": "m2-03-40",
     "level": "m2",
     "set": "mock-03",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In a study, two groups of students solved the same puzzles. Group A listened to music with lyrics, and Group B studied in silence. Group B solved the puzzles faster and made fewer mistakes. The researchers explained that lyrics compete with our own thoughts, so the brain has to divide its attention.\n\n▶ Studying with (A) music can make it (B) to concentrate.",
+    "passage": "A coffee shop tried two kinds of reward cards. The first card had ten empty circles, and a customer who filled all of them with stamps got a free drink. The second card had twelve circles, but two of them were already stamped when the customer received it. On both cards, ten more drinks were needed. Even so, people with the second card came back more often and finished their cards sooner. According to the researchers, the two stamps made customers feel that they were not beginning from zero, and that feeling pushed them to continue.\n\n▶ People tend to move toward a goal more (A) when they feel that they have already (B).",
     "options": [
-      "(A) instrumental — (B) easier",
-      "(A) lyrical — (B) harder",
-      "(A) loud — (B) easier",
-      "(A) lyrical — (B) easier",
-      "(A) no — (B) harder"
+      "(A) slowly — (B) finished it",
+      "(A) eagerly — (B) made some progress",
+      "(A) eagerly — (B) paid too much",
+      "(A) rarely — (B) made some progress",
+      "(A) carefully — (B) lost a chance"
     ],
     "answer": 1,
-    "translation": "한 연구에서 두 그룹의 학생이 같은 퍼즐을 풀었다. A 그룹은 가사가 있는 음악을 들었고 B 그룹은 조용히 공부했다. B 그룹이 퍼즐을 더 빨리 풀었고 실수도 적었다. 연구자들은 가사가 우리 자신의 생각과 경쟁해서 뇌가 주의를 나누어야 한다고 설명했다. ▶ 가사가 있는 음악을 들으며 공부하면 집중하기가 더 어려울 수 있다.",
-    "why": "가사가 있는 음악을 들은 그룹이 더 못했으므로 (A)는 lyrical, (B)는 harder입니다.",
+    "translation": "한 커피 가게가 두 종류의 적립 카드를 시험해 보았다. 첫 번째 카드에는 빈 동그라미 열 개가 있었고, 도장으로 모두 채운 손님은 무료 음료를 받았다. 두 번째 카드에는 동그라미가 열두 개였지만 손님이 받을 때 이미 두 개에 도장이 찍혀 있었다. 두 카드 모두 음료 열 잔이 더 필요했다. 그런데도 두 번째 카드를 가진 사람들이 더 자주 다시 왔고 더 빨리 카드를 채웠다. 연구자들에 따르면 두 개의 도장은 손님이 영에서 시작하는 것이 아니라고 느끼게 했고 그 느낌이 계속하도록 밀어 주었다. ▶ 사람들은 이미 어느 정도 나아갔다고 느낄 때 목표를 향해 더 열심히 움직이는 경향이 있다.",
+    "why": "이미 찍힌 도장 때문에 처음부터가 아니라고 느낀 손님이 더 자주 와서 빨리 채웠으므로 eagerly, made some progress가 알맞습니다.",
     "optionNotes": [
-      "instrumental 음악은 글에서 비교되지 않았습니다.",
-      "정답. 가사가 있는 음악은 집중을 더 어렵게 합니다.",
-      "loud는 글에 나오지 않습니다.",
-      "lyrical이지만 easier는 결과와 반대입니다.",
-      "음악이 없을 때 집중이 어려워진다는 것은 결과와 반대입니다."
+      "더 빨리 채웠으므로 slowly가 아니고 끝냈다고 느낀 것도 아닙니다.",
+      "정답. 이미 진전이 있다고 느끼면 더 열심히 나아갑니다.",
+      "돈을 많이 냈다는 느낌은 나오지 않습니다.",
+      "(B)는 맞지만 더 드물게 온 것이 아닙니다.",
+      "기회를 잃었다는 내용은 없습니다."
     ],
-    "trap": "(A)가 lyrical인 ④를 고르기 쉽지만 (B)가 easier라 결과와 반대입니다.",
-    "tip": "요약문은 결과가 좋은 그룹(silence)과 반대인 조건의 효과를 옮긴 것입니다."
+    "trap": "④처럼 (B)만 맞는 선택지를 주의하세요. 'came back more often'과 반대인 rarely입니다.",
+    "tip": "두 조건의 차이(미리 찍힌 도장)가 만든 느낌이 (B), 행동이 (A)입니다."
   }
 ]
