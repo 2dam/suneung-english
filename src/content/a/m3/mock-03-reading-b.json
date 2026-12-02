@@ -3,10 +3,11 @@
     "id": "m3-03-29",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Bamboo is one of the fastest-growing plants {1|in} the world. Some species can grow nearly one meter in a single day. Because it {2|reaches} maturity in just a few years, bamboo is often used {3|building} houses, furniture, and even bicycles. Many designers regard it as an environmentally friendly material {4|that} can replace wood. If more people {5|used} it, we could protect many forests.",
+    "passage": "Bamboo is one of the fastest-growing plants {1|in} the world. Some species can grow nearly one meter in a single day. A few of the tallest species reach thirty meters within a single growing season. Because it {2|reaches} maturity in just a few years, bamboo is often used {3|building} houses, furniture, and even bicycles. In some villages, whole bridges are made from it. Many designers regard it as an environmentally friendly material {4|that} can replace wood. Bamboo also absorbs a large amount of carbon dioxide while it grows, and it regrows without being replanted. Because of these advantages, interest in the plant is spreading quickly. If more people {5|used} it, we could protect many forests.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "대나무는 세계에서 가장 빨리 자라는 식물 중 하나이다. 일부 종은 하루에 거의 1미터까지 자랄 수 있다. 몇 년 만에 성숙기에 이르기 때문에 대나무는 집, 가구, 심지어 자전거를 만드는 데 자주 쓰인다. 많은 디자이너는 그것을 나무를 대체할 수 있는 친환경 소재로 여긴다. 더 많은 사람이 그것을 쓴다면 우리는 많은 숲을 보호할 수 있을 것이다.",
-    "why": "'be used + to V(~하는 데 쓰이다)' 또는 'be used for + -ing'의 형태여야 하므로 building은 to build 또는 for building이어야 합니다.",
+    "translation": "대나무는 세계에서 가장 빨리 자라는 식물 중 하나이다. 일부 종은 하루에 거의 1미터까지 자랄 수 있다. 가장 키가 큰 몇몇 종은 한 번의 생장기 안에 30미터까지 이른다. 몇 년 만에 성숙에 이르기 때문에 대나무는 집, 가구, 심지어 자전거를 만드는 데 자주 쓰인다. 어떤 마을에서는 다리 전체를 대나무로 만들기도 한다. 많은 디자이너는 그것을 나무를 대체할 수 있는 환경친화적인 재료로 본다. 대나무는 또한 자라는 동안 많은 양의 이산화탄소를 흡수하고, 다시 심지 않아도 다시 자란다. 이러한 장점 때문에 이 식물에 대한 관심이 빠르게 퍼지고 있다. 더 많은 사람이 그것을 쓴다면 우리는 많은 숲을 보호할 수 있을 것이다.",
+    "why": "③의 building은 '집, 가구 ...을 만드는 데'라는 목적을 나타내야 하므로 to build 또는 for building이 되어야 합니다. 'is often used' 뒤에 동명사가 바로 올 수 없습니다.",
     "optionNotes": [
-      "'one of the ~ plants in the world'가 맞습니다.",
-      "접속사 Because 뒤의 3인칭 단수 현재형 reaches가 맞습니다.",
-      "정답(틀린 것). is used to build 또는 is used for building이어야 합니다.",
-      "선행사 material을 받는 주격 관계대명사 that이 맞습니다.",
-      "가정법 과거 'If ~ used, ... could protect'가 맞습니다."
+      "the world 앞의 장소를 나타내는 전치사 in이 맞습니다('in the world').",
+      "접속사 Because 절의 주어 it(단수)에 맞는 현재형 reaches가 맞습니다.",
+      "정답(틀린 것). 수동태 is used 뒤에는 목적을 나타내는 to부정사(to build) 또는 for building이 와야 합니다.",
+      "선행사 material을 꾸미는 주격 관계대명사 that이 맞습니다.",
+      "가정법 과거(If ... used, ... could protect)에서 if절의 과거형 used가 맞습니다."
     ],
-    "trap": "'used building'이 문장 흐름상 자연스러워 보여 놓치기 쉽습니다. 수동태 + 목적을 나타내는 to부정사입니다.",
-    "tip": "be used to V(~하는 데 쓰이다)와 be used to -ing(~에 익숙하다)을 구분하세요."
+    "trap": "⑤의 used는 과거형이라 현재 이야기와 어긋난다고 착각하기 쉽지만, 현재 사실과 반대되는 가정(가정법 과거)입니다.",
+    "tip": "be used 뒤에는 목적을 나타내는 to부정사가 오고, If절의 과거형과 주절의 could가 짝인 가정법 과거를 구별하세요."
   },
   {
     "id": "m3-03-30",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Public libraries have long been {1|expensive} places where anyone can read and learn for free. Nowadays, many libraries also {2|offer} digital services such as e-books and online classes. Some of them even lend tools and musical instruments. Librarians say that a library's role is {3|expanding} beyond books. It is becoming a community space where people {4|gather}, share ideas, and {5|develop} new skills.",
+    "passage": "Public libraries have long been {1|exclusive} places where anyone can read and learn for free. Nowadays, many libraries also {2|offer} digital services such as e-books and online classes. Some of them even lend tools and musical instruments. Librarians also help visitors search for jobs and fill out forms. Librarians say that a library's role is {3|expanding} beyond books. It is becoming a community space where people {4|gather}, share ideas, and {5|develop} new skills. In some towns, the library is the only place with a free computer and a quiet room for studying, which makes it especially important for families who cannot afford them at home. For this reason, many cities are keeping their libraries open late.",
     "options": [
       "①",
       "②",
@@ -43,82 +45,85 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "공공 도서관은 오래전부터 누구나 무료로 읽고 배울 수 있는 귀중한 장소였다. 오늘날 많은 도서관은 전자책과 온라인 수업 같은 디지털 서비스도 제공한다. 일부는 공구와 악기를 빌려주기도 한다. 사서들은 도서관의 역할이 책을 넘어 확대되고 있다고 말한다. 그것은 사람들이 모여 아이디어를 나누고 새로운 기술을 키우는 지역 사회 공간이 되고 있다.",
-    "why": "'for free'로 누구나 무료로 이용한다고 했으므로 expensive(비싼)가 아니라 valuable(귀중한)이 알맞습니다.",
+    "translation": "공공 도서관은 오랫동안 누구나 무료로 읽고 배울 수 있는 곳이었다. 요즘 많은 도서관은 전자책과 온라인 강좌 같은 디지털 서비스도 제공한다. 일부는 도구와 악기를 빌려주기까지 한다. 사서들은 방문객이 일자리를 찾고 서류를 작성하는 것도 돕는다. 사서들은 도서관의 역할이 책을 넘어 확장되고 있다고 말한다. 도서관은 사람들이 모여 생각을 나누고 새 기술을 개발하는 공동체 공간이 되고 있다. 일부 마을에서는 도서관이 무료 컴퓨터와 조용한 공부방이 있는 유일한 곳이어서, 집에서 그것들을 마련할 수 없는 가정에 특히 중요하다. 이런 이유로 많은 도시가 도서관을 늦게까지 열어 둔다.",
+    "why": "'anyone can read and learn for free'라고 했으므로 도서관은 누구에게나 열린 곳입니다. ①의 exclusive(배타적인)는 모순이며 open이나 welcoming 같은 말이 적절합니다.",
     "optionNotes": [
-      "정답(부적절). 무료 이용과 모순되므로 valuable이 와야 합니다.",
-      "디지털 서비스를 제공한다는 의미로 offer가 알맞습니다.",
-      "역할이 확대된다는 의미로 expanding이 알맞습니다.",
-      "사람들이 모인다는 의미로 gather가 알맞습니다.",
-      "기술을 키운다는 의미로 develop이 알맞습니다."
+      "정답(부적절). 누구나 무료로 이용하는 곳이라는 흐름과 exclusive(배타적인)는 모순입니다.",
+      "디지털 서비스를 제공한다는 의미로 offer가 적절합니다.",
+      "역할이 책을 넘어 넓어진다는 의미로 expanding이 적절합니다.",
+      "사람들이 모인다는 의미로 gather가 적절합니다.",
+      "새 기술을 키운다는 의미로 develop이 적절합니다."
     ],
-    "trap": "'places where ...'의 구조가 자연스러워 형용사의 뜻을 놓치기 쉽습니다. 'for free'와 모순됩니다.",
-    "tip": "어휘 문제는 같은 문장 안의 단서(for free)와 형용사의 의미가 충돌하는지 확인하세요."
+    "trap": "exclusive는 고급스러운 인상을 주는 낱말이라 눈에 덜 띄지만, 바로 뒤의 'anyone ... for free'와 정반대입니다.",
+    "tip": "낱말의 뜻을 뒤에 오는 수식어(where anyone can ~ for free)와 맞춰 보며 모순되는 것을 찾으세요."
   },
   {
     "id": "m3-03-31",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In many countries, people have started to repair broken items instead of throwing them away. In \"repair cafés,\" volunteers help fix toasters, clothes, and bicycles for free. Each month, hundreds of people bring their broken things and leave with working ones, and many say they feel proud to have saved them. Participants not only save money but also learn practical skills from the volunteers. More importantly, the repair café movement encourages a change in attitude: seeing objects not as disposable goods but as things __________.",
+    "passage": "In many countries, people have started to repair broken items instead of throwing them away. In \"repair cafés,\" volunteers help fix toasters, clothes, and bicycles for free. Each month, hundreds of people bring their broken things and leave with working ones, and many say they feel proud to have saved them. Participants not only save money but also learn practical skills from the volunteers. Some cafés even teach children how to sew a button or fix a bicycle tire. Many of them also meet neighbors they had never spoken to before. As a result, fewer items end up in landfills every year. More importantly, the repair café movement encourages a change in attitude: seeing objects not as disposable goods but as things __________.",
     "options": [
-      "that are easily replaced",
-      "that should always be bought new",
-      "that look better when they are broken",
-      "worth caring for and keeping",
-      "made only for a short period of time"
+      "that are easily replaced when they stop working properly",
+      "that should always be bought new for better quality",
+      "that look better and more valuable when they are broken",
+      "worth caring for and keeping for many more years",
+      "made only to be used for a short period of time"
     ],
     "answer": 3,
-    "translation": "많은 나라에서 사람들은 고장 난 물건을 버리는 대신 수리하기 시작했다. '수리 카페'에서는 자원봉사자들이 토스터, 옷, 자전거를 무료로 고쳐 준다. 매달 수백 명이 고장 난 물건을 가져와 작동하는 물건을 들고 돌아가며, 많은 이들이 그것을 살려 냈다는 데 자부심을 느낀다고 말한다. 참가자들은 돈을 아낄 뿐 아니라 자원봉사자들에게서 실용적인 기술도 배운다. 더 중요한 것은 수리 카페 운동이 태도의 변화를 이끈다는 점이다. 물건을 일회용품이 아니라 아끼고 간직할 가치가 있는 것으로 보게 한다.",
-    "why": "'not as disposable goods but as things ~'에서 일회용품과 대비되는 '아끼고 간직할 가치가 있는 것'이 알맞습니다.",
+    "translation": "많은 나라에서 사람들이 망가진 물건을 버리는 대신 고치기 시작했다. \"수리 카페\"에서 자원봉사자들은 토스터, 옷, 자전거를 무료로 고치는 것을 돕는다. 매달 수백 명이 망가진 물건을 가져와 작동하는 물건을 들고 돌아가며, 많은 사람이 그것을 살려 냈다는 데 자부심을 느낀다고 말한다. 참가자들은 돈을 아낄 뿐 아니라 자원봉사자들에게서 실용적인 기술도 배운다. 일부 카페는 아이들에게 단추를 다는 법이나 자전거 타이어를 고치는 법까지 가르친다. 그들 중 다수는 전에 말을 나눠 본 적 없는 이웃도 만난다. 그 결과 해마다 매립지로 가는 물건이 줄어든다. 더 중요한 것은 수리 카페 운동이 태도의 변화를 북돋는다는 점이다. 물건을 일회용품이 아니라 계속 아끼고 간직할 가치가 있는 것으로 보는 태도이다.",
+    "why": "'not as disposable goods but as things ...'에서 일회용품과 대비되는 시각이 들어가야 합니다. 물건을 고쳐 쓰는 운동이므로 '아끼고 간직할 가치가 있는 것'이 알맞습니다.",
     "optionNotes": [
-      "쉽게 대체되는 것은 disposable과 같은 방향입니다.",
-      "항상 새로 사야 하는 것은 글과 반대입니다.",
-      "고장 났을 때 더 좋아 보인다는 내용은 없습니다.",
-      "정답. 일회용품과 대비되는 가치 있는 물건입니다.",
-      "잠깐 쓰는 물건은 disposable과 같은 방향입니다."
+      "쉽게 교체되는 것은 disposable goods와 같은 시각이라 not as ~ 쪽의 내용입니다.",
+      "항상 새로 사야 한다는 것은 수리를 권하는 글과 반대입니다.",
+      "망가져야 더 가치 있다는 말은 글에 없습니다.",
+      "정답. 일회용이 아니라 아끼고 오래 간직할 가치가 있는 것으로 본다는 뜻입니다.",
+      "짧은 기간만 쓰도록 만들어진다는 것은 disposable과 같은 방향입니다."
     ],
-    "trap": "'not A but B'에서 빈칸은 B입니다. A(disposable goods)와 같은 방향의 보기를 고르지 마세요.",
-    "tip": "'not A but B'는 A와 반대 의미를 가진 표현이 B 자리에 옵니다."
+    "trap": "①과 ⑤는 not as disposable goods에서 부정되는 쪽의 내용입니다. 빈칸은 but 뒤, 즉 긍정되는 쪽입니다.",
+    "tip": "not A but B 구조에서는 A에 해당하는 선택지(disposable, easily replaced)를 먼저 지우고 B에 맞는 것을 고르세요."
   },
   {
     "id": "m3-03-32",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Studies on happiness show that, once basic needs are met, more money produces only small increases in well-being. What matters more is how we spend our time. Researchers in several countries followed thousands of adults for many years to find out which habits are linked with a happy life. People who spend time with friends and family report much greater satisfaction than those who spend more hours at work. They also say that they feel less stressed. This suggests that __________.",
+    "passage": "Studies on happiness show that, once basic needs are met, more money produces only small increases in well-being. What matters more is how we spend our time. Researchers in several countries followed thousands of adults for many years to find out which habits are linked with a happy life. One long study followed the same people from their twenties into old age. People who spend time with friends and family report much greater satisfaction than those who spend more hours at work. They also say that they feel less stressed, even when their incomes are lower. Those with close relationships also tended to live longer. The pattern held true in every country that was studied. This suggests that __________.",
     "options": [
       "relationships contribute more to happiness than wealth does",
       "working longer hours is the secret to a happy and successful life",
-      "money cannot buy even the most basic needs of ordinary people in a city",
-      "friends are always more expensive to keep than family members are",
+      "spending money on others always makes people happier than saving it",
+      "people with higher incomes always have fewer friends and a poorer family life",
       "happiness is exactly the same for every person in every country"
     ],
     "answer": 0,
-    "translation": "행복에 관한 연구에 따르면 기본적인 필요가 충족된 뒤에는 더 많은 돈이 행복을 조금만 증가시킨다. 더 중요한 것은 우리가 시간을 어떻게 쓰느냐이다. 여러 나라의 연구자들은 어떤 습관이 행복한 삶과 관련되는지 알아보려고 수천 명의 성인을 여러 해 동안 추적했다. 친구, 가족과 시간을 보내는 사람들은 일하는 시간이 더 많은 사람들보다 훨씬 더 큰 만족을 보고한다. 그들은 또한 스트레스를 덜 느낀다고 말한다. 이는 인간관계가 부보다 행복에 더 많이 기여한다는 것을 시사한다.",
-    "why": "돈보다 사람과 보내는 시간이 만족을 높인다는 내용이므로 관계가 부보다 행복에 더 기여한다는 결론이 알맞습니다.",
+    "translation": "행복에 관한 연구들은 기본적인 욕구가 충족되고 나면 돈이 더 많아져도 안녕감은 조금밖에 늘지 않음을 보여 준다. 더 중요한 것은 우리가 시간을 어떻게 쓰느냐이다. 여러 나라의 연구자들이 어떤 습관이 행복한 삶과 연결되는지 알아보려고 수천 명의 성인을 여러 해 동안 추적했다. 한 장기 연구는 같은 사람들을 20대부터 노년까지 따라갔다. 친구와 가족과 시간을 보내는 사람들은 일터에서 더 많은 시간을 보내는 사람들보다 훨씬 큰 만족을 보고한다. 그들은 소득이 더 낮을 때도 스트레스를 덜 느낀다고 말한다. 가까운 관계를 가진 사람들은 더 오래 사는 경향도 있었다. 이 양상은 연구된 모든 나라에서 사실이었다. 이는 인간관계가 부보다 행복에 더 많이 기여한다는 것을 시사한다.",
+    "why": "친구·가족과 시간을 보내는 사람이 더 만족하고 스트레스가 적다는 결과이므로, 관계가 부보다 행복에 더 기여한다는 결론이 알맞습니다.",
     "optionNotes": [
-      "정답. 관계가 부보다 행복에 더 기여합니다.",
-      "오래 일하는 것은 글과 반대입니다.",
-      "기본적인 필요를 충족한 뒤라고 했으므로 맞지 않습니다.",
-      "비용 비교는 글에 나오지 않습니다.",
-      "모두 똑같다는 내용은 없습니다."
+      "정답. 인간관계가 부보다 행복에 더 많이 기여한다는 결론입니다.",
+      "일하는 시간이 많은 사람의 만족이 더 낮았으므로 글과 반대입니다.",
+      "타인을 위한 지출은 언급되지 않았습니다.",
+      "소득이 높은 사람의 인간관계 수준은 글에 나오지 않습니다.",
+      "행복은 나라마다 다를 수 있으며, 글은 같은 양상이 나타났다고만 합니다."
     ],
-    "trap": "②는 'more hours at work'를 가져온 보기이지만 글은 이 사람들의 만족이 더 낮다고 합니다.",
-    "tip": "빈칸이 'This suggests that ~'이면 앞의 비교 결과를 그대로 일반화하세요."
+    "trap": "⑤는 'in every country'라는 표현에서 가져왔지만, 같은 양상이 나타났다는 것이지 행복이 똑같다는 뜻이 아닙니다.",
+    "tip": "This suggests that 앞의 비교 결과(친구·가족 vs 일)를 한 문장으로 일반화한 선택지를 고르세요."
   },
   {
     "id": "m3-03-33",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "When people speak a second language, they often make decisions differently. Studies suggest that using a foreign language creates emotional distance, so decision-makers rely less on feelings and more on logic. For example, people are less likely to be influenced by fear of loss when they think in another language. A similar effect appears in moral choices, where people are less shocked by difficult situations when they use a second language. In other words, a foreign language can help us __________.",
+    "passage": "When people speak a second language, they often make decisions differently. Studies suggest that using a foreign language creates emotional distance, so decision-makers rely less on feelings and more on logic. For example, people are less likely to be influenced by fear of loss when they think in another language. A similar effect appears in moral choices, where people are less shocked by difficult situations when they use a second language. Researchers think that a foreign language feels less personal than a native one, so strong emotions have less power over the choice. Interviews with bilingual people support this idea: many say that they find it easier to discuss painful topics in their second language. In other words, a foreign language can help us __________.",
     "options": [
       "forget what we have already studied in our native language",
       "feel more anxious about uncertain risks and possible losses",
@@ -127,54 +132,56 @@
       "tell more exciting stories to our friends and family members"
     ],
     "answer": 3,
-    "translation": "사람들이 제2언어로 말할 때 종종 다르게 결정을 내린다. 연구에 따르면 외국어를 사용하면 감정적 거리가 생겨 의사 결정자가 감정에는 덜 의존하고 논리에 더 의존한다. 예를 들어 사람들은 다른 언어로 생각할 때 손실에 대한 두려움에 덜 영향을 받는다. 비슷한 효과가 도덕적 선택에서도 나타나, 사람들은 제2언어를 쓸 때 어려운 상황에 덜 충격을 받는다. 다시 말해 외국어는 우리가 문제를 더 침착하고 논리적으로 생각하도록 도와줄 수 있다.",
-    "why": "감정적 거리가 생겨 감정보다 논리에 의존한다는 내용을 요약하면 문제를 더 침착하고 논리적으로 생각하게 돕는다는 것입니다.",
+    "translation": "사람들이 제2 언어로 말할 때는 흔히 결정을 다르게 내린다. 연구에 따르면 외국어를 쓰면 감정적 거리가 생겨서, 결정을 내리는 사람이 감정에는 덜, 논리에는 더 의존한다. 예를 들어 사람들은 다른 언어로 생각할 때 손실에 대한 두려움의 영향을 덜 받는다. 비슷한 효과가 도덕적 선택에서도 나타나는데, 제2 언어를 쓸 때 사람들은 어려운 상황에 덜 충격을 받는다. 연구자들은 외국어가 모국어보다 덜 개인적으로 느껴져서 강한 감정이 선택에 미치는 힘이 줄어든다고 본다. 이중 언어 사용자들과의 인터뷰도 이 생각을 뒷받침한다. 많은 사람이 고통스러운 주제를 제2 언어로 말하는 것이 더 쉽다고 말한다. 다시 말해, 외국어는 우리가 문제를 더 차분하고 논리적으로 생각하도록 도울 수 있다.",
+    "why": "'rely less on feelings and more on logic'과 'less shocked'에서, 외국어는 감정적 거리를 만들어 더 차분하고 논리적으로 생각하게 돕는다는 결론이 도출됩니다.",
     "optionNotes": [
-      "배운 것을 잊는다는 내용은 없습니다.",
-      "위험에 더 불안해진다는 내용은 글과 반대입니다.",
+      "이미 배운 것을 잊는다는 내용은 없습니다.",
+      "불확실한 위험에 더 불안해진다는 것은 글과 반대입니다(fear of loss의 영향을 덜 받음).",
       "더 감정적인 선택은 글과 반대입니다.",
-      "정답. 침착하고 논리적으로 생각하도록 돕습니다.",
-      "이야기를 더 흥미롭게 한다는 내용은 없습니다."
+      "정답. 감정에서 한 걸음 떨어져 차분하고 논리적으로 생각하게 돕는다는 결론입니다.",
+      "이야기를 더 재미있게 하는 것은 글과 관련이 없습니다."
     ],
-    "trap": "③은 'decisions'와 비슷한 어휘이지만 'more emotional'이 글과 반대입니다.",
-    "tip": "'less ~ and more ...'는 빈칸을 채우는 핵심 방향(감정↓, 논리↑)입니다."
+    "trap": "③은 '어려운 상황에서의 선택'이라는 표현이 본문과 겹쳐 끌리지만, 본문은 더 감정적이 아니라 덜 감정적이라고 합니다.",
+    "tip": "빈칸 앞 In other words는 앞의 사례를 요약합니다. less on feelings, more on logic 같은 방향을 정리한 선택지를 고르세요."
   },
   {
     "id": "m3-03-34",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Plants cannot move, but they respond to their environment in surprising ways. When a plant is attacked by insects, it can release chemicals into the air that warn nearby plants. Scientists first noticed this when they saw that trees growing close to a damaged tree suffered fewer insect bites than trees farther away. The neighbors then produce substances that make their leaves taste bad to the insects. This shows that plants are not just passive organisms; they are able to __________.",
+    "passage": "Plants cannot move, but they respond to their environment in surprising ways. When a plant is attacked by insects, it can release chemicals into the air that warn nearby plants. Scientists first noticed this when they saw that trees growing close to a damaged tree suffered fewer insect bites than trees farther away. Researchers then collected the air around the damaged tree and found that it contained the same chemicals. The neighbors respond by producing substances that make their leaves taste bad to the insects, and they can do so within hours. Similar warnings have been recorded in corn, tomatoes, and many other crops. This shows that plants are not just passive organisms; they are able to __________.",
     "options": [
-      "communicate and react to danger",
+      "communicate with one another and react to danger",
       "choose where they will grow",
       "hear sounds from far away",
       "feel pain just as animals do",
-      "remember the place where they were born"
+      "remember the places where they were born and grew up"
     ],
     "answer": 0,
-    "translation": "식물은 움직일 수 없지만 놀라운 방식으로 환경에 반응한다. 식물이 곤충의 공격을 받으면 근처 식물에게 경고하는 화학 물질을 공기 중에 내보낼 수 있다. 과학자들은 손상된 나무 가까이에 자란 나무가 멀리 있는 나무보다 벌레에 덜 물린다는 것을 보고 처음 이를 알아챘다. 이웃 식물은 곤충에게 잎이 맛없게 느껴지게 하는 물질을 만든다. 이는 식물이 단순히 수동적인 생물이 아니라 의사소통하고 위험에 반응할 수 있음을 보여 준다.",
-    "why": "경고 물질을 내보내고 이웃이 방어 물질을 만든다는 내용이므로 의사소통하고 위험에 반응한다는 것이 알맞습니다.",
+    "translation": "식물은 움직일 수 없지만 놀라운 방식으로 환경에 반응한다. 식물이 곤충의 공격을 받으면 근처 식물에게 경고하는 화학 물질을 공기 중에 내보낼 수 있다. 과학자들은 손상된 나무 가까이 자라는 나무들이 더 멀리 있는 나무들보다 곤충에게 덜 물린다는 것을 보았을 때 이를 처음 알아챘다. 그 뒤 연구자들은 손상된 나무 주변의 공기를 모아 같은 화학 물질이 들어 있음을 발견했다. 이웃 식물들은 잎이 곤충에게 맛없게 만드는 물질을 만드는 것으로 반응하며, 몇 시간 안에 그렇게 할 수 있다. 비슷한 경고가 옥수수, 토마토, 그 밖의 많은 작물에서도 기록되었다. 이는 식물이 단지 수동적인 생물이 아니라 서로 소통하고 위험에 반응할 수 있음을 보여 준다.",
+    "why": "손상된 나무가 내보낸 화학 물질을 이웃 식물이 받아 방어 물질을 만든다는 내용이므로, 식물이 서로 소통하고 위험에 반응한다는 결론이 알맞습니다.",
     "optionNotes": [
-      "정답. 경고를 주고받으며 위험에 반응합니다.",
-      "어디서 자랄지 고르는 내용은 없습니다.",
+      "정답. 경고 물질로 서로 소통하고 위험에 반응한다는 결론입니다.",
+      "식물이 자라는 곳을 선택한다는 내용은 없습니다.",
       "소리를 듣는다는 내용은 없습니다.",
       "고통을 느낀다는 내용은 없습니다.",
       "태어난 곳을 기억한다는 내용은 없습니다."
     ],
-    "trap": "③④는 'respond'와 연관된 상식이지만 글에 나오지 않는 능력입니다.",
-    "tip": "빈칸은 앞의 구체적 사례(경고 물질, 방어 물질)를 한 문장으로 일반화한 것입니다."
+    "trap": "동물처럼 반응하는 식물의 능력이라는 인상 때문에 ④를 고르기 쉽지만, 글은 화학 물질을 통한 경고와 반응만 다룹니다.",
+    "tip": "빈칸은 글의 실험 사례(경고 물질 → 이웃의 방어)를 일반화하는 동사구이므로, 사례에 나온 동작과 일치하는 선택지를 고르세요."
   },
   {
     "id": "m3-03-35",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Ocean currents play a major role in controlling the Earth's climate. ① They carry warm water from the equator toward the poles. ② Many people enjoy swimming in the ocean during their summer vacations. ③ In this way, they make cold regions warmer than they would otherwise be. ④ Cold currents, on the other hand, flow toward the equator and cool the coastal areas they pass. ⑤ Thus, changes in these currents can have a serious impact on weather around the world.",
+    "passage": "Ocean currents play a major role in controlling the Earth's climate. ① They carry warm water from the equator toward the poles, like giant rivers flowing inside the sea, and the Gulf Stream is a well-known example. ② Many fishing communities depend on the fish that gather where two currents meet. ③ In this way, they make cold regions warmer than they would otherwise be, even in the middle of winter. ④ Cold currents, on the other hand, flow toward the equator and cool the coastal areas they pass, which is why some tropical coasts are surprisingly mild. ⑤ Thus, changes in these currents can have a serious impact on weather and farming around the world.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "해류는 지구의 기후를 조절하는 데 중요한 역할을 한다. ① 해류는 적도에서 극지방으로 따뜻한 물을 운반한다. ② 많은 사람들이 여름휴가 동안 바다에서 수영을 즐긴다. ③ 이렇게 해서 해류는 추운 지역을 그렇지 않았을 때보다 더 따뜻하게 만든다. ④ 반면 차가운 해류는 적도 쪽으로 흘러 지나가는 해안 지역을 식힌다. ⑤ 그러므로 이런 해류의 변화는 전 세계의 날씨에 심각한 영향을 줄 수 있다.",
-    "why": "글은 해류가 기후를 조절하는 방식을 설명하는데 ②는 휴가철 수영 이야기라 흐름과 관계가 없습니다.",
+    "translation": "해류는 지구의 기후를 조절하는 데 중요한 역할을 한다. ① 해류는 바다 안을 흐르는 거대한 강처럼 따뜻한 물을 적도에서 극지방 쪽으로 나르며, 멕시코 만류가 잘 알려진 예이다. ② 많은 어촌 공동체는 두 해류가 만나는 곳에 모이는 물고기에 의존한다. ③ 이렇게 해서 해류는 추운 지역을 한겨울에도 그렇지 않았을 때보다 더 따뜻하게 만든다. ④ 반면 차가운 해류는 적도 쪽으로 흘러 지나는 해안 지역을 식히며, 이 때문에 일부 열대 해안이 뜻밖에 온화하다. ⑤ 따라서 이 해류들의 변화는 전 세계의 날씨와 농업에 심각한 영향을 줄 수 있다.",
+    "why": "글의 중심은 해류가 기후를 조절하는 방식입니다. ②는 어촌의 어업 이야기로 기후 조절과 관련이 없고, ③의 'In this way'는 ①의 따뜻한 물 이동을 받습니다.",
     "optionNotes": [
-      "따뜻한 해류의 역할입니다.",
-      "정답(무관). 수영은 기후 조절과 관계가 없습니다.",
-      "따뜻한 해류의 영향입니다.",
-      "차가운 해류의 역할입니다.",
-      "결론입니다."
+      "따뜻한 해류가 열을 나르는 방식입니다.",
+      "정답(무관). 어촌과 물고기 이야기로, 기후 조절이라는 중심에서 벗어납니다.",
+      "'In this way'가 ①의 따뜻한 물 이동을 받아 추운 지역이 따뜻해진다는 결과를 말합니다.",
+      "차가운 해류의 효과로 앞의 따뜻한 해류와 대비됩니다.",
+      "'Thus'로 해류 변화가 날씨에 미치는 영향을 정리합니다."
     ],
-    "trap": "'ocean'이라는 같은 소재라 자연스러워 보이지만 논점(기후 조절)에서 벗어난 문장입니다.",
-    "tip": "무관한 문장은 같은 소재를 쓰되 글의 논점을 이어 가지 않습니다."
+    "trap": "②는 바다와 해류가 나와 같은 소재처럼 보이지만, ③의 'In this way'가 받는 것은 ①이므로 ②가 사이에서 흐름을 끊고 있습니다.",
+    "tip": "지시어(In this way)가 가리키는 문장이 바로 앞에 이어지는지 확인하면 중간에 끼어든 무관한 문장을 찾을 수 있습니다."
   },
   {
     "id": "m3-03-36",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "When we look at the night sky, we see thousands of stars twinkling above us.\n(A) In a sense, looking at the stars is like looking at the past. We see them as they were long ago.\n(B) However, many of them are so far away that their light takes thousands of years to reach us.\n(C) This means that the light we see tonight left the star long before we were born. Perhaps it even left before the first cities were built.",
+    "passage": "When we look at the night sky, we see thousands of stars twinkling above us, and they seem to be shining right now.\n(A) Some of the stars that sent us tonight's light may even have burned out since then. In a sense, looking at the stars is like looking at the past. Astronomers use this delay to study how the universe looked long ago.\n(B) However, many of them are so far away, in distant parts of our galaxy, that their light takes thousands of years to reach us.\n(C) Because of this delay, the light we see tonight left its star long before we were born. Perhaps it even left before the first cities were built.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 2,
-    "translation": "밤하늘을 올려다보면 우리 위에서 반짝이는 수천 개의 별이 보인다. (B) 그러나 그중 많은 별은 너무 멀리 있어서 그 빛이 우리에게 닿는 데 수천 년이 걸린다. (C) 이는 오늘 밤 우리가 보는 빛이 우리가 태어나기 훨씬 전에 별을 떠났다는 뜻이며, 어쩌면 최초의 도시가 세워지기도 전일 수 있다. (A) 어떤 의미에서 별을 보는 것은 과거를 보는 것과 같다. 우리는 별을 아주 오래전의 모습으로 보기 때문이다.",
-    "why": "(B)의 'However'가 별의 거리를 말하고, (C)의 'This means'가 그 의미를 풀이하며, (A)의 'In a sense'가 결론을 비유로 정리합니다.",
+    "translation": "밤하늘을 보면 우리는 머리 위에서 반짝이는 수천 개의 별을 보며, 그 별들이 지금 빛나고 있는 것처럼 보인다. (A) 오늘 밤의 빛을 우리에게 보낸 별 중 일부는 그 뒤로 이미 불타 없어졌을 수도 있다. 어떤 의미에서 별을 바라보는 것은 과거를 바라보는 것과 같다. 천문학자들은 이 지연을 이용해 우주가 오래전에 어떤 모습이었는지 연구한다. (B) 그러나 그 별 중 다수는 우리 은하의 먼 곳에 있어서 빛이 우리에게 닿는 데 수천 년이 걸린다. (C) 이러한 지연 때문에 오늘 밤 우리가 보는 빛은 우리가 태어나기 훨씬 전에 별을 떠났다. 어쩌면 최초의 도시가 세워지기 전에 떠났을지도 모른다.",
+    "why": "(B)가 'However'로 별빛이 오래 걸려 도착함을 밝히고, (C)가 'this delay'를 받아 오늘 밤의 빛이 오래전에 떠났음을 말하며, (A)가 'tonight's light'를 받아 별이 이미 사라졌을 수 있다는 결론과 의미를 정리합니다.",
     "optionNotes": [
-      "(A)의 결론이 근거 설명보다 앞설 수 없습니다.",
-      "(A)의 'In a sense'는 (C)의 풀이 뒤에 와야 합니다.",
-      "정답. 거리 → 의미 → 비유적 결론.",
-      "(C)의 'This means'가 가리킬 내용이 앞에 없습니다.",
-      "(C)의 'This means'가 가리킬 내용이 앞에 없습니다."
+      "(A)의 'tonight's light'와 'this delay'가 가리킬 내용이 앞에 없어 맨 앞에 올 수 없습니다.",
+      "(A)의 'tonight's light'는 (C)에서 처음 소개된 표현이어서 (B) 바로 다음에 오면 가리키는 대상이 불분명합니다.",
+      "정답. 별이 지금 빛나는 듯 보임 → However 빛이 오래 걸림(B) → 이 지연 때문에 오래전에 떠난 빛(C) → 별이 사라졌을 수도 있음(A).",
+      "(C)의 'this delay'가 가리킬 (B)의 설명이 앞에 없습니다.",
+      "(C)가 먼저 오면 'this delay'가 가리키는 대상이 없습니다."
     ],
-    "trap": "(A)는 한 문장으로 완결되어 처음처럼 보이지만 'In a sense'는 결론을 이끕니다.",
-    "tip": "However(전환) → This means(풀이) → In a sense(정리)의 순서를 확인하세요."
+    "trap": "(B)의 However는 주어진 글의 '지금 빛나는 듯 보임'과 대비되므로 가장 앞에 와야 합니다. (A)의 결론적인 어조 때문에 (A)를 일찍 두기 쉽습니다.",
+    "tip": "However, this delay, tonight's light 같은 표현이 가리키는 앞 내용을 하나씩 확인하며 순서를 확정하세요."
   },
   {
     "id": "m3-03-37",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Many people feel anxious before an important exam. Their hearts beat faster, and they often cannot stop thinking about everything that might go wrong.\n(A) In one study, students who did this scored higher than those who did not. The effect was largest for the most anxious students.\n(B) Researchers suggest that writing down your worries for ten minutes before the test can help. This is especially true for students who often feel nervous in exams.\n(C) This is because putting worries on paper frees up mental space for the test.",
+    "passage": "Many people feel anxious before an important exam. Their hearts beat faster, and they often cannot stop thinking about everything that might go wrong.\n(A) In one study, students who did this scored higher than those who did not. The effect was largest for the most anxious students.\n(B) Researchers suggest that writing down your worries for ten minutes before the test can help. It costs nothing and needs only a pencil. This is especially true for students who often feel nervous in exams.\n(C) Researchers think this difference exists because putting worries on paper frees up mental space for the test. Instead of replaying the worries in their heads, students can use that space to solve problems.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 1,
-    "translation": "많은 사람들은 중요한 시험 전에 불안해한다. 심장이 더 빨리 뛰고 잘못될 수 있는 모든 일을 계속 생각한다. (B) 연구자들은 시험 전에 10분 동안 걱정을 적어 보는 것이 도움이 될 수 있다고 제안하며, 시험에서 자주 긴장하는 학생에게 특히 그렇다고 한다. (A) 한 연구에서 이렇게 한 학생들은 그렇지 않은 학생들보다 높은 점수를 받았고, 그 효과는 가장 불안해하는 학생에게서 가장 컸다. (C) 이는 걱정을 종이에 적으면 시험을 위한 정신적 공간이 비워지기 때문이다.",
-    "why": "(B)의 제안 → (A)의 'did this'가 제안을 받아 연구 결과를 제시 → (C)의 'This is because'가 이유를 설명합니다.",
+    "translation": "많은 사람이 중요한 시험 전에 불안해한다. 심장이 더 빨리 뛰고, 잘못될 수 있는 모든 일을 생각하는 것을 멈추지 못하는 경우가 많다. (A) 한 연구에서 이렇게 한 학생들은 그렇지 않은 학생들보다 더 높은 점수를 받았다. 그 효과는 가장 불안해하는 학생들에게서 가장 컸다. (B) 연구자들은 시험 전에 10분 동안 걱정을 적어 보는 것이 도움이 될 수 있다고 제안한다. 돈이 들지 않고 연필 하나만 있으면 된다. 이는 시험에서 자주 긴장하는 학생들에게 특히 그렇다. (C) 연구자들은 이 차이가 걱정을 종이에 옮기면 시험을 위한 정신적 공간이 비워지기 때문이라고 본다. 학생들은 머릿속에서 걱정을 되풀이하는 대신 그 공간을 문제를 푸는 데 쓸 수 있다.",
+    "why": "(B)가 걱정을 적는 방법을 제안하고, (A)의 'students who did this'가 그 방법을 실시한 학생들의 결과를 말하며, (C)의 'this difference'가 (A)의 점수 차이의 이유를 설명합니다.",
     "optionNotes": [
-      "(A)의 'did this'가 가리킬 제안이 앞에 없습니다.",
-      "정답. 제안 → 연구 결과 → 이유.",
-      "(C)의 이유가 (A)의 결과보다 앞서 'This'의 대상이 불분명합니다.",
-      "(C)의 'This is because'가 가리킬 결과가 앞에 없습니다.",
-      "(C)가 처음에 와서 'This'의 대상이 없습니다."
+      "(A)의 'did this'가 가리킬 방법이 (B)에서 소개되기 전입니다.",
+      "정답. 방법 제안(B) → 연구 결과(A) → 그 차이의 이유(C).",
+      "(C)의 'this difference'가 가리킬 (A)의 점수 차이가 앞에 없습니다.",
+      "(C)가 먼저 오면 'this difference'가 가리키는 대상이 없고 (A)의 'this'도 불분명합니다.",
+      "(C)가 먼저 오면 'this difference'가 가리키는 대상이 없습니다."
     ],
-    "trap": "(C)의 'This is because'는 결과 뒤에 와야 합니다. 결과(A)가 먼저입니다.",
-    "tip": "'did this'와 'This is because'가 각각 가리키는 앞 내용을 찾으세요."
+    "trap": "(C)가 방법의 효과를 설명하는 것처럼 보여 (B) 다음에 올 수 있다고 착각하기 쉽지만, 'this difference'는 (A)에서 나온 점수 차이를 가리킵니다.",
+    "tip": "'this difference'처럼 '차이'를 가리키는 표현은 두 집단의 비교가 나온 문장 뒤에 와야 합니다."
   },
   {
     "id": "m3-03-38",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThe answer, however, appears to be more complicated than that.\n\n[글]\nResearchers have long wondered why some people learn languages faster than others. ( ① ) Is it simply a matter of intelligence? ( ② ) Studies suggest that the answer lies in motivation and practice time rather than in intelligence. ( ③ ) Learners who use the language in daily life make much faster progress. ( ④ ) Even a short conversation every day makes a difference. ( ⑤ )",
+    "passage": "[주어진 문장]\nThat is a natural guess, but the answer appears to be more complicated.\n\n[글]\nResearchers have long wondered why some people learn languages faster than others, even when they study in the same classroom for the same number of hours. ( ① ) Is it simply a matter of intelligence, or do some people just have a natural gift for languages? ( ② ) Studies suggest that the answer lies in motivation and practice time rather than in intelligence. ( ③ ) Learners who use the language in daily life make much faster progress, even when they start late and make many mistakes. ( ④ ) Even a short conversation every day makes a difference, as long as it is real communication rather than memorizing lists of words. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 하지만 그 답은 그보다 더 복잡한 것으로 보인다. [글] 연구자들은 오랫동안 왜 어떤 사람들은 다른 사람들보다 언어를 더 빨리 배우는지 궁금해했다. 그것은 단순히 지능의 문제일까? 연구에 따르면 답은 지능이 아니라 동기와 연습 시간에 있다. 일상에서 그 언어를 사용하는 학습자는 훨씬 빠르게 발전한다. 하루에 짧은 대화 한 번도 차이를 만든다.",
-    "why": "'The answer'는 바로 앞의 질문 'Is it simply a matter of intelligence?'에 대한 반응이므로 ②에 들어갑니다.",
+    "translation": "[주어진 문장] 그것은 자연스러운 추측이지만, 답은 그보다 더 복잡한 것으로 보인다. [글] 연구자들은 왜 어떤 사람들이 다른 사람들보다 언어를 더 빨리 배우는지 같은 교실에서 같은 시간을 공부해도 오랫동안 궁금해해 왔다. ( ① ) 그것은 단순히 지능의 문제일까, 아니면 어떤 사람들은 언어에 타고난 재능이 있는 것일까? ( ② ) 연구들은 답이 지능이 아니라 동기와 연습 시간에 있다고 시사한다. ( ③ ) 일상에서 언어를 쓰는 학습자는 늦게 시작하고 실수를 많이 하더라도 훨씬 빨리 발전한다. ( ④ ) 매일 하는 짧은 대화도 진짜 의사소통이기만 하면 단어 목록을 외우는 것이 아니라 진짜 의사소통이기만 하면 차이를 만든다. ( ⑤ )",
+    "why": "주어진 문장의 'That'은 바로 앞의 질문(지능 문제인가, 타고난 재능인가)이 제시하는 추측을 가리킵니다. ②에 넣으면 추측을 받아 답이 더 복잡하다고 말하고, 이어서 연구 결과가 나옵니다.",
     "optionNotes": [
-      "질문이 나오기 전이라 'The answer'가 가리킬 대상이 없습니다.",
-      "정답. 질문 바로 뒤에서 답을 말합니다.",
-      "이미 답(motivation, practice)이 나온 뒤라서 어색합니다.",
-      "설명이 진행된 뒤라서 어색합니다.",
-      "결론 부분에서 'more complicated'를 말하면 흐름이 맞지 않습니다."
+      "'That'이 가리킬 추측이 아직 나오지 않았습니다.",
+      "정답. 앞 문장의 '지능이나 타고난 재능일까'라는 추측을 받습니다.",
+      "연구 결과가 먼저 제시된 뒤에는 'a natural guess'를 받을 대상이 없어 흐름이 어색합니다.",
+      "사례와 효과를 이야기하는 중간에 추측을 평가하는 문장이 끼어듭니다.",
+      "마지막 문장 뒤에는 앞의 추측을 평가하는 문장이 이어지기 어렵습니다."
     ],
-    "trap": "③의 'the answer lies in'과 'The answer'가 겹쳐 보이지만, 주어진 문장은 질문 직후에 와야 합니다.",
-    "tip": "'The answer ~' 문장은 질문 바로 뒤에 놓입니다."
+    "trap": "③도 'the answer'가 앞에 나와 어울리는 것 같지만, 'That is a natural guess'가 받는 대상은 질문이 던진 추측입니다.",
+    "tip": "주어진 문장의 지시어(That)가 받는 것은 '추측·주장' 같은 내용입니다. 그 내용이 처음 제시된 문장 바로 뒤를 찾으세요."
   },
   {
     "id": "m3-03-39",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nAs a result, many of them started to visit the shop twice a week.\n\n[글]\nA small coffee shop in Seoul changed its approach to customers. ( ① ) Instead of simply taking orders, the staff began to remember each regular customer's name and favorite drink. ( ② ) They also wrote short, friendly messages on the cups. ( ③ ) Customers began to feel that the shop truly cared about them. ( ④ ) Some even brought their friends and colleagues. ( ⑤ )",
+    "passage": "[주어진 문장]\nBecause of this feeling, many of them started to visit the shop twice a week.\n\n[글]\nA small coffee shop in Seoul changed its approach to customers after sales had fallen for three months in a row, and the owner was worried that she might have to close. ( ① ) Instead of simply taking orders, the staff began to remember each regular customer's name and favorite drink. ( ② ) They also wrote short, friendly messages on the cups, such as \"Good luck on your exam!\" or \"Hope your trip was fun!\" ( ③ ) Customers began to feel that the shop truly cared about them. ( ④ ) Some even brought their friends and colleagues, and the shop soon needed to hire two more workers. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 그 결과 그들 중 많은 사람이 일주일에 두 번씩 그 가게를 찾기 시작했다. [글] 서울의 한 작은 커피숍이 고객을 대하는 방식을 바꾸었다. 단순히 주문을 받는 대신 직원들은 단골손님 한 명 한 명의 이름과 좋아하는 음료를 기억하기 시작했다. 컵에 짧고 다정한 메시지도 적었다. 고객들은 가게가 자신들을 진심으로 아낀다고 느끼기 시작했다. 어떤 사람은 친구와 동료까지 데려왔다.",
-    "why": "'As a result'는 고객들이 아낌을 받는다고 느꼈다는 원인 뒤에 오고, 'many of them'은 customers를 가리키므로 ④에 들어갑니다.",
+    "translation": "[주어진 문장] 이런 느낌 때문에 그들 중 다수는 일주일에 두 번씩 그 가게를 찾기 시작했다. [글] 서울의 한 작은 커피숍은 석 달 연속 매출이 떨어져 주인이 문을 닫아야 할까 걱정하던 끝에 손님을 대하는 방식을 바꾸었다. ( ① ) 단순히 주문을 받는 대신 직원들은 단골손님 한 명 한 명의 이름과 좋아하는 음료를 기억하기 시작했다. ( ② ) 또 컵에 \"시험 잘 봐!\"나 \"여행 즐거웠길!\" 같은 짧고 다정한 메시지를 적었다. ( ③ ) 손님들은 가게가 자신을 진심으로 아낀다고 느끼기 시작했다. ( ④ ) 일부는 친구와 동료를 데려오기까지 했고, 가게는 곧 직원 두 명을 더 뽑아야 했다. ( ⑤ )",
+    "why": "주어진 문장의 'this feeling'은 바로 앞의 '가게가 자신을 아낀다고 느끼기 시작했다'는 느낌을 가리킵니다. 그 뒤 ④에 넣으면 단골이 되는 결과와 친구를 데려오는 이어짐이 자연스럽습니다.",
     "optionNotes": [
-      "customers가 아직 소개되지 않아 'many of them'이 모호합니다.",
-      "직원의 행동만 나왔을 뿐 결과로 이어질 원인이 부족합니다.",
-      "원인(메시지)은 나왔지만 고객의 반응(feel cared)이 아직 없습니다.",
-      "정답. 고객이 아낌을 받는다고 느낀 결과입니다.",
-      "친구를 데려온 결과 뒤에 오면 순서가 맞지 않습니다."
+      "'this feeling'이 가리킬 감정이 아직 나오지 않았습니다.",
+      "'this feeling'이 받을 대상이 없고, 직원의 행동 소개 중간에 결과가 먼저 나옵니다.",
+      "③의 메시지 문장 다음이라 손님의 느낌(this feeling)이 아직 제시되지 않았습니다.",
+      "정답. 손님의 느낌(this feeling) 다음에 방문 횟수가 늘어나는 결과가 이어집니다.",
+      "친구를 데려온 뒤에 'this feeling'을 받는 문장이 오면 앞의 느낌 문장과 떨어져 지시어가 불분명해집니다."
     ],
-    "trap": "③은 원인이 나온 직후라 맞아 보이지만, 'many of them'이 가리킬 customers가 ④에 처음 등장합니다.",
-    "tip": "대명사 them이 가리키는 명사가 먼저 나왔는지 확인하세요."
+    "trap": "⑤도 결과를 말하는 자리처럼 보이지만, 'this feeling'이 가리키는 느낌 문장과 거리가 멀어 지시어의 연결이 끊깁니다.",
+    "tip": "this feeling, this change 같은 지시어는 바로 앞 문장의 내용을 받는 자리에 넣어야 합니다."
   },
   {
     "id": "m3-03-40",
     "level": "m3",
     "set": "mock-03",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Researchers asked two groups of students to complete reading tests. One group worked in a quiet room, and the other worked in a room with loud construction noise. Both groups read the same texts. The students in the noisy room needed more time and made more mistakes. Interestingly, however, when students in the noisy room were allowed to wear earplugs, their scores improved to nearly the same level as the quiet group.\n\n▶ Background (A) can reduce reading performance, but (B) can help students recover.",
+    "passage": "Researchers asked two groups of students to complete reading tests. One group worked in a quiet room, and the other worked in a room with loud construction noise. Both groups read the same texts, and both rooms had the same size, temperature, and lighting. The students in the noisy room needed more time and made more mistakes, and they said afterward that they felt more tired. Researchers explained that the brain must work harder to ignore unwanted sounds, leaving less attention for reading. Interestingly, however, when students in the noisy room were allowed to wear earplugs, their scores improved to nearly the same level as the quiet group.\n\n▶ Background (A) can reduce reading performance, but (B) can help students recover.",
     "options": [
-      "(A) silence — (B) music",
-      "(A) noise — (B) headphones that play loud music",
+      "(A) silence — (B) background music",
+      "(A) noise — (B) loud music through headphones",
       "(A) light — (B) sunglasses",
       "(A) heat — (B) fans",
       "(A) noise — (B) earplugs"
     ],
     "answer": 4,
-    "translation": "연구자들은 두 그룹의 학생에게 독해 시험을 보게 했다. 한 그룹은 조용한 방에서, 다른 그룹은 큰 공사 소음이 있는 방에서 시험을 보았다. 두 그룹은 같은 글을 읽었다. 시끄러운 방의 학생들은 시간이 더 걸렸고 실수도 더 많았다. 그러나 흥미롭게도 시끄러운 방의 학생들에게 귀마개를 쓰게 하자 점수는 조용한 그룹과 거의 같은 수준으로 올랐다. ▶ 배경 소음은 독해 성적을 떨어뜨릴 수 있지만 귀마개가 학생들이 회복하도록 도울 수 있다.",
-    "why": "공사 소음이 성적을 떨어뜨렸고 귀마개를 쓰자 회복되었으므로 (A)는 noise, (B)는 earplugs입니다.",
+    "translation": "연구자들은 두 집단의 학생들에게 읽기 시험을 치르게 했다. 한 집단은 조용한 방에서, 다른 집단은 시끄러운 공사 소음이 있는 방에서 시험을 보았다. 두 집단은 같은 글을 읽었고, 두 방은 크기, 온도, 조명이 같았다. 시끄러운 방의 학생들은 시간이 더 오래 걸렸고 실수도 더 많았으며, 나중에 더 피곤했다고 말했다. 연구자들은 뇌가 원치 않는 소리를 무시하려고 더 열심히 일해야 하므로 읽기에 쓸 주의가 줄어든다고 설명했다. 그러나 흥미롭게도 시끄러운 방의 학생들이 귀마개를 착용하도록 허용되자 점수는 조용한 집단과 거의 같은 수준으로 향상되었다. ▶ 배경 소음은 읽기 수행을 떨어뜨릴 수 있지만, 귀마개는 학생들이 회복하도록 도울 수 있다.",
+    "why": "공사 소음(noise)이 읽기 성적을 떨어뜨렸고 귀마개(earplugs)를 쓰자 점수가 회복되었습니다.",
     "optionNotes": [
-      "silence는 성적을 떨어뜨리는 원인이 아닙니다.",
-      "큰 음악을 트는 헤드폰은 글에 나오지 않습니다.",
+      "조용한 방은 소음 없는 조건이었고, 배경 음악은 글에 나오지 않습니다.",
+      "소음이라는 (A)는 맞지만, 큰 음악은 소음을 더하는 것이어서 (B)가 글과 반대입니다.",
       "빛과 선글라스는 글에 나오지 않습니다.",
       "열과 선풍기는 글에 나오지 않습니다.",
       "정답. 소음이 성적을 떨어뜨렸고 귀마개가 회복을 도왔습니다."
     ],
-    "trap": "②는 noise가 맞지만 (B)가 글의 해결책(earplugs)이 아니라 그 반대 방향입니다.",
-    "tip": "요약문은 원인(A)과 해결책(B)을 글에서 그대로 찾아 짝지으세요."
+    "trap": "②는 (A)가 맞아서 고르기 쉽지만, (B)의 loud music은 소음을 더하는 것이라 회복을 돕는다는 글과 맞지 않습니다.",
+    "tip": "요약문 문제는 (A), (B)를 각각 따로 확인하되, 둘이 서로 앞뒤 논리에 맞는지도 확인하세요."
   }
 ]
