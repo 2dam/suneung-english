@@ -3,229 +3,237 @@
     "id": "m3-19-18",
     "level": "m3",
     "set": "mock-19",
+    "rev": 2,
     "no": 18,
     "type": "purpose",
     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?",
-    "passage": "Dear Mr. Kim,\nI am Minjun Lee, a ninth grader at Sunrise Middle School. I am writing to ask the school to install a water refill station near the gym. Many students bring water bottles, but the only fountain is on the first floor, and it is always crowded after lunch. During sports classes, students often run out of water and have to go back to the classroom. A refill station near the gym would save time and encourage students to use reusable bottles. I would be happy to collect signatures from my classmates. Thank you for considering my request.\nSincerely,\nMinjun Lee",
+    "passage": "Dear Mayor Han,\nMy name is Yuna Park, and I am a ninth grader at Greenfield Middle School. I am writing on behalf of my classmates to ask the city to install a traffic light at the crosswalk in front of our school. Every morning, more than four hundred students cross Oak Street, where cars often drive faster than the speed limit. Last month, a first-year student was nearly hit by a delivery truck that did not stop. Parents are also worried, and many of them now drive their children to school, which makes the traffic even worse. A traffic light would make the road safer for everyone. We have collected two hundred signatures from students and neighbors, and we would be glad to share them with you. Thank you for your time and consideration.\nSincerely,\nYuna Park",
     "options": [
-      "교내 정수기의 위치가 잘못 설치되었음을 교장 선생님께 항의하려고",
-      "체육 수업 시간의 변경을 요청하려고",
-      "교내 매점에서 일회용 물병을 판매하지 못하도록 금지해 달라고 건의하려고",
-      "체육관 근처에 물 충전대를 설치해 달라고 요청하려고",
-      "학생회 서명 운동에 참여해 달라고 부탁하려고"
+      "학교 앞 도로에서 속도를 위반한 운전자를 신고하려고",
+      "등교 시간대에 학부모의 차량 진입을 금지해 달라고 요청하려고",
+      "지역 신문에 실을 학교 소식을 투고하려고",
+      "학교 앞 횡단보도에 신호등을 설치해 달라고 요청하려고",
+      "교통사고를 당한 학생에 대한 보상을 요구하며 시청에 항의하려고"
     ],
     "answer": 3,
-    "translation": "김 선생님께. 저는 선라이즈중학교 3학년 이민준입니다. 체육관 근처에 물 충전대를 설치해 주실 것을 학교에 요청하려고 씁니다. 많은 학생이 물병을 가져오지만 유일한 식수대는 1층에 있고 점심시간 뒤에는 늘 붐빕니다. 체육 수업 중에 학생들은 자주 물이 떨어져 교실로 되돌아가야 합니다. 체육관 근처의 충전대는 시간을 아끼고 학생들이 재사용 병을 쓰도록 격려할 것입니다. 저는 친구들의 서명을 기꺼이 모으겠습니다. 요청을 고려해 주셔서 감사합니다. 이민준 드림.",
-    "why": "체육관 근처에 물 충전대를 설치해 달라고 요청하는 글입니다.",
+    "translation": "한 시장님께. 제 이름은 박유나이며 그린필드 중학교 3학년입니다. 저는 반 친구들을 대표하여 시에서 우리 학교 앞 횡단보도에 신호등을 설치해 주기를 요청하려고 이 글을 씁니다. 매일 아침 사백 명이 넘는 학생이 오크 가를 건너는데, 그곳에서는 자동차들이 제한 속도보다 빠르게 달리는 경우가 많습니다. 지난달에는 1학년 학생이 멈추지 않은 배달 트럭에 치일 뻔했습니다. 학부모들도 걱정하여 이제 많은 분이 자녀를 차로 데려다주는데, 이는 교통을 더욱 나쁘게 만듭니다. 신호등이 있으면 모두에게 도로가 더 안전해질 것입니다. 저희는 학생과 이웃에게서 이백 명의 서명을 받았으며 기꺼이 보여 드리겠습니다. 시간 내어 고려해 주셔서 감사합니다. 박유나 드림.",
+    "why": "'to ask the city to install a traffic light at the crosswalk in front of our school'에서 신호등 설치를 요청하는 글임을 알 수 있습니다.",
     "optionNotes": [
-      "항의가 아니라 설치 요청입니다.",
-      "체육 수업 시간 변경은 나오지 않습니다.",
-      "물병 판매 금지는 나오지 않습니다.",
-      "정답. 물 충전대 설치를 요청합니다.",
-      "서명은 요청이 아니라 돕겠다는 제안입니다."
+      "속도 위반 운전자를 신고한다는 내용은 없습니다. 빠른 차는 문제 상황으로만 나옵니다.",
+      "학부모 차량을 금지해 달라는 요청은 글에 없습니다. 학부모의 운전은 교통 악화의 원인으로만 나옵니다.",
+      "지역 신문에 투고한다는 내용은 글에 없습니다.",
+      "정답. 학교 앞 횡단보도에 신호등을 설치해 달라는 요청입니다.",
+      "사고 보상 요구나 항의가 아니라 예방을 위한 요청입니다. 학생은 치일 뻔했을 뿐 사고를 당하지 않았습니다."
     ],
-    "trap": "서명을 모으겠다는 말은 요청을 뒷받침하는 제안이며 글의 목적이 아닙니다.",
-    "tip": "목적 문제는 'I am writing to ask ~' 문장을 찾으세요."
+    "trap": "⑤는 'nearly hit'에 끌린 오답입니다. 글은 보상을 요구하지 않고 앞으로의 안전을 위한 설치를 요청합니다.",
+    "tip": "시장에게 보내는 편지는 'I am writing ~ to ask the city to ~'에서 요청의 구체적 내용(신호등 설치)을 확인하세요."
   },
   {
     "id": "m3-19-19",
     "level": "m3",
     "set": "mock-19",
+    "rev": 2,
     "no": 19,
     "type": "mood",
-    "stem": "다음 글에 드러난 Soyul의 심경 변화로 가장 적절한 것은?",
-    "passage": "Soyul stood backstage, holding her violin tightly. Her hands were cold and shaking, and her heart was beating so fast that she could hardly breathe. \"What if I forget the notes?\" she whispered. Through the curtain, she could see hundreds of people waiting in silence. When her name was called, she took a deep breath and walked onto the stage. The first note filled the hall, and slowly her fear melted away. When the last note faded, the audience stood up and clapped. Soyul smiled, with tears of joy in her eyes.",
+    "stem": "다음 글에 드러난 Dohyun의 심경 변화로 가장 적절한 것은?",
+    "passage": "Dohyun stood at the bus stop for the third time that evening, calling his dog's name into the dark street. Bori had slipped out of the gate at noon, and no one had seen her since. His hands trembled, and he could not stop imagining the worst. His mother printed posters, and his sister checked the park, but every report ended with nothing. Near nine o'clock, his phone rang. An old man from the next village said that a brown dog with a red collar was sitting at his door. Dohyun ran all the way there. When Bori jumped into his arms and licked his face, he let out a long breath and laughed, feeling the heavy weight on his chest finally disappear.",
     "options": [
-      "disappointed → determined",
-      "nervous → delighted",
-      "embarrassed → indifferent",
-      "hopeful → disappointed",
-      "curious → annoyed"
+      "excited → bored",
+      "worried → relieved",
+      "proud → embarrassed",
+      "lonely → jealous",
+      "confident → disappointed"
     ],
     "answer": 1,
-    "translation": "소율은 바이올린을 꼭 쥔 채 무대 뒤에 서 있었다. 손은 차갑게 떨렸고 심장이 너무 빨리 뛰어 숨쉬기도 어려웠다. \"음을 잊어버리면 어쩌지?\" 그녀가 속삭였다. 커튼 사이로 수백 명의 사람이 조용히 기다리는 것이 보였다. 이름이 불리자 그녀는 깊게 숨을 쉬고 무대로 걸어 나갔다. 첫 음이 홀을 채우자 두려움이 서서히 녹아내렸다. 마지막 음이 사라지자 관객은 일어나 박수를 쳤다. 소율은 기쁨의 눈물을 머금고 미소 지었다.",
-    "why": "무대 전에는 긴장했고(nervous), 연주를 마치고는 기뻐했습니다(delighted).",
+    "translation": "도현은 그날 저녁 세 번째로 버스 정류장에 서서 어두운 거리를 향해 개의 이름을 불렀다. 보리는 정오에 대문 밖으로 빠져나갔고 그 뒤로 아무도 보지 못했다. 그의 손은 떨렸고 최악의 상황을 상상하는 것을 멈출 수 없었다. 어머니는 전단을 인쇄했고 누나는 공원을 살폈지만 모든 제보는 아무 소득 없이 끝났다. 아홉 시 무렵 그의 전화가 울렸다. 옆 마을의 한 노인이 붉은 목줄을 한 갈색 개가 자기 집 문 앞에 앉아 있다고 말했다. 도현은 내내 달려서 그곳에 갔다. 보리가 그의 품에 뛰어들어 얼굴을 핥자 그는 긴 숨을 내쉬고 웃으며 가슴을 짓누르던 무거운 짐이 마침내 사라지는 것을 느꼈다.",
+    "why": "개가 사라져 손을 떨며 최악을 상상하던 걱정(worried)에서, 개를 되찾고 가슴의 짐이 사라지는 안도(relieved)로 바뀝니다.",
     "optionNotes": [
-      "실망에서 결심이 아닙니다.",
-      "정답. 긴장에서 기쁨으로 변했습니다.",
-      "당황에서 무관심이 아닙니다.",
-      "희망에서 실망이 아닙니다.",
-      "호기심에서 짜증이 아닙니다."
+      "신나 있다가 지루해지는 흐름이 아닙니다.",
+      "정답. 'His hands trembled'에서 걱정, 'let out a long breath'와 'weight ... disappear'에서 안도가 드러납니다.",
+      "자랑스러움이 부끄러움으로 바뀌는 흐름이 아닙니다.",
+      "외로움이 질투로 바뀌는 내용은 글에 없습니다.",
+      "자신감이 실망으로 바뀌는 것은 글의 흐름과 반대입니다."
     ],
-    "trap": "'tears'만 보고 슬픔으로 판단하지 마세요. 기쁨의 눈물입니다.",
-    "tip": "전환 신호(The first note filled the hall ...)를 기준으로 앞뒤 감정을 비교하세요."
+    "trap": "처음의 불안만 보고 ⑤처럼 부정적으로 끝나는 선택지를 고르기 쉽습니다. 글은 전화를 받은 뒤 안도로 반전합니다.",
+    "tip": "심경 변화 문제는 앞부분의 신체 반응(hands trembled)과 마지막의 해소(long breath, weight disappear)를 짝지어 찾으세요."
   },
   {
     "id": "m3-19-20",
     "level": "m3",
     "set": "mock-19",
+    "rev": 2,
     "no": 20,
     "type": "claim",
     "stem": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
-    "passage": "Many students believe that studying for hours without stopping is the best way to learn. However, research suggests otherwise. After about fifty minutes, our brain begins to lose focus, and we make more mistakes. A short break of five to ten minutes allows the brain to rest and helps us remember what we have studied. During the break, standing up, stretching, or drinking water is better than checking your phone. Therefore, students should take regular short breaks while studying instead of working nonstop.",
+    "passage": "Many students prefer to type their class notes because typing is faster. However, speed is not always an advantage. When we type, we tend to copy the teacher's words exactly without thinking about them. When we write by hand, we cannot keep up with every word, so we must decide what is important and put it into our own words. This process helps us understand the lesson more deeply. In one experiment, students who took handwritten notes scored higher on questions about ideas than students who typed their notes. Therefore, students should take notes by hand in class whenever possible, even if it feels slower.",
     "options": [
-      "집중력을 높이려면 한 번 앉으면 몇 시간이든 쉬지 않고 공부해야 한다.",
-      "쉬는 시간에는 스마트폰으로 좋아하는 영상을 보는 것이 가장 좋다.",
-      "시험 직전에는 잠을 줄이고 더 오랜 시간 공부하는 것이 효과적이다.",
-      "공부 시간이 길수록 실수가 적어지므로 하루 계획을 길게 세워야 한다.",
-      "공부할 때는 중간중간 짧은 휴식을 취하는 것이 효율적이다."
+      "수업 내용을 빠짐없이 그대로 받아 적는 것이 이해에 가장 도움이 된다.",
+      "노트북으로 필기하면 속도가 빨라지므로 모든 수업에서 컴퓨터를 사용해야 한다.",
+      "필기는 시험 직전에 한꺼번에 정리하는 것이 효과적이다.",
+      "선생님의 말씀을 녹음하여 집에서 다시 듣는 것이 가장 좋다.",
+      "수업 중에는 손으로 직접 필기하는 것이 이해와 기억에 도움이 된다."
     ],
     "answer": 4,
-    "translation": "많은 학생은 몇 시간 동안 쉬지 않고 공부하는 것이 가장 좋은 학습 방법이라고 믿는다. 그러나 연구는 그렇지 않다고 시사한다. 약 50분이 지나면 뇌는 집중력을 잃기 시작하고 우리는 더 많은 실수를 한다. 5~10분의 짧은 휴식은 뇌를 쉬게 하고 공부한 것을 기억하도록 돕는다. 쉬는 동안에는 일어나 스트레칭을 하거나 물을 마시는 것이 휴대전화를 확인하는 것보다 낫다. 그러므로 학생들은 쉬지 않고 공부하는 대신 정기적으로 짧은 휴식을 취해야 한다.",
-    "why": "마지막 문장 'students should take regular short breaks while studying'이 필자의 주장입니다.",
+    "translation": "많은 학생은 타자가 더 빠르기 때문에 수업 필기를 타자로 치는 것을 선호한다. 그러나 속도가 항상 장점인 것은 아니다. 타자를 칠 때 우리는 선생님의 말을 생각하지 않고 그대로 베끼는 경향이 있다. 손으로 쓸 때는 모든 말을 따라갈 수 없으므로 무엇이 중요한지 결정하여 자신의 말로 바꾸어야 한다. 이 과정은 우리가 수업을 더 깊이 이해하도록 돕는다. 한 실험에서 손으로 필기한 학생들은 타자로 필기한 학생들보다 개념에 관한 문제에서 더 높은 점수를 받았다. 그러므로 학생들은 느리게 느껴지더라도 가능하면 수업 중에 손으로 필기해야 한다.",
+    "why": "마지막 문장 'students should take notes by hand in class whenever possible'이 필자의 주장입니다.",
     "optionNotes": [
-      "글에서 반박되는 통념입니다.",
-      "휴식 중 스마트폰은 권장되지 않습니다.",
-      "수면을 줄이라는 내용은 없습니다.",
-      "실수는 오래 공부하면 늘어납니다.",
-      "정답. 짧은 휴식을 취하는 것이 효율적입니다."
+      "그대로 받아 적는 것은 글이 문제로 지적하는 방식입니다.",
+      "컴퓨터를 모든 수업에서 쓰자는 것은 글의 주장과 반대입니다. 속도는 장점이 아니라고 했습니다.",
+      "시험 직전에 정리하라는 내용은 글에 없습니다.",
+      "녹음하여 다시 듣는 방법은 글에서 다루지 않습니다.",
+      "정답. 손으로 필기하면 중요한 것을 가려 자신의 말로 바꾸므로 이해에 도움이 됩니다."
     ],
-    "trap": "첫 문장의 통념(studying for hours)을 필자의 주장으로 착각하지 마세요.",
-    "tip": "However 이후와 Therefore 문장이 필자의 주장입니다."
+    "trap": "②는 첫 문장의 'typing is faster'를 옮긴 오답입니다. 'However'로 속도가 항상 장점은 아니라고 반박됩니다.",
+    "tip": "'However' 뒤에 필자의 입장이 나오고, 'Therefore ~ should'로 주장이 마무리되는 구조를 확인하세요."
   },
   {
     "id": "m3-19-21",
     "level": "m3",
     "set": "mock-19",
+    "rev": 2,
     "no": 21,
     "type": "implied",
     "stem": "밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?",
-    "passage": "My final exams start next Monday, so I can't go to the movies with you this weekend. I have to {u|hit the books} every day until then.",
+    "passage": "My older brother has wanted a professional camera ever since he joined the photography club. Last weekend, we visited the electronics store together, but he walked out without buying anything. The camera he liked {u|costs an arm and a leg}, and he has saved only a small part of the money so far. He now plans to work part-time during the vacation, and he even asked our neighbors if he could take photos at their family events for a small fee. Our parents told him that he could borrow some money, but he refused because he wants to buy it with his own earnings. I admire his determination, and I have promised to help him practice by posing as his model every weekend.",
     "options": [
-      "return all the books to the library right away on time",
-      "carry many heavy books to school on a daily basis",
-      "throw away the old textbooks I no longer use",
-      "look for new books in the bookstore near my school",
-      "study very hard for the exams"
+      "causes serious pain to people who carry it for a long time",
+      "requires the buyer to visit the store several times",
+      "can be broken easily if it is dropped on a hard floor",
+      "takes a very long time to be delivered to customers",
+      "is extremely expensive"
     ],
     "answer": 4,
-    "translation": "기말고사가 다음 주 월요일에 시작해서 이번 주말에 너와 영화를 보러 갈 수 없어. 그때까지 매일 열심히 공부해야 해.",
-    "why": "시험을 앞두고 영화도 못 간다고 했으므로 'hit the books'는 열심히 공부한다는 뜻입니다.",
+    "translation": "나의 형은 사진 동아리에 들어간 이후로 줄곧 전문가용 카메라를 갖고 싶어 했다. 지난 주말에 우리는 함께 전자제품 매장에 갔지만 형은 아무것도 사지 않고 나왔다. 그가 마음에 들어 한 카메라는 엄청나게 비싸서 그는 지금까지 돈의 일부만 모았다. 그는 이제 방학 동안 아르바이트를 할 계획이며 이웃들에게 가족 행사에서 소정의 요금을 받고 사진을 찍어 줘도 되는지 묻기까지 했다. 부모님은 그에게 돈을 좀 빌려 쓸 수 있다고 말했지만 그는 자기가 번 돈으로 사고 싶어서 거절했다. 나는 그의 결단력에 감탄하며 주말마다 그의 모델이 되어 연습을 돕겠다고 약속했다.",
+    "why": "형이 돈을 일부밖에 모으지 못했고 아르바이트까지 계획하므로, 'costs an arm and a leg'는 '엄청나게 비싸다'는 뜻입니다.",
     "optionNotes": [
-      "반납 이야기는 나오지 않습니다.",
-      "책을 나르는 것이 아닙니다.",
-      "책을 버린다는 뜻이 아닙니다.",
-      "책을 구하는 이야기가 아닙니다.",
-      "정답. 열심히 공부한다는 뜻입니다."
+      "들고 다니면 아프다는 문자 그대로의 오답입니다.",
+      "여러 번 방문해야 한다는 내용은 글에 없습니다.",
+      "바닥에 떨어뜨리면 쉽게 부서진다는 내용은 글에 없습니다.",
+      "배송이 오래 걸린다는 내용은 글에 없습니다.",
+      "정답. 돈을 일부만 모았고 아르바이트를 계획한다는 점에서 매우 비싸다는 뜻입니다."
     ],
-    "trap": "'hit'을 문자 그대로 '치다'로 해석하지 마세요.",
-    "tip": "관용 표현은 앞 문장(exams, can't go)에서 의미를 확인하세요."
+    "trap": "①은 'an arm and a leg'를 문자 그대로 해석한 오답입니다. 관용구는 뒤의 'saved only a small part of the money'로 뜻을 확인하세요.",
+    "tip": "관용구는 문자 그대로 해석하지 말고, 뒤에 나오는 결과(돈을 조금만 모음, 아르바이트 계획)로 뜻을 추론하세요."
   },
   {
     "id": "m3-19-22",
     "level": "m3",
     "set": "mock-19",
+    "rev": 2,
     "no": 22,
     "type": "gist",
     "stem": "다음 글의 요지로 가장 적절한 것은?",
-    "passage": "Many people take pride in being able to do several things at once. They answer messages while watching videos, or listen to lectures while writing emails. However, psychologists have shown that the brain does not really multitask. Instead, it switches quickly between tasks, and each switch costs time and energy. As a result, people who multitask often make more mistakes and take longer to finish than those who focus on one task at a time.",
+    "passage": "Scrolling through social media, we see friends on holiday, classmates winning prizes, and strangers with perfect lives. It is natural to compare ourselves with them. However, people usually post only their best moments and hide their struggles. As a result, we compare our ordinary days with someone else's highlights, and we often feel less happy or less successful. Psychologists suggest a better approach: compare yourself with who you were last month or last year. This kind of comparison shows real progress and encourages you to keep trying, because the only fair competitor is your past self. Small improvements, such as finishing a book or running a little farther, are easy to notice this way.",
     "options": [
-      "여러 일을 동시에 처리하는 능력은 꾸준한 연습을 통해 누구나 쉽게 키울 수 있다.",
-      "메시지를 수시로 확인하는 습관은 일의 흐름을 유지하고 업무 효율을 높여 준다.",
-      "동시에 여러 일을 하면 효율이 떨어지므로 한 번에 하나에 집중해야 한다.",
-      "뇌는 사용할수록 빠르게 지치므로 하루에 해야 하는 일정을 가능한 한 줄여야 한다.",
-      "강의를 들으면서 동시에 필기하는 것이 가장 효과적인 학습 방법이라고 알려져 있다."
+      "소셜 미디어에 자신의 일상을 자주 올리는 것은 친구 관계를 넓히는 가장 좋은 방법이다.",
+      "성공한 사람들의 일상을 꾸준히 따라 하면 누구나 빠르게 목표를 이룰 수 있다.",
+      "타인과 비교하기보다 과거의 자신과 비교할 때 성장을 느낄 수 있다.",
+      "사람들은 소셜 미디어에서 자신의 어려움을 솔직하게 털어놓는 경향이 있다.",
+      "경쟁에서 이기려면 다른 사람의 약점을 찾아내어 활용하는 것이 도움이 된다."
     ],
     "answer": 2,
-    "translation": "많은 사람은 여러 가지 일을 동시에 할 수 있는 것을 자랑스러워한다. 그들은 영상을 보면서 메시지에 답하거나 강의를 들으면서 이메일을 쓴다. 그러나 심리학자들은 뇌가 실제로는 멀티태스킹을 하지 않는다는 것을 보여 주었다. 대신 뇌는 과제 사이를 빠르게 전환하고 매번 전환할 때마다 시간과 에너지가 든다. 그 결과 멀티태스킹을 하는 사람들은 한 번에 하나에 집중하는 사람보다 더 많은 실수를 하고 더 오래 걸린다.",
-    "why": "멀티태스킹은 실제로 효율을 떨어뜨리므로 한 번에 하나에 집중해야 한다는 것이 요지입니다.",
+    "translation": "소셜 미디어를 넘겨 보면 휴가 중인 친구, 상을 받는 반 친구, 완벽한 삶을 사는 듯한 낯선 사람들이 보인다. 우리가 그들과 자신을 비교하는 것은 자연스럽다. 그러나 사람들은 보통 가장 좋은 순간만 올리고 어려움은 숨긴다. 그 결과 우리는 자신의 평범한 날들을 다른 사람의 가장 빛나는 순간과 비교하고 흔히 덜 행복하거나 덜 성공했다고 느낀다. 심리학자들은 더 나은 접근법을 제안한다. 지난달이나 작년의 자신과 비교하라는 것이다. 이런 비교는 실제 발전을 보여 주고 계속 노력하도록 격려하는데, 유일하게 공정한 경쟁 상대는 과거의 자신이기 때문이다. 책 한 권을 끝내거나 조금 더 멀리 달리는 것 같은 작은 향상은 이렇게 하면 알아차리기 쉽다.",
+    "why": "'compare yourself with who you were last month or last year'가 핵심이며, 과거의 자신과 비교할 때 성장을 느낄 수 있다는 것이 요지입니다.",
     "optionNotes": [
-      "글의 내용과 반대입니다.",
-      "메시지 확인이 효율을 높인다는 내용은 없습니다.",
-      "정답. 동시에 하면 효율이 떨어지므로 하나에 집중해야 합니다.",
-      "뇌의 피로와 일정 축소는 나오지 않습니다.",
-      "필기와 강의는 예시일 뿐 요지가 아닙니다."
+      "일상을 자주 올리라는 내용은 글에 없습니다.",
+      "성공한 사람을 따라 하라는 내용은 글에 없습니다. 타인과의 비교가 문제로 제시됩니다.",
+      "정답. 타인이 아니라 과거의 자신과 비교하라는 것이 글의 요지입니다.",
+      "사람들은 어려움을 숨긴다고 했으므로 글의 내용과 반대입니다.",
+      "경쟁 상대의 약점을 활용하라는 내용은 글에 없습니다."
     ],
-    "trap": "첫 문장의 통념(take pride in)을 필자의 생각으로 착각하지 마세요.",
-    "tip": "However 이후와 As a result 문장이 요지를 담습니다."
+    "trap": "①은 첫 문장의 소재(social media)를 이용한 가장 긴 오답입니다. 글은 소셜 미디어 활용법이 아니라 비교 대상의 전환을 말합니다.",
+    "tip": "'However ~ As a result ~ a better approach' 구조에서 'a better approach' 뒤가 필자의 요지입니다."
   },
   {
     "id": "m3-19-23",
     "level": "m3",
     "set": "mock-19",
+    "rev": 2,
     "no": 23,
     "type": "topic",
     "stem": "다음 글의 주제로 가장 적절한 것은?",
-    "passage": "Restaurant owners know that the color of a room can influence what and how much customers eat. Red and yellow are often used in fast-food restaurants because they attract attention and can make people feel hungry. These warm colors also create an energetic mood, which encourages customers to eat quickly and leave. In contrast, blue is rarely used in food businesses. It is not commonly found in natural foods and tends to reduce appetite. For these reasons, many restaurants choose their colors carefully.",
+    "passage": "Have you ever smelled a certain food and suddenly remembered your grandmother's kitchen? This is not a coincidence. The part of the brain that processes smells is closely connected to the areas that control emotion and memory. Other senses, such as sight and hearing, take a longer path through the brain before they reach these areas. For this reason, a smell can bring back vivid memories from many years ago much faster and more strongly than a photograph can. Researchers have even used familiar scents to help patients with memory problems recall their past. Because of this link, companies often use pleasant scents in stores to make customers feel comfortable and remember the brand.",
     "options": [
-      "why restaurants play slow music to make customers stay longer and spend more",
-      "how the size and shape of a plate change the amount of food that people eat",
-      "what kinds of food are healthiest for growing teenagers who play sports a lot",
-      "how colors used in restaurants affect customers' appetite and behavior",
-      "where the most famous fast-food chains in the world were first opened by their founders"
+      "why some people lose their sense of smell after a long illness",
+      "how perfume makers choose the flowers for their most popular products",
+      "what kinds of food should be avoided before an important exam",
+      "how smells are linked to memory and emotion",
+      "where the best stores for buying scented candles can be found in town"
     ],
     "answer": 3,
-    "translation": "식당 주인들은 방의 색깔이 손님이 무엇을 얼마나 먹는지에 영향을 줄 수 있다는 것을 안다. 빨강과 노랑은 주의를 끌고 사람들이 배고프게 느끼도록 만들 수 있어서 패스트푸드 식당에서 흔히 쓰인다. 이런 따뜻한 색은 활기찬 분위기도 만들어 손님이 빨리 먹고 떠나도록 유도한다. 반면 파랑은 음식 사업에서 거의 쓰이지 않는다. 파랑은 자연 식품에서 흔히 볼 수 없고 식욕을 줄이는 경향이 있다. 이런 이유로 많은 식당은 색을 신중하게 고른다.",
-    "why": "식당에서 쓰이는 색이 손님의 식욕과 행동에 미치는 영향을 설명하는 글입니다.",
+    "translation": "어떤 음식 냄새를 맡고 갑자기 할머니의 부엌이 떠오른 적이 있는가? 이것은 우연이 아니다. 냄새를 처리하는 뇌의 부분은 감정과 기억을 관장하는 영역과 밀접하게 연결되어 있다. 시각이나 청각 같은 다른 감각은 이 영역에 도달하기 전에 뇌에서 더 긴 경로를 거친다. 이런 이유로 냄새는 사진보다 훨씬 빠르고 강하게 여러 해 전의 생생한 기억을 불러올 수 있다. 연구자들은 기억에 문제가 있는 환자가 과거를 떠올리도록 돕는 데 익숙한 향을 사용하기도 했다. 이런 연결 때문에 기업들은 고객이 편안함을 느끼고 브랜드를 기억하게 하려고 매장에서 좋은 향을 자주 사용한다.",
+    "why": "냄새를 처리하는 뇌 영역이 기억과 감정 영역에 밀접하게 연결되어 있다는 내용이므로 ④가 주제입니다.",
     "optionNotes": [
-      "음악은 나오지 않습니다.",
-      "접시 크기는 나오지 않습니다.",
-      "건강한 음식은 나오지 않습니다.",
-      "정답. 색이 식욕과 행동에 미치는 영향입니다.",
-      "체인점의 역사는 나오지 않습니다."
+      "병 뒤에 후각을 잃는 이유는 글에서 다루지 않습니다.",
+      "향수 제조 방법은 글에서 다루지 않습니다. 향은 기억을 돕는 소재로만 나옵니다.",
+      "시험 전에 피할 음식은 글에서 다루지 않습니다.",
+      "정답. 냄새가 기억과 감정에 연결되는 이유와 활용이 글 전체의 내용입니다.",
+      "향초를 살 수 있는 가게는 글에서 다루지 않습니다."
     ],
-    "trap": "'fast-food'가 나온다고 체인점의 역사(⑤)를 고르지 마세요.",
-    "tip": "주제는 반복되는 핵심어(color, appetite)를 묶어 찾으세요."
+    "trap": "②와 ⑤는 'scents'에 끌린 오답입니다. 글은 향 제품이 아니라 냄새와 기억의 연결을 설명합니다.",
+    "tip": "첫 질문의 사례(음식 냄새 → 할머니의 부엌)가 글 전체의 중심 개념(smell-memory link)으로 이어지는지 확인하세요."
   },
   {
     "id": "m3-19-24",
     "level": "m3",
     "set": "mock-19",
+    "rev": 2,
     "no": 24,
     "type": "title",
     "stem": "다음 글의 제목으로 가장 적절한 것은?",
-    "passage": "In many big cities, rooftops that were once empty are now home to beehives. Urban beekeepers say that city bees can find a wide variety of flowers in parks and gardens. The lack of pesticides also makes the environment safer for them. The bees help pollinate nearby plants, which supports local gardens and trees. Their honey often tastes different from one neighborhood to another because of the flowers around it. Many people also say that watching the hives helps them feel closer to nature.",
+    "passage": "In some neighborhoods, children no longer walk to school alone or ride in their parents' cars. Instead, they join a walking bus. A group of children walks along a fixed route, led by two adult volunteers, and new children join at designated stops along the way. Parents take turns leading the group, so each family only needs to help a few times a month. The program reduces traffic near schools and cuts the exhaust that pollutes the air. Children also get regular exercise and make friends on the way. Many parents say that their children arrive at school more awake and ready to learn. Some schools even give small prizes to the groups that walk most often.",
     "options": [
-      "Rooftop Bees: Helping Cities Bloom",
-      "How Honey Prices Have Changed Over the Last Ten Years",
-      "Why Bees Are Dangerous to People Living in Big Cities",
-      "The Best Flowers to Grow in a Small Apartment Garden",
-      "A Complete Guide to Building Skyscrapers Safely"
+      "Walking Buses: Safe and Healthy Trips to School",
+      "How to Build a Faster Bus for Long-Distance Travel Between Cities",
+      "Why Parents Should Drive Their Children to School Every Morning",
+      "The History of School Uniforms in Different Countries",
+      "Traffic Rules for Drivers on Mountain Roads in Winter"
     ],
     "answer": 0,
-    "translation": "많은 대도시에서 한때 비어 있던 옥상이 이제는 벌통의 보금자리가 되고 있다. 도시 양봉가들은 도시의 벌이 공원과 정원에서 다양한 꽃을 찾을 수 있다고 말한다. 농약이 적어 환경도 벌에게 더 안전하다. 벌은 주변 식물의 수분을 도와 지역 정원과 나무를 지원한다. 꿀은 주변의 꽃에 따라 동네마다 맛이 다른 경우가 많다. 많은 사람은 벌통을 지켜보면 자연과 더 가까워지는 느낌이 든다고도 말한다.",
-    "why": "도시 옥상의 벌이 도시를 푸르게 하는 데 도움을 준다는 내용이므로 ①이 제목입니다.",
+    "translation": "일부 동네에서는 아이들이 더 이상 혼자 걸어서 학교에 가거나 부모의 차를 타고 가지 않는다. 대신 아이들은 걷는 버스에 참여한다. 한 무리의 아이들이 어른 자원봉사자 두 명의 인솔을 받으며 정해진 길을 따라 걷고 새로운 아이들은 도중에 정해진 정류장에서 합류한다. 부모들은 돌아가며 무리를 이끌기 때문에 각 가정은 한 달에 몇 번만 도우면 된다. 이 프로그램은 학교 근처의 교통량을 줄이고 공기를 오염시키는 배기가스를 줄인다. 아이들은 또한 규칙적으로 운동하고 가는 길에 친구를 사귄다. 많은 부모는 자녀가 더 잠이 깬 상태로 배울 준비가 되어 학교에 도착한다고 말한다. 일부 학교는 가장 자주 걸어서 등교하는 무리에게 작은 상을 주기도 한다.",
+    "why": "어른이 인솔하여 함께 걸어가는 걷는 버스를 소개하고 그 이점을 설명하는 글이므로 ①이 제목으로 알맞습니다.",
     "optionNotes": [
-      "정답. 옥상 벌이 도시를 푸르게 돕는다는 내용입니다.",
-      "꿀 가격은 나오지 않습니다.",
-      "벌의 위험성은 나오지 않습니다.",
-      "아파트 정원 꽃은 나오지 않습니다.",
-      "고층 건물 건축은 나오지 않습니다."
+      "정답. 걷는 버스라는 제도와 안전, 건강이라는 이점을 담은 제목입니다.",
+      "더 빠른 버스를 만드는 방법은 글에서 다루지 않습니다. bus는 비유적 이름일 뿐입니다.",
+      "부모가 차로 데려다주는 것은 글에서 교통량을 늘리는 방식으로 비판됩니다.",
+      "교복의 역사는 글에서 다루지 않습니다.",
+      "산길 운전 규칙은 글에서 다루지 않습니다."
     ],
-    "trap": "'honey'가 나온다고 꿀 가격(②)을 고르지 마세요.",
-    "tip": "제목은 핵심 소재(rooftop bees)와 의미(helping cities)를 담으세요."
+    "trap": "②는 'walking bus'의 bus에 끌린 오답입니다. 이는 실제 버스가 아니라 걸어서 등교하는 무리를 가리킵니다.",
+    "tip": "제목은 중심 소재(walking bus)와 효과(safe, healthy)를 함께 담은 선택지를 고르세요."
   },
   {
     "id": "m3-19-25",
     "level": "m3",
     "set": "mock-19",
+    "rev": 2,
     "no": 25,
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
+    "passage": "The graph shows students' favorite weekend activities. ① Sports is the most popular activity among students. ② Gaming is chosen by more than twice as many students as reading. ③ The percentage of students who prefer shopping is higher than that of students who prefer music. ④ Sports and gaming together make up 60 percent. ⑤ Reading is chosen by 10 percentage points more students than music.",
     "chart": {
-      "title": "How Students Get to School (%)",
+      "title": "Students' Favorite Weekend Activities (%)",
       "unit": "%",
       "labels": [
-        "Walk",
-        "Bus",
-        "Subway",
-        "Car",
-        "Bike"
+        "Sports",
+        "Gaming",
+        "Reading",
+        "Shopping",
+        "Music"
       ],
       "series": [
         {
           "name": "Percent",
           "values": [
-            35,
-            30,
-            15,
-            12,
+            32,
+            28,
+            18,
+            14,
             8
           ]
         }
       ]
     },
-    "passage": "The graph shows how students get to school. ① Walking is the most common way of getting to school. ② The percentage of students taking the bus is 10 percentage points higher than that of students taking the subway. ③ More students are driven by car than ride a bike. ④ Subway and car together make up 27 percent. ⑤ Walking is more than four times as common as biking.",
     "options": [
       "①",
       "②",
@@ -234,100 +242,103 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "그래프는 학생들이 학교에 가는 방법을 보여 준다. ① 걷기가 등교 방법으로 가장 흔하다. ② 버스를 타는 학생의 비율은 지하철을 타는 학생보다 10퍼센트포인트 높다. ③ 자전거를 타는 학생보다 자동차로 오는 학생이 더 많다. ④ 지하철과 자동차를 합하면 27퍼센트이다. ⑤ 걷기는 자전거보다 네 배 넘게 흔하다.",
-    "why": "버스(30%)와 지하철(15%)의 차이는 15퍼센트포인트이므로 ②는 일치하지 않습니다.",
+    "translation": "이 도표는 학생들이 가장 좋아하는 주말 활동을 보여 준다. ① 운동이 학생들 사이에서 가장 인기 있는 활동이다. ② 게임을 고른 학생은 독서를 고른 학생의 두 배보다 많다. ③ 쇼핑을 선호하는 학생의 비율은 음악을 선호하는 학생의 비율보다 높다. ④ 운동과 게임을 합하면 60퍼센트이다. ⑤ 독서를 고른 학생은 음악을 고른 학생보다 10퍼센트포인트 더 많다.",
+    "why": "게임은 28%이고 독서는 18%이므로 독서의 두 배(36%)보다 적습니다. 따라서 ②는 도표와 일치하지 않습니다.",
     "optionNotes": [
-      "걷기 35%가 가장 높습니다.",
-      "정답(불일치). 30 - 15 = 15퍼센트포인트입니다.",
-      "자동차 12%가 자전거 8%보다 높습니다.",
-      "15 + 12 = 27%입니다.",
-      "35%는 8%의 네 배(32%)보다 큽니다."
+      "운동이 32%로 가장 높습니다.",
+      "정답(불일치). 28%는 독서 18%의 두 배인 36%에 못 미칩니다.",
+      "쇼핑 14%는 음악 8%보다 높습니다.",
+      "32%와 28%를 합하면 60%입니다.",
+      "독서 18%에서 음악 8%를 빼면 10퍼센트포인트입니다."
     ],
-    "trap": "'10 percentage points'처럼 차이 값을 확인하지 않고 지나치기 쉽습니다.",
-    "tip": "차이·배수 표현은 두 수치를 직접 계산해 확인하세요."
+    "trap": "'more than twice'는 큰 값이 작은 값의 두 배를 넘는지 묻습니다. 18의 두 배인 36과 28을 직접 비교해 보세요.",
+    "tip": "배수 표현(twice, three times)이 나오면 작은 값에 곱한 수와 큰 값을 직접 비교하세요."
   },
   {
     "id": "m3-19-26",
     "level": "m3",
     "set": "mock-19",
+    "rev": 2,
     "no": 26,
     "type": "match",
-    "stem": "Wangari Maathai에 관한 다음 글의 내용과 일치하는 것은?",
-    "passage": "Wangari Maathai was born in Kenya in 1940. After studying biology, she became the first woman in East and Central Africa to earn a doctorate. In 1977, she founded the Green Belt Movement, which encouraged rural women to plant trees to stop soil erosion and to earn a small income. The movement has planted tens of millions of trees across Africa. In 2002, she was elected to the Kenyan parliament. In 2004, she received the Nobel Peace Prize, becoming the first African woman to win it.",
+    "stem": "Min-ji Cho에 관한 다음 글의 내용과 일치하는 것은?",
+    "passage": "Min-ji Cho is a Korean baker who turns unsold bread into school snacks. Born in Daegu in 1988, she worked as an office clerk for five years before attending a baking school in Busan. In 2017, she opened a small bakery with her sister, and she soon noticed that the shop threw away about thirty loaves every night. Since 2019, she has delivered the leftover bread to nearby elementary schools three times a week. So far, more than twelve thousand students have enjoyed her bread. Her bakery uses local flour, and the leftover bread is wrapped in paper bags instead of plastic. She says that good food should never be wasted. This spring, she plans to open a second shop in Ulsan.",
     "options": [
-      "1977년에 숲을 개발하자고 주장하는 환경 단체를 처음 설립했다.",
-      "그녀가 시작한 운동은 약 오백 그루의 나무를 심는 데 그쳤다.",
-      "2004년에 아프리카 여성으로는 처음으로 노벨 평화상을 받았다.",
-      "도시 여성들에게 오직 요리 기술만을 가르치는 학교를 세웠다.",
-      "노벨상 수상을 거절하고 평생 외국에서 조용히 살았다."
+      "사무직으로 십 년 동안 일한 뒤 제빵 학교에 입학했다.",
+      "2007년에 작은 빵집을 처음 열었다.",
+      "2019년부터 남은 빵을 근처 초등학교에 일주일에 세 번 전달해 왔다.",
+      "지금까지 이천 명의 학생이 그녀의 빵을 먹었다.",
+      "올봄에는 울산이 아니라 광주에 두 번째 가게를 열 계획이며 직원도 새로 뽑을 예정이다."
     ],
     "answer": 2,
-    "translation": "왕가리 마타이는 1940년 케냐에서 태어났다. 생물학을 공부한 뒤 그녀는 동·중앙아프리카 여성으로는 처음으로 박사 학위를 받았다. 1977년 그녀는 그린벨트 운동을 창설했는데, 이 운동은 시골 여성들이 토양 침식을 막고 약간의 수입을 얻기 위해 나무를 심도록 장려했다. 이 운동은 아프리카 전역에 수천만 그루의 나무를 심었다. 2002년 그녀는 케냐 의회 의원으로 선출되었다. 2004년 그녀는 노벨 평화상을 받아 아프리카 여성으로는 처음으로 수상했다.",
-    "why": "'In 2004, she received the Nobel Peace Prize, becoming the first African woman to win it.'과 일치합니다.",
+    "translation": "조민지는 팔리지 않은 빵을 학교 간식으로 바꾸는 한국의 제빵사이다. 1988년 대구에서 태어난 그녀는 부산의 제빵 학교에 다니기 전에 5년 동안 사무직으로 일했다. 2017년에 그녀는 언니와 함께 작은 빵집을 열었고 곧 그 가게가 매일 밤 약 서른 덩이의 빵을 버린다는 것을 알게 되었다. 2019년부터 그녀는 남은 빵을 근처 초등학교에 일주일에 세 번 전달해 왔다. 지금까지 만 이천 명이 넘는 학생이 그녀의 빵을 즐겼다. 그녀의 빵집은 지역에서 난 밀가루를 사용하며 남은 빵은 비닐 대신 종이봉투에 포장된다. 그녀는 좋은 음식은 결코 버려져서는 안 된다고 말한다. 올봄에 그녀는 울산에 두 번째 가게를 열 계획이다.",
+    "why": "'Since 2019, she has delivered the leftover bread to nearby elementary schools three times a week.'에서 ③이 일치합니다.",
     "optionNotes": [
-      "그린벨트 운동은 나무를 심자는 운동입니다.",
-      "수천만 그루의 나무를 심었습니다.",
-      "정답. 2004년 아프리카 여성 최초로 노벨 평화상을 받았습니다.",
-      "시골 여성들에게 나무 심기를 장려했습니다.",
-      "노벨상을 받았습니다."
+      "사무직으로 일한 기간은 십 년이 아니라 5년입니다.",
+      "빵집은 2007년이 아니라 2017년에 열었습니다.",
+      "정답. 2019년부터 일주일에 세 번 근처 초등학교에 남은 빵을 전달해 왔습니다.",
+      "학생 수는 이천 명이 아니라 만 이천 명이 넘습니다.",
+      "두 번째 가게는 광주가 아니라 울산에 열 계획입니다."
     ],
-    "trap": "수치(tens of millions)를 바꾼 보기에 주의하세요.",
-    "tip": "일치 문제는 연도·수치·행위를 하나씩 대조하세요."
+    "trap": "④와 ⑤는 숫자와 지명(twelve thousand, Ulsan)을 바꾼 오답입니다. 숫자와 장소를 정확히 대조하세요.",
+    "tip": "일치 문제는 연도, 횟수, 수치, 지명을 선택지와 하나씩 대조하세요. 가장 긴 선택지가 정답이라는 보장은 없습니다."
   },
   {
     "id": "m3-19-27",
     "level": "m3",
     "set": "mock-19",
+    "rev": 2,
     "no": 27,
     "type": "notice",
-    "stem": "Riverside Clean-Up Day에 관한 다음 안내문의 내용과 일치하는 것은?",
-    "passage": "Riverside Clean-Up Day\nDate: Saturday, May 18, 9:00 a.m. - 12:00 p.m.\nMeeting Point: Main entrance of Riverside Park\nWho Can Join: Anyone aged 12 or older (Children under 14 must be with an adult.)\nProvided: Gloves, trash bags, and drinks\nPlease Bring: Comfortable shoes and a hat\nSign-up: Online at www.riversideclean.org by May 15\nNote: The event will be canceled in case of heavy rain.",
+    "stem": "Hanbit Book Swap Day에 관한 다음 안내문의 내용과 일치하는 것은?",
+    "passage": "Hanbit Book Swap Day\nBring a book, take a book!\nDate: Friday, December 6, 3:00 p.m. – 5:30 p.m.\nPlace: School Gym (rain or shine)\nWho: All Hanbit students and their families\nHow it works: Bring up to three books in good condition. You will receive one ticket for each book. Use your tickets to choose books from the tables.\nNote: Textbooks and magazines will not be accepted. Leftover books will be donated to the local library.",
     "options": [
-      "모임 장소는 공원의 정문이 아니라 공원 뒤쪽의 후문이다.",
-      "장갑과 쓰레기봉투는 참가자가 집에서 직접 가져와야 한다.",
-      "12세 이상이면 누구나 참가할 수 있다.",
-      "신청은 행사 당일 아침에 현장에서 직접 접수하여 받는다.",
-      "비가 아무리 많이 오더라도 행사는 그대로 진행된다."
+      "비가 오면 행사는 취소된다.",
+      "학생 본인만 참가할 수 있고 가족은 올 수 없다.",
+      "가져온 책 한 권당 교환권을 한 장씩 받는다.",
+      "교과서와 잡지도 책과 함께 가져올 수 있다.",
+      "남은 책은 행사가 끝난 뒤 참가자들이 무료로 나누어 가지게 된다."
     ],
     "answer": 2,
-    "translation": "리버사이드 청소의 날. 날짜: 5월 18일 토요일 오전 9시~낮 12시. 모임 장소: 리버사이드 공원 정문. 참가 대상: 12세 이상 누구나(14세 미만 어린이는 어른과 함께해야 함). 제공: 장갑, 쓰레기봉투, 음료. 준비물: 편한 신발과 모자. 신청: 5월 15일까지 www.riversideclean.org에서 온라인으로. 유의: 폭우가 오면 행사는 취소됩니다.",
-    "why": "'Anyone aged 12 or older'와 일치합니다.",
+    "translation": "한빛 책 바꾸기 날. 책 한 권을 가져오고 책 한 권을 가져가세요! 날짜: 12월 6일 금요일 오후 3시 – 5시 30분. 장소: 학교 체육관(비가 와도 진행). 대상: 한빛 학생 모두와 그 가족. 방법: 상태가 좋은 책을 세 권까지 가져오세요. 책 한 권당 교환권 한 장을 받습니다. 교환권으로 탁자에서 책을 고르세요. 참고: 교과서와 잡지는 받지 않습니다. 남은 책은 지역 도서관에 기증됩니다.",
+    "why": "'You will receive one ticket for each book.'이라고 했으므로 ③이 일치합니다.",
     "optionNotes": [
-      "모임 장소는 정문입니다.",
-      "장갑은 제공됩니다.",
-      "정답. 12세 이상 누구나 참가할 수 있습니다.",
-      "신청은 온라인으로 5월 15일까지 받습니다.",
-      "폭우가 오면 취소됩니다."
+      "행사는 'rain or shine'이므로 비가 와도 진행됩니다.",
+      "학생과 그 가족 모두 참가할 수 있습니다.",
+      "정답. 책 한 권당 교환권 한 장을 받습니다.",
+      "교과서와 잡지는 받지 않습니다.",
+      "남은 책은 나누어 주는 것이 아니라 지역 도서관에 기증됩니다."
     ],
-    "trap": "'Children under 14'를 보고 12세 이상 조건을 놓치지 마세요.",
-    "tip": "안내문은 항목(Who Can Join, Provided, Sign-up)별로 대조하세요."
+    "trap": "⑤는 가장 길고 'Leftover books'를 언급해 맞아 보이지만, 'donated to the local library'를 놓친 오답입니다.",
+    "tip": "Note 항목의 제한 조건(not accepted)과 마지막 처리 방식(donated)을 선택지의 단정 표현과 대조하세요."
   },
   {
     "id": "m3-19-28",
     "level": "m3",
     "set": "mock-19",
+    "rev": 2,
     "no": 28,
     "type": "notice",
-    "stem": "Hanbit Photo Contest에 관한 다음 안내문의 내용과 일치하는 것은?",
-    "passage": "Hanbit Middle School Photo Contest\nTheme: \"The Place I Love\"\nWho: All students of Hanbit Middle School\nHow to Enter: Submit up to two photos by email to photo@hanbit.edu.\nDeadline: Friday, June 7\nRules: Photos must be taken by the student. Editing with filters is allowed, but adding other pictures is not.\nPrizes: 1st place - a $50 gift card; 2nd place - a $30 gift card",
+    "stem": "Young Inventors Camp에 관한 다음 안내문의 내용과 일치하는 것은?",
+    "passage": "Young Inventors Camp\nBuild it. Test it. Share it!\nDate: July 22 – 26 (Monday to Friday), 9:00 a.m. – 3:00 p.m.\nPlace: Science Center, Room 301\nWho: Students in grades 7 to 9 (limited to 30 students)\nFee: $60 (lunch and materials included)\nApply: Online by July 5. If more than 30 students apply, a lottery will be held.\nNote: Refunds are available until July 12.",
     "options": [
-      "한 사람이 세 장까지 사진을 낼 수 있다.",
-      "학생이 직접 찍은 사진만 출품할 수 있다.",
-      "필터 보정은 어떤 경우에도 허용되지 않는다.",
-      "1등 상품은 30달러 상품권이다.",
-      "작품은 학교 사무실에 직접 제출해야 한다."
+      "캠프는 주말을 포함하여 일주일 내내 열린다.",
+      "지원자가 30명을 넘으면 추첨으로 정한다.",
+      "점심은 각자 준비해 와야 한다.",
+      "참가비는 어떤 경우에도 환불되지 않는다.",
+      "중학교 3학년만 지원할 수 있으며 신청은 7월 22일까지 현장에서 받는다."
     ],
     "answer": 1,
-    "translation": "한빛중학교 사진 대회. 주제: \"내가 사랑하는 장소\". 대상: 한빛중학교 전체 학생. 참가 방법: photo@hanbit.edu로 이메일로 최대 두 장까지 제출. 마감: 6월 7일 금요일. 규칙: 사진은 학생이 직접 찍어야 합니다. 필터 보정은 허용되지만 다른 사진을 추가하는 것은 허용되지 않습니다. 상: 1등 – 50달러 상품권, 2등 – 30달러 상품권.",
-    "why": "'Photos must be taken by the student.'와 일치합니다.",
+    "translation": "어린 발명가 캠프. 만들고, 시험하고, 나누세요! 날짜: 7월 22일 – 26일(월요일부터 금요일), 오전 9시 – 오후 3시. 장소: 과학관 301호. 대상: 7~9학년 학생(30명 한정). 참가비: 60달러(점심과 재료 포함). 신청: 7월 5일까지 온라인으로. 30명이 넘게 신청하면 추첨을 합니다. 참고: 7월 12일까지 환불이 가능합니다.",
+    "why": "'If more than 30 students apply, a lottery will be held.'라고 했으므로 ②가 일치합니다.",
     "optionNotes": [
-      "최대 두 장입니다.",
-      "정답. 학생이 직접 찍은 사진이어야 합니다.",
-      "필터 보정은 허용됩니다.",
-      "1등은 50달러 상품권입니다.",
-      "이메일로 제출합니다."
+      "캠프는 월요일부터 금요일까지 열립니다.",
+      "정답. 30명이 넘게 신청하면 추첨을 합니다.",
+      "점심은 참가비에 포함되어 있습니다.",
+      "7월 12일까지는 환불이 가능합니다.",
+      "7~9학년이 대상이며 신청은 7월 5일까지 온라인으로 합니다."
     ],
-    "trap": "1등(50달러)과 2등(30달러) 상금을 혼동하지 마세요.",
-    "tip": "규칙 항목은 허용/금지 표현(allowed, not)을 정확히 확인하세요."
+    "trap": "⑤는 가장 길고 구체적이어서 믿기 쉽지만 대상(grades 7 to 9)과 신청 방식(Online by July 5)이 모두 틀렸습니다.",
+    "tip": "Who, Fee, Apply, Note 항목의 조건(포함 사항, 마감일, 환불 기한)을 선택지와 하나씩 대조하세요."
   }
 ]
