@@ -3,10 +3,11 @@
     "id": "m2-07-29",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Venice, {1|which} is built on more than a hundred small islands, is famous for its canals. Cars {2|are} not allowed in the city, so people travel by boat or on foot. Every year, millions of tourists {3|visit} the city. However, the city is slowly {4|sinking}, and floods {5|is} becoming more frequent.",
+    "passage": "My uncle works as a baker, and he gets up at three every morning. When I stayed with him last winter, I asked why he did not simply bake the bread the night before. Instead of {1|answering}, he handed me two rolls. One had just come out of the oven, and the other {2|had been} left over from the previous day. The difference was so great {3|that} I stopped asking. He told me that people {4|who} pass his shop on the way to work deserve something warm. Watching him shape the dough, I could see how {5|happily} he looked.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "백 개가 넘는 작은 섬 위에 세워진 베네치아는 운하로 유명하다. 도시에서는 자동차가 허용되지 않아 사람들은 배나 걸어서 이동한다. 해마다 수백만 명의 관광객이 이 도시를 방문한다. 하지만 도시는 서서히 가라앉고 있고 홍수가 더 자주 발생하고 있다.",
-    "why": "주어 'floods'는 복수이므로 'is'가 아니라 'are'여야 합니다.",
+    "translation": "삼촌은 제빵사로 일하며 매일 아침 세 시에 일어난다. 지난겨울 삼촌 집에 머물 때 나는 왜 그냥 전날 밤에 빵을 굽지 않느냐고 물었다. 대답하는 대신 삼촌은 롤빵 두 개를 건넸다. 하나는 막 오븐에서 나온 것이었고 다른 하나는 전날 남은 것이었다. 차이가 너무 커서 나는 더 묻지 않았다. 삼촌은 출근길에 가게를 지나는 사람들은 따뜻한 것을 받을 자격이 있다고 말했다. 반죽을 빚는 삼촌을 보며 나는 삼촌이 얼마나 행복해 보이는지 알 수 있었다.",
+    "why": "'look(~해 보이다)'의 보어는 형용사이므로 happily가 아니라 happy여야 합니다.",
     "optionNotes": [
-      "선행사 Venice를 받는 관계대명사 which가 맞습니다.",
-      "복수 주어 Cars에 맞는 are입니다.",
-      "복수 주어 millions of tourists에 맞는 visit입니다.",
-      "진행형 is sinking의 sinking이 맞습니다.",
-      "정답(틀린 것). 복수 주어 floods에는 are여야 합니다."
+      "전치사 of 뒤의 동명사 answering이 맞습니다.",
+      "건네던 때보다 앞서 남은 것이므로 had been이 맞습니다.",
+      "'so ~ that' 구문의 that이 맞습니다.",
+      "사람 선행사 people을 받는 who가 맞습니다.",
+      "정답(틀린 것). 'how happy he looked'가 되어야 합니다."
     ],
-    "trap": "'city is'가 앞에 있어 is가 자연스럽게 보이지만 주어는 'floods'입니다.",
-    "tip": "접속사 and 뒤의 새 절은 주어를 다시 확인하세요."
+    "trap": "'how'와 동사 때문에 부사가 필요해 보입니다. look 뒤에는 형용사 보어가 옵니다.",
+    "tip": "look, sound, feel, seem 뒤의 보어는 형용사입니다."
   },
   {
     "id": "m2-07-30",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Wearing a helmet {1|protects} your head when you ride a bicycle. Studies show that a helmet {2|increases} the risk of serious injury by about seventy percent. Yet many riders do not wear one because it feels {3|uncomfortable} or looks strange. Safety experts say that a few minutes of {4|discomfort} are a small price to pay for {5|safety}.",
+    "passage": "Many students think that a good note is a complete one, so they try to write down every word the teacher says. Their hands move busily, but their minds have little time to {1|follow} the lesson. A better way is to listen first and then write the main idea in your own words. This forces you to decide what matters and what can be {2|added}. It also shows you at once whether you have {3|understood}, since you cannot explain what is unclear to you. Notes made this way look {4|shorter}, and some may even seem messy. Yet they are often far more {5|useful} when you review them.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "자전거를 탈 때 헬멧을 쓰면 머리를 보호한다. 연구에 따르면 헬멧은 심각한 부상의 위험을 약 70퍼센트 줄인다. 그런데도 많은 운전자는 불편하거나 이상해 보인다는 이유로 쓰지 않는다. 안전 전문가들은 몇 분의 불편함은 안전을 위해 치를 작은 대가라고 말한다.",
-    "why": "헬멧이 머리를 보호한다고 했으므로 위험을 '증가시킨다(increases)'가 아니라 '줄인다(reduces)'여야 합니다.",
+    "translation": "많은 학생은 좋은 필기란 빠짐없는 필기라고 생각해서 선생님이 말하는 모든 낱말을 받아 적으려 한다. 손은 바쁘게 움직이지만 머리는 수업을 따라갈 시간이 거의 없다. 더 좋은 방법은 먼저 듣고 그다음 핵심을 자기 말로 적는 것이다. 그러면 무엇이 중요하고 무엇을 뺄 수 있는지 정해야 한다. 또한 이해했는지도 바로 알 수 있는데, 자신에게 분명하지 않은 것은 설명할 수 없기 때문이다. 이렇게 만든 필기는 더 짧아 보이고 어떤 것은 지저분해 보일 수도 있다. 그러나 복습할 때는 흔히 훨씬 더 쓸모 있다.",
+    "why": "핵심만 적으려면 무엇이 중요하고 무엇을 '뺄(left out)' 수 있는지 정해야 하므로 added는 알맞지 않습니다.",
     "optionNotes": [
-      "머리를 보호한다는 의미로 protects가 알맞습니다.",
-      "정답(부적절). 위험을 줄이므로 reduces가 알맞습니다.",
-      "불편하다는 의미로 uncomfortable이 알맞습니다.",
-      "불편함이라는 의미로 discomfort가 알맞습니다.",
-      "안전이라는 의미로 safety가 알맞습니다."
+      "받아 적느라 수업을 따라갈 시간이 없으므로 follow가 적절합니다.",
+      "정답(부적절). 중요한 것과 대비되려면 left out이어야 합니다.",
+      "설명할 수 있는지가 이해 여부를 보여 주므로 understood가 적절합니다.",
+      "핵심만 적으니 shorter가 적절합니다.",
+      "복습 때 더 유용하다는 useful이 적절합니다."
     ],
-    "trap": "'risk of serious injury' 뒤의 수치 표현이 자연스러워 동사 방향을 놓치기 쉽습니다.",
-    "tip": "첫 문장(protects)과 동사의 방향이 일치하는지 확인하세요."
+    "trap": "'필기에 더한다'는 느낌 때문에 added가 자연스럽게 읽힙니다. 'what matters'와의 대비를 보세요.",
+    "tip": "'what matters and what ~'은 반대되는 두 가지를 나누는 표현입니다."
   },
   {
     "id": "m2-07-31",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Tropical rainforests cover only about six percent of the Earth's land. However, they are home to more than half of the world's plant and animal species. These forests also produce a large part of the oxygen we breathe. Many of these species cannot be found anywhere else. When a rainforest is cut down, all of them can disappear forever. Therefore, protecting rainforests is essential to __________.",
+    "passage": "A report that must be finished \"sometime this month\" has a strange way of not getting finished at all. There is always another evening, so tonight does not seem to matter. The same report, due on Friday at four o'clock, suddenly becomes real. We gather material, cut what is unnecessary, and stop polishing sentences that are already good enough. Of course, a deadline that is impossibly close only produces panic and careless work. But a reasonable one does something that good intentions alone cannot do. It helps us act because it gives our effort __________.",
     "options": [
-      "preserving the variety of life on Earth",
-      "building more roads between large cities",
-      "producing cheaper wood for furniture",
-      "increasing the number of tourist hotels",
-      "making the weather colder in summer"
+      "a clear point at which it has to end",
+      "a promise of a large amount of money",
+      "a reason to wait until the last month",
+      "the freedom to continue without any limit",
+      "a chance to copy the work of other people"
     ],
     "answer": 0,
-    "translation": "열대 우림은 지구 육지의 약 6퍼센트만 차지하지만 세계 동식물종의 절반 이상이 산다. 이 숲은 우리가 마시는 산소의 상당 부분도 만든다. 이 종 중 많은 수는 다른 곳에서는 찾을 수 없다. 우림이 벌채되면 그 모든 종이 영원히 사라질 수 있다. 그러므로 우림을 보호하는 것은 지구 생명의 다양성을 보존하는 데 필수적이다.",
-    "why": "우림에 많은 종이 살고 사라지면 영원히 없어진다고 했으므로 생명의 다양성을 보존한다는 말이 알맞습니다.",
+    "translation": "\"이달 중 언젠가\" 끝내야 하는 보고서는 이상하게도 전혀 끝나지 않는다. 언제나 또 다른 저녁이 있으니 오늘 밤은 중요해 보이지 않는다. 같은 보고서가 금요일 네 시까지라면 갑자기 현실이 된다. 우리는 자료를 모으고 불필요한 것을 잘라 내고 이미 충분히 괜찮은 문장 다듬기를 멈춘다. 물론 불가능할 만큼 빠듯한 마감은 당황과 부실한 작업만 낳는다. 그러나 적당한 마감은 좋은 의도만으로는 할 수 없는 일을 한다. 그것은 우리의 노력에 반드시 끝나야 하는 분명한 지점을 주어 행동하게 돕는다.",
+    "why": "기한이 정해지면 현실이 되어 행동한다는 글이므로, 분명한 끝 지점이 알맞습니다.",
     "optionNotes": [
-      "정답. 생명의 다양성을 보존합니다.",
-      "도로 건설은 글과 반대입니다.",
-      "가구용 싼 목재는 글과 반대입니다.",
-      "관광 호텔은 나오지 않습니다.",
-      "날씨 이야기는 나오지 않습니다."
+      "정답. 분명한 마감 지점이 행동을 이끕니다.",
+      "돈은 언급되지 않습니다.",
+      "마지막까지 미루라는 말이 아닙니다.",
+      "제한 없는 자유는 끝내지 못하는 원인입니다.",
+      "남의 것을 베끼는 내용은 없습니다."
     ],
-    "trap": "②③④는 우림 개발을 연상시키는 보기들로 글의 방향과 반대입니다.",
-    "tip": "빈칸 앞의 결과(disappear forever)가 보호의 목적을 알려 줍니다."
+    "trap": "④는 'sometime this month'의 상태로, 문제의 원인입니다.",
+    "tip": "두 상황(언젠가 vs 금요일 네 시)의 차이를 한 말로 요약하세요."
   },
   {
     "id": "m2-07-32",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "At a noisy party, you can still follow one conversation among many voices. This is called the cocktail party effect. Even in loud places, your brain can focus on the voice that interests you and filter out the rest. If someone mentions your name from across the room, you will probably notice it right away. This shows that our brain can __________.",
+    "passage": "On a hot afternoon, walking from a bare street into one lined with large trees can feel like entering a different season. Part of the reason is obvious. The leaves block sunlight before it reaches the pavement, which would otherwise store the heat and give it back for hours. But there is a second, less visible reason. A tree draws water up from the soil and releases it as vapor through tiny openings in its leaves. As the water changes into vapor, it takes heat from the surrounding air. A city tree, therefore, cools us not only as a roof but also as __________.",
     "options": [
-      "stop hearing sounds completely",
-      "make louder sounds than a machine",
-      "choose what to pay attention to",
-      "remember every sound we hear",
-      "work only when the room is quiet"
+      "a wall that stops every kind of wind",
+      "a heater that warms the cold ground",
+      "a natural cooler that releases water",
+      "a lamp that brightens the dark street",
+      "a filter that removes loud traffic noise"
     ],
     "answer": 2,
-    "translation": "시끄러운 파티에서도 여러 목소리 속에서 하나의 대화를 따라갈 수 있다. 이를 칵테일 파티 효과라고 한다. 시끄러운 곳에서도 뇌는 관심 있는 목소리에 집중하고 나머지를 걸러 낼 수 있다. 누군가 방 건너편에서 당신의 이름을 말하면 아마 바로 알아챌 것이다. 이는 우리 뇌가 무엇에 주의를 기울일지 선택할 수 있음을 보여 준다.",
-    "why": "여러 소리 중 관심 있는 소리에 집중하고 나머지는 걸러 낸다는 내용이므로 주의를 기울일 대상을 선택한다는 말이 알맞습니다.",
+    "translation": "더운 오후에 휑한 거리에서 큰 나무가 늘어선 거리로 걸어 들어가면 다른 계절에 들어선 것처럼 느껴질 수 있다. 이유의 일부는 분명하다. 잎은 햇빛이 포장도로에 닿기 전에 막는데, 그러지 않으면 도로는 열을 저장했다가 몇 시간 동안 내뿜을 것이다. 그러나 덜 눈에 띄는 두 번째 이유가 있다. 나무는 흙에서 물을 끌어 올려 잎의 아주 작은 구멍을 통해 수증기로 내보낸다. 물이 수증기로 바뀌면서 주위 공기에서 열을 가져간다. 그러므로 도시의 나무는 지붕으로서뿐 아니라 물을 내보내는 천연 냉방기로서도 우리를 식힌다.",
+    "why": "물을 수증기로 내보내며 열을 빼앗는 두 번째 이유가 있으므로, 천연 냉방기가 알맞습니다.",
     "optionNotes": [
-      "소리를 완전히 듣지 않는 것은 아닙니다.",
-      "기계보다 큰 소리는 나오지 않습니다.",
-      "정답. 무엇에 집중할지 선택합니다.",
-      "모든 소리를 기억한다는 내용은 없습니다.",
-      "조용할 때만 작동한다는 것은 글과 반대입니다."
+      "바람을 막는 역할은 언급되지 않습니다.",
+      "식힌다는 글이므로 난방기는 반대입니다.",
+      "정답. 수증기를 내보내 열을 가져갑니다.",
+      "밝게 하는 역할이 아닙니다.",
+      "소음 제거는 다루지 않습니다."
     ],
-    "trap": "⑤는 'noisy'에서 만든 반대 방향의 보기입니다.",
-    "tip": "예시(이름을 알아챔)가 보여 주는 능력을 일반화하세요."
+    "trap": "①은 'block'에 끌린 오답입니다. 막는 것은 바람이 아니라 햇빛입니다.",
+    "tip": "'not only as A but also as B'에서 A는 첫 번째 이유, B는 두 번째 이유입니다."
   },
   {
     "id": "m2-07-33",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Imagine that you are watching a movie that you paid for, but after thirty minutes you realize that it is boring. Many people keep watching because they have already paid for the ticket. This is called the sunk cost fallacy. The money is already gone, whether you stay or leave. In other words, we often make decisions based on __________.",
+    "passage": "A person who sees a gardener cutting healthy-looking branches from an apple tree may wonder why anyone would harm it. The tree looks smaller and poorer afterward. Yet the gardener knows that a tree has only a limited amount of water and food to share. If every branch keeps growing, the inner ones receive little light, and the tree produces many small, sour apples. After careful cutting, air and sunshine reach the branches that remain, and the fruit grows large and sweet. Our weekly schedules are not so different. Sometimes the way to grow is __________.",
     "options": [
-      "the advice of our close friends",
-      "how popular a movie star is",
-      "the weather outside the theater",
-      "how much sleep we got last night and how tired we feel in the morning",
-      "what we have already spent rather than what we will gain"
+      "to add as many new and exciting activities as we possibly can",
+      "to wait without doing anything at all",
+      "to water every plant more than usual",
+      "to keep every old habit exactly as it is",
+      "to give up some things so that others can do well"
     ],
     "answer": 4,
-    "translation": "돈을 내고 영화를 보고 있는데 30분 뒤에 지루하다는 것을 깨달았다고 상상해 보자. 많은 사람이 이미 표값을 냈기 때문에 계속 본다. 이를 매몰 비용의 오류라고 한다. 머물든 떠나든 돈은 이미 사라졌다. 다시 말해 우리는 흔히 앞으로 얻을 것이 아니라 이미 쓴 것에 근거해 결정을 내린다.",
-    "why": "이미 낸 돈 때문에 계속 본다는 내용이므로 앞으로 얻을 것이 아니라 이미 쓴 것에 근거한다는 말이 알맞습니다.",
+    "translation": "정원사가 사과나무에서 멀쩡해 보이는 가지를 잘라 내는 것을 보는 사람은 왜 나무를 해치는지 의아해할 수 있다. 그 뒤 나무는 더 작고 초라해 보인다. 그러나 정원사는 나무가 나눠 쓸 물과 양분이 한정되어 있다는 것을 안다. 모든 가지가 계속 자라면 안쪽 가지는 빛을 거의 못 받고 나무는 작고 신 사과를 많이 맺는다. 신중하게 가지를 치고 나면 남은 가지에 공기와 햇빛이 닿아 열매가 크고 달게 자란다. 우리의 주간 일정도 크게 다르지 않다. 때로 성장하는 길은 다른 것이 잘되도록 어떤 것을 내려놓는 것이다.",
+    "why": "가지치기로 남은 것이 잘 자라므로, 일부를 포기해 다른 것이 잘되게 한다는 말이 알맞습니다.",
     "optionNotes": [
-      "친구의 조언은 나오지 않습니다.",
-      "영화배우 인기는 나오지 않습니다.",
-      "날씨는 나오지 않습니다.",
-      "수면 시간은 나오지 않습니다.",
-      "정답. 이미 쓴 비용에 근거해 결정합니다."
+      "많이 더하는 것은 가지를 모두 두는 것과 같습니다.",
+      "아무것도 하지 않는 것은 가지치기와 다릅니다.",
+      "물 주기 이야기가 아닙니다.",
+      "옛 습관을 모두 유지하는 것은 반대입니다.",
+      "정답. 일부를 덜어 내 나머지를 살립니다."
     ],
-    "trap": "영화 이야기라서 ②를 고르기 쉽지만 핵심은 이미 낸 비용입니다.",
-    "tip": "용어 설명(sunk cost) 뒤의 'In other words'가 빈칸에 해당합니다."
+    "trap": "①은 'grow'를 '늘리기'로 읽은 오답입니다.",
+    "tip": "비유(가지치기)를 일상(일정)에 그대로 옮겨 보세요."
   },
   {
     "id": "m2-07-34",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Every habit has three parts: a cue, a routine, and a reward. For example, feeling stressed (cue) leads you to eat snacks (routine), which makes you feel calm for a moment (reward). Researchers say that it is very hard to remove a habit completely. However, if you keep the same cue and reward but change the routine, the new behavior can become a habit. Therefore, the best way to break a bad habit is to __________.",
+    "passage": "Two bowls of the same amount of soup are placed on a table, one bowl wide and large, the other small. Most people say that the small bowl holds more, because it looks nearly full, while the large one seems half empty. Our eyes rarely measure an amount by itself. They compare it with what is around it. The same circle appears larger among tiny circles than among huge ones. A price of ten thousand won may seem cheap beside a much more expensive item. These examples show that our judgment of size or value depends heavily on __________.",
     "options": [
-      "ignore the cue and the reward",
-      "avoid every situation that makes you stressed",
-      "wait until the habit disappears naturally",
-      "replace the behavior with a healthier one that gives a similar reward",
-      "tell your friends that you have a bad habit"
+      "the number of times we have eaten that day",
+      "how carefully we count each single object",
+      "the color of the table that we are using",
+      "the things that happen to surround what we are judging",
+      "whether we have ever made the same soup"
     ],
     "answer": 3,
-    "translation": "모든 습관에는 신호, 반복 행동, 보상이라는 세 부분이 있다. 예를 들어 스트레스를 받는 것(신호)이 간식을 먹는 행동(반복 행동)으로 이어지고, 그것이 잠시 마음을 가라앉힌다(보상). 연구자들은 습관을 완전히 없애는 것은 매우 어렵다고 말한다. 그러나 같은 신호와 보상을 유지하되 반복 행동을 바꾸면 새로운 행동이 습관이 될 수 있다. 그러므로 나쁜 습관을 깨는 가장 좋은 방법은 비슷한 보상을 주는 더 건강한 행동으로 대체하는 것이다.",
-    "why": "신호와 보상은 그대로 두고 행동만 바꾸라고 했으므로 비슷한 보상을 주는 더 건강한 행동으로 대체한다는 말이 알맞습니다.",
+    "translation": "같은 양의 수프가 담긴 두 그릇이 식탁에 놓여 있다. 한 그릇은 넓고 크고 다른 하나는 작다. 대부분의 사람은 작은 그릇에 더 많이 담겼다고 말하는데, 작은 것은 거의 가득 차 보이고 큰 것은 반쯤 비어 보이기 때문이다. 우리 눈은 어떤 양을 그것만으로 재는 일이 드물다. 주위에 있는 것과 비교한다. 같은 원도 거대한 원들 사이보다 작은 원들 사이에서 더 커 보인다. 1만 원이라는 가격도 훨씬 비싼 물건 옆에서는 싸 보일 수 있다. 이 예들은 크기나 가치에 대한 판단이 우리가 판단하는 것을 둘러싸고 있는 것들에 크게 좌우됨을 보여 준다.",
+    "why": "'They compare it with what is around it.'과 같은 뜻인 ④가 알맞습니다.",
     "optionNotes": [
-      "신호와 보상을 무시하라는 내용은 글과 반대입니다.",
-      "스트레스 상황을 모두 피하라는 내용은 없습니다.",
-      "자연히 사라질 때까지 기다리라는 내용은 없습니다.",
-      "정답. 비슷한 보상을 주는 건강한 행동으로 대체합니다.",
-      "친구에게 알리라는 내용은 나오지 않습니다."
+      "식사 횟수는 관계가 없습니다.",
+      "하나하나 세는지는 언급되지 않습니다.",
+      "식탁의 색은 나오지 않습니다.",
+      "정답. 둘러싼 것과의 비교에 좌우됩니다.",
+      "요리 경험은 관계가 없습니다."
     ],
-    "trap": "①은 'cue'와 'reward'를 무시하라고 해 글과 반대입니다.",
-    "tip": "However 뒤의 조건(same cue and reward, change routine)이 빈칸의 정답입니다."
+    "trap": "②는 '재다'라는 말에 끌린 오답입니다. 우리 눈은 따로 재지 않는다고 했습니다.",
+    "tip": "세 가지 예의 공통점(주변과의 비교)을 말한 선택지를 고르세요."
   },
   {
     "id": "m2-07-35",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Learning a second language has many benefits. ① The Eiffel Tower was built in 1889. ② It improves memory and attention. ③ Bilingual people often find it easier to switch between tasks. ④ It also helps people understand other cultures better. ⑤ For these reasons, many schools encourage students to study a foreign language.",
+    "passage": "A short walk after a meal is a habit that many doctors recommend, and it is easier than it sounds. ① Many restaurants now offer a wide variety of meals from different countries. ② When we move our legs soon after eating, the muscles use some of the sugar that has just entered the blood. ③ This helps keep the sugar level from rising too sharply. ④ The walk does not need to be fast; ten gentle minutes can already make a difference. ⑤ It may also help you feel less heavy and sleepy during the afternoon.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "제2언어를 배우는 것에는 많은 이점이 있다. ① 에펠탑은 1889년에 세워졌다. ② 기억력과 주의력을 높여 준다. ③ 이중 언어 사용자는 과제 간 전환이 더 쉽다고 느끼는 경우가 많다. ④ 또한 다른 문화를 더 잘 이해하도록 돕는다. ⑤ 이런 이유로 많은 학교가 학생들에게 외국어 공부를 권장한다.",
-    "why": "글은 제2언어 학습의 이점을 설명하는데 ①은 에펠탑의 건립 연도 이야기라 흐름과 관계가 없습니다.",
+    "translation": "식사 뒤의 짧은 산책은 많은 의사가 권하는 습관이며 생각보다 쉽다. ① 많은 식당은 이제 여러 나라의 다양한 식사를 제공한다. ② 먹고 곧 다리를 움직이면 근육이 방금 혈액에 들어온 당의 일부를 쓴다. ③ 이는 당 수치가 너무 급격히 오르지 않게 돕는다. ④ 산책은 빠를 필요가 없고 천천히 10분만으로도 이미 차이를 만들 수 있다. ⑤ 오후에 몸이 덜 무겁고 덜 졸리게 느끼도록 도울 수도 있다.",
+    "why": "식후 산책의 효과를 말하는 글에서 식당의 다양한 메뉴인 ①은 관계가 없습니다.",
     "optionNotes": [
-      "정답(무관). 에펠탑 이야기입니다.",
-      "제2언어 학습의 이점입니다.",
-      "제2언어 학습의 이점입니다.",
-      "제2언어 학습의 이점입니다.",
-      "결론입니다."
+      "정답(무관). 식당 메뉴는 산책과 관계가 없습니다.",
+      "산책이 몸에 작용하는 원리입니다.",
+      "그 결과를 설명합니다.",
+      "실천 방법을 덧붙입니다.",
+      "또 다른 효과입니다."
     ],
-    "trap": "첫 번째 번호 문장은 도입처럼 보여 지나치기 쉽습니다.",
-    "tip": "모든 번호 문장이 주제(benefits of learning a language)와 이어지는지 확인하세요."
+    "trap": "①의 'meals'가 첫 문장의 'meal'과 이어져 보입니다. 화제는 산책입니다.",
+    "tip": "첫 번째 번호 문장도 무관할 수 있으니 도입 문장과 직접 대조하세요."
   },
   {
     "id": "m2-07-36",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Octopuses are masters of disguise, and this skill helps them survive in the ocean.\n(A) They can change the color and texture of their skin in less than a second. No other animal can do this so quickly.\n(B) Scientists are now studying this ability to develop new camouflage materials.\n(C) This allows them to hide from predators by looking like rocks or sand.",
+    "passage": "Our team had entered the school quiz contest for the first time, and we had only three weeks to prepare for it.\n(A) In the first week, we collected questions from past contests and sorted them by subject, so that we could see what kind of knowledge was needed.\n(B) By the day of the contest, those weak areas had become much smaller. We did not win, but we finished third out of twelve teams.\n(C) After sorting them, we noticed that none of us knew much about history or art. We divided these two subjects among ourselves and studied them hard.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 0,
-    "translation": "문어는 위장의 달인이며 이 기술은 바다에서 살아남는 데 도움이 된다. (A) 문어는 1초도 안 되는 시간에 피부의 색과 질감을 바꿀 수 있다. (C) 이것은 바위나 모래처럼 보여 포식자로부터 숨게 해 준다. (B) 과학자들은 이제 이 능력을 연구해 새로운 위장 소재를 개발하고 있다.",
-    "why": "(A) 피부를 바꾸는 능력 → (C) 'This allows them'이 그 이점을 설명 → (B) 'this ability'를 연구하는 과학자 순서입니다.",
+    "translation": "우리 팀은 처음으로 학교 퀴즈 대회에 참가했고 준비할 시간은 3주뿐이었다. (A) 첫 주에 우리는 지난 대회의 문제를 모아 과목별로 분류해서 어떤 지식이 필요한지 볼 수 있게 했다. (B) 대회 날 무렵 그 약한 부분은 훨씬 작아져 있었다. 우승하지는 못했지만 12팀 중 3위를 했다. (C) 분류하고 나서 우리는 아무도 역사와 미술을 잘 모른다는 것을 알아챘다. 우리는 이 두 과목을 나누어 맡아 열심히 공부했다.",
+    "why": "(A)에서 문제를 모아 분류하고, (C)의 'After sorting them'이 약점을 발견하며, (B)의 'those weak areas'가 이를 받습니다.",
     "optionNotes": [
-      "정답. 능력 → 이점 → 연구.",
-      "(B)의 'this ability'가 가리킬 능력이 앞에 없습니다.",
-      "(B)의 'this ability'가 가리킬 능력이 앞에 없습니다.",
-      "(C)의 'This'가 가리킬 능력이 앞에 없습니다.",
-      "(C)의 'This'가 가리킬 능력이 앞에 없습니다."
+      "정답. 분류(A) → 약점 발견(C) → 대회(B).",
+      "(B)의 'those weak areas'는 (C)에서 발견됩니다.",
+      "(B)가 먼저 오면 'those weak areas'가 무엇인지 알 수 없습니다.",
+      "(C)의 'After sorting them'은 분류하는 (A) 뒤여야 합니다.",
+      "(C)가 먼저 오면 'them'이 무엇인지 알 수 없습니다."
     ],
-    "trap": "(B)의 'this ability'와 (C)의 'This'는 모두 (A)의 능력을 가리킵니다.",
-    "tip": "this/this ability 같은 지시어가 가리키는 앞 문장을 먼저 찾으세요."
+    "trap": "(C)의 'After sorting them'은 첫 문장에 분류할 대상이 없으므로 바로 이어질 수 없습니다.",
+    "tip": "'them', 'those + 명사'가 받는 대상이 있는 단락을 앞에 두세요."
   },
   {
     "id": "m2-07-37",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Marie wanted to improve her English, but she did not know how to start, so she asked her teacher for advice.\n(A) Encouraged by this, she joined an English discussion club at her school.\n(B) She started by reading one short article every day.\n(C) After a few weeks, she began to understand most of the words without a dictionary.",
+    "passage": "The notebook you are writing in may once have been a pile of old newspapers and boxes. Here is how used paper gets a second life.\n(A) Finally, this clean, wet mixture is spread thinly on a screen, pressed between rollers, and dried into large sheets of new paper.\n(B) First, the used paper is collected and sorted. Then it is soaked in huge tanks of warm water until it breaks down into a soft, gray mixture.\n(C) The mixture still contains ink, glue, and small bits of metal, so it is passed through filters and washed several times.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 2,
-    "translation": "Marie는 영어 실력을 높이고 싶었지만 어떻게 시작해야 할지 몰라 선생님께 조언을 구했다. (B) 그녀는 매일 짧은 기사 하나를 읽는 것으로 시작했다. (C) 몇 주 뒤 그녀는 사전 없이도 대부분의 단어를 이해하기 시작했다. (A) 이에 고무되어 그녀는 학교의 영어 토론 동아리에 가입했다.",
-    "why": "(B) 기사 읽기 시작 → (C) 몇 주 뒤 변화 → (A) 'this'로 고무되어 동아리 가입 순서입니다.",
+    "translation": "당신이 쓰고 있는 공책은 한때 헌 신문과 상자 더미였을 수 있다. 쓰고 난 종이가 두 번째 삶을 얻는 과정은 이렇다. (A) 마지막으로 이 깨끗하고 젖은 혼합물을 망 위에 얇게 펴고 굴림대 사이에서 눌러 커다란 새 종이로 말린다. (B) 먼저 헌 종이를 모아 분류한다. 그런 다음 부드러운 회색 혼합물로 풀어질 때까지 따뜻한 물이 담긴 거대한 통에 담근다. (C) 혼합물에는 아직 잉크, 풀, 작은 쇳조각이 있어서 거름망을 통과시키고 여러 번 씻는다.",
+    "why": "(B)의 'First'에서 혼합물을 만들고, (C)의 'The mixture still contains ink'에서 씻으며, (A)의 'this clean, wet mixture'가 마지막입니다.",
     "optionNotes": [
-      "(A)의 'this'가 가리킬 성과가 앞에 없습니다.",
-      "(C)가 (A)보다 뒤에 오면 'this'가 가리킬 결과가 없습니다.",
-      "정답. 시작 → 성과 → 새 도전.",
-      "(C)의 '몇 주 뒤'가 시작(B) 전에 올 수 없습니다.",
-      "(C)가 처음에 오면 시작 전의 결과가 됩니다."
+      "(A)의 'Finally'는 처음에 올 수 없습니다.",
+      "(B) 다음에 (A)가 오면 'this clean mixture'의 깨끗이 하는 과정이 빠집니다.",
+      "정답. 물에 풀기(B) → 거르고 씻기(C) → 펴서 말리기(A).",
+      "(C)의 'The mixture'가 무엇인지 알 수 없습니다.",
+      "(C)가 먼저 오면 혼합물을 만드는 단계가 뒤로 갑니다."
     ],
-    "trap": "(A)의 'Encouraged by this'는 (C)의 성과를 받습니다.",
-    "tip": "시작 → 변화 → 결과의 인과와 'this'의 지시 대상을 확인하세요."
+    "trap": "(B) 다음에 바로 (A)를 두기 쉽지만 'clean'이 씻는 과정을 요구합니다.",
+    "tip": "'First, Finally'를 고정하고 'clean'처럼 상태를 나타내는 말을 확인하세요."
   },
   {
     "id": "m2-07-38",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThis belief is very common, but it is not entirely accurate.\n\n[글]\nMany people think that eating late at night makes you gain weight. ( ① ) The truth is more complex. ( ② ) What matters most is the total amount of food and the quality of what you eat during the whole day. ( ③ ) However, heavy meals right before bed can make it harder to sleep well. ( ④ ) Poor sleep can in turn lead to weight gain. ( ⑤ )",
+    "passage": "[주어진 문장]\nThe secret is a thin layer at the back of the eye that works like a small mirror.\n\n[글]\nWhy do a cat's eyes seem to shine in the dark? ( ① ) This layer lies just behind the cells that sense light. ( ② ) Any light that slips past those cells the first time bounces off it, so the eye gets a second chance to catch it. ( ③ ) As a result, a cat can see in light far too weak for us. ( ④ ) Some of the returning light also escapes from the eye. ( ⑤ ) That is the glow you notice when a car's lamps fall on a cat at night.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 이 믿음은 매우 흔하지만 완전히 정확하지는 않다. [글] 많은 사람들은 밤늦게 먹으면 살이 찐다고 생각한다. 진실은 더 복잡하다. 가장 중요한 것은 하루 전체의 음식 섭취량과 질이다. 하지만 자기 직전의 과식은 잠을 잘 자기 어렵게 만들 수 있다. 수면 부족은 다시 체중 증가로 이어질 수 있다.",
-    "why": "'This belief'는 첫 문장의 통념을 가리키고 뒤의 'The truth is more complex'로 이어지므로 ①에 들어갑니다.",
+    "translation": "[주어진 문장] 비밀은 눈 뒤쪽에 있는, 작은 거울처럼 작용하는 얇은 층이다. [글] 고양이의 눈은 왜 어둠 속에서 빛나는 것처럼 보일까? ( ① ) 이 층은 빛을 감지하는 세포 바로 뒤에 있다. ( ② ) 처음에 그 세포를 지나쳐 버린 빛은 이 층에서 튕겨 나와, 눈은 그것을 잡을 두 번째 기회를 얻는다. ( ③ ) 그 결과 고양이는 우리에게는 너무 약한 빛에서도 볼 수 있다. ( ④ ) 돌아온 빛의 일부는 눈 밖으로 빠져나가기도 한다. ( ⑤ ) 그것이 밤에 자동차 불빛이 고양이에게 비칠 때 당신이 보는 광채이다.",
+    "why": "질문에 답하는 'The secret'이 첫머리에 와야 하며, 뒤의 'This layer'가 처음 가리킬 층을 소개하므로 ①입니다.",
     "optionNotes": [
-      "정답. 첫 문장의 믿음을 가리킵니다.",
-      "이미 'The truth is more complex'가 나온 뒤라 어색합니다.",
-      "진실 설명 뒤라 'This belief'가 어색합니다.",
-      "'However' 이후라 어색합니다.",
-      "결론 부분이라 어색합니다."
+      "정답. 질문의 답으로 층을 소개하고 뒤의 'This layer'로 이어집니다.",
+      "'This layer'가 이미 앞에서 쓰여 층을 처음 소개하기에 늦습니다.",
+      "'This layer'가 이미 나온 뒤라 소개가 늦습니다.",
+      "결과를 말한 뒤라 어울리지 않습니다.",
+      "광채 설명 직전에는 맞지 않습니다."
     ],
-    "trap": "'The truth' 앞에 오는 것이 자연스럽다는 점을 놓치면 ②를 고르기 쉽습니다.",
-    "tip": "'This belief'는 바로 앞에 믿음이 소개된 문장 뒤에 옵니다."
+    "trap": "②는 반사 설명 직전이라 그럴듯하지만, 그 앞 문장에 이미 'This layer'가 있어 층의 첫 소개가 될 수 없습니다.",
+    "tip": "'This + 명사'가 처음 나오는 문장 바로 앞에 그 명사를 소개하세요."
   },
   {
     "id": "m2-07-39",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nFor this reason, some companies now offer free language classes to their employees.\n\n[글]\nEmployees who speak more than one language bring many advantages to a company. ( ① ) They can communicate with international clients without a translator. ( ② ) They also tend to solve problems more creatively. ( ③ ) Studies even show that bilingual people have better memory. ( ④ ) Many employees say that they feel more motivated when the company supports their learning. ( ⑤ )",
+    "passage": "[주어진 문장]\nInstead of scolding them, she brought a large clock and a small bell to the next rehearsal.\n\n[글]\nMs. Yoon directs a children's orchestra that practices on Saturday mornings. ( ① ) For months, rehearsals began late because players arrived one after another. ( ② ) She reminded them many times, but nothing changed. ( ③ ) The latecomers did not seem to feel that their ten minutes mattered to anyone. ( ④ ) Each child who came on time was allowed to ring it once, and the first piece began exactly when the clock showed nine. ( ⑤ ) Within a few weeks, a line formed at the door before half past eight.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 이런 이유로 일부 회사들은 이제 직원들에게 무료 어학 수업을 제공한다. [글] 둘 이상의 언어를 말하는 직원은 회사에 많은 이점을 가져다준다. 그들은 통역 없이도 해외 고객과 소통할 수 있다. 그들은 또한 문제를 더 창의적으로 해결하는 경향이 있다. 연구는 이중 언어 사용자가 기억력도 더 좋다고 보여 준다. 많은 직원은 회사가 자신의 학습을 지원하면 더 의욕이 생긴다고 말한다.",
-    "why": "'For this reason'은 앞의 여러 이점을 근거로 하고, 뒤 문장의 '회사의 학습 지원'과 이어지므로 ④에 들어갑니다.",
+    "translation": "[주어진 문장] 그녀는 아이들을 꾸짖는 대신 다음 연습에 큰 시계와 작은 종을 가져왔다. [글] 윤 선생님은 토요일 아침마다 연습하는 어린이 관현악단을 지휘한다. ( ① ) 몇 달 동안 단원들이 하나둘 도착해서 연습이 늦게 시작되었다. ( ② ) 여러 번 일러 주었지만 아무것도 바뀌지 않았다. ( ③ ) 늦는 아이들은 자신의 10분이 누구에게 중요하다고 느끼지 않는 듯했다. ( ④ ) 제시간에 온 아이는 그것을 한 번 칠 수 있었고, 시계가 아홉 시를 가리키는 순간 첫 곡이 시작되었다. ( ⑤ ) 몇 주 안 되어 여덟 시 반 전에 문 앞에 줄이 생겼다.",
+    "why": "④ 뒤의 'ring it'이 가리킬 종이 필요하므로, 종을 가져왔다는 주어진 문장이 ④에 와야 합니다.",
     "optionNotes": [
-      "이점이 나오기 전이라 근거가 없습니다.",
-      "이점이 하나만 나왔습니다.",
-      "이점이 둘뿐이고 기억력 이점이 남았습니다.",
-      "정답. 이점을 모두 설명한 뒤 대책이 오고 뒤의 '회사가 지원하면'으로 이어집니다.",
-      "'회사의 지원'이 먼저 나온 뒤라 어색합니다."
+      "문제를 설명하기 전입니다.",
+      "아직 말로 일러 주기 전입니다.",
+      "늦는 이유를 분석하기 전입니다.",
+      "정답. 'ring it'의 it이 작은 종을 가리킵니다.",
+      "'ring it'이 이미 나온 뒤라 종 소개가 늦습니다."
     ],
-    "trap": "⑤도 결론 위치처럼 보이지만 뒤 문장(직원의 반응)이 대책을 전제합니다.",
-    "tip": "'For this reason' 뒤에는 이유(이점) 전체와 이어지는 대책이 옵니다."
+    "trap": "③은 'nothing changed' 바로 뒤라 자연스러워 보이지만, 그러면 ③ 뒤의 분석 문장이 종과 'ring it' 사이를 끊습니다.",
+    "tip": "'it'이 가리키는 물건이 처음 등장하는 곳을 바로 앞에 두세요."
   },
   {
     "id": "m2-07-40",
     "level": "m2",
     "set": "mock-07",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A company placed small plants on the desks of half of its employees. After three months, the employees with plants reported feeling less stress and more satisfaction with their jobs. They also completed their tasks about fifteen percent faster than those without plants. The researchers said that natural elements help people relax and focus.\n\n▶ Having (A) in the workplace can help employees become (B).",
+    "passage": "In an experiment, people were asked to rate how funny a set of cartoons was. Half of them held a pen between their teeth, which made their mouths form something like a smile. The others held the pen with their lips, which made smiling difficult. Nobody was told the real purpose. On average, the first group found the cartoons a little funnier than the second group did. Later studies have not always found such a clear effect, and scientists still debate its size. Still, the idea is interesting: the expression on our face may send a signal back to the brain about how we feel.\n\n▶ According to the experiment, the shape of our (A) may slightly influence our (B).",
     "options": [
-      "(A) noise — (B) more tired",
-      "(A) machines — (B) less careful",
-      "(A) meetings — (B) more bored",
-      "(A) rules — (B) less friendly",
-      "(A) plants — (B) more productive and happier"
+      "(A) hands — (B) memory",
+      "(A) teeth — (B) health",
+      "(A) mouth — (B) height",
+      "(A) pens — (B) drawing",
+      "(A) mouth — (B) feelings"
     ],
     "answer": 4,
-    "translation": "한 회사는 직원의 절반의 책상에 작은 식물을 놓았다. 석 달 뒤 식물이 있는 직원들은 스트레스가 줄고 직무 만족이 높아졌다고 보고했다. 그들은 또한 식물이 없는 직원들보다 업무를 약 15퍼센트 더 빨리 끝냈다. 연구자들은 자연 요소가 사람들이 긴장을 풀고 집중하도록 돕는다고 말했다. ▶ 직장에 식물이 있으면 직원들이 더 생산적이고 행복해지도록 도울 수 있다.",
-    "why": "책상의 식물이 스트레스를 줄이고 업무 속도를 높였으므로 (A)는 plants, (B)는 more productive and happier입니다.",
+    "translation": "한 실험에서 사람들에게 만화들이 얼마나 웃긴지 평가해 달라고 했다. 절반은 이로 펜을 물었는데, 그러면 입이 미소 비슷한 모양이 된다. 나머지는 입술로 펜을 물었는데, 그러면 웃기가 어렵다. 아무에게도 진짜 목적을 말하지 않았다. 평균적으로 첫 번째 집단이 두 번째 집단보다 만화를 조금 더 웃기다고 느꼈다. 이후의 연구가 늘 이렇게 분명한 효과를 발견한 것은 아니며 과학자들은 아직 그 크기를 논쟁한다. 그래도 흥미로운 생각이다. 얼굴 표정이 우리가 어떻게 느끼는지에 관한 신호를 뇌에 되돌려 보낼 수 있다는 것이다. ▶ 이 실험에 따르면 입의 모양이 감정에 약간 영향을 줄 수 있다.",
+    "why": "입 모양이 만화를 더 웃기게 느끼게 했으므로 mouth, feelings가 알맞습니다.",
     "optionNotes": [
-      "소음과 피곤은 글에 나오지 않습니다.",
-      "기계와 부주의는 글에 나오지 않습니다.",
-      "회의와 지루함은 글에 나오지 않습니다.",
-      "규칙과 불친절은 글에 나오지 않습니다.",
-      "정답. 식물이 생산성과 행복을 높입니다."
+      "손과 기억은 실험과 관계가 없습니다.",
+      "건강은 측정하지 않았습니다.",
+      "키는 관계가 없습니다.",
+      "펜은 도구일 뿐이며 그림 그리기가 아닙니다.",
+      "정답. 입 모양이 느낌에 영향을 줄 수 있습니다."
     ],
-    "trap": "(B)가 긍정적인 보기는 ⑤뿐입니다. (A)도 글의 핵심어(plants)와 일치해야 합니다.",
-    "tip": "요약문은 실험의 조건(plants)과 결과(productive, happier)를 짝지으세요."
+    "trap": "②는 'teeth'를 실험 도구로만 보고 고른 오답입니다.",
+    "tip": "조건의 차이(입 모양)와 측정한 것(웃긴 정도)을 요약하세요."
   }
 ]
