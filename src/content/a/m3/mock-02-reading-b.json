@@ -3,10 +3,11 @@
     "id": "m3-02-29",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Visitors to the National Art Museum {1|are asked} to leave their bags at the entrance. The museum, {2|which} was built in 1920, has {3|collected} more than ten thousand paintings over the years. Many of them are displayed in rooms {4|designing} by famous architects. Last year, the museum introduced a free audio guide, {5|making} it easier for visitors to learn about each work.",
+    "passage": "Visitors to the National Art Museum {1|are asked} to leave their bags at the entrance. The museum, {2|which} was built in 1920, has {3|collected} more than ten thousand paintings over the years. Many of them are displayed in rooms {4|designing} by famous architects, and the rooms are arranged so that each one tells a part of the country's history. Last year, the museum introduced a free audio guide, {5|making} it easier for visitors to learn about each work. Those who borrow it can listen to short stories about the artists, the techniques they used, and the times in which they lived. As a result, the museum has become popular with school groups and tourists alike.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "국립 미술관의 방문객은 입구에 가방을 맡기도록 요청받는다. 1920년에 지어진 그 미술관은 여러 해에 걸쳐 만 점이 넘는 그림을 수집해 왔다. 그중 많은 작품은 유명한 건축가들이 설계한 방에 전시되어 있다. 지난해 미술관은 무료 오디오 가이드를 도입해 방문객이 각 작품에 대해 알기 더 쉽게 만들었다.",
-    "why": "rooms는 건축가에 의해 '설계된' 것이므로 수동의 과거분사 designed가 되어야 합니다. designing은 능동입니다.",
+    "translation": "국립 미술관 방문객은 입구에 가방을 맡기도록 요청받는다. 1920년에 지어진 이 미술관은 수년에 걸쳐 1만 점이 넘는 그림을 수집해 왔다. 그중 많은 작품은 유명한 건축가들이 설계한 방에 전시되어 있으며, 각 방은 나라의 역사의 한 부분을 이야기하도록 배치되어 있다. 지난해 미술관은 무료 오디오 가이드를 도입하여 방문객이 각 작품에 대해 배우기 쉽게 만들었다. 그것을 빌리는 사람들은 화가들, 그들이 쓴 기법, 그들이 살았던 시대에 관한 짧은 이야기를 들을 수 있다. 그 결과 미술관은 학생 단체와 관광객 모두에게 인기를 얻게 되었다.",
+    "why": "④의 designing은 rooms를 꾸미는 분사인데, 방은 건축가에 의해 '설계된' 것이므로 수동의 과거분사 designed가 되어야 합니다(by famous architects가 단서).",
     "optionNotes": [
-      "방문객이 요청받는 것이므로 수동태 are asked가 맞습니다.",
-      "선행사 The museum 뒤의 계속적 용법 관계대명사 which가 맞습니다.",
-      "현재완료 has collected가 맞습니다.",
-      "정답(틀린 것). rooms are designed by ~, 즉 designed가 와야 합니다.",
-      "앞 절 전체를 결과로 이어 주는 분사구문 making이 맞습니다."
+      "방문객은 요청을 '받는' 입장이므로 수동태 are asked가 맞습니다.",
+      "선행사 The museum 뒤에서 삽입절을 이끄는 계속적 용법의 which가 맞습니다.",
+      "주어 The museum, ... has collected로 현재완료가 맞습니다(over the years).",
+      "정답(틀린 것). rooms가 설계되는 것이므로 designing이 아니라 과거분사 designed여야 합니다.",
+      "앞 절 전체의 결과를 나타내는 분사구문 making이 맞습니다."
     ],
-    "trap": "'by famous architects'가 뒤에 있어 수동을 확인할 수 있지만, 형용사처럼 읽혀 designing도 자연스럽게 느껴질 수 있습니다.",
-    "tip": "분사의 능동·수동은 수식받는 명사가 그 행위를 '하는지' '받는지'로 판단하세요."
+    "trap": "②에서 관계대명사 삽입절 때문에 동사 수와 시제를 헷갈리기 쉽지만, 틀린 곳은 by famous architects가 보이는 ④입니다.",
+    "tip": "분사 문제는 꾸밈을 받는 명사와 분사의 관계(능동/수동)를 확인하고, by ~가 있으면 수동의 과거분사를 떠올리세요."
   },
   {
     "id": "m3-02-30",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Microplastics are {1|huge} pieces of plastic that are smaller than five millimeters. They come from broken bottles, synthetic clothes, and even cosmetics. When they flow into rivers and oceans, fish and other animals often {2|swallow} them by mistake. As a result, microplastics can enter the human food chain. Scientists are {3|concerned} about their long-term effects on health, although more research is still needed. In the meantime, simple actions such as {4|reducing} the use of disposable plastic can {5|lower} the amount that ends up in nature.",
+    "passage": "Microplastics are {1|huge} pieces of plastic that are smaller than five millimeters. They come from broken bottles, synthetic clothes, and even cosmetics. When they flow into rivers and oceans, fish and other animals often {2|swallow} them by mistake. As a result, microplastics can enter the human food chain, and traces of them have already been found in drinking water and salt. Scientists are {3|concerned} about their long-term effects on health, although more research is still needed. In the meantime, simple actions such as {4|reducing} the use of disposable plastic can {5|lower} the amount that ends up in nature. Even small habits, such as washing synthetic clothes less often, can help.",
     "options": [
       "①",
       "②",
@@ -43,54 +45,56 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "미세 플라스틱은 5밀리미터보다 작은 거대한 플라스틱 조각이다. 그것들은 깨진 병, 합성 섬유 옷, 심지어 화장품에서도 나온다. 강과 바다로 흘러 들어가면 물고기와 다른 동물들이 실수로 그것을 삼키는 경우가 많다. 그 결과 미세 플라스틱은 인간의 먹이 사슬에 들어올 수 있다. 과학자들은 건강에 미치는 장기적인 영향을 우려하지만 더 많은 연구가 필요하다. 그동안 일회용 플라스틱 사용을 줄이는 것 같은 간단한 행동은 자연에 흘러 들어가는 양을 낮출 수 있다.",
-    "why": "5밀리미터보다 작은 조각이라고 했으므로 huge(거대한)가 아니라 tiny(아주 작은)여야 합니다.",
+    "translation": "미세 플라스틱은 5밀리미터보다 작은 플라스틱 조각이다. 이것은 깨진 병, 합성 섬유 옷, 심지어 화장품에서도 나온다. 강과 바다로 흘러들면 물고기와 다른 동물들이 종종 실수로 그것을 삼킨다. 그 결과 미세 플라스틱은 인간의 먹이 사슬로 들어올 수 있고, 이미 식수와 소금에서도 그 흔적이 발견되었다. 과학자들은 그것이 건강에 미치는 장기적 영향을 걱정하지만 아직 더 많은 연구가 필요하다. 그동안 일회용 플라스틱 사용을 줄이는 것 같은 간단한 행동이 자연에 쌓이는 양을 낮출 수 있다. 합성 섬유 옷을 덜 자주 세탁하는 것 같은 작은 습관도 도움이 된다.",
+    "why": "'smaller than five millimeters'라고 정의되므로 microplastics는 '아주 작은' 조각입니다. ①의 huge(거대한)는 문맥에 맞지 않고 tiny가 적절합니다.",
     "optionNotes": [
-      "정답(부적절). 5밀리미터보다 작다고 했으므로 tiny가 와야 합니다.",
+      "정답(부적절). 5mm보다 작은 조각이므로 huge가 아니라 tiny여야 합니다.",
       "동물이 실수로 삼킨다는 의미로 swallow가 적절합니다.",
-      "건강에 미치는 영향을 우려한다는 의미로 concerned가 적절합니다.",
-      "일회용 플라스틱을 줄이는 행동이라는 의미로 reducing이 적절합니다.",
-      "자연에 들어가는 양을 낮춘다는 의미로 lower가 적절합니다."
+      "건강에 미칠 영향을 걱정한다는 의미로 concerned가 적절합니다.",
+      "일회용 플라스틱 사용을 줄인다는 의미로 reducing이 적절합니다.",
+      "자연에 쌓이는 양을 낮춘다는 의미로 lower가 적절합니다."
     ],
-    "trap": "'huge pieces'가 문법적으로 자연스러워 보이지만, 바로 뒤의 'smaller than five millimeters'와 모순됩니다.",
-    "tip": "어휘 문제는 같은 문장 안의 수치·크기 표현과 의미가 모순되지 않는지 확인하세요."
+    "trap": "②의 swallow, ③의 concerned 같은 낱말은 부정적인 분위기를 만들지만 모두 문맥에 맞습니다. 정의(smaller than five millimeters)와 어긋나는 낱말을 찾아야 합니다.",
+    "tip": "어휘 문제는 정의나 수치(smaller than ~)가 나오는 문장의 낱말부터 확인하세요."
   },
   {
     "id": "m3-02-31",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In many workplaces, people stay late to show their dedication. However, studies show that long hours do not always lead to better results. After a certain point, tiredness lowers concentration, and mistakes increase. A person who finishes the same work efficiently in less time is often more valuable than one who looks busy all day. This is why some companies have begun to adopt shorter workweeks. Real productivity should be judged by __________ rather than by the time spent.",
+    "passage": "In many workplaces, people stay late to show their dedication. However, studies show that long hours do not always lead to better results. After a certain point, tiredness lowers concentration, and mistakes increase. A person who finishes the same work efficiently in less time is often more valuable than one who looks busy all day. This is why some companies have begun to adopt shorter workweeks, and several of them report that output has stayed the same or even improved. Employees who leave on time also return the next day with more energy. Rest, in other words, is part of good work. Real productivity should be judged by __________ rather than by the time spent.",
     "options": [
-      "the total number of meetings attended each week",
-      "the overall length of the working hours",
-      "the size and location of the office space",
-      "the opinions of colleagues and the manager",
+      "the total number of meetings and reports completed each week",
+      "the overall length of the daily working hours of each employee",
+      "the size and location of the office space they work in",
+      "the personal opinions of colleagues and the manager about effort",
       "the quality of the results achieved"
     ],
     "answer": 4,
-    "translation": "많은 직장에서 사람들은 헌신을 보여 주려고 늦게까지 남는다. 그러나 연구에 따르면 긴 노동 시간이 항상 더 좋은 결과로 이어지는 것은 아니다. 어느 시점이 지나면 피로가 집중력을 떨어뜨리고 실수가 늘어난다. 같은 일을 더 짧은 시간에 효율적으로 끝내는 사람은 하루 종일 바빠 보이는 사람보다 더 가치 있는 경우가 많다. 이것이 일부 회사가 더 짧은 주 근무제를 도입하기 시작한 이유이다. 진짜 생산성은 소비한 시간이 아니라 달성한 결과의 질로 판단되어야 한다.",
-    "why": "시간이 아니라 결과가 중요하다는 흐름이므로 빈칸에는 '성취한 결과의 질'이 알맞습니다.",
+    "translation": "많은 직장에서 사람들은 헌신을 보여 주려고 늦게까지 남는다. 그러나 연구에 따르면 긴 노동 시간이 항상 더 나은 결과로 이어지는 것은 아니다. 어느 지점을 넘으면 피로가 집중력을 낮추고 실수가 늘어난다. 같은 일을 더 짧은 시간에 효율적으로 끝내는 사람이 하루 종일 바빠 보이는 사람보다 흔히 더 가치 있다. 이 때문에 일부 회사는 주 단축 근무를 도입하기 시작했고, 그중 여러 곳이 생산량이 그대로이거나 오히려 개선되었다고 보고한다. 제시간에 퇴근하는 직원은 다음 날 더 많은 에너지로 돌아오기도 한다. 다시 말해 휴식은 좋은 일의 일부다. 진정한 생산성은 투입한 시간이 아니라 이루어 낸 결과의 질로 판단되어야 한다.",
+    "why": "긴 시간보다 효율적으로 끝낸 사람이 더 가치 있다는 흐름에서, 'rather than by the time spent'와 대비되는 기준은 결과의 질입니다.",
     "optionNotes": [
-      "회의 횟수는 글에 나오지 않습니다.",
-      "근무 시간의 길이는 글이 부정하는 기준입니다.",
-      "사무 공간의 크기는 글에 나오지 않습니다.",
-      "동료의 의견은 글에 나오지 않습니다.",
-      "정답. 시간이 아니라 결과의 질로 판단해야 합니다."
+      "회의와 보고서의 수는 글에서 평가 기준으로 제시되지 않았고, 오히려 바빠 보이는 것을 비판합니다.",
+      "근무 시간의 길이는 빈칸 뒤의 rather than 이하와 같은 기준이어서 반대입니다.",
+      "사무실의 크기와 위치는 글과 무관합니다.",
+      "동료와 상사의 의견은 글에 나오지 않습니다.",
+      "정답. 투입한 시간이 아니라 결과의 질로 판단해야 한다는 결론입니다."
     ],
-    "trap": "②는 'rather than ~'의 뒤에 이미 나온 개념입니다. 빈칸에는 그와 대비되는 개념이 들어갑니다.",
-    "tip": "'A rather than B'에서 빈칸이 A이면 B(time spent)와 반대되는 개념을 고르세요."
+    "trap": "①은 '일을 많이 한 것'을 기준으로 삼은 선택지라 글이 비판하는 바쁜 모습과 같은 방향입니다.",
+    "tip": "빈칸 뒤에 rather than ~이 있으면, ~에 해당하는 기준(the time spent)과 반대되는 선택지를 고르세요."
   },
   {
     "id": "m3-02-32",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Our expectations shape our experiences more than we realize. In one experiment, people tasted the same wine from two bottles. They were told that one bottle was expensive and the other was cheap. Most participants rated the wine from the expensive-labeled bottle as more delicious, even though both bottles held exactly the same wine. Brain scans taken during the tasting showed that the pleasure centers were more active for the 'expensive' wine. The result shows that __________. Our brains combine real sensations with what we already believe.",
+    "passage": "Our expectations shape our experiences more than we realize. In one experiment, people tasted the same wine from two bottles. They were told that one bottle was expensive and the other was cheap. Most participants rated the wine from the expensive-labeled bottle as more delicious, even though both bottles held exactly the same wine. Brain scans taken during the tasting showed that the pleasure centers were more active for the \"expensive\" wine. Researchers repeated the test with other foods and found similar patterns, and even people who knew about the trick still felt the difference. The result shows that __________. Our brains combine real sensations with what we already believe, and the two cannot easily be separated.",
     "options": [
       "our beliefs can change how we perceive things",
       "expensive wine always tastes better than cheaper wine",
@@ -99,26 +103,27 @@
       "sensations are always identical for everyone"
     ],
     "answer": 0,
-    "translation": "우리의 기대는 우리가 깨닫는 것보다 더 많이 우리의 경험을 형성한다. 한 실험에서 사람들이 두 병의 같은 와인을 맛보았다. 그들은 한 병은 비싸고 다른 병은 싸다는 말을 들었다. 대부분의 참가자는 두 병에 정확히 같은 와인이 들어 있었는데도 비싸다고 표시된 병의 와인이 더 맛있다고 평가했다. 맛보는 동안 찍은 뇌 스캔은 '비싼' 와인에서 쾌감 중추가 더 활발했음을 보여 주었다. 이 결과는 미리 믿는 것이 우리가 사물을 인식하는 방식을 바꿀 수 있음을 보여 준다. 우리의 뇌는 실제 감각과 이미 믿고 있는 것을 결합한다.",
-    "why": "같은 와인이 가격 표시만으로 더 맛있게 평가되었으므로, 사전의 믿음이 인식을 바꾼다는 결론이 알맞습니다.",
+    "translation": "우리의 기대는 우리가 깨닫는 것보다 더 많이 우리의 경험을 형성한다. 한 실험에서 사람들이 두 병에서 따른 같은 와인을 맛보았다. 그들은 한 병은 비싸고 다른 병은 싸다고 들었다. 대부분의 참가자는 두 병에 정확히 같은 와인이 들어 있었는데도 비싸다고 표시된 병의 와인이 더 맛있다고 평가했다. 시음 중에 찍은 뇌 스캔은 '비싼' 와인에 대해 쾌감 중추가 더 활발했음을 보여 주었다. 연구자들은 다른 음식으로도 시험을 반복했고 비슷한 양상을 발견했고, 속임수를 아는 사람들조차 그 차이를 여전히 느꼈다. 이 결과는 우리의 믿음이 우리가 사물을 인식하는 방식을 바꿀 수 있음을 보여 준다. 우리의 뇌는 실제 감각과 이미 가지고 있는 믿음을 결합하며, 둘은 쉽게 분리되지 않는다.",
+    "why": "같은 와인인데 비싸다고 믿은 쪽을 더 맛있다고 느꼈고 뇌 활동도 달랐다는 실험이므로, 믿음이 인식을 바꿀 수 있다는 결론이 빈칸에 알맞습니다.",
     "optionNotes": [
-      "정답. 기대가 인식을 바꿉니다.",
-      "비싼 와인이 항상 맛있다는 결과가 아니라 같은 와인이었습니다.",
-      "나이에 따른 입맛 차이는 언급되지 않았습니다.",
-      "전문가에 대한 내용은 언급되지 않았습니다.",
-      "감각이 모두에게 같다는 내용은 결과와 반대입니다."
+      "정답. 같은 와인도 믿음에 따라 다르게 느낀다는 실험의 결론입니다.",
+      "실험의 와인은 같았으므로 비싼 와인이 항상 더 맛있다는 일반화는 틀립니다.",
+      "연령에 따른 취향은 언급되지 않았습니다.",
+      "전문가의 영향 정도는 실험에 나오지 않았습니다.",
+      "감각이 모두에게 같다는 말은 믿음이 인식을 바꾼다는 결론과 반대입니다."
     ],
-    "trap": "②는 'expensive wine'이 맛있다는 결과를 일반화한 보기이지만, 실험은 같은 와인을 사용했습니다.",
-    "tip": "실험 결과 요약 빈칸은 변인(가격 표시)이 결과(평가)를 바꿨다는 인과를 일반화하세요."
+    "trap": "②는 'expensive wine'이라는 표현이 그대로 나와 끌리지만, 두 병의 와인은 사실 같았다는 점을 놓치면 안 됩니다.",
+    "tip": "실험 글의 빈칸은 실험의 설정(같은 대상, 다른 믿음)과 결과(다른 평가)를 연결한 일반적 결론을 고르세요."
   },
   {
     "id": "m3-02-33",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Some languages have many different words for snow, while others have only one or two. Researchers have found that speakers of languages with more snow words can distinguish between types of snow more quickly. In another study, people who speak languages with separate words for light blue and dark blue were faster at telling similar blues apart. The difference appeared even when the speakers looked at exactly the same pictures. These findings suggest that language __________. In other words, the words we have affect what we notice.",
+    "passage": "Some languages have many different words for snow, while others have only one or two. Researchers have found that speakers of languages with more snow words can distinguish between types of snow more quickly. In another study, people who speak languages with separate words for light blue and dark blue were faster at telling similar blues apart. The difference appeared even when the speakers looked at exactly the same pictures, and it grew smaller when the speakers were asked to repeat a number while they worked. Neither group of speakers had better eyesight or special training. These findings suggest that language __________. In other words, the words we have affect what we notice.",
     "options": [
       "influences how we notice the world",
       "is a tool that only experts can fully master",
@@ -127,26 +132,27 @@
       "determines the weather conditions of a region"
     ],
     "answer": 0,
-    "translation": "어떤 언어는 눈을 나타내는 단어가 많지만 다른 언어는 한두 개뿐이다. 연구자들은 눈을 나타내는 단어가 더 많은 언어의 사용자가 눈의 종류를 더 빨리 구분할 수 있다는 것을 발견했다. 다른 연구에서는 밝은 파랑과 어두운 파랑에 별도의 단어가 있는 언어를 쓰는 사람들이 비슷한 파란색을 더 빨리 구분했다. 그 차이는 화자들이 정확히 같은 그림을 볼 때에도 나타났다. 이 발견은 언어가 우리가 세상을 인식하고 생각하는 방식에 영향을 준다는 것을 시사한다. 다시 말해 우리가 가진 단어는 우리가 알아차리는 것에 영향을 준다.",
-    "why": "단어가 많을수록 구분이 빠르다는 두 연구 결과를 일반화하면 언어가 인식과 사고에 영향을 준다는 결론입니다.",
+    "translation": "어떤 언어에는 눈을 가리키는 낱말이 많이 있고, 다른 언어에는 한두 개뿐이다. 연구자들은 눈을 가리키는 낱말이 더 많은 언어의 화자가 눈의 종류를 더 빨리 구별할 수 있음을 발견했다. 또 다른 연구에서는 밝은 파랑과 어두운 파랑을 가리키는 낱말이 따로 있는 언어를 쓰는 사람들이 비슷한 파랑을 구별하는 데 더 빨랐다. 이 차이는 화자들이 정확히 같은 그림을 보았을 때도 나타났고, 일하는 동안 숫자를 반복하라는 요청을 받으면 더 작아졌다. 어느 집단도 시력이 더 좋거나 특별한 훈련을 받았던 것은 아니다. 이 발견들은 언어가 우리가 세상을 알아차리는 방식에 영향을 준다는 것을 시사한다. 다시 말해, 우리가 가진 낱말이 우리가 알아차리는 것에 영향을 준다.",
+    "why": "'In other words, the words we have affect what we notice.'가 빈칸의 바로 뒤에 있어, 언어가 우리가 세상을 알아차리는 방식에 영향을 준다는 내용이 들어갑니다.",
     "optionNotes": [
-      "정답. 단어가 인식에 영향을 줍니다.",
-      "전문가만 익힐 수 있다는 내용은 없습니다.",
-      "언어가 단순해진다는 내용은 없습니다.",
-      "문화 학습이 어렵다는 내용은 없습니다.",
-      "날씨를 결정한다는 내용은 없습니다."
+      "정답. 낱말이 우리가 알아차리는 것에 영향을 준다는 결론입니다.",
+      "언어를 전문가만 익힐 수 있다는 내용은 글에 없습니다.",
+      "언어가 단순해지는 변화는 다루지 않았습니다.",
+      "다른 문화를 배우는 어려움은 언급되지 않았습니다.",
+      "날씨는 낱말 수의 예시로 눈이 나올 뿐, 언어가 날씨를 결정한다는 내용은 아닙니다."
     ],
-    "trap": "'snow'라는 소재 때문에 ⑤(날씨)를 고르기 쉽지만, 글은 인식의 차이를 다룹니다.",
-    "tip": "마지막 문장 'In other words'는 빈칸의 내용을 다시 풀어 쓴 문장입니다. 이를 먼저 읽으세요."
+    "trap": "⑤는 snow라는 낱말이 연상되어 끌리지만, 언어가 날씨를 결정하는 것이 아니라 언어가 인식에 영향을 준다는 방향입니다.",
+    "tip": "In other words가 빈칸 뒤에 오면, 그 문장을 일반화한 표현을 빈칸에 넣어 보세요."
   },
   {
     "id": "m3-02-34",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In an age of instant messages, a handwritten letter feels special because it takes time and effort. Typing a short message may take a few seconds, but writing a letter can take an entire evening. The sender must choose a piece of paper, think carefully about each sentence, and send it through the mail. The receiver can see the handwriting, which carries the writer's personality. Many people keep such letters for decades and read them again on difficult days. In this way, a letter is not only a message but also __________.",
+    "passage": "In an age of instant messages, a handwritten letter feels special because it takes time and effort. Typing a short message may take a few seconds, but writing a letter can take an entire evening. The sender must choose a piece of paper, think carefully about each sentence, and send it through the mail. The receiver can see the handwriting, which carries the writer's personality, and may even notice a crossed-out word that reveals a change of mind. Many people keep such letters for decades and read them again on difficult days. A text message, by contrast, is usually forgotten within a day. In this way, a letter is not only a message but also __________.",
     "options": [
       "a quick way to spread news to many people",
       "a cheap kind of advertisement for small shops",
@@ -155,26 +161,27 @@
       "a habit that most people have already forgotten"
     ],
     "answer": 3,
-    "translation": "즉각적인 메시지의 시대에 손으로 쓴 편지는 시간과 노력이 들기 때문에 특별하게 느껴진다. 짧은 메시지를 치는 데는 몇 초면 되지만 편지를 쓰는 데는 저녁 내내 걸릴 수 있다. 보내는 사람은 종이를 고르고, 각 문장을 신중하게 생각하고, 우편으로 보내야 한다. 받는 사람은 글쓴이의 개성이 담긴 필체를 볼 수 있다. 많은 사람들은 그런 편지를 수십 년 동안 간직하고 힘든 날에 다시 읽는다. 이런 의미에서 편지는 단지 메시지일 뿐 아니라 배려와 관심을 오래도록 담은 표현이기도 하다.",
-    "why": "편지가 시간과 노력을 들인 것이고 오래 간직된다는 내용이므로 '배려와 관심의 오래 남는 표현'이 알맞습니다.",
+    "translation": "즉석 메시지의 시대에 손으로 쓴 편지는 시간과 노력이 들기 때문에 특별하게 느껴진다. 짧은 메시지를 입력하는 데는 몇 초가 걸리지만, 편지를 쓰는 데는 저녁 한나절이 걸릴 수 있다. 보내는 사람은 종이를 고르고, 각 문장을 신중히 생각하고, 우편으로 보내야 한다. 받는 사람은 글쓴이의 개성이 담긴 필체를 볼 수 있고, 마음이 바뀐 것을 드러내는 줄 그어 지운 낱말을 알아차릴 수도 있다. 많은 사람들이 그런 편지를 수십 년 간직하고 힘든 날에 다시 읽는다. 반면 문자 메시지는 보통 하루 안에 잊힌다. 이런 점에서 편지는 단지 메시지가 아니라 글쓴이의 오래 남는 정성과 관심의 표현이기도 하다.",
+    "why": "시간과 노력이 들고, 필체에 개성이 담기며, 오래 간직된다는 설명에서 편지는 글쓴이의 정성과 관심이 오래 남는 표현임을 알 수 있습니다.",
     "optionNotes": [
-      "빠르게 소식을 전한다는 내용은 글과 반대입니다.",
-      "광고는 언급되지 않았습니다.",
-      "철자·문법 학습은 언급되지 않았습니다.",
-      "정답. 노력과 관심이 담겨 오래 간직되는 표현입니다.",
-      "사람들이 잊었다는 내용은 글과 반대입니다."
+      "빠르게 소식을 퍼뜨리는 것은 즉석 메시지의 특징이고, 편지는 반대입니다.",
+      "가게 광고는 글과 관련이 없습니다.",
+      "맞춤법 학습 도구라는 내용은 없습니다.",
+      "정답. 시간과 노력이 들고 오래 간직되는 정성의 표현입니다.",
+      "사람들이 습관을 잊었다는 내용은 없고, 오히려 특별하게 여깁니다."
     ],
-    "trap": "①은 '메시지'라는 단어와 연결되지만, 글은 오히려 빠르지 않아서 특별하다고 말합니다.",
-    "tip": "'not only A but also B'에서 B는 A보다 한 단계 깊은 의미를 담은 표현입니다."
+    "trap": "①은 편지의 반대인 즉석 메시지의 특징을 가져온 오답입니다. 글은 '시간과 노력'을 강조합니다.",
+    "tip": "not only A but also B에서 빈칸이 B이면, A(메시지)에 더해지는 의미를 앞의 설명(time and effort, personality)에서 모아 보세요."
   },
   {
     "id": "m3-02-35",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Learning a second language brings benefits that go far beyond communication. ① Studies suggest that bilingual people are better at switching attention between tasks. ② Some languages are written from right to left, while others are written from left to right. ③ Learning a new language also exposes you to different cultures and ways of thinking. ④ In addition, it may delay the signs of memory decline in old age. ⑤ For these reasons, many schools encourage students to start learning another language early.",
+    "passage": "Learning a second language brings benefits that go far beyond communication. ① Studies suggest that bilingual people are better at switching attention between tasks and at ignoring distractions. ② Some languages are written from right to left, while others are written from left to right. ③ Learning a new language also exposes you to different cultures and ways of thinking, which can make you more open to unfamiliar ideas and to people from other backgrounds. ④ In addition, it may delay the signs of memory decline in old age by several years, according to some researchers. ⑤ For these reasons, many schools encourage students to start learning another language early, when the brain adapts most easily.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "제2언어를 배우는 것은 의사소통을 훨씬 넘어서는 이점을 가져온다. ① 연구에 따르면 이중 언어 사용자는 과제 사이에서 주의를 전환하는 데 더 능숙하다. ② 어떤 언어는 오른쪽에서 왼쪽으로 쓰고 다른 언어는 왼쪽에서 오른쪽으로 쓴다. ③ 새로운 언어를 배우는 것은 또한 다른 문화와 사고방식을 접하게 한다. ④ 게다가 노년기 기억력 감퇴의 징후를 늦출 수도 있다. ⑤ 이런 이유로 많은 학교가 학생들이 다른 언어를 일찍 배우기 시작하도록 권장한다.",
-    "why": "글은 제2언어 학습의 이점을 설명하는데 ②는 문자의 쓰는 방향을 말해 흐름과 관계가 없습니다.",
+    "translation": "제2 언어를 배우는 것은 의사소통을 훨씬 넘어서는 이점을 가져다준다. ① 연구에 따르면 이중 언어 사용자는 과제 사이에서 주의를 전환하고 방해 요소를 무시하는 데 더 뛰어나다. ② 어떤 언어는 오른쪽에서 왼쪽으로 쓰고, 다른 언어는 왼쪽에서 오른쪽으로 쓴다. ③ 새로운 언어를 배우는 것은 또한 다른 문화와 사고방식에 노출시켜 낯선 생각과 다른 배경의 사람들에게 더 열려 있게 해 줄 수 있다. ④ 게다가 그것은 노년기에 기억력 감퇴의 징후를 몇 년 늦출 수도 있다고 일부 연구자들은 말한다. ⑤ 이런 이유로 많은 학교가 뇌가 가장 쉽게 적응하는 이른 시기에 다른 언어를 배우기 시작하도록 학생들에게 권장한다.",
+    "why": "글의 중심은 제2 언어 학습의 이점입니다. ②는 언어의 쓰기 방향이라는 사실일 뿐 이점과 관련이 없습니다.",
     "optionNotes": [
       "주의 전환 능력이라는 이점입니다.",
-      "정답(무관). 언어의 쓰는 방향은 이점과 관계가 없습니다.",
-      "다른 문화를 접하는 이점입니다.",
+      "정답(무관). 글자를 쓰는 방향은 이점이 아니라 언어의 형식적 특징일 뿐입니다.",
+      "다른 문화와 사고방식을 접하는 이점입니다.",
       "기억력 감퇴를 늦춘다는 이점입니다.",
-      "이점을 정리하는 결론입니다."
+      "'For these reasons'가 ①, ③, ④의 이점을 받아 정리합니다."
     ],
-    "trap": "'language'라는 같은 소재가 나오지만 이점을 설명하는 문장이 아닙니다.",
-    "tip": "무관한 문장은 같은 화제어를 쓰지만 글의 논점('benefits')을 이어 가지 않습니다."
+    "trap": "②는 '언어'라는 같은 소재를 다루어 흐름에 맞아 보이지만, 앞뒤 문장이 말하는 '이점'이 빠져 있습니다.",
+    "tip": "무관한 문장 문제는 문장이 글의 중심 화제(이점)를 뒷받침하는지 확인하세요. 같은 소재라도 방향이 다르면 무관한 문장입니다."
   },
   {
     "id": "m3-02-36",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Most people throw away old smartphones after two or three years, and millions of them are discarded every year.\n(A) If they are recycled properly, these metals can be reused to make new devices, and the process uses far less energy than mining.\n(B) As a result, less mining is needed, which protects forests and rivers.\n(C) However, these devices contain valuable metals such as gold and copper. In fact, a ton of old phones can contain more gold than a ton of ore.",
+    "passage": "Most people throw away old smartphones after two or three years, and millions of them are discarded every year, often long before they stop working.\n(A) If they are recycled properly, these metals can be reused to make new devices. The process uses far less energy than mining, and it produces much less pollution.\n(B) As a result, less mining is needed, which protects forests, rivers, and the people who live near them. Some countries have therefore begun to require shops to collect used phones.\n(C) However, these devices contain valuable metals such as gold and copper. In fact, a ton of old phones can contain more gold than a ton of ore taken from a mine.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 3,
-    "translation": "대부분의 사람들은 오래된 스마트폰을 2~3년 후에 버리며, 해마다 수백만 대가 버려진다. (C) 하지만 이 기기들에는 금과 구리 같은 귀중한 금속이 들어 있다. 사실 낡은 휴대전화 1톤에는 광석 1톤보다 더 많은 금이 들어 있을 수 있다. (A) 제대로 재활용되면 이 금속들은 새 기기를 만드는 데 다시 쓰일 수 있고, 그 과정은 채굴보다 에너지를 훨씬 적게 쓴다. (B) 그 결과 채굴이 덜 필요해져 숲과 강이 보호된다.",
-    "why": "(C)의 'However'가 버린다는 내용과 대비되고, (A)의 'these metals'가 (C)의 금속을 받으며, (B)의 'As a result'가 결과를 말합니다.",
+    "translation": "대부분의 사람들은 낡은 스마트폰을 2~3년 뒤에 버리며, 해마다 수백만 대가 폐기되며, 종종 작동을 멈추기 훨씬 전에 버려진다. (A) 제대로 재활용하면 이 금속들은 새 기기를 만드는 데 재사용될 수 있다. 그 과정은 채굴보다 에너지를 훨씬 적게 쓰고 오염도 훨씬 적게 만든다. (B) 그 결과 채굴이 덜 필요해지고, 이는 숲과 강, 그리고 근처에 사는 사람들을 보호한다. 따라서 일부 국가는 상점이 중고 휴대폰을 수거하도록 요구하기 시작했다. (C) 그러나 이 기기에는 금과 구리 같은 귀중한 금속이 들어 있다. 실제로 폐휴대폰 1톤에는 광산에서 캔 광석 1톤보다 더 많은 금이 들어 있을 수 있다.",
+    "why": "(C)의 However가 '버려진다'는 주어진 글과 대비하며 금속의 가치를 말하고, (A)의 'these metals'가 (C)를 받아 재활용을 설명하며, (B)의 'As a result'가 재활용의 결과를 말합니다.",
     "optionNotes": [
-      "(A)의 'these metals'가 가리킬 금속이 (C)에 먼저 나와야 합니다.",
-      "(B)의 'As a result'가 가리킬 원인이 앞에 없습니다.",
-      "(B)의 'As a result'가 가리킬 원인이 앞에 없습니다.",
-      "정답. 대비 → 재활용 가능성 → 결과.",
-      "(B)는 (A)의 재활용을 전제로 하므로 (A) 뒤에 와야 합니다."
+      "(A)의 'these metals'가 가리킬 금속이 아직 나오지 않았습니다.",
+      "(B)의 'As a result'가 가리킬 재활용의 내용이 앞에 없습니다.",
+      "(B)가 먼저 오면 'As a result'의 원인이 없습니다.",
+      "정답. 버려진다 → 그러나 귀중한 금속이 있다(C) → 재활용으로 재사용(A) → 결과(B).",
+      "(B)의 'As a result'가 (A)의 재활용 설명보다 앞서는 구성이라 (C) 다음에도 원인이 비어 있습니다."
     ],
-    "trap": "(B)는 결과이므로 마지막처럼 보이지만, (A)와 (C)의 순서는 'these metals'로 정해집니다.",
-    "tip": "However(대비) → these + 명사(지시) → As a result(결과)의 순서를 확인하세요."
+    "trap": "(C)의 However가 낯설어 보여 (A)를 먼저 두기 쉽지만, (A)의 these metals는 (C)에서 처음 나온 금속을 가리킵니다.",
+    "tip": "순서 문제는 However(역접), these(지시), As a result(결과) 같은 연결어가 요구하는 앞 내용을 하나씩 찾아 순서를 확정하세요."
   },
   {
     "id": "m3-02-37",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Dolphins are known for their remarkable intelligence, and scientists have studied how they think and learn for decades.\n(A) Researchers therefore believe that dolphins may understand more about themselves than we once thought, and they continue to study this ability.\n(B) In experiments, they have learned to recognize themselves in a mirror and to understand simple symbols. A mark was placed on their skin. They checked it in the mirror.\n(C) This ability, found in only a few animals, suggests a high level of self-awareness.",
+    "passage": "Dolphins are known for their remarkable intelligence, and scientists have studied how they think and learn for decades.\n(A) Researchers therefore believe that dolphins may understand more about themselves than we once thought, and they continue to study this ability with new kinds of tests.\n(B) In one experiment, researchers placed a harmless mark on a dolphin's skin in a spot it could not see directly. The dolphin then swam to a mirror and turned its body to look at the mark, again and again.\n(C) This behavior, found in only a few animals such as apes and elephants, suggests a high level of self-awareness. It means that the animal understands that the image in the mirror is itself, not another dolphin.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 2,
-    "translation": "돌고래는 놀라운 지능으로 알려져 있으며, 과학자들은 수십 년 동안 그들이 어떻게 생각하고 배우는지 연구해 왔다. (B) 실험에서 그들은 거울 속의 자신을 알아보고 간단한 기호를 이해하는 법을 배웠다. 그들의 피부에 표시가 되었고, 그들은 거울로 그것을 확인했다. (C) 몇몇 동물에게서만 발견되는 이 능력은 높은 수준의 자기 인식을 시사한다. (A) 따라서 연구자들은 돌고래가 우리가 한때 생각했던 것보다 자신에 대해 더 많이 이해할지도 모른다고 믿으며, 이 능력을 계속 연구하고 있다.",
-    "why": "(B)에서 거울 실험을 소개하고, (C)의 'This ability'가 이를 받아 의미를 설명하며, (A)의 'therefore'가 결론을 내립니다.",
+    "translation": "돌고래는 놀라운 지능으로 알려져 있으며, 과학자들은 수십 년 동안 돌고래가 어떻게 생각하고 배우는지 연구해 왔다. (A) 따라서 연구자들은 돌고래가 우리가 한때 생각했던 것보다 자신에 대해 더 많이 이해할지도 모른다고 믿으며, 새로운 종류의 시험으로 이 능력을 계속 연구한다. (B) 한 실험에서 연구자들은 돌고래가 직접 볼 수 없는 부위의 피부에 무해한 표시를 했다. 그러자 돌고래는 거울로 헤엄쳐 가서 몸을 돌려 그 표시를 거듭 살펴보았다. (C) 유인원과 코끼리 같은 소수의 동물에게서만 발견되는 이 행동은 높은 수준의 자기 인식을 시사한다. 이는 그 동물이 거울 속의 상이 다른 돌고래가 아니라 자기 자신임을 이해한다는 뜻이다.",
+    "why": "(B)가 거울 실험을 제시하고, (C)의 'This behavior'가 그 행동을 받아 의미를 설명하며, (A)의 'therefore'가 그 결론에서 나온 연구자들의 믿음을 말합니다.",
     "optionNotes": [
-      "(A)의 'therefore'가 가리킬 근거가 앞에 없습니다.",
-      "(A)의 'therefore'가 가리킬 근거가 (C)에 있어야 하므로 (C)가 먼저 와야 합니다.",
-      "정답. 실험 → 의미 → 결론.",
-      "(C)의 'This ability'가 가리킬 능력이 앞에 없습니다.",
-      "(C)의 'This ability'가 가리킬 능력이 앞에 없습니다."
+      "(A)의 'therefore'가 이끌 근거(실험의 결과)가 먼저 나오지 않았습니다.",
+      "(A)는 (C)의 설명 뒤의 결론이어야 합니다. 'therefore'를 쓴 문장이 (B) 다음에 오면 (C)의 해석이 빠집니다.",
+      "정답. 실험(B) → 그 행동의 의미(C) → 따라서 연구자들의 믿음(A).",
+      "(C)의 'This behavior'가 가리킬 실험이 앞에 없고, (A)의 therefore도 근거가 없습니다.",
+      "(C)의 'This behavior'가 가리킬 (B)가 뒤에 있어 대상이 없습니다."
     ],
-    "trap": "(A)는 'dolphins'로 시작해 처음처럼 보이지만, 'therefore'가 앞의 근거를 요구합니다.",
-    "tip": "this + 명사(This ability)와 therefore는 앞 내용을 가리키는 강한 연결 고리입니다."
+    "trap": "(C)의 'This behavior'는 주어진 글의 '생각하고 배우기'를 가리키는 듯 보이지만, 실제로는 (B)의 거울 앞 행동입니다.",
+    "tip": "지시어(This behavior)는 가장 가까운 앞 문장의 구체적 행동을 가리킵니다. 추상적인 앞 문장이 아니라 행동이 서술된 문단을 찾으세요."
   },
   {
     "id": "m3-02-38",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nIn contrast, the other group, which had received no hints, gave up much sooner.\n\n[글]\nIn a study of problem solving, researchers divided students into two groups. ( ① ) Both groups were given the same difficult puzzle. ( ② ) One group received small hints every few minutes. ( ③ ) These students kept trying for more than an hour. ( ④ ) Researchers concluded that small hints can keep motivation high. ( ⑤ )",
+    "passage": "[주어진 문장]\nIn contrast, the other group, which had received no hints, gave up much sooner.\n\n[글]\nIn a study of problem solving, researchers divided students into two groups. ( ① ) Both groups were given the same difficult puzzle and told that they could stop whenever they wished, and no one was paid for solving it. The puzzle required students to arrange twelve colored pieces into one shape. ( ② ) One group received small hints every few minutes from a tutor sitting nearby. ( ③ ) These students kept trying for more than an hour, and many of them solved the puzzle. ( ④ ) Researchers concluded that small hints can keep motivation high, because they make progress feel possible even when the problem is hard. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 반면에 힌트를 전혀 받지 못한 다른 그룹은 훨씬 더 일찍 포기했다. [글] 문제 해결에 관한 한 연구에서 연구자들은 학생들을 두 그룹으로 나누었다. 두 그룹 모두 같은 어려운 퍼즐을 받았다. 한 그룹은 몇 분마다 작은 힌트를 받았다. 이 학생들은 한 시간 넘게 계속 시도했다. 연구자들은 작은 힌트가 동기를 높게 유지할 수 있다고 결론지었다.",
-    "why": "'In contrast'는 힌트를 받은 그룹이 오래 시도했다는 문장 바로 뒤에서 다른 그룹과 대비되므로 ④에 들어갑니다.",
+    "translation": "[주어진 문장] 이와 대조적으로 힌트를 전혀 받지 않은 다른 집단은 훨씬 일찍 포기했다. [글] 문제 해결에 관한 한 연구에서 연구자들은 학생들을 두 집단으로 나누었다. ( ① ) 두 집단은 같은 어려운 퍼즐을 받았고 원할 때 언제든 그만둘 수 있다고 들었으며, 퍼즐을 푼다고 돈을 받은 사람은 없었다. 퍼즐은 학생들이 열두 개의 색깔 조각을 하나의 모양으로 맞추는 것이었다. ( ② ) 한 집단은 옆에 앉은 지도자에게서 몇 분마다 작은 힌트를 받았다. ( ③ ) 이 학생들은 한 시간 넘게 계속 시도했고, 그중 많은 학생이 퍼즐을 풀었다. ( ④ ) 연구자들은 작은 힌트가 문제가 어려울 때도 진행이 가능하다고 느끼게 하므로 동기를 높게 유지할 수 있다고 결론지었다. ( ⑤ )",
+    "why": "주어진 문장의 'the other group'은 앞에서 힌트를 받은 집단의 결과가 나온 다음에 올 수 있습니다. ④에 넣으면 두 집단의 결과가 대비된 뒤 연구자들의 결론이 이어집니다.",
     "optionNotes": [
-      "두 그룹을 나눈 직후라서 대비할 내용이 아직 없습니다.",
-      "한 그룹의 조건이 나오기 전이라 'the other group'이 모호합니다.",
-      "'These students'가 가리키는 대상이 힌트를 받은 그룹이므로, 그 앞에 끼어들면 안 됩니다.",
-      "정답. 한 그룹의 결과 뒤에 대조되는 그룹을 소개합니다.",
-      "결론 뒤에 오면 흐름이 맞지 않습니다."
+      "'the other group'이 가리킬 한 집단이 아직 소개되지 않았습니다.",
+      "두 집단 중 힌트를 받은 집단이 아직 나오지 않아 대조할 대상이 없습니다.",
+      "③ 뒤에 두면 바로 이어지는 'These students'가 힌트를 받지 않은 집단으로 읽혀 의미가 어긋납니다.",
+      "정답. 힌트 집단의 결과 다음에 대조 집단의 결과가 오고, 이어 결론이 나옵니다.",
+      "결론이 먼저 나온 뒤 대조 집단이 나오면 결론이 근거 없이 앞서게 됩니다."
     ],
-    "trap": "③은 힌트를 받은 그룹 설명 뒤라 맞아 보이지만, 그렇게 하면 'These students'가 힌트를 받지 않은 그룹을 가리키게 됩니다.",
-    "tip": "주어진 문장의 'In contrast'는 바로 앞에 결과가 나온 뒤에 놓이며, 뒤 문장의 지시어(These)가 끊기지 않는지 확인하세요."
+    "trap": "③ 바로 뒤의 'These students'를 놓치면 ③에도 들어갈 수 있다고 착각합니다. 이 학생들은 힌트를 받은 집단입니다.",
+    "tip": "삽입 문제는 주어진 문장 뒤에 이어지는 문장의 지시어(These students)가 여전히 알맞은 대상을 가리키는지 확인하세요."
   },
   {
     "id": "m3-02-39",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nTherefore, many people have started to look for other ways to travel.\n\n[글]\nMany cities have been struggling with heavy traffic. ( ① ) The number of cars on the road has increased every year. ( ② ) As a result, drivers spend about an hour a day in traffic jams. ( ③ ) Bicycles, subways, and shared scooters have become more popular. ( ④ ) Some cities even offer free bike rentals to encourage this change. ( ⑤ )",
+    "passage": "[주어진 문장]\nTherefore, many people have started to look for other ways to travel.\n\n[글]\nMany cities have been struggling with heavy traffic, which delays buses, ambulances, and delivery trucks alike, and the noise and exhaust make the air worse. ( ① ) The number of cars on the road has increased every year, while roads have hardly become wider, and parking spaces are running out. ( ② ) As a result, drivers in some large cities spend about an hour a day in traffic jams, and many arrive late for work. ( ③ ) Bicycles, subways, and shared scooters have become more popular, especially among young commuters. ( ④ ) Some cities even offer free bike rentals to encourage this change, and a few have closed central streets to cars on weekends. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "[주어진 문장] 그래서 많은 사람들이 다른 이동 방법을 찾기 시작했다. [글] 많은 도시가 심한 교통 체증으로 어려움을 겪고 있다. 도로 위의 자동차 수는 해마다 늘어났다. 그 결과 운전자들은 하루에 약 한 시간을 교통 체증 속에서 보낸다. 자전거, 지하철, 공유 킥보드가 더 인기를 얻고 있다. 일부 도시는 이런 변화를 장려하려고 무료 자전거 대여까지 제공한다.",
-    "why": "'Therefore'는 하루 한 시간을 교통 체증에서 보낸다는 결과 뒤에 이어지고, 다음 문장이 대안 교통수단의 인기를 설명합니다.",
+    "translation": "[주어진 문장] 그래서 많은 사람들이 이동하는 다른 방법을 찾기 시작했다. [글] 많은 도시가 교통 체증으로 어려움을 겪고 있으며, 이는 버스, 구급차, 배달 트럭을 모두 지연시키고, 소음과 배기가스가 공기를 더 나쁘게 만든다. ( ① ) 도로의 자동차 수는 해마다 늘었지만 도로는 거의 넓어지지 않았고 주차 공간도 부족해지고 있다. ( ② ) 그 결과 일부 대도시의 운전자들은 하루 약 한 시간을 교통 체증 속에서 보내며, 많은 사람이 일터에 지각한다. ( ③ ) 자전거, 지하철, 공유 킥보드가 특히 젊은 통근자들 사이에서 더 인기를 얻었다. ( ④ ) 일부 도시는 이 변화를 장려하려고 무료 자전거 대여까지 제공하고, 몇몇 도시는 주말에 도심 도로의 차량 통행을 막기도 한다. ( ⑤ )",
+    "why": "'Therefore'는 앞의 원인(하루 한 시간의 교통 체증)에서 나온 결과를 이끕니다. 체증을 말한 문장 다음, 자전거와 지하철이 인기를 얻었다는 문장 앞인 ③이 알맞습니다.",
     "optionNotes": [
-      "교통 체증의 원인이 나오기 전이라 'Therefore'가 어색합니다.",
-      "'As a result' 문장 앞이라 순서가 뒤바뀝니다.",
-      "정답. 체증이라는 결과 뒤에 대안을 찾는 결론이 이어집니다.",
-      "대안이 이미 설명된 뒤라서 'Therefore'가 중복됩니다.",
-      "마지막 문장 뒤에 오면 흐름이 맞지 않습니다."
+      "'Therefore'가 받을 원인(교통 체증의 구체적 내용)이 아직 나오지 않았습니다.",
+      "② 뒤의 'As a result'는 앞 문장(자동차 수 증가)의 결과여야 하므로 사이에 끼면 흐름이 끊깁니다.",
+      "정답. 하루 한 시간 체증 → 그래서 다른 이동 수단을 찾기 시작 → 자전거 등이 인기.",
+      "'more popular'를 말한 뒤에 'started to look for other ways'가 오면 결과가 원인보다 먼저 나오는 순서가 됩니다.",
+      "'this change'가 가리킬 변화 뒤에 이유를 다시 말하는 것은 어색합니다."
     ],
-    "trap": "④는 'other ways'와 같은 내용이 바로 뒤에 있어 후보로 보이지만, 'Therefore'는 원인 뒤에 와야 합니다.",
-    "tip": "Therefore/As a result는 원인이 먼저 나온 뒤에 놓입니다. 인과 사슬의 순서를 확인하세요."
+    "trap": "④도 'Therefore'가 어울려 보이지만, 이미 다른 수단이 인기를 얻었다고 말한 뒤에 다른 방법을 찾기 시작했다고 하면 순서가 거꾸로입니다.",
+    "tip": "Therefore가 있는 주어진 문장은 바로 앞에 '이유·원인'이 오고, 뒤에 그 '결과'가 이어지는 자리를 찾으세요."
   },
   {
     "id": "m3-02-40",
     "level": "m3",
     "set": "mock-02",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In a study, strangers were paired up and asked to watch a short video together. Half of the pairs watched a funny comedy clip, and the other half watched a serious documentary. Afterward, the pairs who had laughed together said they felt much closer to each other and were more willing to share personal stories. The researchers explained that shared laughter sends a signal of trust, making people feel they are on the same side.\n\n▶ Sharing (A) can make people feel (B) to each other.",
+    "passage": "In a study, strangers were paired up and asked to watch a short video together. Half of the pairs watched a funny comedy clip, and the other half watched a serious documentary. Afterward, the pairs who had laughed together said they felt much closer to each other and were more willing to share personal stories. The researchers explained that shared laughter sends a signal of trust, making people feel they are on the same side. The effect was strongest when both people laughed at the same moment, even if neither of them spoke. Pairs who watched the documentary reported no such change, according to a short survey given afterward.\n\n▶ Sharing (A) can make people feel (B) to each other.",
     "options": [
-      "(A) sadness — (B) farther",
+      "(A) sadness — (B) closer",
       "(A) laughter — (B) closer",
       "(A) silence — (B) closer",
-      "(A) laughter — (B) colder",
-      "(A) work — (B) farther"
+      "(A) laughter — (B) distant",
+      "(A) competition — (B) closer"
     ],
     "answer": 1,
-    "translation": "한 연구에서 낯선 사람들이 짝을 이루어 짧은 영상을 함께 보게 했다. 절반의 짝은 웃긴 코미디 영상을, 나머지 절반은 진지한 다큐멘터리를 보았다. 이후 함께 웃은 짝들은 서로 훨씬 더 가깝게 느낀다고 말했고 개인적인 이야기를 더 기꺼이 나누려 했다. 연구자들은 함께 웃는 것이 신뢰의 신호를 보내 같은 편이라고 느끼게 한다고 설명했다. ▶ 웃음을 함께 나누는 것은 서로를 더 가깝게 느끼게 할 수 있다.",
-    "why": "함께 웃은 짝들이 서로 더 가깝게 느꼈으므로 (A)는 laughter, (B)는 closer입니다.",
+    "translation": "한 연구에서 낯선 사람들이 짝을 이루어 짧은 영상을 함께 보게 했다. 절반의 짝은 웃긴 코미디 영상을, 나머지 절반은 진지한 다큐멘터리를 보았다. 그 후 함께 웃은 짝들은 서로에게 훨씬 더 가깝게 느낀다고 말했고 개인적인 이야기를 더 기꺼이 나누려 했다. 연구자들은 함께 웃는 것이 신뢰의 신호를 보내 사람들이 같은 편이라고 느끼게 한다고 설명했다. 그 효과는 두 사람이 같은 순간에 웃었을 때, 둘 다 말을 하지 않았더라도 가장 강했다. 다큐멘터리를 본 짝들은 이후에 실시한 짧은 설문에서 그런 변화를 보고하지 않았다. ▶ 웃음을 함께 나누는 것은 사람들이 서로에게 더 가깝게 느끼도록 만들 수 있다.",
+    "why": "함께 웃은 짝이 서로 더 가깝게 느꼈다고 했으므로 (A)는 laughter, (B)는 closer입니다.",
     "optionNotes": [
-      "슬픔과 멀게 느낌은 글에 나오지 않습니다.",
-      "정답. 함께 웃으면 더 가깝게 느낍니다.",
-      "침묵은 글에 나오지 않습니다.",
-      "colder는 글의 결과와 반대입니다.",
-      "일과 멀게 느낌은 글에 나오지 않습니다."
+      "슬픔을 함께하는 것이 가까워지게 할 수 있다는 것은 일반적인 상식이지만, 이 실험은 웃음에 관한 것입니다.",
+      "정답. 함께 웃음 → 서로 더 가깝게 느낌.",
+      "침묵은 실험에 나오지 않았고, 말없이도 웃음이 효과를 낸다고 했을 뿐입니다.",
+      "(A)는 맞지만 (B)가 반대입니다.",
+      "경쟁은 글에 나오지 않습니다."
     ],
-    "trap": "(A)가 laughter인 ④를 고르기 쉽지만 (B)가 colder라 결과와 반대입니다.",
-    "tip": "요약문은 연구 결과(feel much closer)를 그대로 옮긴 표현을 고르세요."
+    "trap": "①은 '함께 나누는 감정이 사람을 가깝게 한다'는 상식에 끌리게 하지만, 글이 다룬 감정은 웃음입니다.",
+    "tip": "요약문 문제는 (A)와 (B)를 따로 본문의 핵심 문장에서 찾고, 상식에 맞아도 본문에 없는 것은 지우세요."
   }
 ]
