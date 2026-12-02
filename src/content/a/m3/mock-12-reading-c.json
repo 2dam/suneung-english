@@ -3,11 +3,12 @@
     "id": "m3-12-41",
     "level": "m3",
     "set": "mock-12",
+    "rev": 2,
     "no": 41,
     "type": "long",
     "group": "m3-12-g41",
     "stem": "[41~42] 윗글의 제목으로 가장 적절한 것을 고르시오.",
-    "passage": "Scientists have found that birds living in cities {1|change} their songs. Because traffic produces low-pitched noise, city birds sing at a {2|lower} pitch so that other birds can hear them. Some birds also sing {3|louder} than their country cousins, and others even sing at night when the roads are quieter. In one city, birds that lived near busy roads began to sing their songs faster to {4|fit} them between the sounds of passing cars. These changes show that animals can {5|adapt} quickly to human environments.",
+    "passage": "Scientists have found that birds living in cities {1|change} their songs. Because traffic produces low-pitched noise, city birds sing at a {2|lower} pitch so that other birds can hear them. Some birds also sing {3|louder} than their country cousins, and others even sing at night when the roads are quieter. In one city, birds that lived near busy roads began to sing their songs faster to {4|fit} them between the sounds of passing cars. Some of them even change the notes they use, dropping the low sounds that traffic covers up. Researchers recorded great tits in forty cities across Europe and compared them with birds in nearby forests. The recordings took more than three years to collect. The city birds' songs were shorter, simpler, and sharper on average. When traffic fell during a long holiday, the birds' songs gradually became softer and slower again, like those of their forest relatives, which surprised many researchers. Scientists say that this quick response shows how flexible the behavior of birds can be. However, singing so loudly costs a great deal of energy, and some species cannot change their songs at all. These changes show that animals can {5|adapt} quickly to human environments, but not every species is able to do so.",
     "options": [
       "Singing Louder: How City Birds Adapt to Noise",
       "Why Birds Fly South in Winter",
@@ -16,27 +17,28 @@
       "A Guide to Building Birdhouses"
     ],
     "answer": 0,
-    "translation": "과학자들은 도시에 사는 새들이 노래를 바꾼다는 것을 발견했다. 교통이 낮은 음의 소음을 내므로 도시 새들은 다른 새들이 들을 수 있도록 더 낮은 음으로 노래한다. 일부 새는 시골의 사촌들보다 더 크게 노래하고 다른 새는 도로가 조용한 밤에 노래하기도 한다. 한 도시에서는 붐비는 도로 근처의 새들이 지나가는 차 소리 사이에 노래를 끼워 넣으려고 더 빠르게 노래하기 시작했다. 이런 변화는 동물이 인간 환경에 빠르게 적응할 수 있음을 보여 준다.",
-    "why": "도시의 소음에 맞춰 노래를 바꾸는 새들의 적응을 소개하므로 ①이 제목입니다.",
+    "translation": "과학자들은 도시에 사는 새들이 노래를 바꾼다는 것을 발견했다. 교통이 낮은 음의 소음을 내기 때문에 도시의 새들은 다른 새들이 들을 수 있도록 더 낮은 음으로 노래한다. 일부 새는 시골의 사촌들보다 더 크게 노래하고, 다른 새들은 도로가 더 조용한 밤에 노래하기도 한다. 한 도시에서는 번잡한 도로 근처에 사는 새들이 지나가는 자동차 소리 사이에 노래를 끼워 넣으려고 더 빠르게 노래하기 시작했다. 일부는 교통 소음이 덮어 버리는 낮은 소리를 빼고 음을 바꾸기도 한다. 연구자들은 유럽 40개 도시의 박새를 녹음해 근처 숲의 새들과 비교했다. 녹음을 모으는 데는 3년이 넘게 걸렸다. 도시 새들의 노래는 평균적으로 더 짧고 단순하며 날카로웠다. 긴 연휴 동안 교통량이 줄자 새들의 노래는 숲의 친척들처럼 점차 부드럽고 느린 노래로 되돌아갔고 이는 많은 연구자를 놀라게 했다. 과학자들은 이 빠른 반응이 새의 행동이 얼마나 유연할 수 있는지 보여 준다고 말한다. 그러나 그렇게 크게 노래하는 데는 많은 에너지가 들고 일부 종은 노래를 전혀 바꾸지 못한다. 이런 변화는 동물이 인간의 환경에 빠르게 적응할 수 있지만 모든 종이 그럴 수 있는 것은 아님을 보여 준다.",
+    "why": "도시의 소음에 맞춰 새들이 노래를 바꾸는 현상을 설명하는 글이므로 ①이 제목으로 알맞습니다.",
     "optionNotes": [
-      "정답. 도시 새들이 소음에 적응하는 방법입니다.",
-      "겨울 이동은 나오지 않습니다.",
-      "밤의 조류 관찰은 나오지 않습니다.",
-      "자동차 소음 감소는 나오지 않습니다.",
-      "새집 짓기는 나오지 않습니다."
+      "정답. 도시 새들이 소음에 적응해 노래를 바꾸는 것이 글 전체의 내용입니다.",
+      "새가 겨울에 남쪽으로 날아가는 이유는 글에서 다루지 않습니다.",
+      "밤에 새를 관찰하는 시간은 글에서 일부 언급될 뿐 중심 내용이 아닙니다.",
+      "자동차를 조용하게 만드는 방법은 글에서 다루지 않습니다.",
+      "새집을 짓는 방법은 글에서 다루지 않습니다."
     ],
-    "trap": "'at night'가 나온다고 ③을 고르지 마세요. 세부 사례일 뿐입니다.",
-    "tip": "제목은 핵심 대상(city birds)과 현상(adapt to noise)을 담으세요."
+    "trap": "③은 'at night'에 끌린 오답입니다. 밤에 노래하는 새는 적응 사례 중 하나일 뿐입니다.",
+    "tip": "제목은 글의 중심 대상(city birds)과 핵심 현상(adapt to noise)을 함께 담은 것을 고르세요."
   },
   {
     "id": "m3-12-42",
     "level": "m3",
     "set": "mock-12",
+    "rev": 2,
     "no": 42,
     "type": "long",
     "group": "m3-12-g41",
     "stem": "[41~42] 밑줄 친 ①~⑤ 중에서 문맥상 낱말의 쓰임이 적절하지 않은 것을 고르시오.",
-    "passage": "Scientists have found that birds living in cities {1|change} their songs. Because traffic produces low-pitched noise, city birds sing at a {2|lower} pitch so that other birds can hear them. Some birds also sing {3|louder} than their country cousins, and others even sing at night when the roads are quieter. In one city, birds that lived near busy roads began to sing their songs faster to {4|fit} them between the sounds of passing cars. These changes show that animals can {5|adapt} quickly to human environments.",
+    "passage": "Scientists have found that birds living in cities {1|change} their songs. Because traffic produces low-pitched noise, city birds sing at a {2|lower} pitch so that other birds can hear them. Some birds also sing {3|louder} than their country cousins, and others even sing at night when the roads are quieter. In one city, birds that lived near busy roads began to sing their songs faster to {4|fit} them between the sounds of passing cars. Some of them even change the notes they use, dropping the low sounds that traffic covers up. Researchers recorded great tits in forty cities across Europe and compared them with birds in nearby forests. The recordings took more than three years to collect. The city birds' songs were shorter, simpler, and sharper on average. When traffic fell during a long holiday, the birds' songs gradually became softer and slower again, like those of their forest relatives, which surprised many researchers. Scientists say that this quick response shows how flexible the behavior of birds can be. However, singing so loudly costs a great deal of energy, and some species cannot change their songs at all. These changes show that animals can {5|adapt} quickly to human environments, but not every species is able to do so.",
     "options": [
       "①",
       "②",
@@ -45,27 +47,28 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "(41번 지문과 같은 글입니다.)",
-    "why": "교통이 낮은 음의 소음을 내므로 새들은 다른 새가 들을 수 있도록 '더 낮은(lower)' 음이 아니라 '더 높은(higher)' 음으로 노래해야 합니다.",
+    "translation": "과학자들은 도시에 사는 새들이 노래를 바꾼다는 것을 발견했다. 교통이 낮은 음의 소음을 내기 때문에 도시의 새들은 다른 새들이 들을 수 있도록 더 낮은 음으로 노래한다. 일부 새는 시골의 사촌들보다 더 크게 노래하고, 다른 새들은 도로가 더 조용한 밤에 노래하기도 한다. 한 도시에서는 번잡한 도로 근처에 사는 새들이 지나가는 자동차 소리 사이에 노래를 끼워 넣으려고 더 빠르게 노래하기 시작했다. 일부는 교통 소음이 덮어 버리는 낮은 소리를 빼고 음을 바꾸기도 한다. 연구자들은 유럽 40개 도시의 박새를 녹음해 근처 숲의 새들과 비교했다. 녹음을 모으는 데는 3년이 넘게 걸렸다. 도시 새들의 노래는 평균적으로 더 짧고 단순하며 날카로웠다. 긴 연휴 동안 교통량이 줄자 새들의 노래는 숲의 친척들처럼 점차 부드럽고 느린 노래로 되돌아갔고 이는 많은 연구자를 놀라게 했다. 과학자들은 이 빠른 반응이 새의 행동이 얼마나 유연할 수 있는지 보여 준다고 말한다. 그러나 그렇게 크게 노래하는 데는 많은 에너지가 들고 일부 종은 노래를 전혀 바꾸지 못한다. 이런 변화는 동물이 인간의 환경에 빠르게 적응할 수 있지만 모든 종이 그럴 수 있는 것은 아님을 보여 준다.",
+    "why": "교통이 내는 낮은 음의 소음 속에서 다른 새가 들을 수 있으려면 '더 높은(higher)' 음으로 노래해야 합니다. ②의 lower는 문맥에 맞지 않습니다.",
     "optionNotes": [
-      "바꾼다는 의미로 change가 알맞습니다.",
-      "정답(부적절). 낮은 소음 속에서는 higher여야 합니다.",
-      "더 크게라는 의미로 louder가 알맞습니다.",
-      "끼워 넣는다는 의미로 fit이 알맞습니다.",
-      "적응한다는 의미로 adapt가 알맞습니다."
+      "도시의 새가 노래를 바꾼다는 흐름에 change가 적절합니다.",
+      "정답(부적절). 낮은 음의 소음에 묻히지 않으려면 더 높은 음(higher)으로 노래해야 합니다.",
+      "시골의 새보다 더 크게 노래한다는 흐름에 louder가 적절합니다.",
+      "자동차 소리 사이에 노래를 끼워 넣는다는 흐름에 fit이 적절합니다.",
+      "인간의 환경에 빠르게 적응한다는 흐름에 adapt가 적절합니다."
     ],
-    "trap": "'low-pitched noise'와 'lower pitch'를 같은 방향으로 착각하기 쉽습니다.",
-    "tip": "소음의 높낮이와 새 노래의 높낮이를 대비해 확인하세요."
+    "trap": "lower는 'low-pitched noise'의 낱말이 그대로 반복되어 자연스러워 보입니다. 하지만 소음과 같은 음역으로 노래하면 들리지 않습니다.",
+    "tip": "'so that other birds can hear them'은 목적을 나타냅니다. 목적에 맞는 방향(소음과 다른 음역)인지 확인하세요."
   },
   {
     "id": "m3-12-43",
     "level": "m3",
     "set": "mock-12",
+    "rev": 2,
     "no": 43,
     "type": "long",
     "group": "m3-12-g43",
     "stem": "[43~45] 주어진 글 (A)에 이어질 내용을 순서에 맞게 배열한 것으로 가장 적절한 것을 고르시오.",
-    "passage": "(A) Minseok had been collecting stamps since he was seven, but his collection was missing one rare stamp. {1|He} searched online shops for months without any luck.\n(B) Back home, {2|he} compared the stamp with the empty space in his album. It fit perfectly.\n(C) That night, Minseok wrote a thank-you letter. {3|He} promised to show the complete collection at the next family gathering.\n(D) One Sunday, Minseok visited his grandfather's house. The old man opened a dusty box in the attic. {4|He} took out an envelope with a faded stamp and said, \"I kept this for you.\" Minseok's eyes widened, and {5|he} held the envelope with both hands.",
+    "passage": "(A) Minseok had been collecting stamps since he was seven, but his collection was missing one rare stamp, a blue one from the year his grandfather was born. {1|He} searched online shops for months without any luck. Some sellers asked for prices that he could never pay, and others sold copies that were not real. Every evening he opened his album and stared at the empty space on the page. His friends told him to give up, but he kept hoping.\n(B) Back home, {2|he} compared the stamp with the empty space in his album. It fit perfectly. The color, the size, and even the tiny pattern on the edge matched the picture in his catalog. He gently placed it inside a plastic cover and pressed the page flat. For a long time, he simply sat there and smiled at the complete page.\n(C) That night, Minseok wrote a thank-you letter. {3|He} promised to show the complete collection at the next family gathering. He wrote that he would take good care of the stamp and, when he grew old, give it to someone who loved stamps as much as he did. He read the letter twice, folded it carefully, and put it in an envelope.\n(D) One Sunday, Minseok visited his grandfather's house. The old man opened a dusty box in the attic. {4|He} took out an envelope with a faded stamp and said, \"I kept this for you.\" Minseok's eyes widened, and {5|he} held the envelope with both hands. He thanked his grandfather again and again, and the old man laughed and patted him on the shoulder. They drank tea together, and Minseok carried the envelope home as if it were made of glass.",
     "options": [
       "(B)-(D)-(C)",
       "(C)-(B)-(D)",
@@ -74,27 +77,28 @@
       "(D)-(C)-(B)"
     ],
     "answer": 3,
-    "translation": "(A) 민석은 일곱 살 때부터 우표를 모았지만 그의 수집품에는 희귀 우표 한 장이 빠져 있었다. 그는 몇 달 동안 온라인 상점을 뒤졌지만 운이 없었다. (D) 어느 일요일 민석은 할아버지 댁을 방문했다. 노인은 다락방의 먼지 쌓인 상자를 열었다. 그는 빛바랜 우표가 붙은 봉투를 꺼내며 \"이건 너를 위해 간직해 두었단다.\"라고 말했다. 민석의 눈이 커졌고 그는 두 손으로 봉투를 받쳐 들었다. (B) 집에 돌아와 그는 우표를 앨범의 빈자리와 비교해 보았다. 우표는 딱 맞았다. (C) 그날 밤 민석은 감사 편지를 썼다. 그는 다음 가족 모임에서 완성된 수집품을 보여 주겠다고 약속했다.",
-    "why": "(A) 우표가 빠져 있음 → (D) 할아버지가 우표를 줌 → (B) 집에서 앨범에 맞춰 봄 → (C) 그날 밤 편지 순서입니다.",
+    "translation": "(A) 민석은 일곱 살 때부터 우표를 모아 왔지만 그의 수집품에는 희귀한 우표 하나, 할아버지가 태어난 해의 파란 우표가 빠져 있었다. 그는 몇 달 동안 온라인 상점을 뒤졌지만 운이 없었다. 어떤 판매자는 그가 도저히 낼 수 없는 가격을 불렀고, 다른 판매자는 진짜가 아닌 모조품을 팔았다. 매일 저녁 그는 앨범을 펴고 쪽의 빈자리를 바라보았다. 친구들은 포기하라고 했지만 그는 계속 희망을 품었다. (B) 집에 돌아온 그는 우표를 앨범의 빈자리와 맞춰 보았다. 딱 맞았다. 색, 크기, 가장자리의 작은 무늬까지 카탈로그의 그림과 같았다. 그는 그것을 조심스럽게 비닐 덮개 안에 넣고 쪽을 평평하게 눌렀다. 한참 동안 그는 그저 앉아서 완성된 쪽을 보며 미소 지었다. (C) 그날 밤 민석은 감사 편지를 썼다. 그는 다음 가족 모임에서 완성된 수집품을 보여 드리겠다고 약속했다. 그는 우표를 잘 간직하다가 나이가 들면 자신만큼 우표를 사랑하는 사람에게 주겠다고 썼다. 그는 편지를 두 번 읽고 조심스럽게 접어 봉투에 넣었다. (D) 어느 일요일 민석은 할아버지 댁을 찾아갔다. 노인은 다락방의 먼지 쌓인 상자를 열었다. 그는 빛바랜 우표가 든 봉투를 꺼내며 말했다. \"이건 너를 위해 간직했단다.\" 민석의 눈이 커졌고 그는 두 손으로 봉투를 받았다. 그는 할아버지께 거듭 감사했고 노인은 웃으며 그의 어깨를 두드렸다. 그들은 함께 차를 마셨고 민석은 봉투를 유리로 만든 것처럼 조심스럽게 들고 집으로 갔다.",
+    "why": "(A)에서 희귀 우표를 찾지 못하고, (D)에서 일요일에 할아버지가 우표를 주고, (B)의 'Back home'에서 집에 돌아와 앨범에 맞춰 보며, (C)의 'That night'에서 감사 편지를 씁니다.",
     "optionNotes": [
-      "(B)의 'Back home'이 (D)의 방문보다 앞설 수 없습니다.",
-      "(C)의 편지가 처음에 올 수 없습니다.",
-      "(C)의 편지가 (B)보다 앞서면 우표를 맞춰 보기 전에 편지를 씁니다.",
-      "정답. 우표를 받음 → 집에서 맞춰 봄 → 편지.",
-      "(C)가 (B)보다 앞서면 맞춰 보기 전에 약속합니다."
+      "(B)의 'the stamp'가 가리킬 우표(D)가 앞에 없습니다.",
+      "(C)의 'thank-you letter'를 쓸 이유(우표를 받음)가 앞에 없습니다.",
+      "(C)가 앞서면 'thank-you letter'의 이유가 없고 (B)의 'Back home'도 앞의 방문이 필요합니다.",
+      "정답. 우표를 못 찾음(A) → 할아버지가 우표를 줌(D) → 집에서 맞춰 봄(B) → 감사 편지(C).",
+      "(C)의 편지가 (B)보다 앞서면 'Back home'의 기준이 되는 방문(D)과 시간 순서가 어긋납니다."
     ],
-    "trap": "(B)의 'the stamp'는 (D)에서 받은 우표를 가리킵니다.",
-    "tip": "One Sunday → Back home → That night의 시간·장소 흐름을 따라가세요."
+    "trap": "(B)의 'the stamp'와 'Back home'은 (D)에서 우표를 받아 집에 온 상황을 전제합니다. (C)의 'That night'은 (B) 이후입니다.",
+    "tip": "'Back home', 'That night' 같은 시간·장소 표현과 'the stamp'처럼 이미 소개된 대상을 단서로 순서를 정하세요."
   },
   {
     "id": "m3-12-44",
     "level": "m3",
     "set": "mock-12",
+    "rev": 2,
     "no": 44,
     "type": "long",
     "group": "m3-12-g43",
     "stem": "[43~45] 밑줄 친 ①~⑤ 중에서 가리키는 대상이 나머지 넷과 다른 것을 고르시오.",
-    "passage": "(A) Minseok had been collecting stamps since he was seven, but his collection was missing one rare stamp. {1|He} searched online shops for months without any luck.\n(B) Back home, {2|he} compared the stamp with the empty space in his album. It fit perfectly.\n(C) That night, Minseok wrote a thank-you letter. {3|He} promised to show the complete collection at the next family gathering.\n(D) One Sunday, Minseok visited his grandfather's house. The old man opened a dusty box in the attic. {4|He} took out an envelope with a faded stamp and said, \"I kept this for you.\" Minseok's eyes widened, and {5|he} held the envelope with both hands.",
+    "passage": "(A) Minseok had been collecting stamps since he was seven, but his collection was missing one rare stamp, a blue one from the year his grandfather was born. {1|He} searched online shops for months without any luck. Some sellers asked for prices that he could never pay, and others sold copies that were not real. Every evening he opened his album and stared at the empty space on the page. His friends told him to give up, but he kept hoping.\n(B) Back home, {2|he} compared the stamp with the empty space in his album. It fit perfectly. The color, the size, and even the tiny pattern on the edge matched the picture in his catalog. He gently placed it inside a plastic cover and pressed the page flat. For a long time, he simply sat there and smiled at the complete page.\n(C) That night, Minseok wrote a thank-you letter. {3|He} promised to show the complete collection at the next family gathering. He wrote that he would take good care of the stamp and, when he grew old, give it to someone who loved stamps as much as he did. He read the letter twice, folded it carefully, and put it in an envelope.\n(D) One Sunday, Minseok visited his grandfather's house. The old man opened a dusty box in the attic. {4|He} took out an envelope with a faded stamp and said, \"I kept this for you.\" Minseok's eyes widened, and {5|he} held the envelope with both hands. He thanked his grandfather again and again, and the old man laughed and patted him on the shoulder. They drank tea together, and Minseok carried the envelope home as if it were made of glass.",
     "options": [
       "①",
       "②",
@@ -103,27 +107,28 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "(43번 지문과 같은 글입니다.)",
-    "why": "④의 He는 낡은 봉투를 꺼내며 \"이건 너를 위해 간직해 두었단다.\"라고 말한 할아버지이고, 나머지 ①②③⑤는 모두 민석을 가리킵니다.",
+    "translation": "(A) 민석은 일곱 살 때부터 우표를 모아 왔지만 그의 수집품에는 희귀한 우표 하나, 할아버지가 태어난 해의 파란 우표가 빠져 있었다. 그는 몇 달 동안 온라인 상점을 뒤졌지만 운이 없었다. 어떤 판매자는 그가 도저히 낼 수 없는 가격을 불렀고, 다른 판매자는 진짜가 아닌 모조품을 팔았다. 매일 저녁 그는 앨범을 펴고 쪽의 빈자리를 바라보았다. 친구들은 포기하라고 했지만 그는 계속 희망을 품었다. (B) 집에 돌아온 그는 우표를 앨범의 빈자리와 맞춰 보았다. 딱 맞았다. 색, 크기, 가장자리의 작은 무늬까지 카탈로그의 그림과 같았다. 그는 그것을 조심스럽게 비닐 덮개 안에 넣고 쪽을 평평하게 눌렀다. 한참 동안 그는 그저 앉아서 완성된 쪽을 보며 미소 지었다. (C) 그날 밤 민석은 감사 편지를 썼다. 그는 다음 가족 모임에서 완성된 수집품을 보여 드리겠다고 약속했다. 그는 우표를 잘 간직하다가 나이가 들면 자신만큼 우표를 사랑하는 사람에게 주겠다고 썼다. 그는 편지를 두 번 읽고 조심스럽게 접어 봉투에 넣었다. (D) 어느 일요일 민석은 할아버지 댁을 찾아갔다. 노인은 다락방의 먼지 쌓인 상자를 열었다. 그는 빛바랜 우표가 든 봉투를 꺼내며 말했다. \"이건 너를 위해 간직했단다.\" 민석의 눈이 커졌고 그는 두 손으로 봉투를 받았다. 그는 할아버지께 거듭 감사했고 노인은 웃으며 그의 어깨를 두드렸다. 그들은 함께 차를 마셨고 민석은 봉투를 유리로 만든 것처럼 조심스럽게 들고 집으로 갔다.",
+    "why": "④의 He는 다락방에서 빛바랜 우표가 든 봉투를 꺼낸 할아버지이고, 나머지 ①②③⑤는 모두 민석을 가리킵니다.",
     "optionNotes": [
-      "He는 우표를 찾아 헤맨 민석입니다.",
-      "he는 우표를 앨범에 맞춰 본 민석입니다.",
+      "He는 온라인 상점을 뒤진 민석입니다.",
+      "he는 우표를 앨범의 빈자리와 맞춰 본 민석입니다.",
       "He는 감사 편지를 쓴 민석입니다.",
-      "정답. He는 봉투를 꺼낸 할아버지입니다.",
-      "he는 봉투를 두 손으로 받쳐 든 민석입니다."
+      "정답. He는 먼지 쌓인 상자에서 봉투를 꺼낸 할아버지입니다.",
+      "he는 봉투를 두 손으로 받은 민석입니다."
     ],
-    "trap": "직전 문장의 주어가 'The old man'이므로 He도 할아버지입니다. 민석으로 착각하지 마세요.",
-    "tip": "같은 성별의 두 인물이 나오면 직전 문장의 주어를 확인하세요."
+    "trap": "④는 바로 앞 문장의 주어가 The old man이고, 'took out an envelope'의 주어가 할아버지입니다. 바로 뒤 ⑤부터 민석으로 돌아옵니다.",
+    "tip": "같은 성별의 두 인물이 나오면 대명사 앞 문장의 주어가 누구인지, 그 뒤에서 주어가 언제 바뀌는지 확인하세요."
   },
   {
     "id": "m3-12-45",
     "level": "m3",
     "set": "mock-12",
+    "rev": 2,
     "no": 45,
     "type": "long",
     "group": "m3-12-g43",
     "stem": "[43~45] 윗글에 관한 내용으로 적절하지 않은 것을 고르시오.",
-    "passage": "(A) Minseok had been collecting stamps since he was seven, but his collection was missing one rare stamp. {1|He} searched online shops for months without any luck.\n(B) Back home, {2|he} compared the stamp with the empty space in his album. It fit perfectly.\n(C) That night, Minseok wrote a thank-you letter. {3|He} promised to show the complete collection at the next family gathering.\n(D) One Sunday, Minseok visited his grandfather's house. The old man opened a dusty box in the attic. {4|He} took out an envelope with a faded stamp and said, \"I kept this for you.\" Minseok's eyes widened, and {5|he} held the envelope with both hands.",
+    "passage": "(A) Minseok had been collecting stamps since he was seven, but his collection was missing one rare stamp, a blue one from the year his grandfather was born. {1|He} searched online shops for months without any luck. Some sellers asked for prices that he could never pay, and others sold copies that were not real. Every evening he opened his album and stared at the empty space on the page. His friends told him to give up, but he kept hoping.\n(B) Back home, {2|he} compared the stamp with the empty space in his album. It fit perfectly. The color, the size, and even the tiny pattern on the edge matched the picture in his catalog. He gently placed it inside a plastic cover and pressed the page flat. For a long time, he simply sat there and smiled at the complete page.\n(C) That night, Minseok wrote a thank-you letter. {3|He} promised to show the complete collection at the next family gathering. He wrote that he would take good care of the stamp and, when he grew old, give it to someone who loved stamps as much as he did. He read the letter twice, folded it carefully, and put it in an envelope.\n(D) One Sunday, Minseok visited his grandfather's house. The old man opened a dusty box in the attic. {4|He} took out an envelope with a faded stamp and said, \"I kept this for you.\" Minseok's eyes widened, and {5|he} held the envelope with both hands. He thanked his grandfather again and again, and the old man laughed and patted him on the shoulder. They drank tea together, and Minseok carried the envelope home as if it were made of glass.",
     "options": [
       "민석은 일곱 살 때부터 우표를 모아 왔다.",
       "민석은 온라인 상점에서 희귀 우표를 찾아 구입했다.",
@@ -132,16 +137,16 @@
       "민석은 그날 밤 감사 편지를 썼다."
     ],
     "answer": 1,
-    "translation": "(43번 지문과 같은 글입니다.)",
-    "why": "민석은 몇 달 동안 온라인 상점을 뒤졌지만 운이 없었으므로 찾아 구입했다는 ②는 일치하지 않습니다.",
+    "translation": "(A) 민석은 일곱 살 때부터 우표를 모아 왔지만 그의 수집품에는 희귀한 우표 하나, 할아버지가 태어난 해의 파란 우표가 빠져 있었다. 그는 몇 달 동안 온라인 상점을 뒤졌지만 운이 없었다. 어떤 판매자는 그가 도저히 낼 수 없는 가격을 불렀고, 다른 판매자는 진짜가 아닌 모조품을 팔았다. 매일 저녁 그는 앨범을 펴고 쪽의 빈자리를 바라보았다. 친구들은 포기하라고 했지만 그는 계속 희망을 품었다. (B) 집에 돌아온 그는 우표를 앨범의 빈자리와 맞춰 보았다. 딱 맞았다. 색, 크기, 가장자리의 작은 무늬까지 카탈로그의 그림과 같았다. 그는 그것을 조심스럽게 비닐 덮개 안에 넣고 쪽을 평평하게 눌렀다. 한참 동안 그는 그저 앉아서 완성된 쪽을 보며 미소 지었다. (C) 그날 밤 민석은 감사 편지를 썼다. 그는 다음 가족 모임에서 완성된 수집품을 보여 드리겠다고 약속했다. 그는 우표를 잘 간직하다가 나이가 들면 자신만큼 우표를 사랑하는 사람에게 주겠다고 썼다. 그는 편지를 두 번 읽고 조심스럽게 접어 봉투에 넣었다. (D) 어느 일요일 민석은 할아버지 댁을 찾아갔다. 노인은 다락방의 먼지 쌓인 상자를 열었다. 그는 빛바랜 우표가 든 봉투를 꺼내며 말했다. \"이건 너를 위해 간직했단다.\" 민석의 눈이 커졌고 그는 두 손으로 봉투를 받았다. 그는 할아버지께 거듭 감사했고 노인은 웃으며 그의 어깨를 두드렸다. 그들은 함께 차를 마셨고 민석은 봉투를 유리로 만든 것처럼 조심스럽게 들고 집으로 갔다.",
+    "why": "(A)에서 민석은 몇 달 동안 온라인 상점을 뒤졌지만 운이 없었다고 했으므로, 온라인에서 구입했다는 ②는 글의 내용과 일치하지 않습니다.",
     "optionNotes": [
-      "since he was seven과 일치합니다.",
-      "정답(불일치). 온라인에서는 찾지 못했습니다.",
-      "opened a dusty box in the attic과 일치합니다.",
-      "It fit perfectly와 일치합니다.",
-      "wrote a thank-you letter와 일치합니다."
+      "(A)에서 일곱 살 때부터 우표를 모았다고 했습니다.",
+      "정답(불일치). 온라인 상점에서 몇 달을 찾았지만 구하지 못했고, 우표는 할아버지가 주었습니다.",
+      "(D)에서 할아버지가 다락방의 먼지 쌓인 상자를 열었다고 했습니다.",
+      "(B)에서 우표가 빈자리에 딱 맞았다고 했습니다.",
+      "(C)에서 그날 밤 감사 편지를 썼다고 했습니다."
     ],
-    "trap": "'without any luck'을 놓치면 구입했다는 보기를 맞다고 착각합니다.",
-    "tip": "불일치 문제는 첫 문단의 결과(without any luck)를 반대로 바꾼 보기를 찾으세요."
+    "trap": "②는 'searched online shops'라는 표현에서 구입했다고 착각하기 쉽습니다. '운이 없었다(without any luck)'가 핵심입니다.",
+    "tip": "불일치 문제는 선택지가 말하는 결과(구입함)가 본문의 결과(찾지 못함)와 같은지 확인하세요."
   }
 ]
