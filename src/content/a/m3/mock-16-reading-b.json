@@ -3,10 +3,11 @@
     "id": "m3-16-29",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Emma had trained for the national swimming competition for three years. Not only {1|did} she win the gold medal, but she also {2|breaking} the national record. Her coach, {3|who} had believed in her from the beginning, burst into tears. It was a result that she {4|had dreamed} of for a long time, and she could hardly {5|believe} it.",
+    "passage": "The students {1|who} took part in the cleanup campaign were asked to write a short report. Each of them {2|were} required to describe what they had learned from the experience. Many of the reports, {3|which} were written in a simple style, included photos of the park before and after the work. The teacher, who was impressed by their effort, suggested that the school {4|hold} an exhibition. She also said that the students {5|should} be proud of what they had achieved. The principal agreed and promised to set aside a room for the display. Parents and neighbors were invited to visit the exhibition, and some of them even offered to help clean the nearby river next spring.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "에마는 3년 동안 전국 수영 대회를 위해 훈련했다. 그녀는 금메달을 땄을 뿐 아니라 전국 기록도 깼다. 처음부터 그녀를 믿어 온 코치는 눈물을 터뜨렸다. 그것은 그녀가 오랫동안 꿈꿔 온 결과였고 그녀는 그것을 거의 믿을 수 없었다.",
-    "why": "'Not only did she win ~, but she also ...'에서 'also' 뒤에는 앞의 동사와 같은 시제(과거)의 'broke'가 와야 합니다.",
+    "translation": "청소 캠페인에 참여한 학생들은 짧은 보고서를 쓰도록 요청받았다. 그들 각자는 그 경험에서 배운 것을 설명해야 했다. 간결한 문체로 쓰인 보고서 중 다수는 작업 전후의 공원 사진을 포함했다. 그들의 노력에 감명받은 선생님은 학교가 전시회를 열 것을 제안했다. 그녀는 또 학생들이 자신들이 이룬 것을 자랑스러워해야 한다고 말했다. 교장 선생님은 동의하며 전시를 위한 방을 마련하겠다고 약속했다. 학부모와 이웃이 전시회를 방문하도록 초대되었고, 그중 일부는 내년 봄에 근처 강을 청소하는 것을 돕겠다고 제안하기까지 했다.",
+    "why": "'Each of them'은 단수 취급하므로 동사는 were가 아니라 was여야 합니다.",
     "optionNotes": [
-      "Not only가 문두에 오면 도치가 일어나므로 did가 알맞습니다.",
-      "정답(틀린 것). 과거 시제 broke여야 합니다.",
-      "선행사 coach를 받는 관계대명사 who입니다.",
-      "과거 이전의 계속을 나타내는 had dreamed입니다.",
-      "'could hardly' 뒤의 동사원형 believe입니다."
+      "선행사 The students를 받는 주격 관계대명사 who가 맞습니다.",
+      "정답(틀린 것). 'Each of ~'는 단수 주어이므로 was required여야 합니다.",
+      "선행사 the reports를 보충하는 계속적 용법의 which가 맞습니다.",
+      "suggest 뒤의 that절에는 동사원형을 쓰므로 hold가 맞습니다.",
+      "said that절의 조동사 should가 맞습니다."
     ],
-    "trap": "'did she win'의 도치에 이끌려 뒤 절도 같은 형태로 착각하기 쉽습니다.",
-    "tip": "'Not only A but also B'에서는 A와 B의 시제와 형태를 일치시키세요."
+    "trap": "바로 앞의 them(복수)에 끌려 were를 맞다고 보기 쉽습니다. 주어는 'Each'이므로 단수입니다.",
+    "tip": "each, every, one of + 복수명사는 단수 동사를 씁니다. 수식어구 안의 복수명사에 속지 마세요."
   },
   {
     "id": "m3-16-30",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Introverts are often {1|misunderstood} as shy or unfriendly. In fact, they simply {2|recharge} their energy by spending time alone. At a noisy party, an introvert may feel {3|energized} after several hours and prefer to leave early. Understanding this difference can {4|improve} relationships between people with different personalities. It helps extroverts {5|respect} the need for quiet time.",
+    "passage": "Minimalism is a lifestyle in which people deliberately {1|reduce} the number of things they own. The movement became popular after several books and documentaries described how clutter can distract the mind. Followers say that owning fewer items gives them more time, because they spend less on {2|cleaning} and organizing. Because they are less tempted to buy things they do not need, they can {3|waste} more money for experiences such as travel. Critics point out that the lifestyle can be {4|expensive} at first, since people may replace many cheap items with a few high-quality ones. Supporters stress that the goal is not to own as little as possible, but to keep only what is useful or meaningful. Even so, many people find that a simpler home leads to a calmer mind, and they {5|recommend} starting with a single drawer.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "내향적인 사람은 흔히 수줍거나 불친절하다고 오해받는다. 사실 그들은 단지 혼자 시간을 보내며 에너지를 충전할 뿐이다. 시끄러운 파티에서 내향적인 사람은 몇 시간 뒤 기운이 넘친다고 느끼고 일찍 떠나기를 선호할 수 있다. 이 차이를 이해하면 성격이 다른 사람들 사이의 관계를 개선할 수 있다. 외향적인 사람이 조용한 시간의 필요성을 존중하도록 돕는다.",
-    "why": "일찍 떠나기를 선호한다고 했으므로 'energized(기운이 넘치는)'가 아니라 'exhausted(지친)'여야 합니다.",
+    "translation": "미니멀리즘은 사람들이 자신이 가진 물건의 수를 의도적으로 줄이는 생활 방식이다. 이 움직임은 여러 책과 다큐멘터리가 어수선함이 어떻게 마음을 산만하게 하는지 설명한 뒤 인기를 얻었다. 추종자들은 물건을 적게 가지면 청소와 정리에 덜 시간을 쓰므로 더 많은 시간이 생긴다고 말한다. 불필요한 물건을 살 유혹이 덜하기 때문에 그들은 여행 같은 경험에 쓸 돈을 더 모을 수 있다. 비평가들은 사람들이 값싼 물건 여러 개를 소수의 고품질 물건으로 바꿀 수 있어서 처음에는 이 생활 방식이 비쌀 수 있다고 지적한다. 지지자들은 목표가 가능한 한 적게 갖는 것이 아니라 유용하거나 의미 있는 것만 남기는 것이라고 강조한다. 그래도 많은 사람은 더 단순한 집이 더 차분한 마음으로 이어진다고 느끼며 서랍 하나부터 시작하라고 권한다.",
+    "why": "불필요한 물건을 덜 사기 때문에 여행 같은 경험에 쓸 돈을 더 '모을(save)' 수 있습니다. waste(낭비하다)는 문맥에 맞지 않습니다.",
     "optionNotes": [
-      "오해받는다는 의미로 misunderstood가 알맞습니다.",
-      "충전한다는 의미로 recharge가 알맞습니다.",
-      "정답(부적절). 일찍 떠나려는 이유이므로 exhausted여야 합니다.",
-      "개선한다는 의미로 improve가 알맞습니다.",
-      "존중한다는 의미로 respect가 알맞습니다."
+      "물건의 수를 의도적으로 줄이는 생활 방식이라는 흐름에 reduce가 적절합니다.",
+      "청소와 정리에 시간을 덜 쓴다는 흐름에 cleaning이 적절합니다.",
+      "정답(부적절). 불필요한 물건을 덜 사서 돈을 모을 수 있다는 뜻이므로 save여야 합니다.",
+      "값싼 물건을 고품질 물건으로 바꾸기 때문에 처음에는 비쌀 수 있다는 흐름에 expensive가 적절합니다.",
+      "더 차분한 마음 때문에 서랍 하나부터 시작하라고 권한다는 흐름에 recommend가 적절합니다."
     ],
-    "trap": "'energy'가 앞에 나와 energized가 자연스러워 보입니다.",
-    "tip": "결과(prefer to leave early)와 감정 낱말의 방향이 맞는지 확인하세요."
+    "trap": "'money for experiences'가 긍정적 맥락이라 waste가 어색하게 읽히지 않을 수 있습니다. 'less tempted to buy'가 돈을 아낀다는 방향을 알려 줍니다.",
+    "tip": "because절의 원인(덜 사고 싶음)과 결과의 방향(돈이 더 남음)이 맞는지 확인하세요."
   },
   {
     "id": "m3-16-31",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Museums used to be places where visitors quietly looked at objects behind glass. Today, many museums are changing. They invite visitors to touch, create, and interact with the exhibits. Research shows that people remember more when they take part actively than when they just observe. For example, a child who builds a model volcano learns more about eruptions than one who only reads a textbook. In other words, the most effective learning environments are those where visitors are not passive observers but __________ participants.",
+    "passage": "An ant, taken alone, is not very intelligent. It follows a few simple rules, such as following the chemical trails left by other ants. Yet a colony of thousands of ants can build bridges with their own bodies, find the shortest path to food, and divide work efficiently. No single ant gives orders; the complex behavior emerges from countless small interactions. When a path is blocked, ants quickly find another route, and when food becomes scarce, more of them start searching in new directions. Scientists therefore describe an ant colony as a flexible system that responds to changes in its environment. In this sense, the colony as a whole is remarkably __________, even though each ant is simple.",
     "options": [
-      "silent",
-      "distant",
-      "temporary",
-      "hesitant",
-      "active"
+      "fragile",
+      "isolated",
+      "predictable",
+      "motionless",
+      "adaptable"
     ],
     "answer": 4,
-    "translation": "박물관은 한때 방문객이 유리 뒤의 물건을 조용히 바라보는 곳이었다. 오늘날 많은 박물관이 변하고 있다. 그들은 방문객이 전시물을 만지고 만들고 상호작용하도록 초대한다. 연구에 따르면 사람들은 단지 관찰할 때보다 적극적으로 참여할 때 더 많이 기억한다. 예를 들어 모형 화산을 만드는 아이는 교과서만 읽는 아이보다 분화에 대해 더 많이 배운다. 다시 말해 가장 효과적인 학습 환경은 방문객이 수동적인 관찰자가 아니라 능동적인 참여자인 곳이다.",
-    "why": "수동적인 관찰자(passive observers)와 대비되므로 능동적인(active) 참여자가 알맞습니다.",
+    "translation": "개미 한 마리만 놓고 보면 그다지 똑똑하지 않다. 개미는 다른 개미가 남긴 화학적 흔적을 따르는 것 같은 몇 가지 단순한 규칙을 따른다. 그러나 수천 마리 개미의 군체는 자기 몸으로 다리를 만들고, 먹이까지의 가장 짧은 길을 찾고, 일을 효율적으로 나눌 수 있다. 어느 한 마리도 명령을 내리지 않으며 복잡한 행동은 수많은 작은 상호작용에서 나타난다. 길이 막히면 개미는 재빨리 다른 경로를 찾고 먹이가 부족해지면 더 많은 개미가 새로운 방향으로 찾기 시작한다. 그래서 과학자들은 개미 군체를 환경의 변화에 반응하는 유연한 체계라고 설명한다. 이런 의미에서 개미 한 마리 한 마리는 단순하지만 군체 전체는 놀랄 만큼 적응력이 있다.",
+    "why": "길이 막히면 다른 경로를 찾고 환경 변화에 반응하는 유연한 체계이므로, 군체는 적응력이 있다(adaptable)고 할 수 있습니다.",
     "optionNotes": [
-      "조용한 참여자는 글과 맞지 않습니다.",
-      "거리를 두는 참여자는 글과 맞지 않습니다.",
-      "일시적이라는 내용은 없습니다.",
-      "망설이는 참여자는 글과 맞지 않습니다.",
-      "정답. 수동적인 관찰자와 대비되는 능동적인 참여자입니다."
+      "약하다는 것은 글과 반대입니다.",
+      "고립되어 있다는 내용은 글에 없습니다. 개미는 서로 상호작용합니다.",
+      "예측 가능하다는 것은 환경 변화에 반응한다는 내용과 맞지 않습니다.",
+      "움직이지 않는다는 것은 글과 반대입니다.",
+      "정답. 환경 변화에 유연하게 대응하므로 적응력이 있습니다."
     ],
-    "trap": "'not A but B' 구문에서 B는 A와 반대 의미입니다.",
-    "tip": "'passive'와 대비되는 낱말을 빈칸에서 찾으세요."
+    "trap": "'each ant is simple'이라는 마지막 구에 끌려 predictable을 고르기 쉽습니다. 빈칸은 군체 전체의 특징입니다.",
+    "tip": "even though 앞뒤의 대조(개미 한 마리 vs 군체 전체)를 보고, 빈칸 앞 문장의 핵심어(flexible, responds)를 찾으세요."
   },
   {
     "id": "m3-16-32",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Many successful entrepreneurs say that their biggest breakthroughs came after failures. A failed product teaches them what customers do not want and reveals weaknesses in their plans. James Dyson, for instance, built more than five thousand prototypes before his vacuum cleaner worked as he wanted. Each prototype taught him something new about air flow. He never saw those failed models as wasted effort. Those who give up after one failure miss this valuable information. In contrast, those who analyze their failures carefully can turn them into __________.",
+    "passage": "We usually think that creativity needs freedom, but artists often do their best work when their options are limited. A poet who must follow the strict form of a sonnet has to search for fresh words. A designer with a small budget has to find clever solutions instead of buying expensive materials. In one experiment, participants who were given only five tools to build a toy produced more original designs than those who were given fifty. Limits narrow the number of obvious answers, which forces the mind to explore unusual paths. This is why writers sometimes set rules for themselves before they begin. Many of them say that a blank page with no rules is the hardest thing to face. Therefore, well-chosen restrictions can become __________.",
     "options": [
-      "permanent obstacles to progress",
-      "excuses",
-      "burdens",
-      "warnings",
-      "stepping stones"
+      "an end to all progress",
+      "a sign of weak talent",
+      "a reason to give up trying new things",
+      "a waste of time",
+      "a source of creativity"
     ],
     "answer": 4,
-    "translation": "많은 성공한 기업가는 가장 큰 돌파구가 실패 뒤에 왔다고 말한다. 실패한 제품은 고객이 원하지 않는 것을 가르쳐 주고 계획의 약점을 드러낸다. 예를 들어 제임스 다이슨은 진공청소기가 원하는 대로 작동하기까지 5천 개가 넘는 시제품을 만들었다. 각 시제품은 공기의 흐름에 대해 새로운 것을 가르쳐 주었다. 그는 실패한 모형을 헛된 노력으로 여기지 않았다. 한 번의 실패 후 포기하는 사람은 이 귀중한 정보를 놓친다. 반면 실패를 신중히 분석하는 사람은 그것을 디딤돌로 바꿀 수 있다.",
-    "why": "실패에서 귀중한 정보를 얻어 발전한다는 내용이므로 '디딤돌(stepping stones)'이 알맞습니다.",
+    "translation": "우리는 흔히 창의성에는 자유가 필요하다고 생각하지만 예술가들은 선택지가 제한될 때 가장 좋은 작업을 하는 경우가 많다. 소네트의 엄격한 형식을 따라야 하는 시인은 신선한 단어를 찾아야 한다. 예산이 적은 디자이너는 값비싼 재료를 사는 대신 영리한 해법을 찾아야 한다. 한 실험에서 장난감을 만드는 데 도구를 다섯 개만 받은 참가자들은 쉰 개를 받은 참가자들보다 더 독창적인 설계를 내놓았다. 제한은 뻔한 답의 수를 좁혀서 마음이 특이한 길을 탐색하도록 만든다. 이것이 작가들이 시작하기 전에 스스로 규칙을 정하기도 하는 이유이다. 그들 중 다수는 규칙이 전혀 없는 빈 페이지가 마주하기 가장 어렵다고 말한다. 그러므로 잘 선택된 제약은 창의성의 원천이 될 수 있다.",
+    "why": "도구가 적은 참가자들이 더 독창적인 설계를 냈으므로, 잘 선택된 제약은 창의성의 원천이 될 수 있습니다.",
     "optionNotes": [
-      "진전의 영구적 장애물이라는 내용은 글과 반대입니다.",
-      "변명이라는 내용은 없습니다.",
-      "부담이라는 내용은 글과 반대입니다.",
-      "경고라는 내용은 글의 방향과 맞지 않습니다.",
-      "정답. 실패를 발전의 디딤돌로 바꿉니다."
+      "모든 진전의 끝이라는 것은 글과 반대입니다.",
+      "재능이 부족하다는 신호라는 내용은 글에 없습니다.",
+      "새로운 것을 시도하기를 포기할 이유라는 것은 글과 반대입니다.",
+      "시간 낭비라는 것은 글과 반대입니다.",
+      "정답. 제약은 마음이 특이한 길을 탐색하게 하여 창의성의 원천이 됩니다."
     ],
-    "trap": "'warnings'는 일부 맞는 듯하지만 발전의 발판이라는 긍정적 의미가 핵심입니다.",
-    "tip": "'In contrast' 앞의 부정적 태도와 반대되는 의미를 찾으세요."
+    "trap": "③은 가장 길지만 글이 말하는 방향과 반대입니다. 제약은 포기할 이유가 아니라 새로운 해법을 찾게 하는 계기입니다.",
+    "tip": "첫 문장의 통념(창의성은 자유가 필요)을 'but'으로 뒤집는 구조에서, 빈칸은 뒤집힌 결론입니다."
   },
   {
     "id": "m3-16-33",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Many languages are disappearing. Linguists estimate that one language dies out about every two weeks. Around the world, hundreds of languages are spoken by fewer than a hundred people. Many of them have never been written down, so no records will remain once the last speakers are gone. Young people often shift to dominant languages for education and work. When a language disappears, the unique knowledge it carries, such as names of local plants or traditional stories, often disappears with it. Therefore, preserving endangered languages is not simply about words; it is about protecting a community's __________.",
+    "passage": "In many busy cities, people eat lunch at their desks while reading emails. Meals have become something to finish quickly rather than enjoy. The \"slow food\" movement began in Italy in the 1980s as a reaction against this trend. Its members encourage people to buy local ingredients, cook at home, and sit down to eat with others. Research supports their view: families who eat dinner together regularly tend to communicate better, and children in such families are less likely to develop unhealthy eating habits. A meal can be a time to listen, to share news, and to pass on traditions. Thus, a good meal is about more than food; it is about __________ between people.",
     "options": [
-      "income",
-      "weather",
-      "transport",
-      "heritage",
-      "population"
+      "price",
+      "speed",
+      "quantity",
+      "connection",
+      "convenience"
     ],
     "answer": 3,
-    "translation": "많은 언어가 사라지고 있다. 언어학자들은 약 2주마다 하나의 언어가 사라진다고 추정한다. 전 세계에는 100명도 안 되는 사람이 쓰는 언어가 수백 개 있다. 그중 다수는 문자로 기록된 적이 없어 마지막 화자가 사라지면 기록도 남지 않는다. 젊은이들은 교육과 일 때문에 흔히 지배적인 언어로 옮겨 간다. 언어가 사라지면 그 언어가 담고 있던 지역 식물의 이름이나 전통 이야기 같은 고유한 지식도 흔히 함께 사라진다. 그러므로 위기에 처한 언어를 보존하는 것은 단순히 낱말의 문제가 아니라 공동체의 유산을 지키는 일이다.",
-    "why": "언어에는 전통 이야기와 지식이 담겨 있으므로 공동체의 '유산(heritage)'을 지키는 일입니다.",
+    "translation": "많은 바쁜 도시에서 사람들은 이메일을 읽으며 책상에서 점심을 먹는다. 식사는 즐기기보다 빨리 끝내야 할 일이 되었다. \"슬로푸드\" 운동은 이런 경향에 대한 반발로 1980년대 이탈리아에서 시작되었다. 이 운동의 회원들은 사람들에게 지역 재료를 사고, 집에서 요리하고, 다른 사람들과 앉아서 먹으라고 권한다. 연구는 그들의 견해를 뒷받침한다. 규칙적으로 함께 저녁을 먹는 가족은 의사소통을 더 잘하는 경향이 있고, 그런 가족의 아이들은 건강하지 못한 식습관이 생길 가능성이 더 낮다. 식사는 귀 기울이고 소식을 나누고 전통을 전하는 시간이 될 수 있다. 따라서 좋은 식사는 음식 이상의 것이며 사람들 사이의 유대에 관한 것이다.",
+    "why": "함께 먹는 식사가 의사소통과 전통의 전달로 이어진다고 했으므로, 좋은 식사는 사람들 사이의 유대(connection)에 관한 것입니다.",
     "optionNotes": [
-      "소득은 나오지 않습니다.",
-      "날씨는 나오지 않습니다.",
-      "교통은 나오지 않습니다.",
-      "정답. 공동체의 유산을 지키는 일입니다.",
-      "인구는 나오지 않습니다."
+      "가격에 관한 내용은 글에 없습니다.",
+      "속도는 글이 비판하는 경향(빨리 끝냄)입니다.",
+      "양에 관한 내용은 글에 없습니다.",
+      "정답. 함께 먹는 식사가 사람들 사이의 유대를 만듭니다.",
+      "편리함은 글이 비판하는 빠르게 끝내는 식사와 이어집니다."
     ],
-    "trap": "'names of local plants'만 보고 자연과 관련된 낱말을 고르지 마세요.",
-    "tip": "'not simply about A; it is about B'에서 B가 글의 핵심입니다."
+    "trap": "②와 ⑤는 첫 부분의 '빨리 끝내는 식사'에 끌린 오답입니다. 필자는 이 경향에 반대하는 입장입니다.",
+    "tip": "'more than A; it is about B'에서 A는 흔한 생각, B는 필자의 핵심이므로 뒤의 근거(소통, 전통)를 확인하세요."
   },
   {
     "id": "m3-16-34",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "The \"broken windows\" theory suggests that visible signs of disorder, such as broken windows or graffiti, encourage further disorder. In one experiment, researchers left a car with a broken window in a quiet street. Within days, passersby began to damage it further. When an area looks neglected, people feel that no one cares and become more willing to break rules. In contrast, in a clean and well-maintained neighborhood, people tend to __________. They feel that their community is being watched over and valued.",
+    "passage": "Imagine that a man falls to the ground on a crowded street. Dozens of people pass by, and yet no one stops to help him. Psychologists call this the bystander effect. In experiments, a person who was alone when someone needed help usually responded quickly. When many people were present, however, each individual tended to assume that someone else would take action. The larger the group, the longer the delay. Even people who are kind and caring by nature often fall into this pattern. Knowing about this effect can help us behave differently, because it reminds us that in a crowd we may be the only one ready to respond. In groups, then, individuals often __________.",
     "options": [
-      "behave more responsibly",
-      "ignore the neighbors",
-      "move to another city quickly",
-      "avoid public spaces",
-      "spend more money"
+      "feel less responsible for helping",
+      "act faster than usual",
+      "become more generous",
+      "forget the problem completely after a few minutes",
+      "ask for more money"
     ],
     "answer": 0,
-    "translation": "'깨진 유리창' 이론은 깨진 창문이나 낙서 같은 눈에 보이는 무질서의 징후가 더 많은 무질서를 부추긴다고 시사한다. 한 실험에서 연구자들은 조용한 거리에 유리창이 깨진 자동차를 두었다. 며칠 안에 행인들이 그것을 더 훼손하기 시작했다. 지역이 방치된 것처럼 보이면 사람들은 아무도 신경 쓰지 않는다고 느끼고 규칙을 어기는 데 더 거리낌이 없어진다. 반대로 깨끗하고 잘 관리된 동네에서는 사람들이 더 책임감 있게 행동하는 경향이 있다. 그들은 자기 공동체가 지켜지고 소중히 여겨진다고 느낀다.",
-    "why": "방치된 곳에서 규칙을 어기게 된다는 것과 반대로 잘 관리된 곳에서는 책임감 있게 행동합니다.",
+    "translation": "붐비는 거리에서 한 남자가 땅에 쓰러진다고 상상해 보라. 수십 명이 지나가지만 아무도 그를 도우려고 멈추지 않는다. 심리학자들은 이를 방관자 효과라고 부른다. 실험에서 누군가 도움이 필요할 때 혼자 있던 사람은 대개 재빨리 반응했다. 그러나 많은 사람이 있을 때는 각 개인이 다른 누군가가 조치를 취할 것이라고 가정하는 경향이 있었다. 집단이 클수록 지연은 더 길어졌다. 천성적으로 친절하고 배려심 있는 사람들도 이런 양상에 빠지는 경우가 많다. 이 효과를 아는 것은 우리가 다르게 행동하도록 도울 수 있는데, 군중 속에서는 우리가 반응할 준비가 된 유일한 사람일 수 있음을 상기시키기 때문이다. 따라서 집단 속에서 개인은 흔히 도울 책임을 덜 느낀다.",
+    "why": "많은 사람이 있으면 각자 다른 사람이 조치할 것이라고 가정해 반응이 늦어지므로, 집단 속 개인은 도울 책임을 덜 느낍니다.",
     "optionNotes": [
-      "정답. 더 책임감 있게 행동합니다.",
-      "이웃을 무시한다는 내용은 글과 반대입니다.",
-      "이사 이야기는 나오지 않습니다.",
-      "공공장소를 피한다는 내용은 없습니다.",
-      "돈을 더 쓴다는 내용은 나오지 않습니다."
+      "정답. 다른 사람이 도울 것이라 가정해 책임을 덜 느낍니다.",
+      "더 빨리 행동한다는 것은 글과 반대입니다.",
+      "더 관대해진다는 내용은 글에 없습니다.",
+      "몇 분 뒤 완전히 잊는다는 내용은 글에 없습니다.",
+      "더 많은 돈을 요구한다는 내용은 글에 없습니다."
     ],
-    "trap": "'In contrast' 앞 문장(break rules)의 반대 행동을 찾아야 합니다.",
-    "tip": "대조 표현(In contrast)은 앞 문장과 반대되는 결과를 이끕니다."
+    "trap": "④는 가장 길고 구체적이지만 글에 근거가 없습니다. 글은 잊는 것이 아니라 '다른 사람이 하겠지'라는 가정을 말합니다.",
+    "tip": "'each individual tended to assume ...'가 빈칸의 핵심 근거입니다. 같은 뜻을 다른 표현으로 바꾼 선택지를 고르세요."
   },
   {
     "id": "m3-16-35",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Volcanic soil is rich in minerals and highly fertile. ① That is why many farmers settle near volcanoes despite the risk of eruptions. ② The ash contains nutrients such as potassium and phosphorus. ③ These nutrients help crops grow strong and healthy. ④ As a result, regions like Java in Indonesia are among the most productive farmland in the world. ⑤ Many tourists enjoy hiking up volcanoes to watch the sunrise and take pictures.",
+    "passage": "Sunlight helps the body produce vitamin D, which is essential for strong bones. ① People who spend most of their time indoors often have low levels of this vitamin, especially during the winter months. ② Doctors recommend about fifteen minutes of sun exposure a few times a week. Even a short walk during the lunch break can provide a useful amount of sunlight. ③ However, too much exposure can damage the skin, so sunscreen is necessary for long periods outdoors. ④ Some foods, such as fish and eggs, also contain vitamin D and can help people who do not get much sun. ⑤ Sunglasses have become a popular fashion item, and many designers release new styles every season.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "화산토는 미네랄이 풍부하고 매우 비옥하다. ① 그래서 많은 농부가 분화의 위험에도 불구하고 화산 근처에 정착한다. ② 화산재에는 칼륨과 인 같은 영양분이 들어 있다. ③ 이 영양분은 작물이 튼튼하고 건강하게 자라도록 돕는다. ④ 그 결과 인도네시아 자바 같은 지역은 세계에서 가장 생산성이 높은 농지에 속한다. ⑤ 많은 관광객이 일출을 보고 사진을 찍으러 화산에 오르는 것을 즐긴다.",
-    "why": "글은 화산토의 비옥함과 농업을 말하는데 ⑤는 관광객의 화산 등반 이야기라 관계가 없습니다.",
+    "translation": "햇빛은 몸이 튼튼한 뼈에 필수적인 비타민 D를 만들도록 돕는다. ① 대부분의 시간을 실내에서 보내는 사람들은 특히 겨울철에 이 비타민 수치가 낮은 경우가 많다. ② 의사들은 일주일에 몇 번 약 15분 동안 햇볕을 쬘 것을 권한다. 점심시간의 짧은 산책만으로도 유용한 양의 햇빛을 받을 수 있다. ③ 그러나 지나친 노출은 피부를 손상시킬 수 있어서 야외에 오래 있을 때는 자외선 차단제가 필요하다. ④ 생선과 달걀 같은 일부 음식에도 비타민 D가 들어 있어 햇볕을 많이 쬐지 못하는 사람에게 도움이 될 수 있다. ⑤ 선글라스는 인기 있는 패션 아이템이 되었고 많은 디자이너가 매 시즌 새로운 스타일을 내놓는다.",
+    "why": "글의 중심은 햇빛과 비타민 D, 그리고 그 섭취 방법입니다. ⑤는 선글라스의 패션 유행에 관한 내용으로 글의 흐름과 관계가 없습니다.",
     "optionNotes": [
-      "화산토의 이점(농부의 정착)입니다.",
-      "화산토의 이점(영양분)입니다.",
-      "화산토의 이점(작물 성장)입니다.",
-      "화산토의 이점(생산성)입니다.",
-      "정답(무관). 관광객의 화산 등반 이야기입니다."
+      "실내에 있는 사람의 비타민 D 부족을 설명합니다.",
+      "햇볕을 쬐는 권장 시간을 설명합니다.",
+      "지나친 노출의 위험과 자외선 차단제를 설명합니다.",
+      "음식으로 비타민 D를 보충하는 방법을 설명합니다.",
+      "정답(무관). 선글라스의 패션 유행은 비타민 D와 관계가 없습니다."
     ],
-    "trap": "'volcanoes'가 반복되어 자연스럽다고 착각하기 쉽습니다.",
-    "tip": "주제(화산토와 농업)와 이어지지 않는 문장을 고르세요."
+    "trap": "⑤는 'sun'과 이어지는 선글라스를 다뤄 그럴듯하지만, 비타민 D와 건강이라는 주제에서 벗어난 패션 이야기입니다.",
+    "tip": "마지막 문장도 무관한 경우가 있습니다. 각 문장이 비타민 D 섭취라는 중심 주제를 뒷받침하는지 확인하세요."
   },
   {
     "id": "m3-16-36",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species.\n(A) Unfortunately, rising ocean temperatures are causing corals to expel the algae that live inside them. This turns them white and weak.\n(B) This remarkable diversity is possible because reefs provide food and shelter in many different forms. Some fish even live only in a single coral colony.\n(C) As a result, the animals that depend on the reefs also lose their homes and food sources.",
+    "passage": "A honeybee that finds a rich source of food must somehow tell the rest of the hive where it is.\n(A) In addition to direction, the length of the waggling part of the dance reveals the distance: the longer the run, the farther away the food. The other bees watch closely in the dark hive, feeling the movements with their antennae.\n(B) The scout returns to the hive and performs a \"waggle dance.\" The angle of its movement relative to the vertical wall of the honeycomb shows the direction of the flowers in relation to the sun.\n(C) Guided by both pieces of information, the workers fly straight to the flowers. Within minutes, dozens of bees are collecting nectar from the same place.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 1,
-    "translation": "산호초는 해저의 1퍼센트도 안 되는 면적을 차지하지만 모든 해양 생물종의 약 4분의 1을 부양한다. (B) 이 놀라운 다양성은 산호초가 먹이와 은신처를 여러 가지 형태로 제공하기 때문에 가능하다. 어떤 물고기는 산호 한 군체에서만 살기도 한다. (A) 안타깝게도 해양 온도 상승이 산호가 몸속에 사는 조류를 내보내게 한다. 이는 산호를 하얗고 약하게 만든다. (C) 그 결과 산호초에 의존하는 동물도 집과 먹이원을 잃는다.",
-    "why": "(B) 다양성의 이유 → (A) Unfortunately 위협 → (C) As a result 결과 순서입니다.",
+    "translation": "풍부한 먹이를 발견한 꿀벌은 어떻게든 그것이 어디에 있는지 벌집의 나머지 구성원에게 알려야 한다. (A) 방향에 더해 춤에서 몸을 흔드는 부분의 길이가 거리를 알려 준다. 흔드는 구간이 길수록 먹이는 더 멀리 있다. 다른 벌들은 어두운 벌집 안에서 더듬이로 움직임을 느끼며 주의 깊게 지켜본다. (B) 정찰벌은 벌집으로 돌아와 \"꼬리춤\"을 춘다. 벌집의 수직 벽에 대한 그 움직임의 각도는 해를 기준으로 한 꽃의 방향을 보여 준다. (C) 두 가지 정보의 안내를 받아 일벌들은 꽃으로 곧장 날아간다. 몇 분 안에 수십 마리의 벌이 같은 곳에서 꿀을 모으고 있다.",
+    "why": "(B)가 춤과 방향 정보를 소개하고, (A)의 'In addition to direction'이 거리 정보를 더하며, (C)의 'both pieces of information'이 두 정보를 종합합니다.",
     "optionNotes": [
-      "(A)의 위협이 다양성 설명 전에 올 수 없습니다.",
-      "정답. 다양성의 이유 → 위협 → 결과.",
-      "(C)의 'As a result'가 원인(A)보다 앞설 수 없습니다.",
-      "(C)의 'As a result'가 처음에 올 수 없습니다.",
-      "(C)의 'As a result'가 처음에 올 수 없습니다."
+      "(A)의 'In addition to direction'이 가리킬 방향 정보(B)가 앞에 없습니다.",
+      "정답. 춤과 방향(B) → 거리 정보 추가(A) → 두 정보를 이용한 이동(C).",
+      "(B)가 (A)보다 앞서도 (C)의 'both pieces of information'이 두 정보를 모두 받으려면 (A) 뒤에 와야 합니다.",
+      "(C)의 'both pieces of information'이 가리킬 정보가 앞에 나오지 않았습니다.",
+      "(C)가 먼저 오면 'both pieces of information'의 대상이 없습니다."
     ],
-    "trap": "(B)의 'This remarkable diversity'는 주어진 문장의 '4분의 1의 종'을 가리킵니다.",
-    "tip": "지시어(This)와 연결어(Unfortunately, As a result)의 위치를 확인하세요."
+    "trap": "(C)의 결과 장면이 자연스러워 보여 앞에 놓기 쉽습니다. 'both pieces'는 (B)와 (A)에서 나온 두 정보가 모두 제시된 뒤여야 합니다.",
+    "tip": "'In addition to ~'는 앞에서 이미 말한 정보가 있어야 하고, 'both'는 두 가지가 모두 제시된 뒤에 씁니다."
   },
   {
     "id": "m3-16-37",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Imagine an island where everyone speaks a language that no one outside it understands.\n(A) Today, however, mobile phones and the internet are connecting these communities to the wider world. Tourists and traders now arrive every week.\n(B) As a result, young people increasingly switch to major languages, and the island languages are at risk of disappearing.\n(C) In the past, such islands were isolated by the sea, and their languages developed independently for centuries. Visitors rarely arrived, so the islanders' customs remained unchanged.",
+    "passage": "When the first telephones appeared in the late nineteenth century, many people were afraid of them.\n(A) Gradually, however, these worries disappeared as people experienced the benefits. Businesses used telephones to receive orders faster, and families used them to speak with relatives in distant towns. Soon, even the newspapers that had once criticized the device began to print telephone numbers in their advertisements.\n(B) Within a few decades, the telephone had become so common that a home without one seemed strange. Today, we hardly think about it.\n(C) Some believed that the electric wires could carry diseases, and others worried that talking to a voice with no body was unnatural. Newspapers published long articles warning families to avoid the device.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 3,
-    "translation": "섬 밖의 누구도 이해하지 못하는 언어를 모두가 쓰는 섬을 상상해 보라. (C) 과거에 이런 섬은 바다로 고립되어 있었고 그 언어는 수 세기 동안 독립적으로 발달했다. 방문객이 드물어 섬 주민들의 관습은 변하지 않았다. (A) 그러나 오늘날 휴대전화와 인터넷은 이런 공동체를 더 넓은 세계와 연결하고 있다. 관광객과 상인이 이제 매주 도착한다. (B) 그 결과 젊은이들은 점점 주요 언어로 바꾸고 섬의 언어는 사라질 위기에 처해 있다.",
-    "why": "(C) 과거의 고립 → (A) However 오늘날의 연결 → (B) As a result 결과 순서입니다.",
+    "translation": "19세기 후반에 최초의 전화기가 등장했을 때 많은 사람은 그것을 두려워했다. (A) 그러나 사람들이 이점을 경험하면서 이런 걱정은 점차 사라졌다. 기업은 주문을 더 빨리 받으려고 전화를 썼고 가족은 먼 마을의 친척과 이야기하려고 전화를 썼다. 곧 한때 그 기기를 비판했던 신문들조차 광고에 전화번호를 싣기 시작했다. (B) 몇십 년 안에 전화는 너무 흔해져서 전화가 없는 집은 이상해 보였다. 오늘날 우리는 전화에 대해 거의 생각하지 않는다. (C) 어떤 사람들은 전선이 병을 옮길 수 있다고 믿었고, 다른 사람들은 몸 없는 목소리와 이야기하는 것이 부자연스럽다고 걱정했다. 신문은 가족에게 그 기기를 피하라고 경고하는 긴 기사를 실었다.",
+    "why": "(C)가 두려움의 구체적 이유를 설명하고, (A)의 'these worries'가 그 걱정이 사라지는 과정을 말하며, (B)의 'Today'가 현재의 모습을 설명합니다.",
     "optionNotes": [
-      "(A)의 'these communities'가 가리킬 대상이 앞에 없습니다.",
-      "(B)의 'As a result'가 원인 없이 처음에 올 수 없습니다.",
-      "(B)의 'As a result'가 원인 없이 처음에 올 수 없습니다.",
-      "정답. 과거 → 오늘날 → 결과.",
-      "(B)가 (A)보다 앞서면 원인(연결)이 나오기 전입니다."
+      "(A)의 'these worries'가 가리킬 걱정(C)이 앞에 구체적으로 나오지 않았습니다.",
+      "(B)의 'Today'가 앞에 오면 시간 순서가 거꾸로입니다.",
+      "(B)가 앞에 오면 시간 순서가 거꾸로이고 (C)의 걱정 설명이 뒤에 놓여 흐름이 어긋납니다.",
+      "정답. 두려움의 이유(C) → 걱정이 사라짐(A) → 오늘날의 모습(B).",
+      "(B)가 (A)보다 앞서면 'Today' 뒤에 'Gradually'가 와서 시간 순서가 어긋납니다."
     ],
-    "trap": "(A)의 'However'는 (C)의 고립과 대조됩니다.",
-    "tip": "In the past → Today, however → As a result의 흐름을 따라가세요."
+    "trap": "(A)는 첫 문장의 'afraid'를 바로 이어받는 것처럼 보입니다. 하지만 'these worries'는 (C)에서 말한 구체적인 걱정을 가리킵니다.",
+    "tip": "'these + 명사'가 가리키는 구체적 내용이 나온 문단을 먼저 찾고, 'Today'는 마지막에 놓으세요."
   },
   {
     "id": "m3-16-38",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nContrary to popular belief, the Great Wall of China cannot be seen from space with the naked eye.\n\n[글]\n( ① ) This myth has been repeated in textbooks for decades. ( ② ) In reality, the wall is only about six meters wide, which is too narrow to distinguish from such a great distance. ( ③ ) Astronauts have confirmed that cities and airports are much easier to spot. ( ④ ) Chinese astronaut Yang Liwei said that he could not see the wall during his 2003 mission. ( ⑤ ) Such misunderstandings show how easily a popular claim can spread without evidence.",
+    "passage": "[주어진 문장]\nMany people believe that goldfish have a memory of only three seconds.\n\n[글]\n( ① ) This popular idea is wrong, however, according to several experiments carried out in universities in different countries. ( ② ) In one test, goldfish learned to press a lever to receive food, and they still remembered the trick weeks later. ( ③ ) Other studies show that they can recognize their owners and respond to different sounds, and find their way through simple mazes. ( ④ ) Scientists suspect that the myth became popular because a tiny fish bowl looks so boring that a short memory seemed like a kindness. ( ⑤ ) In fact, fish are more intelligent than most people think, and some of them can even recognize human faces.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 널리 알려진 믿음과 달리 만리장성은 우주에서 맨눈으로 볼 수 없다. [글] 이 근거 없는 통념은 수십 년 동안 교과서에서 반복되어 왔다. 실제로 성벽의 너비는 약 6미터에 불과해 그렇게 먼 거리에서는 구별하기에 너무 좁다. 우주비행사들은 도시와 공항이 훨씬 찾아내기 쉽다고 확인했다. 중국인 우주비행사 양리웨이는 2003년 임무 중에 성벽을 볼 수 없었다고 말했다. 이런 오해는 널리 퍼진 주장이 근거 없이 얼마나 쉽게 퍼질 수 있는지 보여 준다.",
-    "why": "'This myth'가 가리킬 대상(만리장성이 우주에서 보인다는 믿음)을 먼저 말해야 하므로 ①에 들어갑니다.",
+    "translation": "[주어진 문장] 많은 사람은 금붕어의 기억이 3초밖에 되지 않는다고 믿는다. [글] ( ① ) 그러나 이 널리 퍼진 생각은 여러 나라의 대학에서 이루어진 여러 실험에 따르면 틀렸다. ( ② ) 한 실험에서 금붕어는 먹이를 받으려고 레버를 누르는 것을 배웠고 몇 주 뒤에도 그 요령을 기억했다. ( ③ ) 다른 연구들은 금붕어가 주인을 알아보고 서로 다른 소리에 반응하며 단순한 미로에서 길을 찾을 수 있음을 보여 준다. ( ④ ) 과학자들은 작은 어항이 너무 지루해 보여서 짧은 기억이 친절처럼 느껴졌기 때문에 이 속설이 퍼졌다고 추측한다. ( ⑤ ) 사실 물고기는 대부분의 사람이 생각하는 것보다 더 지능이 높으며, 일부는 사람 얼굴도 알아볼 수 있다.",
+    "why": "'This popular idea'가 가리키는 것은 주어진 문장의 '금붕어 기억이 3초'라는 믿음이므로, 글의 맨 앞인 ①에 와야 합니다.",
     "optionNotes": [
-      "정답. 'This myth'가 가리키는 통념을 먼저 소개합니다.",
-      "이미 'This myth'와 성벽의 폭 설명이 이어진 뒤라 어색합니다.",
-      "실제 확인 사례 도중이라 어색합니다.",
-      "우주비행사의 경험 도중이라 어색합니다.",
-      "결론 문장 앞이라 어색합니다."
+      "정답. 'This popular idea'가 주어진 문장의 믿음을 가리킵니다.",
+      "'This popular idea'가 가리킬 믿음이 아직 나오지 않은 채 반박이 먼저 오게 됩니다.",
+      "실험 결과 설명 사이에 믿음이 소개되면 흐름이 끊깁니다.",
+      "속설이 퍼진 이유를 말하기 직전에 믿음을 소개하면 앞의 증거 설명과 이어지지 않습니다.",
+      "결론 뒤에 믿음이 나오면 반박이 믿음보다 앞서게 됩니다."
     ],
-    "trap": "'In reality'가 있어서 ②로 착각하기 쉽지만 'This myth'의 대상이 먼저 나와야 합니다.",
-    "tip": "'This + 명사'로 시작하는 첫 문장 앞에는 그 대상이 먼저 나와야 합니다."
+    "trap": "주어진 문장이 속설을 소개하므로 ④(속설이 퍼진 이유) 앞이 자연스러워 보입니다. 하지만 ①의 'This popular idea'가 먼저 지시 대상을 요구합니다.",
+    "tip": "This/These + 명사로 시작하는 문장의 바로 앞에 그 대상이 제시되어야 합니다. 첫 문장이 그런 표현으로 시작하면 주어진 문장이 맨 앞에 옵니다."
   },
   {
     "id": "m3-16-39",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nHowever, this convenience comes at a cost.\n\n[글]\n( ① ) Online shopping lets us buy almost anything with a few clicks and have it delivered to our door. ( ② ) Packages must be shipped over long distances, producing large amounts of carbon dioxide. ( ③ ) In addition, the packaging materials, which are often thrown away immediately, create a huge amount of waste. ( ④ ) Consumers can reduce the impact by combining orders and choosing slower delivery options. ( ⑤ ) Small changes in our habits can make a big difference.",
+    "passage": "[주어진 문장]\nHowever, this convenience comes at a high price for the environment.\n\n[글]\n( ① ) Fast fashion allows shoppers to buy trendy clothes at very low prices, and new styles appear in stores every few weeks. ( ② ) Producing cheap clothes uses enormous amounts of water, and dyeing the fabric pollutes rivers near the factories, and transporting the finished clothes around the world adds even more emissions. ( ③ ) In addition, many items are worn only a few times before being thrown away, which creates mountains of textile waste, much of which ends up in landfills. ( ④ ) Consumers can help by buying fewer, better-made items and repairing clothes instead of discarding them. ( ⑤ ) Small changes in our habits can make a big difference.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 그러나 이 편리함에는 대가가 따른다. [글] 온라인 쇼핑은 클릭 몇 번으로 거의 모든 것을 사서 집 앞으로 배달받게 해 준다. 그러나 이 편리함에는 대가가 따른다. 소포는 먼 거리를 운송되어야 하므로 많은 양의 이산화탄소를 배출한다. 게다가 흔히 곧바로 버려지는 포장재는 막대한 쓰레기를 만든다. 소비자는 주문을 묶고 더 느린 배송을 선택해 영향을 줄일 수 있다. 습관의 작은 변화가 큰 차이를 만들 수 있다.",
-    "why": "'this convenience'가 가리키는 내용(편리함)이 ①에 나오고, 뒤에서 그 대가를 설명하므로 ②에 들어갑니다.",
+    "translation": "[주어진 문장] 그러나 이 편리함은 환경에 큰 대가를 치르게 한다. [글] ( ① ) 패스트 패션은 쇼핑객이 매우 싼 가격에 유행하는 옷을 살 수 있게 하고 새 스타일은 몇 주마다 매장에 나타난다. ( ② ) 값싼 옷을 생산하는 데는 엄청난 양의 물이 쓰이고 천을 염색하는 과정은 공장 근처의 강을 오염시키며, 완성된 옷을 전 세계로 운송하는 일은 배출량을 더 늘린다. ( ③ ) 게다가 많은 옷은 몇 번 입히고 버려져 엄청난 양의 섬유 쓰레기를 만들며 그중 상당수가 매립지로 간다. ( ④ ) 소비자는 더 적은 수의 잘 만든 옷을 사고 옷을 버리는 대신 수선함으로써 도울 수 있다. ( ⑤ ) 우리 습관의 작은 변화가 큰 차이를 만들 수 있다.",
+    "why": "'this convenience'는 ①의 싼 가격과 잦은 신상품을 가리키고, 'However' 뒤에 환경적 대가(②)가 이어지므로 ②에 와야 합니다.",
     "optionNotes": [
-      "'this convenience'가 가리킬 대상이 아직 없습니다.",
-      "정답. 편리함 뒤에 'However ~ cost'가 이어집니다.",
-      "이미 대가(배출)를 설명한 뒤라 어색합니다.",
-      "해결책 제시 도중이라 어색합니다.",
-      "결론 직전이라 어색합니다."
+      "'this convenience'가 가리킬 대상이 아직 나오지 않았습니다.",
+      "정답. ①의 편리함 뒤에 'However ~ high price'가 오고 ②에서 구체적 대가가 이어집니다.",
+      "물과 오염을 다룬 ② 뒤에 'this convenience'가 오면 지시 대상이 어긋나고 'In addition'의 흐름도 끊깁니다.",
+      "대책을 말하는 부분에 환경 대가 문장이 끼어들어 흐름이 끊깁니다.",
+      "마무리 문장 앞에 오면 편리함을 가리킬 앞 문장이 가깝지 않습니다."
     ],
-    "trap": "'However'가 있어 대조되는 내용이 바로 앞에 필요합니다.",
-    "tip": "'However, this + 명사'는 바로 앞의 장점을 받아 단점을 이끕니다."
+    "trap": "'However'는 앞의 긍정적 내용을 뒤집습니다. ②는 문제점을 이미 다루고 있어 'this convenience' 뒤에 와야 합니다.",
+    "tip": "'this + 명사'가 가리키는 장점이 나온 직후이면서 뒤 문장이 그 단점을 구체화하는 곳을 찾으세요."
   },
   {
     "id": "m3-16-40",
     "level": "m3",
     "set": "mock-16",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In an experiment, students took a memory test in a room filled with the scent of rosemary. Another group took the same test in a room without any scent. Both groups were given the same list of fifty words to memorize. Their ages and grades were similar. The students in the rosemary room remembered about 15 percent more words. The researchers suggest that certain smells can stimulate the brain and help it recall information.\n\n▶ A certain (A) can (B) memory performance.",
+    "passage": "Researchers studied patients who had undergone the same type of surgery in a hospital. Some of the patients were placed in rooms with windows overlooking a small garden of trees, while others stayed in similar rooms whose windows faced a brick wall. The age, health, and medical treatment of the two groups were similar. Patients with the tree view left the hospital about a day earlier on average, needed fewer painkillers, and received fewer negative comments in the nurses' notes. The researchers suggested that looking at nature helps people relax and lowers stress, which in turn supports the body's ability to heal. Hospitals in several countries have since added gardens and large windows to their new buildings.\n\n▶ Seeing (A) from a hospital bed can (B) the recovery of patients.",
     "options": [
-      "(A) scent — (B) enhance",
-      "(A) background noise — (B) damage",
-      "(A) color — (B) delay",
-      "(A) taste — (B) block",
-      "(A) light — (B) ignore"
+      "(A) nature — (B) speed up",
+      "(A) walls — (B) improve",
+      "(A) crowds — (B) delay",
+      "(A) trees — (B) slow down",
+      "(A) light — (B) hide"
     ],
     "answer": 0,
-    "translation": "한 실험에서 학생들은 로즈메리 향이 가득한 방에서 기억력 시험을 치렀다. 다른 집단은 향이 없는 방에서 같은 시험을 치렀다. 두 집단은 같은 50개의 낱말 목록을 외우게 되었다. 연령과 성적은 비슷했다. 로즈메리 방의 학생들은 약 15퍼센트 더 많은 낱말을 기억했다. 연구자들은 특정한 냄새가 뇌를 자극하고 정보를 떠올리도록 도울 수 있다고 시사한다. ▶ 특정한 향은 기억력을 향상시킬 수 있다.",
-    "why": "향이 있는 방의 학생들이 더 많이 기억했으므로 (A)는 scent, (B)는 enhance입니다.",
+    "translation": "연구자들은 병원에서 같은 종류의 수술을 받은 환자들을 연구했다. 일부 환자는 작은 나무 정원이 내려다보이는 창이 있는 방에 배정되었고, 다른 환자들은 창이 벽돌 벽을 향한 비슷한 방에 머물렀다. 두 집단의 나이, 건강, 의료 처치는 비슷했다. 나무가 보이는 환자들은 평균적으로 약 하루 일찍 퇴원했고, 진통제가 덜 필요했으며, 간호사 기록에 부정적인 언급이 더 적었다. 연구자들은 자연을 바라보는 것이 사람들이 긴장을 풀고 스트레스를 낮추도록 도우며 이는 다시 몸의 치유 능력을 뒷받침한다고 시사했다. 이후 여러 나라의 병원은 새 건물에 정원과 큰 창을 추가했다. ▶ 병원 침대에서 자연을 보는 것은 환자의 회복을 앞당길 수 있다.",
+    "why": "나무가 보이는 방의 환자들이 더 일찍 퇴원했으므로, 자연을 보는 것은 회복을 앞당깁니다. (A)는 nature, (B)는 speed up이 알맞습니다.",
     "optionNotes": [
-      "정답. 특정한 향은 기억력을 향상시킵니다.",
-      "background noise와 damage는 글에 나오지 않습니다.",
-      "color와 delay는 글에 나오지 않습니다.",
-      "taste와 block은 글에 나오지 않습니다.",
-      "light와 ignore는 글에 나오지 않습니다."
+      "정답. 자연을 보는 것이 환자의 회복을 앞당깁니다.",
+      "walls는 대조 집단의 조건이며 회복을 개선하지 않습니다.",
+      "crowds와 delay는 글과 관련이 없습니다.",
+      "trees는 맞지만 slow down은 글과 반대입니다.",
+      "light와 hide는 글과 관련이 없습니다."
     ],
-    "trap": "(A)와 (B) 모두 글의 결과와 맞아야 합니다.",
-    "tip": "요약문은 실험 조건(scent)과 결과(more words)를 짝지어 찾으세요."
+    "trap": "④는 (A)가 맞아 보이지만 (B)가 반대입니다. 두 칸을 모두 대조해야 합니다. 요약문은 일반화된 표현(trees → nature)을 씁니다.",
+    "tip": "요약문의 (A)는 조건의 일반화(tree view → nature), (B)는 결과(earlier discharge → speed up recovery)에 대응시키세요."
   }
 ]
