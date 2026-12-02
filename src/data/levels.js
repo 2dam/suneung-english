@@ -28,6 +28,8 @@ export const LEVELS = [
     mockCount: 30,
     spec: {
       a: { readingWords: [35, 95], scriptWords: 75, avgSentence: 12, maxSentence: 18 },
+      // a2: A코스 난이도 개정판(문항에 rev: 2). B코스(b2)보다 한 단계 아래이되 지문 길이·오답 정교함을 높여 변별력을 키운다.
+      a2: { readingWords: [65, 115], minByType: { purpose: 55, mood: 65, claim: 60 }, longWords: { g41: [130, 180], g43: [170, 240] }, scriptWords: 75, avgSentence: 14, maxSentence: 24 },
       b: { readingWords: [60, 130], scriptWords: 100, avgSentence: 15, maxSentence: 22 },
     },
   },
@@ -40,6 +42,7 @@ export const LEVELS = [
     mockCount: 30,
     spec: {
       a: { readingWords: [55, 125], scriptWords: 100, avgSentence: 15, maxSentence: 21 },
+      a2: { readingWords: [90, 150], minByType: { purpose: 75, mood: 85, claim: 80 }, longWords: { g41: [170, 225], g43: [230, 300] }, scriptWords: 100, avgSentence: 18, maxSentence: 30 },
       // B코스 중2 = EBS 「중학 수능특강 영어 유형+실전」(중3용) 수준
       b: { readingWords: [90, 165], scriptWords: 130, avgSentence: 18, maxSentence: 26 },
       // b2: 지문 길이를 실제 수능 문제지(영어영역_문제지.pdf)에서 측정한 값에 맞춘 개정판(문항에 rev: 2가 있는 회차).
@@ -56,6 +59,7 @@ export const LEVELS = [
     mockCount: 40,
     spec: {
       a: { readingWords: [75, 160], scriptWords: 125, avgSentence: 17, maxSentence: 26 },
+      a2: { readingWords: [110, 175], minByType: { purpose: 90, mood: 100, claim: 95 }, longWords: { g41: [200, 260], g43: [270, 340] }, scriptWords: 125, avgSentence: 21, maxSentence: 34 },
       // B코스 중3 = EBS 고1·고2 1학기 교재(수능특강 계열 입문~학력평가) 수준
       b: { readingWords: [120, 200], scriptWords: 160, avgSentence: 21, maxSentence: 32 },
       b2: { readingWords: [150, 230], minByType: { purpose: 110, mood: 125, claim: 115 }, longWords: { g41: [250, 310], g43: [330, 410] }, scriptWords: 160, avgSentence: 28, maxSentence: 44 },

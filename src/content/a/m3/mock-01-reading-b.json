@@ -3,10 +3,11 @@
     "id": "m3-01-29",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "The Great Wall of China is {1|one} of the most famous structures in the world. It {2|was built} over many centuries to protect the country from enemies. Some parts of the wall {3|have been damaged} by weather and tourists. To protect the wall, the government has made rules {4|that prohibits} visitors from climbing on certain sections. Today, people around the world visit the wall to learn about the history {5|behind it}.",
+    "passage": "Honeybees {1|communicate} with one another through a special movement known as the waggle dance. When a worker bee finds a rich patch of flowers, she returns to the hive and dances in a figure-eight pattern. Other bees watch the dancer in the dark hive and then fly to the spot. The angle of her dance, together with the length of each waggle, {2|tells} them where the flowers are and how far away they lie. Researchers {3|who have studied} the dance for decades regard it as one of the most complex forms of communication among animals, {4|what} allows a hive to collect food efficiently. Without this system, each bee would have to search for flowers {5|by herself}, and the hive would waste time and energy.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "만리장성은 세계에서 가장 유명한 건축물 중 하나이다. 그것은 적으로부터 나라를 보호하기 위해 여러 세기에 걸쳐 지어졌다. 성벽의 일부는 날씨와 관광객에 의해 손상되어 왔다. 성벽을 보호하기 위해 정부는 방문객이 특정 구간에 오르는 것을 금지하는 규칙을 만들었다. 오늘날 전 세계 사람들은 그 뒤에 있는 역사를 배우려고 성벽을 방문한다.",
-    "why": "관계대명사 that의 선행사는 복수인 rules이므로 동사는 prohibits가 아니라 prohibit이어야 합니다.",
+    "translation": "꿀벌은 8자 춤(꼬리 흔들기 춤)이라고 알려진 특별한 움직임을 통해 서로 의사소통한다. 일벌이 꽃이 풍부한 곳을 발견하면 벌집으로 돌아와 8자 모양으로 춤을 춘다. 다른 벌들은 어두운 벌집 안에서 춤추는 벌을 유심히 보고 곧장 그 장소로 날아간다. 춤의 각도와 각 흔들기의 길이가 함께 꽃이 어디에 있고 얼마나 멀리 있는지를 알려 준다. 수십 년간 이 춤을 연구해 온 연구자들은 그것을 동물들 사이에서 가장 복잡한 의사소통 형태 중 하나로 여기며, 이는 벌집이 먹이를 효율적으로 모으게 해 준다. 이 체계가 없다면 각각의 벌은 혼자 힘으로 꽃을 찾아야 하고, 벌집은 많은 시간과 에너지를 낭비하게 될 것이다.",
+    "why": "④의 what은 앞에 선행사(앞 절 전체)가 있고 콤마(,) 뒤에서 덧붙여 설명하는 자리이므로 which가 되어야 합니다. what은 선행사를 포함하는 관계대명사라 이 자리에 쓸 수 없습니다.",
     "optionNotes": [
-      "'one of the most + 복수 명사' 구문에서 one은 맞습니다.",
-      "'만들어졌다'는 수동태이므로 was built가 맞습니다.",
-      "주어 parts(복수)에 맞는 현재완료 수동태 have been damaged입니다.",
-      "정답(틀린 것). 선행사 rules가 복수이므로 prohibit이어야 합니다.",
-      "'the history behind it'은 '그 뒤에 있는 역사'로 맞습니다."
+      "주어 Honeybees가 복수이므로 communicate가 맞습니다.",
+      "주어는 The angle(단수)이고 together with ~는 삽입구이므로 단수 동사 tells가 맞습니다.",
+      "선행사 Researchers(복수)를 꾸미는 관계대명사절이므로 who have studied가 맞습니다.",
+      "정답(틀린 것). 콤마 뒤에서 앞 절 전체를 받으므로 what이 아니라 which여야 합니다.",
+      "주어 each bee를 다시 가리키는 재귀대명사이므로 by herself(혼자 힘으로)가 맞습니다."
     ],
-    "trap": "동사 바로 앞의 단수 명사 'rules'가 아니라 'rules that prohibit'에서 선행사의 수를 확인해야 합니다. 형태가 비슷해 보여 놓치기 쉽습니다.",
-    "tip": "관계대명사절의 동사는 선행사에 수를 일치시킵니다. 선행사를 먼저 찾으세요."
+    "trap": "②는 바로 앞의 each waggle이나 together with 구 때문에 복수 동사가 필요해 보이지만, 진짜 주어는 단수인 The angle입니다.",
+    "tip": "어법 문제는 삽입구(together with ~)를 걷어 내고 진짜 주어를 찾으며, 콤마 뒤 which와 what을 구별하세요."
   },
   {
     "id": "m3-01-30",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Today, young people are {1|exposed} to a huge amount of information online. Although the internet provides {2|limited} access to knowledge, it is also hard to tell which sources are reliable. Therefore, it is {3|important} to check who wrote the information and when it was published. Comparing several sources can also {4|reduce} the risk of believing false news. In short, we need to develop a critical {5|attitude} toward what we read.",
+    "passage": "In a famous experiment, shoppers were offered either six or twenty-four flavors of jam. The larger display attracted more attention, but far fewer people actually bought a jar. Psychologists explain that too many options can {1|overwhelm} the mind: comparing every detail takes effort, so people often give up. Even those who do choose tend to feel {2|confident} afterward, wondering whether another flavor would have been better. The lesson is that freedom of choice is {3|valuable} only up to a point. Wise companies therefore {4|limit} the number of products they display, and wise consumers decide on their standards before they enter the shop, which makes decisions {5|easier}. In short, more choice does not always bring more happiness.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "오늘날 젊은 사람들은 온라인에서 엄청난 양의 정보에 노출된다. 인터넷은 지식에 대한 쉬운 접근을 제공하지만, 어떤 출처가 믿을 만한지 구별하기도 어렵다. 따라서 누가 그 정보를 썼고 언제 게시되었는지 확인하는 것이 중요하다. 여러 출처를 비교하면 가짜 뉴스를 믿을 위험도 줄일 수 있다. 요컨대 우리는 읽는 것에 대해 비판적인 태도를 길러야 한다.",
-    "why": "Although로 이어져 '출처를 구별하기 어렵다'는 단점과 대비되려면 인터넷이 지식에 대한 '쉬운(easy/wide)' 접근을 제공한다는 내용이어야 합니다. limited(제한된)는 부적절합니다.",
+    "translation": "유명한 실험에서 쇼핑객들에게 잼을 여섯 가지 또는 스물네 가지 맛으로 제시했다. 더 큰 진열대가 더 많은 관심을 끌었지만, 실제로 잼을 산 사람은 훨씬 적었다. 심리학자들은 선택지가 너무 많으면 마음이 압도될 수 있다고 설명한다. 모든 세부 사항을 비교하는 데는 노력이 들어서 사람들이 흔히 포기하기 때문이다. 선택을 한 사람들조차 다른 맛이 더 좋았을지 궁금해하며 선택 뒤에 불안해하는 경향이 있다. 교훈은 선택의 자유가 어느 정도까지만 가치 있다는 것이다. 그래서 현명한 회사는 진열하는 제품의 수를 제한하고, 현명한 소비자는 가게에 들어가기 전에 기준을 정해 결정을 더 쉽게 만든다. 요컨대 선택이 많다고 해서 늘 더 큰 행복이 따르는 것은 아니다.",
+    "why": "'wondering whether another flavor would have been better'는 선택 뒤에 미련과 불안이 남는다는 뜻이므로, ②에는 confident가 아니라 uneasy(불안한) 같은 말이 와야 합니다.",
     "optionNotes": [
-      "많은 정보에 노출된다는 의미로 exposed가 적절합니다.",
-      "정답(부적절). Although 뒤의 단점과 대비되려면 easy/wide가 와야 합니다.",
-      "확인하는 것이 중요하다는 의미로 important가 적절합니다.",
-      "위험을 줄인다는 의미로 reduce가 적절합니다.",
-      "비판적인 태도라는 의미로 attitude가 적절합니다."
+      "선택지가 너무 많아 마음이 압도된다는 뜻이므로 overwhelm이 적절합니다.",
+      "정답(부적절). 다른 맛을 궁금해하며 미련이 남는다는 흐름이므로 confident(자신 있는)가 아니라 uneasy가 와야 합니다.",
+      "선택의 자유가 '어느 정도까지만' 가치 있다는 흐름에 valuable이 적절합니다.",
+      "진열 제품의 수를 줄인다는 흐름이므로 limit이 적절합니다.",
+      "기준을 미리 정하면 결정이 쉬워진다는 흐름이므로 easier가 적절합니다."
     ],
-    "trap": "'Although ~, ...' 구조에서 앞과 뒤의 방향이 반대인지 확인해야 합니다. limited는 뒤 문장과 같은 부정적인 방향이라 어색합니다.",
-    "tip": "Although/while 같은 양보 접속사는 앞뒤 절의 의미가 대조되는지 확인하세요."
+    "trap": "②의 confident는 단어 자체는 긍정적이어서 눈에 띄지 않지만, 바로 뒤의 'wondering whether ...'와 모순됩니다.",
+    "tip": "어휘 문제는 밑줄 낱말의 뜻을 바로 뒤 분사구문·접속어와 짝지어, 감정의 방향(긍정/부정)이 이어지는지 확인하세요."
   },
   {
     "id": "m3-01-31",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In the early 20th century, factory workers in many countries worked more than ten hours a day. As a result, they had little time for family or rest. Then, one company decided to try something new: it shortened the workday to eight hours. Surprisingly, production did not fall. The workers were less tired, made fewer mistakes, and worked more carefully. Other companies soon followed, and many of them reported similar results. This example shows that working longer does not necessarily mean __________.",
+    "passage": "Many students believe that the more time they are given for an assignment, the better their results will be. Studies of work habits suggest, however, that the opposite is often true. When a task has a generous deadline, people tend to start slowly, check messages, and spend hours on minor details. When the same task has a short deadline, they decide quickly what matters most and ignore distractions. In one office experiment, a team that was given only half a day to prepare a report produced a document that readers rated as clearer than that of a team given two full days. Time, it seems, behaves like a container: work expands to fill whatever space it is offered. Therefore, setting a reasonable limit for yourself can lead to __________.",
     "options": [
-      "working together with more colleagues",
-      "working safely under strict rules",
-      "working quietly without any complaints",
-      "working earlier than other companies",
-      "working more productively than before"
+      "more careless mistakes under pressure",
+      "longer and more detailed reports",
+      "greater stress than a free schedule",
+      "better results from a larger team",
+      "sharper focus and more efficient work"
     ],
     "answer": 4,
-    "translation": "20세기 초 많은 나라의 공장 노동자들은 하루에 열 시간 넘게 일했다. 그 결과 가족이나 휴식을 위한 시간이 거의 없었다. 그러다 한 회사가 새로운 시도를 하기로 했다. 노동 시간을 여덟 시간으로 줄인 것이다. 놀랍게도 생산량은 줄지 않았다. 노동자들은 덜 피곤했고, 실수를 덜 했으며, 더 신중하게 일했다. 다른 회사들도 곧 그 뒤를 따랐고 많은 회사가 비슷한 결과를 보고했다. 이 예는 오래 일하는 것이 반드시 더 생산적으로 일하는 것을 뜻하지는 않는다는 것을 보여 준다.",
-    "why": "근무 시간을 줄여도 생산량이 줄지 않았으므로, 오래 일하는 것이 반드시 더 생산적인 것은 아니라는 결론입니다.",
+    "translation": "많은 학생은 과제에 시간을 더 많이 받을수록 결과가 더 좋을 것이라고 믿는다. 그러나 업무 습관에 관한 연구들은 그 반대가 흔히 사실임을 시사한다. 과제에 여유로운 기한이 주어지면 사람들은 천천히 시작하고, 메시지를 확인하고, 사소한 세부 사항에 몇 시간을 쓰는 경향이 있다. 같은 과제에 짧은 기한이 주어지면 그들은 무엇이 가장 중요한지 빠르게 정하고 방해 요소를 무시한다. 한 사무실 실험에서, 보고서를 준비할 시간으로 반나절만 받은 팀이 만든 문서가 이틀을 꼬박 받은 팀의 문서보다 독자들에게 더 명확하다고 평가받았다. 시간은 그릇처럼 작용하는 듯하다. 일은 주어진 공간만큼 늘어난다. 따라서 스스로에게 합리적인 제한을 두는 것은 더 날카로운 집중과 더 효율적인 작업으로 이어질 수 있다.",
+    "why": "짧은 기한을 준 팀의 보고서가 더 명확했고, 일은 주어진 시간만큼 늘어난다는 설명이 나옵니다. 따라서 시간 제한은 집중과 효율을 높인다는 결론이 빈칸에 알맞습니다.",
     "optionNotes": [
-      "함께 일하는 동료 수는 글의 내용과 상관이 없습니다.",
-      "안전은 언급되지 않았습니다.",
-      "불평 없이 일하는 것은 언급되지 않았습니다.",
-      "일찍 시작하는 것은 언급되지 않았습니다.",
-      "정답. 생산량이 줄지 않았다는 사례의 일반화입니다."
+      "짧은 기한 쪽의 결과물이 오히려 더 명확하다고 평가받았으므로 부주의한 실수가 늘어난다는 내용은 맞지 않습니다.",
+      "실험에서 짧은 시간의 보고서가 더 길거나 상세하다는 내용은 없고, 더 명확하다고 했습니다.",
+      "스트레스를 비교하는 내용은 글에 나오지 않습니다.",
+      "팀의 규모는 실험의 변수가 아니었습니다.",
+      "정답. 제한된 시간이 중요한 것에 집중하게 해 효율을 높인다는 결론입니다."
     ],
-    "trap": "'made fewer mistakes' 때문에 ②(safely)를 고르기 쉽습니다. 일반화된 결론은 생산성(production)입니다.",
-    "tip": "빈칸이 'This example shows that ~'로 시작하는 문장이면, 앞의 사례(production did not fall)를 일반화하세요."
+    "trap": "①은 '짧은 기한 = 압박 = 실수'라는 상식에 끌리기 쉬운 오답이지만, 글의 실험 결과는 반대입니다.",
+    "tip": "빈칸이 Therefore로 시작하는 결론에 있으면, 앞에 나온 실험 결과(rated as clearer)를 일반화한 선택지를 고르세요."
   },
   {
     "id": "m3-01-32",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "When you learn a new skill, it is natural to compare your progress with others. However, comparison can be misleading because everyone starts from a different point and moves at a different speed. A student who has played the piano for five years should not be compared with a beginner. Such comparisons often make beginners feel discouraged. A more meaningful standard is __________. By looking at how much you have improved since last month, you can see your own growth clearly.",
+    "passage": "A map that showed every tree, every crack in the road, and every parked car would be perfectly accurate and completely useless. The mapmaker's skill lies in deciding what to leave out. A subway map, for example, ignores real distances and curves, showing only the order of stations and the lines that connect them. Travelers do not mind, because what they need is a simple guide for decisions, not a copy of the city. The same is true of scientific models and even of our everyday memories: they are valuable not because they record everything but because they highlight what matters. In other words, a good map is useful precisely because it __________.",
     "options": [
-      "how well you did in your own past",
-      "what your classmates are able to do",
-      "how your friends are feeling today",
-      "what famous experts have achieved",
-      "how difficult the whole task seems"
+      "leaves out most of the details of reality",
+      "shows the real distance between every place",
+      "is drawn by people who have visited the place",
+      "is updated every day to match the changes",
+      "copies the world as closely as possible"
     ],
     "answer": 0,
-    "translation": "새로운 기술을 배울 때 자신의 발전을 다른 사람과 비교하는 것은 자연스럽다. 그러나 비교는 오해를 불러일으킬 수 있는데, 모두가 서로 다른 지점에서 출발해 다른 속도로 나아가기 때문이다. 피아노를 5년 동안 친 학생을 초보자와 비교해서는 안 된다. 그런 비교는 종종 초보자를 낙담하게 만든다. 더 의미 있는 기준은 자신의 과거 수행이다. 지난달 이후로 얼마나 나아졌는지 살펴보면 자신의 성장을 분명히 볼 수 있다.",
-    "why": "마지막 문장에서 '지난달 이후로 얼마나 나아졌는지'를 본다고 했으므로 기준은 자신의 과거 수행입니다.",
+    "translation": "모든 나무와 도로의 모든 균열, 주차된 모든 자동차를 보여 주는 지도는 완벽하게 정확하겠지만 전혀 쓸모가 없을 것이다. 지도 제작자의 솜씨는 무엇을 뺄지 정하는 데 있다. 예를 들어 지하철 노선도는 실제 거리와 곡선을 무시하고, 역의 순서와 그것들을 잇는 노선만 보여 준다. 여행자들은 개의치 않는데, 그들에게 필요한 것은 도시의 복사본이 아니라 결정을 위한 단순한 안내이기 때문이다. 과학적 모형과 심지어 우리의 일상적인 기억도 마찬가지다. 그것들은 모든 것을 기록하기 때문이 아니라 중요한 것을 부각하기 때문에 가치가 있다. 다시 말해, 좋은 지도가 유용한 것은 바로 현실의 세부 사항 대부분을 빼기 때문이다.",
+    "why": "'The mapmaker's skill lies in deciding what to leave out.'과 지하철 노선도의 예가 빈칸의 근거입니다. 좋은 지도는 현실의 세부 사항 대부분을 생략하기 때문에 유용합니다.",
     "optionNotes": [
-      "정답. 자신의 과거와 비교하는 기준입니다.",
-      "다른 사람과의 비교이므로 글이 비판하는 기준입니다.",
-      "친구들의 기분은 글과 상관이 없습니다.",
-      "전문가와의 비교도 다른 사람과의 비교입니다.",
-      "과제의 난이도는 언급되지 않았습니다."
+      "정답. 세부 사항을 생략하는 것이 지도의 유용성이라는 글의 요점입니다.",
+      "지하철 노선도는 실제 거리를 무시합니다(ignores real distances).",
+      "지도를 그린 사람이 직접 가 보았는지는 언급되지 않았습니다.",
+      "지도를 매일 갱신해야 한다는 내용은 없습니다.",
+      "현실을 그대로 베낀 지도는 완벽히 정확하지만 쓸모없다고 했으므로 글과 반대입니다."
     ],
-    "trap": "②는 'compare ... with others'의 반복이라 글이 부정하는 방향입니다.",
-    "tip": "빈칸 바로 뒤의 'By looking at ~' 문장은 빈칸의 구체적인 설명입니다. 이를 먼저 읽으세요."
+    "trap": "⑤는 '정확한 지도가 좋은 지도'라는 상식에 맞아 보이지만, 첫 문장이 이를 정면으로 부정합니다.",
+    "tip": "In other words 뒤의 빈칸은 앞 문장들의 요약이므로, 첫 문장의 역설(accurate but useless)을 이용해 반대 방향의 선택지를 지우세요."
   },
   {
     "id": "m3-01-33",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A common myth says that people use only ten percent of their brains. In reality, brain scans show that nearly every part of the brain is active over the course of a day. Even when we sleep, many regions continue to work. Some parts may be more active than others depending on the task, but no part is completely unused. In fact, damage to even a small area of the brain can cause serious problems. Therefore, the idea that most of our brain is idle is __________.",
+    "passage": "Teachers often praise children by saying, \"You're so smart!\" It seems harmless, even kind, and parents at home repeat the phrase whenever a child brings back a good grade. But researchers have found that children who are praised for their intelligence tend to avoid difficult tasks, because failing would suggest that they are not smart after all. In contrast, children praised for their hard work are more willing to try challenging problems and to keep going after mistakes. They understand that ability is not fixed but grows with effort. Over time, this difference shapes how children see themselves and how much risk they are willing to take. For this reason, the most helpful praise is one that points to __________, since that is something children can control.",
     "options": [
-      "scientifically proven by many recent studies",
-      "widely accepted among brain experts",
-      "nothing more than a popular myth",
-      "the result of new research on the brain",
-      "true only for people who are sleeping"
+      "the natural talent that a child was born with",
+      "the final score compared with those of other classmates",
+      "the effort and strategies behind the result",
+      "the speed at which the task was finally completed",
+      "the approval of parents and teachers"
     ],
     "answer": 2,
-    "translation": "흔한 통념은 사람이 뇌의 10퍼센트만 사용한다고 말한다. 사실 뇌 스캔은 하루 동안 뇌의 거의 모든 부분이 활동한다는 것을 보여 준다. 잠을 잘 때도 많은 영역이 계속 일한다. 과제에 따라 어떤 부분은 다른 부분보다 더 활동적일 수 있지만, 완전히 쓰이지 않는 부분은 없다. 사실 뇌의 작은 부분만 손상되어도 심각한 문제가 생길 수 있다. 따라서 우리 뇌의 대부분이 놀고 있다는 생각은 통념에 불과하다.",
-    "why": "첫 문장에서 '흔한 통념(myth)'이라고 소개했고, 뇌 전체가 활동한다는 근거로 반박했으므로 빈칸에는 '통념에 불과하다'가 알맞습니다.",
+    "translation": "교사들은 흔히 '너 정말 똑똑하구나!'라고 말하며 아이들을 칭찬한다. 해롭지 않아 보이고, 심지어 친절해 보이며, 집에서도 부모들이 아이가 좋은 성적을 가져올 때마다 같은 말을 되풀이한다. 그러나 연구자들은 지능을 칭찬받은 아이들이 어려운 과제를 피하는 경향이 있음을 발견했다. 실패하면 결국 자신이 똑똑하지 않다는 뜻이 될 것이기 때문이다. 반면 노력을 칭찬받은 아이들은 도전적인 문제를 더 기꺼이 시도하고 실수한 뒤에도 계속해 나간다. 그들은 능력이 고정된 것이 아니라 노력과 함께 자란다는 것을 이해한다. 시간이 지나면 이 차이는 아이들이 자신을 어떻게 보는지, 얼마나 위험을 감수하려 하는지를 좌우한다. 이런 이유로 가장 도움이 되는 칭찬은 결과 뒤에 있는 노력과 방법을 짚어 주는 칭찬이며, 그것은 아이들이 스스로 통제할 수 있는 것이기 때문이다.",
+    "why": "노력을 칭찬받은 아이들이 도전을 피하지 않는다는 비교와 'something children can control'이라는 단서로, 결과 뒤의 노력과 방법을 칭찬하는 것이 빈칸에 알맞습니다.",
     "optionNotes": [
-      "과학적으로 입증되었다는 내용은 글과 반대입니다.",
-      "전문가들이 널리 받아들였다는 내용은 글과 반대입니다.",
-      "정답. 글이 시작부터 myth라고 불렀습니다.",
-      "새로운 연구의 결과가 아니라 오래된 통념을 반박한 것입니다.",
-      "잠자는 사람에게만 해당한다는 내용은 없습니다."
+      "타고난 재능을 칭찬하는 것은 아이를 어려운 과제에서 멀어지게 하는 칭찬입니다.",
+      "급우들과 비교한 점수는 글에서 다루지 않았고, 통제할 수 있는 것도 아닙니다.",
+      "정답. 노력과 방법은 아이가 스스로 통제할 수 있는 것입니다.",
+      "과제를 끝낸 속도는 언급되지 않았습니다.",
+      "부모와 교사의 인정은 아이가 통제할 수 없는 외부의 평가여서 'something children can control'과 어긋납니다."
     ],
-    "trap": "'Even when we sleep'를 보고 ⑤를 고르기 쉽지만, 글은 잠잘 때도 뇌가 활동한다고 말합니다.",
-    "tip": "글의 처음과 끝이 수미상관일 때, 첫 문장의 핵심어(myth)가 빈칸에 반복되는 경우가 많습니다."
+    "trap": "①은 'smart'를 가리키는 표현의 변형이라 글이 비판하는 칭찬과 같습니다. 빈칸은 그와 반대되는 칭찬이 들어갑니다.",
+    "tip": "빈칸 뒤의 since 절(통제할 수 있는 것)은 정답의 성질을 알려 주는 단서입니다. 각 선택지에 그 성질이 맞는지 대입하세요."
   },
   {
     "id": "m3-01-34",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Some animals, such as chameleons, change their skin color to match their surroundings. This helps them hide from predators. Their skin contains special cells that reflect different colors of light, so they can change quickly. Interestingly, however, the main reason for color change in many chameleons is not camouflage. Scientists have found that they often change color to __________. A bright, colorful display can warn rivals to stay away or attract a partner, while dull colors show that they are calm.",
+    "passage": "In the past, a person who wanted to learn about a distant country had to travel to a library and wait for a book. Information was hard to find, so owning it was valuable. Today the situation has reversed. A single search brings thousands of articles in less than a second, and new posts appear faster than anyone can read them. When information is this plentiful, its value drops, and something else becomes scarce: the time and focus needed to understand it. Companies that sell advertising have noticed this, and they compete fiercely for what economists call the \"attention economy.\" In such a world, the truly scarce resource is not information itself but __________.",
     "options": [
-      "save energy in cold weather",
-      "communicate with other chameleons",
-      "find their food more easily",
-      "protect the eggs from enemies",
-      "cool down their body in the heat"
+      "the technology that delivers it so quickly to everyone",
+      "the human attention required to use it well",
+      "the money needed to buy new books",
+      "the skill of writing clear articles",
+      "the places where it can be stored"
     ],
     "answer": 1,
-    "translation": "카멜레온 같은 일부 동물은 주변 환경에 맞춰 피부색을 바꾼다. 이것은 포식자로부터 숨는 데 도움이 된다. 그들의 피부에는 서로 다른 색의 빛을 반사하는 특별한 세포가 있어서 빠르게 색을 바꿀 수 있다. 그러나 흥미롭게도 많은 카멜레온에게 색이 변하는 주된 이유는 위장이 아니다. 과학자들은 그들이 종종 다른 카멜레온과 의사소통하기 위해 색을 바꾼다는 것을 발견했다. 밝고 화려한 과시는 경쟁자에게 가까이 오지 말라고 경고하거나 짝을 유인할 수 있고, 칙칙한 색은 그들이 차분하다는 것을 보여 준다.",
-    "why": "밝은 색이 경쟁자에게 경고하거나 짝을 유인하고, 칙칙한 색은 차분함을 보여 준다는 설명이므로 서로 의사소통하기 위해 색을 바꿉니다.",
+    "translation": "과거에는 먼 나라에 대해 알고 싶은 사람이 도서관까지 가서 책을 기다려야 했다. 정보는 찾기 어려웠기 때문에 가지고 있는 것 자체가 가치 있었다. 오늘날에는 상황이 뒤집혔다. 한 번의 검색이 1초도 안 되어 수천 개의 글을 가져오고, 새 게시물은 누구도 읽을 수 없을 만큼 빨리 올라온다. 정보가 이처럼 넘칠 때 그 가치는 떨어지고, 다른 무언가가 부족해진다. 그것을 이해하는 데 필요한 시간과 집중이다. 광고를 파는 회사들은 이를 알아차렸고, 경제학자들이 '관심 경제'라고 부르는 것을 두고 치열하게 경쟁한다. 이런 세상에서 정말로 희소한 자원은 정보 자체가 아니라 그것을 잘 활용하는 데 필요한 인간의 주의력이다.",
+    "why": "'something else becomes scarce: the time and focus needed to understand it'과 'attention economy'가 근거입니다. 희소한 것은 정보가 아니라 정보를 잘 쓰는 데 필요한 사람의 주의력입니다.",
     "optionNotes": [
-      "에너지 절약은 언급되지 않았습니다.",
-      "정답. 신호를 주고받는 의사소통입니다.",
-      "먹이를 찾는 것은 언급되지 않았습니다.",
-      "알을 보호하는 것은 언급되지 않았습니다.",
-      "더위를 식히는 것은 언급되지 않았습니다."
+      "기술은 정보를 빠르게 전달해서 오히려 정보를 넘치게 만든 쪽입니다.",
+      "정답. 정보가 넘칠수록 이를 이해하는 데 필요한 주의력이 희소해집니다.",
+      "책을 사는 돈은 언급되지 않았습니다.",
+      "글쓰기 기술은 언급되지 않았습니다.",
+      "정보를 저장하는 장소는 언급되지 않았습니다."
     ],
-    "trap": "처음 설명(위장)에 끌려 방어 목적의 보기를 고르지 마세요. However 이후가 중심입니다.",
-    "tip": "빈칸 뒤 문장(A bright, colorful display can warn ~)이 빈칸의 구체적 예시입니다."
+    "trap": "①은 'information'과 같은 영역의 낱말(technology, quickly)이라 끌리지만, 글은 정보 전달이 이미 넘치는 상황에서 희소해진 것을 묻습니다.",
+    "tip": "not A but B 구조의 빈칸은 A(정보 자체)를 지우고, 앞에서 scarce라고 밝힌 대상(time and focus)과 같은 뜻의 선택지를 고르세요."
   },
   {
     "id": "m3-01-35",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Public libraries play an important role in a community. ① They provide free access to books, computers, and quiet places for study. ② Many libraries also offer programs such as language classes and reading clubs. ③ In this way, they give everyone, regardless of income, a chance to learn. ④ Bookstores in large shopping malls have become more modern and comfortable in recent years. ⑤ As a result, libraries help build a more informed and connected society.",
+    "passage": "Volunteering benefits the helper as much as the person who is helped. ① Studies show that people who give their time to others tend to feel less lonely and more satisfied with their lives, even when the work is unpaid. ② Working toward a shared goal also builds friendships that might never have formed otherwise, because people of different ages and backgrounds meet each other. ③ In addition, volunteers often pick up practical skills, such as organizing events or speaking in front of groups. ④ Companies that give their employees extra holidays often find it easier to attract talented workers. ⑤ These experiences help young volunteers discover what they enjoy and what kind of work suits them best later in life.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "공공 도서관은 지역 사회에서 중요한 역할을 한다. ① 그것들은 책, 컴퓨터, 조용한 학습 공간에 무료로 접근할 수 있게 해 준다. ② 많은 도서관은 언어 수업과 독서 모임 같은 프로그램도 제공한다. ③ 이런 식으로 도서관은 소득에 상관없이 모든 사람에게 배울 기회를 준다. ④ 대형 쇼핑몰의 서점은 최근 몇 년 사이 더 현대적이고 편안해졌다. ⑤ 그 결과 도서관은 더 많은 정보를 가지고 서로 연결된 사회를 만드는 데 도움을 준다.",
-    "why": "글은 공공 도서관의 역할을 설명하는데 ④는 쇼핑몰 서점의 변화를 이야기해 흐름과 관계가 없습니다.",
+    "translation": "자원봉사는 도움을 받는 사람만큼 돕는 사람에게도 이롭다. ① 연구에 따르면 다른 사람을 위해 시간을 내는 사람은 일에 보수가 없더라도 덜 외롭고 삶에 더 만족하는 경향이 있다. ② 공동의 목표를 향해 일하는 것은 나이와 배경이 다른 사람들이 서로 만나므로, 그렇지 않았다면 생기지 않았을 우정도 쌓아 준다. ③ 게다가 자원봉사자들은 행사를 조직하거나 사람들 앞에서 말하는 것 같은 실용적인 기술을 익히기도 한다. ④ 직원에게 추가 휴가를 주는 회사는 흔히 유능한 인재를 끌어들이기가 더 쉽다는 것을 알게 된다. ⑤ 이런 경험은 젊은 자원봉사자가 무엇을 좋아하고 어떤 일이 앞으로 자신에게 가장 잘 맞는지 발견하도록 돕는다.",
+    "why": "글의 중심은 자원봉사가 봉사자 자신에게 주는 이점입니다. ④는 회사의 휴가 제도와 인재 채용 이야기로, 자원봉사의 이점과 관련이 없습니다.",
     "optionNotes": [
-      "도서관의 무료 서비스입니다.",
-      "도서관의 프로그램입니다.",
-      "도서관이 학습 기회를 제공한다는 정리입니다.",
-      "정답(무관). 서점은 공공 도서관과 다른 화제입니다.",
-      "도서관의 사회적 역할을 정리하는 결론입니다."
+      "자원봉사자가 덜 외롭고 삶에 더 만족한다는 이점입니다.",
+      "공동의 목표를 이루며 우정을 쌓는다는 이점입니다.",
+      "자원봉사에서 실용적 기술을 익힌다는 이점입니다.",
+      "정답(무관). 회사의 휴가 제도와 인재 채용은 자원봉사자가 얻는 이점과 무관합니다.",
+      "⑤의 these experiences가 ①~③의 경험을 받아 진로 탐색의 이점으로 정리합니다."
     ],
-    "trap": "'books, store' 같은 책과 관련된 소재라 어색함을 놓치기 쉽습니다. 글의 주어는 계속 도서관입니다.",
-    "tip": "무관한 문장은 주어와 화제가 바뀌었는지를 먼저 확인하세요(libraries → bookstores)."
+    "trap": "④는 '일(work)'과 '사람(workers)'이라는 단어가 나와 직업 탐색을 다루는 ⑤와 이어지는 것처럼 보이지만, 주어가 자원봉사자가 아니라 회사입니다.",
+    "tip": "무관한 문장은 주어와 초점이 바뀌는 문장입니다. 각 문장의 주어(volunteers, people)가 같은 대상을 다루는지 확인하세요."
   },
   {
     "id": "m3-01-36",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Cities are often much hotter than the countryside around them.\n(A) To solve this problem, some cities have started painting roofs white, which reflects sunlight and keeps buildings cooler. Others have planted trees along the streets.\n(B) This is because concrete and asphalt absorb heat during the day and release it slowly at night. There are also fewer trees to give shade.\n(C) As a result, people in cities use more air conditioners, which increases energy use and makes the problem even worse.",
+    "passage": "When a city introduces a small fee for plastic bags, the effect is often much larger than the price alone would suggest.\n(A) Governments have since applied this idea of a \"pause\" to other areas. They charge for paper cups or add a small tax to sugary drinks, hoping that a gentle reminder will change habits where strict rules might create resistance.\n(B) In the first month after one such fee began, shoppers who had always taken free bags suddenly started carrying their own. The fee was only a few cents.\n(C) Researchers believe that this surprising reaction came less from the money than from the small pause the fee creates. It forces people to notice a choice that they had always made without thinking.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 2,
-    "translation": "도시는 주변 시골보다 훨씬 더 더운 경우가 많다. (B) 이것은 콘크리트와 아스팔트가 낮 동안 열을 흡수하고 밤에 천천히 내보내기 때문이다. 또한 그늘을 만들어 주는 나무도 더 적다. (C) 그 결과 도시 사람들은 에어컨을 더 많이 사용하고, 이는 에너지 사용을 늘려 문제를 더욱 악화시킨다. (A) 이 문제를 해결하기 위해 일부 도시는 지붕을 흰색으로 칠하기 시작했는데, 이는 햇빛을 반사해 건물을 더 시원하게 유지한다. 또 어떤 도시는 거리를 따라 나무를 심었다.",
-    "why": "(B) 원인('This is because ~') → (C) 결과('As a result') → (A) 해결책('To solve this problem') 순서입니다.",
+    "translation": "도시가 비닐봉지에 작은 요금을 도입하면, 그 효과는 흔히 가격만으로 짐작되는 것보다 훨씬 크다. (A) 정부들은 그 후 이 '멈춤'이라는 발상을 종이컵에 요금을 매기거나 설탕이 든 음료에 작은 세금을 붙이는 등 다른 영역에 적용해 왔으며, 엄격한 규칙이 반발을 일으킬 수 있는 곳에서 부드러운 상기가 습관을 바꾸기를 기대한다. (B) 그런 요금이 시작된 한 도시의 첫 달에, 늘 무료 봉투를 가져가던 쇼핑객들이 요금이 겨우 몇 센트였는데도 갑자기 자기 봉투를 들고 다니기 시작했다. (C) 연구자들은 이 놀라운 반응이 돈 자체보다 요금이 만들어 내는 작은 멈춤에서 나왔다고 본다. 요금은 사람들이 늘 생각 없이 해 오던 선택을 알아차리게 만든다.",
+    "why": "요금의 효과를 제시한 주어진 글 다음에 (B)가 구체적 사례를 들고, (C)가 그 놀라운 반응(this surprising reaction)의 이유(pause)를 설명하며, (A)가 그 멈춤(this idea of a \"pause\")의 다른 적용을 이야기하는 순서입니다.",
     "optionNotes": [
-      "(A)의 해결책이 문제의 원인과 결과가 나오기 전에 오면 'this problem'이 모호합니다.",
-      "(A)의 'this problem'은 (C)에서 문제가 악화된다는 내용 뒤에 와야 합니다.",
-      "정답. 원인 → 결과 → 해결책.",
-      "(C)의 'As a result'가 가리킬 원인이 앞에 없습니다.",
-      "(C)의 'As a result'가 가리킬 원인이 앞에 없습니다."
+      "(A)의 'this idea of a pause'는 (C)에서 처음 설명되므로 (A)가 가장 앞에 올 수 없습니다.",
+      "(A)의 'pause'는 (C)가 먼저 나와야 가리키는 대상이 생깁니다. (C)가 (A) 앞에 와야 합니다.",
+      "정답. 사례(B) → 이유 설명(C) → 다른 영역으로의 적용(A).",
+      "(C)의 'this surprising reaction'이 가리킬 (B)의 반응이 앞에 없어 시작할 수 없습니다.",
+      "(C)가 (B)보다 앞서면 'this surprising reaction'이 가리킬 사례가 없습니다."
     ],
-    "trap": "(A)는 해결책이라서 바로 이어질 것 같지만, 'this problem'은 문제가 충분히 설명된 뒤에 와야 합니다.",
-    "tip": "원인(This is because) → 결과(As a result) → 해결(To solve this problem)은 설명문의 전형적인 순서입니다."
+    "trap": "(A)의 'Governments have since ...'는 시간 표현(since) 때문에 마지막에 오는 것이 자연스럽지만, 'this idea of a pause'가 (C) 뒤임을 놓치면 (B)-(A)-(C)를 고르기 쉽습니다.",
+    "tip": "순서 문제는 지시어(this surprising reaction, this idea of a pause)가 가리키는 대상이 어느 문단에서 처음 나오는지 추적해 앞뒤를 정하세요."
   },
   {
     "id": "m3-01-37",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Sam had always been afraid of speaking in front of people.\n(A) So when his teacher asked him to join the school debate club, he almost said no right away.\n(B) At first, his voice shook during the debates, but after several months, he became one of the club's best speakers. His teacher and friends cheered for him every time.\n(C) However, he remembered his grandfather's words: \"Courage is acting despite fear.\" He decided to give it a try.",
+    "passage": "Hana had practiced for a year to play a cello solo at the school festival.\n(A) Two days before the concert, however, she opened her cello case and found that the neck of the instrument had cracked in the cold.\n(B) On the night of the festival, Hana's first notes on the borrowed cello were uneven, because its sound was heavier and its strings were farther apart. By the second page, though, she had found a steadier rhythm, and the applause was warm and long.\n(C) When her music teacher heard the news, she did not tell Hana to cancel. Instead, she brought her larger cello to the classroom and let Hana practice on it for two afternoons, saying that a musician learns most when the instrument is unfamiliar.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 0,
-    "translation": "Sam은 항상 사람들 앞에서 말하는 것을 두려워했다. (A) 그래서 선생님이 학교 토론 동아리에 들어오라고 했을 때 그는 곧바로 거절할 뻔했다. (C) 하지만 그는 할아버지의 말씀을 기억했다. \"용기는 두려움에도 불구하고 행동하는 것이다.\" 그는 한번 해 보기로 결심했다. (B) 처음에는 토론에서 목소리가 떨렸지만, 몇 달 뒤 그는 동아리에서 가장 말을 잘하는 사람 중 한 명이 되었다. 선생님과 친구들은 그때마다 그를 응원했다.",
-    "why": "(A) 두려움 때문에 거절할 뻔함 → (C) 'However' 할아버지의 말씀으로 결심 → (B) 시작은 힘들었지만 결국 성공 순서입니다.",
+    "translation": "하나는 학교 축제에서 첼로 독주를 하려고 1년 동안 연습해 왔다. (A) 그러나 연주회 이틀 전, 그녀는 첼로 케이스를 열었다가 악기의 목 부분이 추위에 갈라져 있는 것을 발견했다. (B) 축제 날 밤, 빌린 첼로의 소리가 더 묵직하고 줄 간격이 더 넓었기 때문에 하나의 첫 음들은 고르지 않았다. 그러나 두 번째 악보 쪽에 이르러 그녀는 더 안정된 리듬을 찾았고, 청중의 박수는 따뜻하고 길었다. (C) 음악 선생님은 그 소식을 듣고 하나에게 취소하라고 말하지 않았다. 대신 자신의 더 큰 첼로를 교실에 가져와 이틀 오후 동안 하나가 그것으로 연습하게 해 주며, 연주자는 악기가 낯설 때 가장 많이 배운다고 말했다.",
+    "why": "(A)에서 악기가 망가진 문제가 생기고, (C)에서 선생님이 'the news'를 듣고 첼로를 빌려주며, (B)에서 'the borrowed cello'로 연주하는 결과가 나오는 순서입니다.",
     "optionNotes": [
-      "정답. 거절할 뻔함 → However 결심 → 결과.",
-      "(B)의 결과가 먼저 오면 (A)(C)의 망설임이 결과 뒤에 놓여 어색합니다.",
-      "(C)의 'However'가 가리킬 부정적 상황이 (A)보다 먼저 올 수 없습니다.",
-      "(C)의 'However'가 가리킬 거절의 상황 없이 시작됩니다.",
-      "(B)의 결과가 (A)의 선택 전에 올 수 없습니다."
+      "정답. 문제 발생(A) → 선생님의 도움(C) → 빌린 첼로로 한 연주(B).",
+      "(B)의 'the borrowed cello'는 (C)에서 첼로를 빌려준 뒤에야 이해됩니다. (B)가 맨 앞에 올 수 없습니다.",
+      "(C)의 'the news'가 가리킬 (A)의 사고가 앞에 와야 합니다. (B)가 먼저 오면 결과가 먼저 나옵니다.",
+      "(C)의 'the news'가 가리킬 (A)가 뒤에 있어 소식의 내용이 앞서 나오지 않습니다.",
+      "(C)가 맨 앞에 오면 'the news'가 가리킬 대상이 없고, (B)의 결과가 (A) 앞에 놓입니다."
     ],
-    "trap": "(B)의 'At first'는 처음 시작을 나타내므로 (A)보다 앞에 둘 수 있을 것 같지만, (A)에서 가입을 결정해야 합니다.",
-    "tip": "However 같은 접속 부사는 반대 방향의 앞 문장이 필요합니다. (A)의 'almost said no'가 그 앞 문장입니다."
+    "trap": "(A)의 however만 보고 부정적인 사건이 처음에 나온다고 생각해도, (B)의 'borrowed'가 (C) 뒤임을 놓치면 (A)-(B)-(C) 같은 오답에 끌립니다.",
+    "tip": "이야기 순서는 사건의 인과(문제 → 해결 → 결과)와 the news, the borrowed 같은 앞 내용을 받는 표현을 함께 확인하세요."
   },
   {
     "id": "m3-01-38",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThere is no simple answer, since each school has different needs.\n\n[글]\nMany schools are considering whether to start classes later in the morning. ( ① ) Teenagers' body clocks naturally shift, which makes them feel sleepy until later in the morning. ( ② ) Several studies show that students who start school later get more sleep and pay better attention in class. ( ③ ) On the other hand, some parents worry that later classes will make the school day end too late for after-school activities. ( ④ ) So, is a later start time really the best solution? ( ⑤ )",
+    "passage": "[주어진 문장]\nUntil the question is settled, the sensible approach is to treat them as an occasional choice rather than a daily habit.\n\n[글]\nArtificial sweeteners were introduced to give people the taste of sugar without its calories, and they soon appeared in many diet drinks and snacks. ( ① ) For some people trying to lose weight, they are a useful tool. ( ② ) However, some studies suggest that the intense sweetness may keep the brain expecting sugar, which can make ordinary foods taste less satisfying. ( ③ ) Other research links heavy use to changes in gut bacteria, although scientists have not yet agreed on what these changes mean. ( ④ ) In other words, researchers have not yet settled whether sweeteners help or harm in the long run. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 학교마다 필요한 것이 다르기 때문에 간단한 답은 없다. [글] 많은 학교가 아침 수업을 더 늦게 시작해야 할지 고민하고 있다. 십 대의 체내 시계는 자연스럽게 늦어지기 때문에 아침 늦게까지 졸음을 느낀다. 여러 연구는 수업을 늦게 시작한 학생들이 더 많이 자고 수업에 더 잘 집중한다는 것을 보여 준다. 반면 일부 학부모들은 수업이 늦어지면 방과 후 활동을 하기에 하루가 너무 늦게 끝날 것을 걱정한다. 그렇다면 늦은 시작 시간이 정말로 최선의 해결책일까?",
-    "why": "'There is no simple answer'는 바로 앞의 질문 'is a later start time really the best solution?'에 대한 답이므로 맨 끝 ⑤에 들어갑니다.",
+    "translation": "[주어진 문장] 그 문제가 해결될 때까지는, 그것들을 매일의 습관이 아니라 가끔 하는 선택으로 대하는 것이 합리적인 접근이다. [글] 인공 감미료는 사람들에게 칼로리 없이 설탕의 맛을 주려고 도입되었고, 곧 많은 다이어트 음료와 과자에 쓰이게 되었다. ( ① ) 체중을 줄이려는 일부 사람들에게 그것은 유용한 도구다. ( ② ) 그러나 일부 연구는 강한 단맛이 뇌가 계속 설탕을 기대하게 만들어 평범한 음식이 덜 만족스럽게 느껴지게 할 수 있다고 시사한다. ( ③ ) 다른 연구는 많이 쓰는 것이 장내 세균의 변화와 관련이 있다고 보지만, 과학자들은 이 변화가 무엇을 뜻하는지 아직 합의하지 못했다. ( ④ ) 다시 말해, 연구자들은 감미료가 장기적으로 도움이 되는지 해가 되는지 아직 결론짓지 못했다. ( ⑤ )",
+    "why": "주어진 문장의 'the question'은 바로 앞 문장의 'whether sweeteners help or harm'을 가리킵니다. 문제가 아직 해결되지 않았다는 설명이 나온 다음에 그에 따른 권고가 와야 하므로 ⑤가 알맞습니다.",
     "optionNotes": [
-      "질문이 나오기 전이라 'no simple answer'가 가리킬 질문이 없습니다.",
-      "장단점이 소개되기 전이라 결론을 내리기에 이릅니다.",
-      "찬성 근거만 나온 상태에서 'no simple answer'는 어색합니다.",
-      "반대 의견 뒤에 오면 질문보다 먼저 답이 나와 순서가 뒤바뀝니다.",
-      "정답. 마지막 질문에 대한 답입니다."
+      "아직 의문이 제기되지 않아 'the question'이 가리킬 대상이 없습니다.",
+      "장점만 나온 상태에서는 '문제가 해결될 때까지'라는 조건이 어색합니다.",
+      "뇌와 단맛 이야기만 나온 뒤라 'the question'의 내용이 아직 제시되지 않았습니다.",
+      "바로 뒤의 'In other words'가 'the question'을 설명하는 문장이므로, 이 문장이 먼저 오면 질문의 설명보다 권고가 앞서게 됩니다.",
+      "정답. 'whether sweeteners help or harm'이 'the question'이고, 권고가 그 뒤를 잇습니다."
     ],
-    "trap": "④는 '반대 의견' 뒤라서 결론처럼 보이지만, 'no simple answer'가 답하는 질문은 ⑤ 앞의 문장입니다.",
-    "tip": "'There is no simple answer'는 앞에 질문이 있어야 하는 답변 표현입니다. 질문 바로 뒤를 찾으세요."
+    "trap": "④ 뒤에는 장내 세균의 불확실성이 나와 권고가 자연스러워 보이지만, 'the question'을 설명하는 In other words 문장이 그 뒤에 와서 흐름이 어긋납니다.",
+    "tip": "주어진 문장의 the question, them 같은 표현은 앞 문장에서 가리키는 대상을 찾고, 바로 뒤 문장이 그 설명을 이어받는지 확인하세요."
   },
   {
     "id": "m3-01-39",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThis led to a rapid increase in the number of people who work from home.\n\n[글]\nThe COVID-19 pandemic changed the way many people work. ( ① ) Companies had to close their offices to stop the virus from spreading. ( ② ) As a result, video meetings and cloud tools became part of everyday life. ( ③ ) Many workers found that they could save commuting time and spend more time with their families. ( ④ ) However, others felt lonely and had difficulty separating work from private life. ( ⑤ )",
+    "passage": "[주어진 문장]\nScientists now think that the difference lies in how the ingredients were mixed.\n\n[글]\nRoman engineers built harbors, bridges, and the great dome of the Pantheon with a kind of concrete that has long fascinated modern builders. ( ① ) Many of these structures still stand after two thousand years, whereas modern concrete often begins to crack within a few decades. ( ② ) Researchers who examined samples of the Roman mixture found tiny white lumps of lime scattered through it. ( ③ ) When a crack formed, water entered it and reacted with the lumps, and the new material filled the gap. ( ④ ) In effect, the concrete was able to repair itself, which helped it survive earthquakes and sea water. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 이는 재택근무를 하는 사람의 수를 급격히 늘렸다. [글] 코로나19 팬데믹은 많은 사람들이 일하는 방식을 바꾸었다. 기업들은 바이러스가 퍼지는 것을 막기 위해 사무실을 닫아야 했다. 그 결과 화상 회의와 클라우드 도구가 일상의 일부가 되었다. 많은 직장인은 통근 시간을 아끼고 가족과 더 많은 시간을 보낼 수 있음을 알게 되었다. 하지만 어떤 이들은 외로움을 느끼고 일과 사생활을 구분하기 어려워했다.",
-    "why": "'This'는 사무실을 닫아야 했다는 앞 문장을 가리키고, 다음 문장의 'As a result'가 재택근무가 늘어난 결과를 이어받습니다.",
+    "translation": "[주어진 문장] 과학자들은 이제 그 차이가 재료를 섞은 방식에 있다고 본다. [글] 로마의 기술자들은 현대 건축가들이 오랫동안 감탄해 온 일종의 콘크리트로 항구와 다리, 판테온의 거대한 돔을 지었다. ( ① ) 이 구조물들 중 다수는 2천 년이 지난 지금도 서 있는 반면, 현대 콘크리트는 흔히 수십 년 안에 갈라지기 시작한다. ( ② ) 로마 혼합물의 표본을 조사한 연구자들은 그 속에 작고 하얀 석회 덩어리가 흩어져 있는 것을 발견했다. ( ③ ) 균열이 생기면 물이 들어가 덩어리와 반응했고, 새로 생긴 물질이 틈을 메웠다. ( ④ ) 사실상 그 콘크리트는 스스로를 수리할 수 있었고, 이것이 지진과 바닷물을 견디게 도왔다. ( ⑤ )",
+    "why": "주어진 문장의 'the difference'는 로마 구조물은 남아 있고 현대 콘크리트는 갈라진다는 대비를 가리킵니다. 그 대비 바로 뒤인 ②에 들어가야 이어서 연구자들이 그 차이의 증거를 발견했다는 설명이 자연스럽습니다.",
     "optionNotes": [
-      "사무실을 닫았다는 내용이 나오기 전이라 'This'가 가리킬 대상이 없습니다.",
-      "정답. 사무실 폐쇄 → 재택근무 증가 → As a result.",
-      "'As a result'로 시작하는 문장 뒤에 오면 결과 문장의 원인이 사라집니다.",
-      "장점을 서술한 문장 뒤에 오면 흐름이 끊깁니다.",
-      "However 뒤의 단점 문장 다음에 오면 'This'가 가리키는 대상이 어색합니다."
+      "'the difference'가 가리킬 로마 구조물과 현대 콘크리트의 대비가 아직 나오지 않았습니다.",
+      "정답. 로마와 현대의 대비 뒤에 차이의 원인을 제시하고, 연구 결과가 이어집니다.",
+      "석회 덩어리 발견이 먼저 나오면, 그 발견이 어떤 차이를 설명하는지 제시하는 문장 없이 세부 사항부터 나오게 됩니다.",
+      "균열이 메워지는 과정 뒤에 섞은 방식이 갑자기 나오면 설명의 순서가 거꾸로입니다.",
+      "스스로 수리했다는 결론 뒤에서는 차이의 원인이 이미 설명된 뒤라 뒤늦은 문장이 됩니다."
     ],
-    "trap": "③은 '화상 회의'가 재택근무와 관련되어 보이지만, 'As a result'가 이 문장 앞에 원인을 요구합니다.",
-    "tip": "주어진 문장 다음 문장이 'As a result'로 시작하면, 주어진 문장이 원인(앞 사건)이 되는 위치입니다."
+    "trap": "③도 석회 덩어리에 대한 설명이라 이어져 보이지만, 'the difference'의 대상인 로마와 현대의 대비는 ② 앞 문장에 있습니다.",
+    "tip": "주어진 문장에 the difference, the reason처럼 앞 내용을 요약하는 명사가 있으면 그 대비·원인이 제시된 문장 바로 뒤를 찾으세요."
   },
   {
     "id": "m3-01-40",
     "level": "m3",
     "set": "mock-01",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In a study, researchers asked two groups of students to learn a list of words. One group studied the list for ten minutes and then took a test immediately. The other group studied for the same time but took a short quiz after five minutes before the final test. On the final test, the group that had taken the short quiz remembered about 20 percent more words. The researchers explained that trying to recall information strengthens memory more than simply reading it again.\n\n▶ Testing yourself during study can (A) memory because retrieving information makes it (B) than reading again.",
+    "passage": "In a classic experiment, researchers asked people to pull on a rope as hard as they could, first alone and then in groups. As the groups grew larger, each person pulled with less force, even though everyone believed they were trying their best. The same pattern appeared when people clapped or shouted: the noise per person dropped as the group grew. Psychologists call this \"social loafing.\" They explain that in a crowd, individuals feel that their own contribution is harder to identify, so they feel less responsible for the result. When each member's work is made visible, for example by giving everyone a separate task, the loafing largely disappears.\n\n▶ People tend to (A) their effort in large groups because they feel their individual contribution is (B) to notice, but making each person's work visible can reverse this.",
     "options": [
-      "(A) weaken — (B) weaker",
-      "(A) improve — (B) less stable",
-      "(A) weaken — (B) stronger",
-      "(A) improve — (B) stronger",
-      "(A) ignore — (B) clearer"
+      "(A) increase — (B) easier",
+      "(A) increase — (B) harder",
+      "(A) reduce — (B) easier",
+      "(A) reduce — (B) harder",
+      "(A) maintain — (B) harder"
     ],
     "answer": 3,
-    "translation": "한 연구에서 연구자들은 두 그룹의 학생에게 단어 목록을 외우게 했다. 한 그룹은 목록을 10분 동안 공부한 뒤 바로 시험을 보았다. 다른 그룹은 같은 시간 동안 공부했지만 5분 후에 짧은 퀴즈를 본 다음 최종 시험을 보았다. 최종 시험에서 짧은 퀴즈를 본 그룹은 약 20퍼센트 더 많은 단어를 기억했다. 연구자들은 정보를 떠올리려고 해 보는 것이 단순히 다시 읽는 것보다 기억을 더 강화한다고 설명했다. ▶ 공부하는 동안 스스로를 시험해 보는 것은 정보를 떠올리는 것이 다시 읽는 것보다 기억을 더 강하게 만들기 때문에 기억을 향상시킬 수 있다.",
-    "why": "퀴즈를 본 그룹이 더 많이 기억했고, 떠올리는 것이 기억을 더 강하게 만든다고 했으므로 (A)는 improve, (B)는 stronger입니다.",
+    "translation": "한 고전적 실험에서 연구자들은 사람들에게 밧줄을 처음에는 혼자서, 그다음에는 집단으로 최대한 세게 당기게 했다. 집단이 커질수록 모두가 최선을 다하고 있다고 믿었는데도 각 사람은 더 약한 힘으로 당겼다. 사람들이 박수를 치거나 소리를 지를 때도 같은 양상이 나타났다. 집단이 커지면 한 사람당 소리가 줄었다. 심리학자들은 이를 '사회적 태만'이라고 부른다. 그들은 군중 속에서 개인은 자신의 기여를 알아보기가 더 어렵다고 느끼므로 결과에 대한 책임을 덜 느낀다고 설명한다. 각 구성원의 작업이 보이게 되면, 예를 들어 모두에게 별도의 과제를 주면, 태만은 대체로 사라진다. ▶ 사람들은 큰 집단에서 자신의 개별 기여가 알아보기 더 어렵다고 느끼기 때문에 노력을 줄이는 경향이 있지만, 각자의 일을 눈에 보이게 하면 이것을 되돌릴 수 있다.",
+    "why": "집단이 클수록 각자 힘을 덜 쓰고(reduce), 그 이유는 자신의 기여를 알아보기가 더 어렵다고(harder to identify) 느끼기 때문입니다.",
     "optionNotes": [
-      "weaken은 글의 결과와 반대입니다.",
-      "less stable은 'strengthens memory'와 반대입니다.",
-      "weaken은 글의 결과와 반대입니다.",
-      "정답. 기억을 향상시키고 더 강하게 만듭니다.",
-      "ignore는 글에 나오지 않습니다."
+      "집단이 커질수록 노력이 줄었으므로 increase는 반대이고, 알아보기 쉬워진다는 말도 맞지 않습니다.",
+      "(B)의 harder는 맞지만 (A)의 increase는 실험 결과와 반대입니다.",
+      "(A)의 reduce는 맞지만 (B)의 easier는 틀립니다. 알아보기 쉬우면 오히려 태만이 줄어듭니다.",
+      "정답. 노력은 줄고(reduce), 기여는 알아보기 더 어렵다(harder)는 설명입니다.",
+      "(A)의 maintain은 실험에서 힘이 줄어든 결과와 맞지 않습니다."
     ],
-    "trap": "(B)에 'less stable'처럼 그럴듯한 형용사가 있지만 글의 마지막 문장은 'strengthens'입니다.",
-    "tip": "요약문은 글의 마지막 설명 문장(The researchers explained ~)을 거의 그대로 옮긴 경우가 많습니다."
+    "trap": "③은 reduce가 맞아 보여 고르기 쉽지만, (B)의 easier는 'harder to identify'와 정반대입니다.",
+    "tip": "요약문의 (A), (B)는 서로 다른 단서(결과 / 이유)에서 정해지므로 각각 따로 본문의 해당 문장에서 확인하세요."
   }
 ]
