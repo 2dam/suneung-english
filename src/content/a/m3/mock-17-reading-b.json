@@ -3,10 +3,11 @@
     "id": "m3-17-29",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "The architect, {1|whose} designs have won several international awards, {2|is} planning to build an eco-friendly school. According to her, the building {3|will be} powered entirely by solar panels. She also wants students to {4|involve} in the design process so that the school truly reflects their needs. If the project {5|succeeds}, it could become a model for other cities.",
+    "passage": "The museum, {1|which} was closed for two years, will reopen next month. Visitors will be able to see paintings {2|that} have never been displayed before. The director said that the collection {3|is} larger than expected. Not until last year {4|the staff discovered} the boxes in the basement. {5|Having} spent months cleaning them, they now look forward to sharing them with the public. The new exhibition will include more than two hundred works from the nineteenth century. Tickets can be booked online, and school groups will receive a discount. The director thanked the donors who had supported the repair of the building. Guided tours in several languages will also be offered every weekend.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "설계가 여러 국제 상을 받은 건축가는 친환경 학교를 지을 계획이다. 그녀에 따르면 건물은 전적으로 태양광 패널로 전력을 얻게 될 것이다. 그녀는 또한 학교가 학생들의 필요를 진정으로 반영하도록 학생들이 설계 과정에 참여하기를 원한다. 프로젝트가 성공하면 다른 도시의 본보기가 될 수 있다.",
-    "why": "학생들이 설계 과정에 '참여되는' 수동의 의미이므로 'involve'가 아니라 'be involved'여야 합니다.",
+    "translation": "2년 동안 문을 닫았던 그 박물관은 다음 달에 다시 문을 연다. 방문객들은 전에 전시된 적 없는 그림들을 볼 수 있을 것이다. 관장은 소장품이 예상보다 더 크다고 말했다. 직원들은 작년에야 비로소 지하실에서 그 상자들을 발견했다. 몇 달 동안 그것들을 닦은 뒤 그들은 이제 그것을 대중과 나누기를 고대한다. 새 전시회에는 19세기 작품이 200점 넘게 포함될 것이다. 표는 온라인으로 예약할 수 있으며 단체 학생에게는 할인이 제공된다. 관장은 건물 수리를 지원한 기부자들에게 감사를 전했다. 여러 언어로 진행되는 안내 투어도 주말마다 제공될 것이다.",
+    "why": "부정 부사구 'Not until last year'가 문두로 나오면 주어와 동사가 도치되어 'did the staff discover'가 되어야 합니다.",
     "optionNotes": [
-      "소유격 관계대명사 whose입니다.",
-      "단수 주어 The architect에 맞는 is입니다.",
-      "미래 수동의 will be powered입니다.",
-      "정답(틀린 것). want students to be involved여야 합니다.",
-      "조건절에서 현재형으로 미래를 나타내는 succeeds입니다."
+      "선행사 The museum을 보충 설명하는 계속적 용법의 which가 맞습니다.",
+      "선행사 paintings를 받는 주격 관계대명사 that이 맞습니다.",
+      "현재의 사실을 말하는 that절의 동사 is가 맞습니다.",
+      "정답(틀린 것). 'Not until ~'이 문두에 오면 도치되어 did the staff discover여야 합니다.",
+      "분사구문의 Having spent는 주어(they)가 청소를 한 주체이므로 맞습니다."
     ],
-    "trap": "'want ~ to + 동사원형'만 보고 능동으로 착각하기 쉽습니다.",
-    "tip": "주어(students)와 동사의 관계가 능동인지 수동인지 확인하세요."
+    "trap": "'Not until last year the staff discovered ~'는 어순이 자연스러워 보이지만, 부정어구가 문두에 오면 의문문 어순이 됩니다.",
+    "tip": "Not until, Hardly, Never 등 부정어구가 문두에 오면 '조동사 + 주어 + 동사' 어순으로 도치합니다."
   },
   {
     "id": "m3-17-30",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Because of rising sea levels, many island nations are facing a {1|serious} threat. Some are building higher walls to {2|protect} their coasts. Scientists warn that if no action is taken, low islands may be completely {3|preserved} within decades. {4|Reducing} greenhouse gas emissions is therefore {5|urgent}.",
+    "passage": "Remote work has {1|transformed} the daily lives of millions of employees. Without long commutes, many people save time and feel less {2|stressed} in the morning. However, working alone at home can also {3|increase} the sense of belonging to a team, since colleagues rarely meet face to face. Some companies therefore organize regular online games or short meetings to keep workers {4|connected}. Others miss the energy of a busy office. Experts believe that a balance between home and office work will be the most {5|practical} model in the future. Many workers also say that they would like to keep the freedom to choose where they work, even if they come to the office a few days a week.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "해수면 상승 때문에 많은 섬나라가 심각한 위협에 직면해 있다. 일부는 해안을 보호하기 위해 더 높은 방벽을 쌓고 있다. 과학자들은 아무 조치도 취하지 않으면 낮은 섬들이 수십 년 안에 완전히 보존될 수 있다고 경고한다. 따라서 온실가스 배출을 줄이는 것이 시급하다.",
-    "why": "위협과 경고의 맥락이므로 섬이 완전히 '보존된다(preserved)'가 아니라 '물에 잠긴다(submerged)'여야 합니다.",
+    "translation": "재택근무는 수백만 직원의 일상을 바꿔 놓았다. 긴 출퇴근이 없어서 많은 사람은 시간을 아끼고 아침에 스트레스를 덜 느낀다. 그러나 집에서 혼자 일하는 것은 동료들이 얼굴을 맞대고 만나는 일이 드물기 때문에 팀에 대한 소속감을 약화시킬 수도 있다. 그래서 일부 회사는 직원들이 계속 연결되어 있도록 정기적인 온라인 게임이나 짧은 회의를 마련한다. 또 어떤 사람들은 활기찬 사무실의 에너지를 그리워한다. 전문가들은 재택과 사무실 근무의 균형이 미래에 가장 실용적인 모델이 될 것이라고 믿는다. 많은 근로자는 일주일에 며칠 사무실에 나오더라도 어디서 일할지 선택하는 자유를 유지하고 싶다고도 말한다.",
+    "why": "동료를 직접 만나기 어려우므로 소속감은 '약화될(weaken)' 수 있습니다. increase는 문맥에 맞지 않습니다.",
     "optionNotes": [
-      "심각한 위협이라는 의미로 serious가 알맞습니다.",
-      "보호한다는 의미로 protect가 알맞습니다.",
-      "정답(부적절). 경고의 맥락이므로 submerged여야 합니다.",
-      "줄인다는 의미로 reducing이 알맞습니다.",
-      "시급하다는 의미로 urgent가 알맞습니다."
+      "일상을 바꿔 놓았다는 흐름에 transformed가 적절합니다.",
+      "출퇴근이 없어 스트레스를 덜 느낀다는 흐름에 stressed가 적절합니다.",
+      "정답(부적절). 동료를 거의 만나지 못하므로 소속감을 '약화시킨다'는 뜻이어야 합니다.",
+      "직원들이 연결되어 있도록 한다는 흐름에 connected가 적절합니다.",
+      "균형 잡힌 모델이 실용적이라는 흐름에 practical이 적절합니다."
     ],
-    "trap": "'completely'와 어울리는 낱말이라 자연스러워 보이지만 경고 내용과 모순됩니다.",
-    "tip": "warn that ~ 절의 내용은 부정적인 결과여야 합니다."
+    "trap": "'However' 뒤의 문장이어서 부정적 내용이 와야 하는데, 'can also increase'는 긍정으로 읽혀 눈에 띄지 않습니다. 'since colleagues rarely meet'가 단서입니다.",
+    "tip": "However가 이끄는 문장은 앞(장점)과 반대되는 단점이어야 합니다. since절의 이유와 방향을 확인하세요."
   },
   {
     "id": "m3-17-31",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Some psychologists argue that happiness depends less on what we have and more on how we compare ourselves with others. A person who earns a good salary may feel unsatisfied if friends earn more. Conversely, a person with a modest income can feel content when living among people with similar incomes. For example, a student who earns an A may feel disappointed if every classmate earns an A+. Studies of different countries show the same pattern. This suggests that happiness is often __________.",
+    "passage": "Many people imagine traditions as unchanging customs passed down from ancient times. However, historians have found that many of the traditions we consider old were created only a century or two ago. For example, the white wedding dress became fashionable in the nineteenth century, and several national holidays were designed to unify a young country. Even traditions that are truly ancient have changed their form, as each generation adds new foods, songs, or rules. Communities keep a tradition alive not by freezing it but by allowing it to adapt to new circumstances. Festivals, recipes, and songs that survive for centuries do so because people keep reshaping them. In this sense, a living tradition is __________, not fixed.",
     "options": [
-      "determined mainly by the weather where we live",
-      "purely a matter of luck",
-      "unrelated to money",
-      "found only by people who live in solitude",
-      "relative rather than absolute"
+      "forgotten",
+      "identical",
+      "imported",
+      "private",
+      "dynamic"
     ],
     "answer": 4,
-    "translation": "일부 심리학자들은 행복이 우리가 가진 것보다 자신을 다른 사람과 어떻게 비교하느냐에 더 달려 있다고 주장한다. 좋은 월급을 받는 사람도 친구들이 더 많이 벌면 만족하지 못할 수 있다. 반대로 소득이 보통인 사람도 비슷한 소득의 사람들 속에서 살면 만족할 수 있다. 예를 들어 A를 받은 학생도 반 친구 모두가 A+를 받으면 실망할 수 있다. 여러 나라의 연구도 같은 양상을 보여 준다. 이는 행복이 흔히 절대적이기보다 상대적임을 시사한다.",
-    "why": "비교 대상에 따라 만족이 달라진다고 했으므로 행복은 절대적이 아니라 상대적입니다.",
+    "translation": "많은 사람은 전통을 고대로부터 전해 내려온 변하지 않는 관습으로 상상한다. 그러나 역사가들은 우리가 오래되었다고 여기는 많은 전통이 불과 한두 세기 전에 만들어졌다는 것을 발견했다. 예를 들어 흰색 웨딩드레스는 19세기에 유행하게 되었고, 여러 국경일은 젊은 나라를 통합하려고 고안되었다. 진정으로 오래된 전통조차 세대마다 새로운 음식, 노래, 규칙을 더하면서 형태가 바뀌었다. 공동체는 전통을 얼려 두는 것이 아니라 새로운 상황에 적응하도록 허용함으로써 전통을 살아 있게 유지한다. 수 세기 동안 살아남는 축제, 요리법, 노래는 사람들이 그것을 계속 다듬어 왔기 때문에 살아남는다. 이런 의미에서 살아 있는 전통은 고정된 것이 아니라 역동적이다.",
+    "why": "전통은 세대마다 형태가 바뀌고 새로운 상황에 적응하므로, 살아 있는 전통은 고정된 것이 아니라 역동적(dynamic)입니다.",
     "optionNotes": [
-      "날씨 이야기는 나오지 않습니다.",
-      "운 이야기는 나오지 않습니다.",
-      "돈과 무관하다는 말은 비교의 맥락과 맞지 않습니다.",
-      "혼자 사는 이야기는 나오지 않습니다.",
-      "정답. 행복은 상대적입니다."
+      "잊힌 것이라는 내용은 글에 없습니다.",
+      "똑같다(identical)는 것은 글과 반대입니다.",
+      "수입되었다는 내용은 글에 없습니다.",
+      "사적인 것이라는 내용은 글에 없습니다.",
+      "정답. 변화하고 적응하므로 역동적입니다."
     ],
-    "trap": "'unrelated to money'는 소득이 비교 대상으로 작용하는 글과 맞지 않습니다.",
-    "tip": "'depends less on A and more on B'에서 B(비교)가 결론의 열쇠입니다."
+    "trap": "②는 첫 문장의 통념(변하지 않는 관습)에 가까운 단어입니다. 글은 'However'로 이를 뒤집습니다.",
+    "tip": "'not fixed'처럼 빈칸 뒤의 부정 표현이 반의어를 요구합니다. 통념을 뒤집는 글의 핵심을 한 단어로 고르세요."
   },
   {
     "id": "m3-17-32",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "People tend to trust information more when it is repeated. This is known as the illusion of truth effect. Even a false statement can seem true after we hear it several times, because repetition makes it easier for our brain to process the message. We often mistake this ease for accuracy. Advertisers use this effect when they repeat the same slogan again and again. Politicians do the same with simple phrases. As a result, it is important to __________ even statements that feel familiar.",
+    "passage": "Most students believe that the best way to prepare for an exam is to read their notes again and again. Research, however, suggests that this method creates only an illusion of learning, because familiar text feels easy to read. In contrast, students who close the book and try to recall what they have learned remember much more a week later. This process of retrieving information strengthens the connections in the brain. Many students are surprised to learn that a short quiz is more useful than an extra hour of reading. A simple routine, such as writing down everything you remember about a chapter before checking the book, can be very effective. Therefore, the most effective way to study is to regularly __________ yourself on what you have learned.",
     "options": [
-      "accept",
-      "verify",
-      "memorize",
-      "repeat",
-      "celebrate"
+      "praise",
+      "test",
+      "ignore",
+      "compare",
+      "isolate"
     ],
     "answer": 1,
-    "translation": "사람들은 정보가 반복될 때 더 신뢰하는 경향이 있다. 이것은 진실 착각 효과로 알려져 있다. 거짓 진술도 여러 번 들으면 진실처럼 보일 수 있는데, 반복이 뇌가 메시지를 처리하기 쉽게 만들기 때문이다. 우리는 흔히 이 쉬움을 정확성으로 착각한다. 광고주는 같은 구호를 거듭 반복할 때 이 효과를 이용한다. 정치인도 간단한 문구로 똑같이 한다. 그 결과 익숙하게 느껴지는 진술조차 확인하는 것이 중요하다.",
-    "why": "익숙함이 정확성이 아니라고 했으므로 익숙한 진술도 '확인(verify)'해야 합니다.",
+    "translation": "대부분의 학생은 시험을 준비하는 가장 좋은 방법이 자신의 필기를 반복해서 읽는 것이라고 믿는다. 그러나 연구는 익숙한 글은 읽기 쉽게 느껴지기 때문에 이 방법이 학습의 착각만 만들어 낸다고 시사한다. 반대로 책을 덮고 배운 것을 떠올려 보려는 학생들은 일주일 뒤 훨씬 더 많이 기억한다. 정보를 되살리는 이 과정은 뇌의 연결을 강화한다. 많은 학생은 짧은 퀴즈가 한 시간 더 읽는 것보다 유용하다는 것을 알고 놀란다. 책을 확인하기 전에 한 단원에 대해 기억나는 모든 것을 적는 것 같은 간단한 습관은 매우 효과적일 수 있다. 그러므로 가장 효과적인 공부 방법은 배운 것에 대해 스스로를 정기적으로 시험해 보는 것이다.",
+    "why": "책을 덮고 떠올려 보는 학생들이 더 많이 기억하므로, 배운 것에 대해 스스로를 시험해 보는 것(test)이 효과적입니다.",
     "optionNotes": [
-      "받아들이라는 내용은 글과 반대입니다.",
-      "정답. 익숙한 진술도 확인해야 합니다.",
-      "암기는 글과 맞지 않습니다.",
-      "반복은 문제의 원인입니다.",
-      "기념한다는 내용은 없습니다."
+      "praise(칭찬하다)는 글의 내용과 관계가 없습니다.",
+      "정답. 스스로를 시험하며 떠올려 보는 것이 가장 효과적입니다.",
+      "ignore(무시하다)는 글의 내용과 반대입니다.",
+      "compare(비교하다)는 글의 내용과 관계가 없습니다.",
+      "isolate(고립시키다)는 글의 내용과 관계가 없습니다."
     ],
-    "trap": "'repetition'에 이끌려 repeat를 고르지 마세요.",
-    "tip": "문제(익숙함을 정확성으로 착각)에서 해결책(verify)을 찾으세요."
+    "trap": "필기를 반복해서 읽는 것이 효과적이라고 착각하기 쉽습니다. 'However' 이후에서 이 방법이 학습의 착각이라고 반박됩니다.",
+    "tip": "'In contrast, students who close the book and try to recall'가 빈칸의 핵심 근거입니다."
   },
   {
     "id": "m3-17-33",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In ancient Rome, the Colosseum could hold fifty thousand spectators. It had a clever system of corridors and stairs that allowed the crowd to enter or leave in only a few minutes. Its oval shape, with eighty entrances on the ground floor, was copied in later buildings throughout the world. Even today, architects study its design. Modern stadiums still use many of the same principles to move large crowds safely. This shows that good engineering can remain __________ for thousands of years.",
+    "passage": "In 1940, a bridge in the United States began to twist wildly in a moderate wind and collapsed only four months after it opened. Engineers had designed it to be elegant and light, but they had not considered how wind could make it vibrate. A bridge that had looked perfectly safe on paper behaved very differently in real wind. The disaster was filmed, and the film is still shown to students of engineering today. After the accident, designers began to test models of every large bridge in wind tunnels before building the real structure. Modern bridges are therefore far safer. This shows that a failure, when carefully studied, can become a valuable __________ for future designs.",
     "options": [
-      "unused",
-      "forgotten",
-      "dangerous",
-      "relevant",
-      "secret"
+      "burden",
+      "secret",
+      "weapon",
+      "lesson",
+      "punishment"
     ],
     "answer": 3,
-    "translation": "고대 로마의 콜로세움은 5만 명의 관중을 수용할 수 있었다. 그곳에는 군중이 몇 분 만에 들어오고 나갈 수 있게 하는 영리한 복도와 계단 체계가 있었다. 1층에 80개의 출입구를 둔 타원형 구조는 이후 전 세계의 건물에 모방되었다. 오늘날에도 건축가들은 그 설계를 연구한다. 현대의 경기장도 많은 인파를 안전하게 이동시키기 위해 여전히 같은 원리를 많이 사용한다. 이는 훌륭한 공학이 수천 년 동안 유효할 수 있음을 보여 준다.",
-    "why": "현대 경기장이 같은 원리를 쓴다고 했으므로 좋은 공학은 수천 년이 지나도 유효하다(relevant)는 말이 알맞습니다.",
+    "translation": "1940년 미국의 한 다리는 적당한 바람에도 심하게 비틀리기 시작했고 개통한 지 넉 달 만에 무너졌다. 기술자들은 그 다리를 우아하고 가볍게 설계했지만 바람이 어떻게 다리를 진동시킬 수 있는지는 고려하지 않았다. 설계도상으로는 완벽히 안전해 보였던 다리가 실제 바람 속에서는 전혀 다르게 움직였다. 그 참사는 영상으로 촬영되었고 그 영상은 오늘날에도 공학 전공 학생들에게 보여진다. 사고 뒤 설계자들은 실제 구조물을 짓기 전에 모든 대형 다리의 모형을 풍동에서 시험하기 시작했다. 그래서 현대의 다리는 훨씬 더 안전하다. 이는 신중하게 연구된 실패가 미래 설계를 위한 귀중한 교훈이 될 수 있음을 보여 준다.",
+    "why": "다리 붕괴를 연구해 모든 다리를 풍동에서 시험하게 되었으므로, 실패는 미래 설계를 위한 귀중한 교훈(lesson)이 됩니다.",
     "optionNotes": [
-      "사용되지 않는다는 내용은 글과 반대입니다.",
-      "잊힌다는 내용은 글과 반대입니다.",
-      "위험하다는 내용은 없습니다.",
-      "정답. 수천 년이 지나도 유효합니다.",
-      "비밀이라는 내용은 없습니다."
+      "부담이라는 것은 글과 반대입니다.",
+      "비밀이라는 내용은 글에 없습니다.",
+      "무기라는 내용은 글에 없습니다.",
+      "정답. 실패를 연구해 얻은 교훈이 미래 설계에 쓰입니다.",
+      "처벌이라는 내용은 글에 없습니다."
     ],
-    "trap": "'ancient'에 이끌려 forgotten을 고르지 마세요.",
-    "tip": "'Modern stadiums still use ~'가 빈칸의 단서입니다."
+    "trap": "참사 이야기에 끌려 burden이나 punishment처럼 부정적 단어를 고르기 쉽습니다. 'valuable'이 긍정적 단어를 요구합니다.",
+    "tip": "빈칸 앞의 valuable과 'when carefully studied'가 긍정적인 결과 단어를 요구합니다."
   },
   {
     "id": "m3-17-34",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "The word \"quarantine\" comes from an Italian phrase meaning \"forty days.\" In the fourteenth century, ships arriving at the port of Venice were required to wait forty days before passengers could land. Ships were anchored in a separate area until the captain could prove that everyone on board was healthy. This period was intended to prevent the spread of disease. Today, quarantine can last for different lengths of time, but the basic idea of __________ remains the same.",
+    "passage": "Habits follow a simple loop. First, a cue triggers the behavior, such as the sound of a phone notification. Then comes the routine, which is the action itself, for example checking the message. Finally, the brain receives a __________, a small feeling of satisfaction that teaches it to repeat the loop next time. Over weeks, this loop becomes so automatic that we perform it without thinking. This is why changing a bad habit is difficult: simply removing the cue is rarely enough. A more effective strategy is to keep the same cue and the same reward but to replace the routine with a healthier action, such as stretching instead of snacking.",
     "options": [
-      "trade",
-      "isolation",
-      "tourism",
-      "navigation",
-      "celebration"
+      "punishment",
+      "reward",
+      "deadline",
+      "excuse",
+      "accident"
     ],
     "answer": 1,
-    "translation": "'격리'라는 낱말은 '40일'을 뜻하는 이탈리아어 표현에서 왔다. 14세기에 베네치아 항구에 도착한 배는 승객이 상륙하기 전 40일을 기다려야 했다. 배는 선장이 승선자 모두가 건강하다는 것을 증명할 때까지 별도의 구역에 정박해 있었다. 이 기간은 질병의 확산을 막기 위한 것이었다. 오늘날 격리는 기간이 다양할 수 있지만 격리라는 기본 개념은 같다.",
-    "why": "질병의 확산을 막기 위해 기다리게 했으므로 '격리(isolation)'의 기본 개념이 알맞습니다.",
+    "translation": "습관은 단순한 고리를 따른다. 먼저 휴대전화 알림음 같은 신호가 행동을 촉발한다. 그다음 행동 자체인 일과가 오는데, 예를 들어 메시지를 확인하는 것이다. 마지막으로 뇌는 보상, 즉 다음번에도 그 고리를 반복하도록 가르치는 작은 만족감을 받는다. 몇 주가 지나면 이 고리는 너무 자동적이 되어 우리는 생각 없이 그것을 수행한다. 이 때문에 나쁜 습관을 바꾸기가 어렵다. 신호를 없애는 것만으로는 충분한 경우가 드물다. 더 효과적인 전략은 같은 신호와 같은 보상을 유지하되 일과를 간식을 먹는 대신 스트레칭을 하는 것 같은 더 건강한 행동으로 바꾸는 것이다.",
+    "why": "'a small feeling of satisfaction that teaches it to repeat the loop'는 보상(reward)의 설명이며 뒤에도 'the same reward'가 나옵니다.",
     "optionNotes": [
-      "교역은 나오지 않습니다.",
-      "정답. 질병을 막기 위한 격리입니다.",
-      "관광은 나오지 않습니다.",
-      "항해는 나오지 않습니다.",
-      "기념은 나오지 않습니다."
+      "punishment(처벌)는 만족감을 준다는 설명과 반대입니다.",
+      "정답. 작은 만족감이 행동을 반복하게 하는 보상입니다.",
+      "deadline(마감)은 글의 흐름과 관계가 없습니다.",
+      "excuse(핑계)는 글의 흐름과 관계가 없습니다.",
+      "accident(사고)는 글의 흐름과 관계가 없습니다."
     ],
-    "trap": "'ships', 'port'에 이끌려 trade나 navigation을 고르지 마세요.",
-    "tip": "'prevent the spread of disease'가 빈칸의 단서입니다."
+    "trap": "빈칸 뒤의 'a small feeling of satisfaction'이 정의 역할을 합니다. 글 끝의 'the same reward'도 단서입니다.",
+    "tip": "빈칸 뒤 동격 표현(a small feeling of satisfaction ...)과 글 뒷부분의 반복 어휘를 함께 확인하세요."
   },
   {
     "id": "m3-17-35",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Honeybees communicate through a remarkable dance. ① The average human heart beats about seventy times a minute. ② A bee that finds a good source of nectar returns to the hive and performs a figure-eight pattern. ③ The angle of the dance shows the direction of the flowers relative to the sun. ④ The length of the dance tells other bees how far they must fly. ⑤ In this way, the colony efficiently collects food from a wide area.",
+    "passage": "Dolphins have a unique way of sleeping. ① Many fish gather near the surface of warm seas to feed during the summer months, and some of them travel in large groups. ② Since dolphins must come up to the surface to breathe, they cannot fall into deep sleep as humans do. ③ Instead, only half of their brain sleeps at a time, while the other half stays alert. ④ This allows them to keep swimming slowly and to notice predators approaching from a distance. Scientists first noticed this pattern when they measured the brain activity of dolphins in captivity. ⑤ After several hours, the two halves swap roles so that both sides of the brain can get the rest they need.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "꿀벌은 놀라운 춤으로 의사소통한다. ① 사람의 평균 심장은 분당 약 70번 뛴다. ② 좋은 꿀의 원천을 찾은 벌은 벌집으로 돌아와 8자 모양을 그리며 춤춘다. ③ 춤의 각도는 태양에 대한 꽃의 방향을 보여 준다. ④ 춤의 길이는 다른 벌들이 얼마나 멀리 날아야 하는지 알려 준다. ⑤ 이렇게 해서 군집은 넓은 지역에서 효율적으로 먹이를 모은다.",
-    "why": "글은 꿀벌의 춤을 말하는데 ①은 사람의 심장 박동 이야기라 관계가 없습니다.",
+    "translation": "돌고래는 독특한 방식으로 잠을 잔다. ① 많은 물고기는 여름철에 먹이를 먹으려고 따뜻한 바다의 수면 가까이에 모이며 일부는 큰 무리를 지어 이동한다. ② 돌고래는 숨을 쉬러 수면으로 올라와야 하므로 사람처럼 깊은 잠에 빠질 수 없다. ③ 대신 뇌의 절반만 한 번에 자고 나머지 절반은 깨어 있다. ④ 이 덕분에 돌고래는 천천히 계속 헤엄치고 멀리서 다가오는 포식자를 알아챌 수 있다. 과학자들은 사육 중인 돌고래의 뇌 활동을 측정하면서 이 양상을 처음 알아챘다. ⑤ 몇 시간 뒤 두 절반은 역할을 바꾸어 뇌의 양쪽 모두 필요한 휴식을 얻을 수 있다.",
+    "why": "글의 중심은 돌고래의 독특한 수면 방식입니다. ①은 여름철 물고기의 먹이 활동과 무리 이동에 관한 내용으로 글의 흐름과 관계가 없습니다.",
     "optionNotes": [
-      "정답(무관). 사람의 심장 이야기입니다.",
-      "꿀벌의 춤입니다.",
-      "춤의 각도입니다.",
-      "춤의 길이입니다.",
-      "결론입니다."
+      "정답(무관). 물고기가 수면 가까이 모이는 내용은 돌고래의 수면과 관계가 없습니다.",
+      "숨을 쉬러 올라와야 해서 깊이 잘 수 없다는 설명입니다.",
+      "뇌의 절반만 자는 방식을 설명합니다.",
+      "이 방식의 이점을 설명합니다.",
+      "두 절반이 역할을 바꾼다는 설명입니다."
     ],
-    "trap": "첫 문장 바로 뒤라 도입처럼 보일 수 있습니다.",
-    "tip": "주제(꿀벌의 춤)와 이어지지 않는 문장을 고르세요."
+    "trap": "①은 바다 이야기로 돌고래와 같은 배경을 공유해 자연스러워 보입니다. 하지만 수면 방식을 설명하는 문장이 아닙니다.",
+    "tip": "첫 문장 바로 뒤의 문장도 무관할 수 있습니다. 배경이 같아도 주제(수면 방식)를 설명하는지 확인하세요."
   },
   {
     "id": "m3-17-36",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Sleep researchers have discovered that dreams may play an important role in processing emotions. Until recently, scientists believed that dreams were just random brain activity.\n(A) In one experiment, participants who were woken up during dream sleep were less able to handle negative emotions the next day.\n(B) Consequently, getting enough sleep may be as important for emotional health as it is for physical health.\n(C) This suggests that the brain uses dreaming time to reduce the intensity of painful memories.",
+    "passage": "Many popular destinations struggle with the problem of too many tourists visiting a few famous places at the same time.\n(A) One European city, for example, introduced a daily limit on the number of visitors who can enter its historic center. Tickets must be booked online in advance.\n(B) Encouraged by these results, several other cities are now studying the approach, and some plan to adopt similar limits next year. Tourism officials call the experiment a success.\n(C) Since the rule began, the narrow streets have become less crowded, and residents say they can finally walk home without pushing through large groups. Shop owners also report that visitors now spend more time in each place.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 0,
-    "translation": "수면 연구자들은 꿈이 감정을 처리하는 데 중요한 역할을 할 수 있음을 발견했다. 최근까지 과학자들은 꿈이 단지 무작위적인 뇌 활동이라고 믿었다. (A) 한 실험에서 꿈을 꾸는 수면 중에 깨워진 참가자는 다음 날 부정적인 감정을 다루는 능력이 떨어졌다. (C) 이는 뇌가 꿈꾸는 시간을 이용해 고통스러운 기억의 강도를 줄인다는 것을 시사한다. (B) 결과적으로 충분히 자는 것은 신체 건강만큼 정서 건강에도 중요할 수 있다.",
-    "why": "(A) 실험 → (C) 'This suggests'로 해석 → (B) Consequently 결론 순서입니다.",
+    "translation": "많은 인기 여행지는 너무 많은 관광객이 동시에 몇몇 유명한 곳을 방문하는 문제로 어려움을 겪는다. (A) 예를 들어 한 유럽 도시는 역사 지구에 들어올 수 있는 방문객 수에 하루 한도를 도입했다. 표는 미리 온라인으로 예약해야 한다. (B) 이런 결과에 고무되어 다른 여러 도시가 이 접근법을 연구하고 있으며 일부는 내년에 비슷한 한도를 도입할 계획이다. 관광 관계자들은 이 실험을 성공이라고 평가한다. (C) 이 규칙이 시작된 뒤 좁은 거리는 덜 붐비게 되었고 주민들은 마침내 큰 무리를 헤치지 않고 집에 걸어갈 수 있다고 말한다. 가게 주인들은 방문객이 이제 각 장소에서 더 오래 시간을 보낸다고도 전한다.",
+    "why": "(A)가 한도 제도를 소개하고, (C)의 'the rule'이 그 제도의 결과를 말하며, (B)의 'these results'가 그 결과를 받아 다른 도시의 움직임을 설명합니다.",
     "optionNotes": [
-      "정답. 실험 → 해석 → 결론.",
-      "(B)의 'Consequently'가 근거 없이 처음에 올 수 없습니다.",
-      "(B)의 'Consequently'가 근거 없이 처음에 올 수 없습니다.",
-      "(C)의 'This'가 가리킬 실험이 앞에 없습니다.",
-      "(C)의 'This'가 가리킬 실험이 앞에 없습니다."
+      "정답. 제도 도입(A) → 그 규칙의 결과(C) → 결과에 고무된 다른 도시들(B).",
+      "(B)의 'these results'가 가리킬 결과가 앞에 없습니다.",
+      "(B)가 먼저 오면 'these results'와 'the approach'가 가리킬 대상이 없습니다.",
+      "(C)의 'the rule'이 가리킬 규칙(A)이 앞에 없습니다.",
+      "(C)가 먼저 오면 'the rule'의 대상이 없습니다."
     ],
-    "trap": "(C)의 'This suggests'는 (A)의 실험 결과를 가리킵니다.",
-    "tip": "실험 → This suggests → Consequently의 논리 흐름을 따라가세요."
+    "trap": "(B)는 내용이 자연스러워 앞에 놓기 쉽습니다. 'these results'는 (C)에서 나온 결과이므로 (C) 뒤여야 합니다.",
+    "tip": "'the rule', 'these results', 'the approach'처럼 정관사·지시어로 시작하는 표현이 가리키는 대상이 먼저 나오는 순서를 찾으세요."
   },
   {
     "id": "m3-17-37",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Ancient sailors had no maps or instruments to guide them across the open ocean. They could not even rely on a compass.\n(A) Using this knowledge, they were able to travel thousands of kilometers between tiny islands, often without seeing land for days.\n(B) Instead, Polynesian navigators memorized the positions of hundreds of stars and the patterns of ocean swells, passing this knowledge down in songs and stories.\n(C) Their skill reminds us that human knowledge does not always depend on advanced technology.",
+    "passage": "Octopuses are among the most intelligent animals in the sea, yet they live alone and rarely meet their parents.\n(A) Such results suggest that octopuses learn through observation and experimentation rather than from other octopuses. Some scientists believe this kind of learning evolved separately from that of mammals.\n(B) In captivity, however, researchers have observed them solving puzzles, such as opening jars to reach food. One octopus even learned to unscrew a lid from the inside. Researchers were surprised by how quickly it solved the puzzle.\n(C) Because their intelligence developed independently, octopuses are now used by researchers to study how intelligence can emerge in animals with a completely different type of brain.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 1,
-    "translation": "고대 선원들에게는 넓은 바다를 건너는 데 길잡이가 되는 지도나 기구가 없었다. 나침반조차 의지할 수 없었다. (B) 대신 폴리네시아의 항해자들은 수백 개의 별의 위치와 바다 물결의 패턴을 외웠고 이 지식을 노래와 이야기로 전했다. (A) 이 지식을 이용해 그들은 며칠 동안 육지를 보지 못하면서도 작은 섬들 사이로 수천 킬로미터를 항해할 수 있었다. (C) 그들의 기술은 인간의 지식이 항상 첨단 기술에 의존하는 것은 아님을 일깨워 준다.",
-    "why": "(B) Instead 별과 파도의 암기 → (A) 'this knowledge'로 항해 → (C) 결론 순서입니다.",
+    "translation": "문어는 바다에서 가장 지능이 높은 동물에 속하지만 홀로 살며 부모를 거의 만나지 못한다. (A) 이런 결과는 문어가 다른 문어에게서가 아니라 관찰과 실험을 통해 배운다는 것을 시사한다. 일부 과학자들은 이런 종류의 학습이 포유류의 학습과 별개로 진화했다고 믿는다. (B) 그러나 사육 상태에서 연구자들은 문어가 먹이에 닿으려고 병을 여는 것 같은 퍼즐을 푸는 것을 관찰했다. 한 문어는 안쪽에서 뚜껑을 돌려 여는 법을 배우기까지 했다. 연구자들은 그 문어가 퍼즐을 얼마나 빨리 푸는지에 놀랐다. (C) 문어의 지능은 독립적으로 발달했기 때문에 문어는 이제 완전히 다른 유형의 뇌를 가진 동물에게서 지능이 어떻게 나타날 수 있는지 연구하는 데 쓰인다.",
+    "why": "(B)가 문어의 문제 해결 사례를 제시하고, (A)의 'Such results'가 그 결과를 해석하며, (C)의 'their intelligence developed independently'가 그 해석을 이어받아 연구 활용을 설명합니다.",
     "optionNotes": [
-      "(A)의 'this knowledge'가 가리킬 대상이 앞에 없습니다.",
-      "정답. 암기 → 항해 → 결론.",
-      "(C)의 결론이 중간에 올 수 없습니다.",
-      "(C)의 결론이 처음에 올 수 없습니다.",
-      "(C)의 결론이 처음에 올 수 없습니다."
+      "(A)의 'Such results'가 가리킬 결과가 앞에 없습니다.",
+      "정답. 사육 상태의 퍼즐 해결(B) → 그 결과의 해석(A) → 독립적 발달에 따른 연구 활용(C).",
+      "(C)의 'their intelligence developed independently'는 (A)의 설명을 전제하므로 (A) 앞에 올 수 없습니다.",
+      "(C)가 먼저 오면 지능이 독립적으로 발달했다는 근거(A)가 없습니다.",
+      "(C)가 먼저 오면 'developed independently'의 근거가 없습니다."
     ],
-    "trap": "(A)의 'this knowledge'는 (B)에서 외운 별과 파도의 지식입니다.",
-    "tip": "Instead와 this knowledge 같은 지시어의 선행 내용을 확인하세요."
+    "trap": "(B)의 'However'는 첫 문장의 'live alone'과 대조되는 사례의 시작이므로 맨 앞에 옵니다. (A)의 'Such results'는 (B)를 가리킵니다.",
+    "tip": "'Such + 명사'는 앞에서 나온 사례를 받고, 'Because ~ developed independently'는 그 해석(A)을 근거로 삼는 문장입니다."
   },
   {
     "id": "m3-17-38",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nMany people think that animals can predict earthquakes.\n\n[글]\n( ① ) This belief has existed for centuries, and there are many stories of dogs barking wildly or snakes leaving their holes before a quake. ( ② ) However, scientific studies have failed to show a reliable link. ( ③ ) Animals may react to small vibrations that humans cannot feel, but this does not mean that they can predict a disaster. ( ④ ) Therefore, experts advise relying on seismic data rather than animal behavior. ( ⑤ )",
+    "passage": "[주어진 문장]\nMany people believe that we use only ten percent of our brains.\n\n[글]\n( ① ) This idea has appeared in movies and self-help books for decades, and it is often repeated by people who want to sell training programs. ( ② ) In reality, brain scans show that nearly every part of the brain is active over the course of a day. ( ③ ) Even during sleep, many regions continue to work, and some are even more active than they are during the day. ( ④ ) Damage to even a small area can cause serious problems with speech, memory, or movement. ( ⑤ ) The myth may have survived because it gives people hope that they have hidden potential waiting to be discovered.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 많은 사람은 동물이 지진을 예측할 수 있다고 생각한다. [글] 이 믿음은 수 세기 동안 존재해 왔고 지진 전에 개가 격렬하게 짖거나 뱀이 구멍을 떠났다는 이야기도 많다. 그러나 과학적 연구는 신뢰할 만한 연관성을 보여 주지 못했다. 동물은 사람이 느끼지 못하는 작은 진동에 반응할 수 있지만 이것이 재난을 예측할 수 있다는 뜻은 아니다. 그러므로 전문가들은 동물의 행동보다 지진 데이터에 의존하라고 조언한다.",
-    "why": "'This belief'가 가리킬 대상(동물이 지진을 예측한다는 생각)을 먼저 소개해야 하므로 ①에 들어갑니다.",
+    "translation": "[주어진 문장] 많은 사람은 우리가 뇌의 10퍼센트만 쓴다고 믿는다. [글] ( ① ) 이 생각은 수십 년 동안 영화와 자기계발서에 등장해 왔고, 훈련 프로그램을 팔려는 사람들이 자주 되풀이한다. ( ② ) 실제로 뇌 스캔은 뇌의 거의 모든 부분이 하루 동안 활동한다는 것을 보여 준다. ( ③ ) 잠자는 동안에도 많은 영역이 계속 작동하며 일부는 낮보다 더 활발하기까지 하다. ( ④ ) 아주 작은 부위의 손상조차 말하기, 기억, 움직임에 심각한 문제를 일으킬 수 있다. ( ⑤ ) 이 속설은 사람들에게 발견되기를 기다리는 숨은 잠재력이 있다는 희망을 주기 때문에 살아남았을 것이다.",
+    "why": "'This idea'가 가리키는 것은 주어진 문장의 '뇌의 10퍼센트만 쓴다는 믿음'이므로 글의 맨 앞인 ①에 와야 합니다.",
     "optionNotes": [
-      "정답. 'This belief'가 가리키는 생각을 먼저 소개합니다.",
-      "이미 'However'로 반박이 시작된 뒤라 어색합니다.",
-      "동물의 반응을 설명하는 도중이라 어색합니다.",
-      "결론 직전이라 어색합니다.",
-      "결론 뒤라 어색합니다."
+      "정답. 'This idea'가 주어진 문장의 믿음을 가리킵니다.",
+      "'This idea'가 가리킬 믿음이 나오기 전에 문장이 시작됩니다.",
+      "'Even during sleep' 같은 반박 중간에 믿음이 끼어들어 흐름이 끊깁니다.",
+      "뇌 손상의 영향을 설명하는 중간에 믿음이 끼어들어 흐름이 끊깁니다.",
+      "속설이 살아남은 이유를 말한 뒤에 믿음이 나오면 앞 내용이 믿음을 가리킬 수 없습니다."
     ],
-    "trap": "'However'가 있어 ②로 착각하기 쉽지만 반박 대상이 먼저 나와야 합니다.",
-    "tip": "'This + 명사'로 시작하는 첫 문장 앞에는 그 대상이 먼저 나와야 합니다."
+    "trap": "⑤ 앞의 'The myth'도 주어진 문장을 가리키는 것처럼 보입니다. 하지만 ①의 'This idea'가 먼저 지시 대상을 요구합니다.",
+    "tip": "첫 문장이 This/The + 명사로 시작하면 그 명사를 소개하는 주어진 문장이 맨 앞에 와야 합니다."
   },
   {
     "id": "m3-17-39",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nAs a result, many travelers now choose trains over airplanes for short trips.\n\n[글]\n( ① ) Air travel produces far more carbon dioxide per passenger than rail travel. ( ② ) In addition, trains take passengers directly from city center to city center, saving the time spent on transfers. ( ③ ) Several European countries are even banning short domestic flights where a train alternative exists. ( ④ ) This shift is expected to continue as high-speed rail networks expand. ( ⑤ )",
+    "passage": "[주어진 문장]\nAs a result, many commuters now leave their cars at home and take the bus instead.\n\n[글]\n( ① ) In many cities, parking fees have risen sharply in recent years, and finding an empty space downtown can take half an hour. ( ② ) Buses, in addition, let commuters avoid the stress of traffic jams and use the travel time to read or rest. ( ③ ) Some companies even give their employees free bus passes to encourage this change, and a few of them pay for the monthly tickets completely. ( ④ ) City officials hope that fewer cars will mean cleaner air and quieter streets, especially in the crowded city center. ( ⑤ ) They are therefore planning to add more bus lanes next year.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 그 결과 많은 여행자가 이제 짧은 여행에는 비행기보다 기차를 선택한다. [글] 항공 여행은 승객 1인당 철도 여행보다 훨씬 많은 이산화탄소를 배출한다. 그 결과 많은 여행자가 이제 짧은 여행에는 비행기보다 기차를 선택한다. 게다가 기차는 승객을 도심에서 도심으로 곧바로 데려가 환승에 쓰이는 시간을 줄여 준다. 일부 유럽 국가는 기차 대안이 있는 짧은 국내선 항공편을 아예 금지하고 있다. 이 변화는 고속철도망이 확대되면서 계속될 것으로 예상된다.",
-    "why": "'As a result'는 ①의 환경적 이유에 대한 결과이고, 뒤의 'In addition'이 또 다른 이유를 이어 가므로 ②에 들어갑니다.",
+    "translation": "[주어진 문장] 그 결과 많은 통근자는 이제 자동차를 집에 두고 대신 버스를 탄다. [글] ( ① ) 많은 도시에서 주차 요금이 최근 몇 년 사이에 급격히 올랐고 시내에서 빈자리를 찾는 데 30분이 걸릴 수 있다. ( ② ) 게다가 버스는 통근자가 교통 체증의 스트레스를 피하고 이동 시간을 독서나 휴식에 쓰게 해 준다. ( ③ ) 일부 회사는 이런 변화를 장려하려고 직원들에게 무료 버스 승차권을 주기도 하며, 몇몇은 월 정기권 비용을 전액 부담한다. ( ④ ) 시 관계자들은 자동차가 줄면 공기가 깨끗해지고 특히 붐비는 도심의 거리가 조용해지기를 바란다. ( ⑤ ) 그래서 그들은 내년에 버스 전용 차로를 더 늘릴 계획이다.",
+    "why": "주차 요금 상승(①)이 원인이고, 'As a result' 이하의 버스 이용이 결과이며, 그 뒤 'Buses, in addition'이 버스의 또 다른 장점을 말하므로 ②에 와야 합니다.",
     "optionNotes": [
-      "원인이 나오기 전이라 'As a result'가 어색합니다.",
-      "정답. 환경적 이유의 결과이고 'In addition'으로 이어집니다.",
-      "'In addition' 문장 뒤라 결과를 말하기엔 이릅니다.",
-      "제도 이야기 뒤라 어색합니다.",
-      "마지막 전망 문장 앞이라 어색합니다."
+      "'As a result'의 원인(주차 요금 상승)이 아직 나오지 않았습니다.",
+      "정답. 주차 요금 상승(원인) 뒤에 버스를 타게 된 결과가 오고, 'Buses, in addition'이 이어집니다.",
+      "'Buses, in addition'의 버스 소개가 앞에 없고 결과 문장이 장점 설명 뒤에 오면 'As a result'의 원인이 어긋납니다.",
+      "회사의 무료 승차권 이야기 뒤에 오면 버스 이용 결과가 이미 앞서 나온 셈이 됩니다.",
+      "결론 부분에 오면 'As a result'의 원인이 멀리 있어 흐름이 끊깁니다."
     ],
-    "trap": "'In addition'은 이미 한 가지 이유와 결과가 나온 뒤에 이어집니다.",
-    "tip": "'As a result' 뒤에 'In addition'이 이어지는 흐름을 찾으세요."
+    "trap": "'As a result'는 원인이 바로 앞에 있어야 합니다. ③ 이후는 회사와 관계자의 대응이라 결과로 이어지지 않습니다.",
+    "tip": "As a result 앞에는 원인 문장이 있고, 뒤 문장의 대상(Buses)이 주어진 문장에서 소개되었는지 확인하세요."
   },
   {
     "id": "m3-17-40",
     "level": "m3",
     "set": "mock-17",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Researchers asked two groups to memorize a list of words. One group studied in the same room where they would later be tested, while the other group studied in a different room. Participants were university students in their twenties. The group tested in the same room recalled about 20 percent more words. The researchers explained that the surroundings act as cues that help the brain retrieve information.\n\n▶ Memory performance is better when the (A) of learning and testing is the (B).",
+    "passage": "Researchers asked sixty volunteers to sit or stand in one of two postures for two minutes before a mock job interview. Half of the volunteers stood with their arms wide open and their chests raised, while the other half crossed their arms and bent forward. Everyone was then interviewed by the same panel and rated on confidence. The volunteers who had held the open posture were rated as more confident and were more likely to be recommended for the job. They also reported feeling stronger and more relaxed. The researchers concluded that the way we hold our body can influence the way we feel about ourselves.\n\n▶ Holding an (A) posture for a short time can (B) people's confidence.",
     "options": [
-      "(A) time — (B) opposite",
-      "(A) method — (B) hardest",
-      "(A) place — (B) same",
-      "(A) speed — (B) lowest",
-      "(A) level — (B) different"
+      "(A) closed — (B) raise",
+      "(A) open — (B) weaken",
+      "(A) open — (B) raise",
+      "(A) tight — (B) test",
+      "(A) slow — (B) hide"
     ],
     "answer": 2,
-    "translation": "연구자들은 두 집단에게 낱말 목록을 외우게 했다. 한 집단은 나중에 시험을 볼 같은 방에서 공부했고 다른 집단은 다른 방에서 공부했다. 참가자는 20대의 대학생이었다. 같은 방에서 시험을 본 집단이 약 20퍼센트 더 많은 낱말을 기억해 냈다. 연구자들은 주변 환경이 뇌가 정보를 꺼내는 데 도움을 주는 단서로 작용한다고 설명했다. ▶ 기억 성과는 학습과 시험의 장소가 같을 때 더 좋다.",
-    "why": "같은 방에서 공부하고 시험을 본 집단이 더 잘 기억했으므로 (A)는 place, (B)는 same입니다.",
+    "translation": "연구자들은 모의 면접 전에 60명의 지원자에게 두 가지 자세 중 하나로 2분 동안 앉거나 서게 했다. 지원자의 절반은 팔을 활짝 벌리고 가슴을 펴고 섰고, 나머지 절반은 팔짱을 끼고 앞으로 몸을 구부렸다. 그런 다음 모두 같은 심사단에게 면접을 받고 자신감을 평가받았다. 열린 자세를 취한 지원자들은 더 자신감 있다고 평가받았고 그 일자리에 추천될 가능성이 더 높았다. 그들은 또한 더 강하고 더 편안하게 느꼈다고 보고했다. 연구자들은 우리가 몸을 가지는 방식이 우리가 자신에 대해 느끼는 방식에 영향을 줄 수 있다고 결론지었다. ▶ 짧은 시간 열린 자세를 취하는 것은 사람들의 자신감을 높일 수 있다.",
+    "why": "열린 자세를 취한 사람들이 더 자신감 있다고 평가받았으므로 (A)는 open, (B)는 raise가 알맞습니다.",
     "optionNotes": [
-      "time과 opposite은 글과 반대입니다.",
-      "method와 hardest는 글에 나오지 않습니다.",
-      "정답. 장소가 같을 때 기억 성과가 좋습니다.",
-      "speed와 lowest는 글에 나오지 않습니다.",
-      "level과 different는 글과 반대입니다."
+      "closed(닫힌) 자세는 대조 집단의 조건이며 자신감을 높이지 않습니다.",
+      "open은 맞지만 weaken은 글과 반대입니다.",
+      "정답. 열린 자세가 자신감을 높입니다.",
+      "tight와 test는 글과 관련이 없습니다.",
+      "slow와 hide는 글과 관련이 없습니다."
     ],
-    "trap": "(B)에 different를 고르면 실험 결과와 반대입니다.",
-    "tip": "요약문은 조건(same room)과 결과(better recall)를 짝지어 찾으세요."
+    "trap": "②는 (A)를 맞게 골랐지만 (B)가 반대입니다. 두 칸을 모두 대조해야 합니다.",
+    "tip": "요약문의 (A)는 실험 조건(open posture), (B)는 결과(more confident → raise)와 대응시키세요."
   }
 ]
