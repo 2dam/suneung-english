@@ -3,10 +3,11 @@
     "id": "m3-05-29",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Playing a musical instrument {1|improve} memory and attention. When people play music, many parts of the brain {2|work} together at the same time. Studies show that children {3|who} take music lessons often get better scores in language tests. Music can also help people {4|relax} after a stressful day. For these reasons, many schools {5|are} adding music classes to their programs.",
+    "passage": "Playing a musical instrument {1|improve} memory and attention. When people play music, many parts of the brain {2|work} together at the same time, so the brain gets a full workout. Studies show that children {3|who} take music lessons often get better scores in language tests. Music can also help people {4|relax} after a stressful day, and many hospitals use it to calm patients before surgery. Playing together in a band teaches teamwork as well, because every player must listen to the others. For these reasons, many schools {5|are} adding music classes to their programs, hoping that students will become both smarter and happier. Experts add that learning an instrument requires patience, and the habit of practicing every day teaches students how to keep working toward a goal.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "악기를 연주하는 것은 기억력과 주의력을 향상시킨다. 사람들이 음악을 연주할 때 뇌의 여러 부분이 동시에 함께 작동한다. 연구에 따르면 음악 수업을 받는 어린이는 언어 시험에서 더 좋은 점수를 받는 경우가 많다. 음악은 또한 스트레스를 받은 하루 뒤에 사람들이 긴장을 풀도록 도와줄 수 있다. 이런 이유로 많은 학교가 음악 수업을 추가하고 있다.",
-    "why": "동명사 주어 'Playing ~'는 단수 취급하므로 동사는 'improve'가 아니라 'improves'여야 합니다.",
+    "translation": "악기를 연주하는 것은 기억력과 집중력을 향상시킨다. 사람들이 음악을 연주할 때 뇌의 여러 부분이 동시에 함께 작동하므로 뇌가 충분한 운동을 한다. 연구에 따르면 음악 수업을 받는 아이들은 종종 언어 시험에서 더 좋은 점수를 받는다. 음악은 또한 스트레스를 받은 하루 뒤에 사람들이 긴장을 풀도록 도울 수 있으며, 많은 병원이 수술 전에 환자를 진정시키려고 음악을 쓴다. 밴드에서 함께 연주하는 것은 모든 연주자가 다른 사람의 소리를 들어야 하므로 협동심도 가르친다. 이런 이유로 많은 학교가 학생들이 더 똑똑하고 더 행복해지기를 바라며 프로그램에 음악 수업을 추가하고 있다. 전문가들은 악기를 배우려면 인내심이 필요하며 매일 연습하는 습관이 목표를 향해 계속 노력하는 법을 가르쳐 준다고 덧붙인다.",
+    "why": "주어가 동명사구 'Playing a musical instrument'(단수 취급)이므로 동사는 improves여야 합니다. ①은 improve가 아니라 improves가 맞습니다.",
     "optionNotes": [
-      "정답(틀린 것). 동명사 주어는 단수이므로 improves여야 합니다.",
-      "복수 주어 many parts에 맞는 work입니다.",
-      "선행사 children을 받는 주격 관계대명사 who가 맞습니다.",
-      "help + 목적어 + 동사원형 relax가 맞습니다.",
-      "복수 주어 many schools에 맞는 현재진행형 are adding입니다."
+      "정답(틀린 것). 동명사 주어는 단수로 취급하므로 improves여야 합니다.",
+      "주어 many parts of the brain(복수)에 맞는 work입니다.",
+      "선행사 children을 꾸미는 주격 관계대명사 who가 맞습니다.",
+      "help + 목적어 + 동사원형(relax) 구조로 맞습니다.",
+      "주어 many schools(복수)에 맞는 현재진행형 are adding입니다."
     ],
-    "trap": "'a musical instrument' 뒤에 와서 목적어가 주어처럼 보이지만 주어는 동명사구 전체입니다.",
-    "tip": "동명사(구) 주어는 단수 취급하므로 동사에 -s를 붙입니다."
+    "trap": "주어 바로 뒤의 'a musical instrument'가 가까이 있어 복수로 보이기 쉽지만, 동명사 주어는 단수입니다. 주어를 하나로 묶어 수를 판단하세요.",
+    "tip": "동명사(-ing) 주어와 to부정사 주어는 단수 취급하고, 동사에 -s를 붙입니다."
   },
   {
     "id": "m3-05-30",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "The Internet has made it easy to find {1|information}, but it has also made it easier to spread false stories. Studies show that false news spreads faster than true news because it is often more {2|surprising}. To avoid being misled, we should check the {3|source} and compare it with other reports. Also, we should {4|pause} before sharing a post that makes us angry. If we believe everything we read, we may become {5|resistant} to false information.",
+    "passage": "The Internet has made it easy to find {1|information}, but it has also made it easier to spread false stories. Studies show that false news spreads faster than true news because it is often more {2|surprising}, and people like to share surprising things. To avoid being misled, we should check the {3|source} and compare it with other reports. Also, we should {4|pause} before sharing a post that makes us angry, because strong emotions can make us forget to check the facts. Some websites even publish fake stories on purpose to earn money from clicks. If we believe everything we read, we may become {5|resistant} to false information and spread it without noticing. For this reason, schools in several countries now teach students how to check facts online.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "인터넷은 정보를 찾기 쉽게 만들었지만 거짓 이야기를 퍼뜨리기도 쉽게 만들었다. 연구에 따르면 가짜 뉴스는 더 놀라운 경우가 많기 때문에 진짜 뉴스보다 빨리 퍼진다. 속지 않으려면 출처를 확인하고 다른 보도와 비교해야 한다. 또 화가 나게 하는 게시물을 공유하기 전에 잠시 멈추어야 한다. 읽는 것을 모두 믿으면 거짓 정보에 취약해질 수 있다.",
-    "why": "읽는 것을 모두 믿으면 거짓 정보에 '저항하는(resistant)'이 아니라 '취약한(vulnerable)' 상태가 됩니다.",
+    "translation": "인터넷은 정보를 찾기 쉽게 만들었지만 가짜 이야기를 퍼뜨리기도 더 쉽게 만들었다. 연구에 따르면 가짜 뉴스는 흔히 더 놀랍기 때문에 진짜 뉴스보다 빨리 퍼지며, 사람들은 놀라운 것을 공유하기를 좋아한다. 속지 않으려면 출처를 확인하고 다른 보도와 비교해야 한다. 또한 우리를 화나게 하는 게시물을 공유하기 전에 잠시 멈추어야 하는데, 강한 감정은 사실을 확인하는 것을 잊게 만들 수 있기 때문이다. 일부 웹사이트는 클릭으로 돈을 벌려고 일부러 가짜 이야기를 올리기도 한다. 읽는 모든 것을 믿으면 우리는 가짜 정보에 취약해져서 알아채지 못한 채 그것을 퍼뜨릴 수 있다. 이런 이유로 여러 나라의 학교는 이제 학생들에게 온라인에서 사실을 확인하는 법을 가르친다.",
+    "why": "모든 것을 믿으면 거짓 정보에 '쉽게 속는(vulnerable)' 상태가 됩니다. resistant(저항하는)는 반대 의미이므로 ⑤가 어색합니다.",
     "optionNotes": [
-      "정보를 찾기 쉽다는 의미로 information이 알맞습니다.",
-      "더 놀라워서 빨리 퍼진다는 의미로 surprising이 알맞습니다.",
-      "출처를 확인한다는 의미로 source가 알맞습니다.",
-      "공유 전에 멈춘다는 의미로 pause가 알맞습니다.",
-      "정답(부적절). 모두 믿으면 취약해지므로 vulnerable이 알맞습니다."
+      "정보를 찾기 쉽다는 의미로 information이 적절합니다.",
+      "가짜 뉴스가 놀라워서 더 빨리 퍼진다는 의미로 surprising이 적절합니다.",
+      "출처를 확인하라는 의미로 source가 적절합니다.",
+      "공유하기 전에 잠시 멈추라는 의미로 pause가 적절합니다.",
+      "정답(부적절). 모든 것을 믿으면 거짓 정보에 취약(vulnerable)해집니다. resistant는 반대 뜻입니다."
     ],
-    "trap": "'become resistant to'는 자주 쓰이는 표현이라 자연스럽게 읽히지만 조건절의 내용과 모순됩니다.",
-    "tip": "조건절(If we believe everything)의 결과로 긍정적 표현이 오는지 확인하세요."
+    "trap": "resistant는 '저항하는'이라는 긍정적 낱말이라 'false information'과 이어져도 자연스러워 보입니다. 하지만 'believe everything'과 이어지면 방향이 반대입니다.",
+    "tip": "If 조건절의 결과를 나타내는 낱말은 조건(믿으면 어떻게 되는가)과 방향이 일치해야 합니다."
   },
   {
     "id": "m3-05-31",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In many studies of the placebo effect, patients who received a sugar pill, which has no medicine in it, reported that their pain decreased. Similar results appeared in studies of headaches and sleep problems. They improved because they believed that the pill would help them. The patients did not know that the pill was only sugar. Brain scans even showed that the parts of the brain related to pain were less active. This shows that our expectations can __________.",
+    "passage": "In many studies of the placebo effect, patients who received a sugar pill, which has no medicine in it, reported that their pain decreased. Similar results appeared in studies of headaches and sleep problems, and the effect was often stronger when the pill looked expensive. The patients improved because they believed that the pill would help them. In one experiment, they did not know that the pill was only sugar. Brain scans even showed that the parts of the brain related to pain were less active, which suggests that the relief was not just imagined. Doctors now study how to use this power honestly, for example by explaining the placebo effect to their patients. This shows that our expectations can __________.",
     "options": [
-      "damage the effect of real medicines that doctors give us",
-      "make a sugar pill taste better",
-      "replace the work of all doctors",
+      "damage the effect of real medicines that doctors give to their patients",
+      "make a sugar pill taste sweeter than other kinds of candy",
+      "replace the work of doctors and nurses in every hospital",
       "influence how our body actually feels",
-      "stop us from believing in science"
+      "stop us from believing in science and modern medical research"
     ],
     "answer": 3,
-    "translation": "플라시보 효과에 관한 많은 연구에서 약 성분이 없는 설탕 알약을 받은 환자들이 통증이 줄었다고 보고했다. 두통과 수면 문제에 관한 연구에서도 비슷한 결과가 나타났다. 그들은 알약이 도움이 될 것이라고 믿었기 때문에 나아졌다. 환자들은 그 알약이 설탕일 뿐이라는 것을 알지 못했다. 뇌 스캔에서도 통증과 관련된 뇌 부위가 덜 활동한다는 것이 나타났다. 이는 우리의 기대가 실제로 몸이 느끼는 것에 영향을 줄 수 있음을 보여 준다.",
-    "why": "믿음만으로 통증이 줄고 뇌 활동도 달라졌으므로 기대가 몸의 실제 느낌에 영향을 준다는 말이 알맞습니다.",
+    "translation": "플라시보 효과에 관한 많은 연구에서, 약이 전혀 들어 있지 않은 설탕 알약을 받은 환자들은 통증이 줄었다고 보고했다. 두통과 수면 문제에 관한 연구에서도 비슷한 결과가 나타났고, 알약이 비싸 보일 때 효과가 더 강한 경우가 많았다. 환자들은 알약이 자신을 도와줄 것이라고 믿었기 때문에 좋아졌다. 한 실험에서 그들은 그 알약이 설탕일 뿐이라는 것을 몰랐다. 뇌 스캔은 통증과 관련된 뇌 부위가 덜 활동한다는 것까지 보여 주었는데, 이는 완화가 단지 상상이 아니었음을 시사한다. 의사들은 이제 환자에게 거짓말하지 않고 이 힘을 정직하게 이용하는 방법, 예를 들어 플라시보 효과를 환자에게 설명하는 방법을 연구한다. 이는 우리의 기대가 우리 몸이 실제로 느끼는 것에 영향을 줄 수 있음을 보여 준다.",
+    "why": "설탕 알약이 약효가 없는데도 믿음 때문에 통증이 줄었고 뇌 활동까지 변했으므로, 기대가 몸이 실제로 느끼는 것에 영향을 줄 수 있습니다.",
     "optionNotes": [
       "진짜 약의 효과를 해친다는 내용은 없습니다.",
-      "알약의 맛 이야기는 나오지 않습니다.",
-      "모든 의사의 일을 대체한다는 내용은 없습니다.",
-      "정답. 기대가 몸의 실제 느낌에 영향을 줍니다.",
-      "과학을 믿지 않게 한다는 내용은 없습니다."
+      "알약의 맛은 글과 관련이 없습니다.",
+      "의사의 일을 대신한다는 내용은 없습니다.",
+      "정답. 기대가 몸이 실제로 느끼는 것에 영향을 줍니다.",
+      "과학에 대한 믿음은 글의 논점이 아닙니다."
     ],
-    "trap": "③은 'patients improved'에서 과장한 보기입니다. 글은 의사를 대체한다고 말하지 않습니다.",
-    "tip": "빈칸이 'This shows that ~'이면 앞의 실험 결과를 한 문장으로 일반화하세요."
+    "trap": "④는 다른 선택지보다 짧고 평범해 보여 놓치기 쉽습니다. 나머지는 글에 없는 내용을 지나치게 확장한 것입니다.",
+    "tip": "This shows that 뒤의 빈칸은 앞의 실험 결과를 일반화합니다. 결과(통증 감소, 뇌 활동 변화)를 가장 직접 요약하는 선택지를 고르세요."
   },
   {
     "id": "m3-05-32",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Many people believe that owning more things will make them happier. However, researchers have found that people who own fewer things often feel less stressed. They spend less time cleaning, repairing, and organizing, and they make fewer decisions every day. Some of them even say that they feel freer in a smaller home. The time and attention that they save can be used for relationships and hobbies. Therefore, owning fewer things can give us more __________.",
+    "passage": "Many people believe that owning more things will make them happier. However, researchers have found that people who own fewer things often feel less stressed. They spend less time cleaning, repairing, and organizing, and they make fewer decisions every day about what to wear or what to keep. One study found that people who cleared out their closets felt calmer within a week. Some of them even say that they feel freer in a smaller home, because they no longer worry about protecting their belongings. The time and attention that they save can be used for relationships and hobbies, which are far more likely to bring lasting happiness than another new purchase. Therefore, owning fewer things can give us more __________.",
     "options": [
       "money to spend on expensive hobbies and fashionable clothes",
       "time and freedom to focus on what matters",
-      "space to store extra clothes at home",
-      "chances to compete with our neighbors",
-      "reasons to buy new things every season"
+      "space to store extra clothes and furniture at home",
+      "chances to compete with our neighbors in shopping",
+      "reasons to buy something new every season of the year"
     ],
     "answer": 1,
-    "translation": "많은 사람들은 더 많은 물건을 가지면 더 행복해질 것이라고 믿는다. 하지만 연구자들은 물건을 적게 가진 사람들이 스트레스를 덜 느끼는 경우가 많다는 것을 발견했다. 그들은 청소하고 고치고 정리하는 데 시간을 덜 쓰고 하루에 내리는 결정도 더 적다. 일부는 더 작은 집에서 오히려 더 자유롭다고 말하기도 한다. 이렇게 아낀 시간과 관심은 인간관계와 취미에 쓸 수 있다. 그러므로 물건을 적게 가지는 것은 중요한 것에 집중할 수 있는 시간과 자유를 더 줄 수 있다.",
-    "why": "아낀 시간과 관심을 인간관계와 취미에 쓸 수 있다고 했으므로 중요한 것에 집중할 시간과 자유가 알맞습니다.",
+    "translation": "많은 사람은 더 많은 물건을 소유하면 더 행복해질 것이라고 믿는다. 그러나 연구자들은 물건을 적게 가진 사람들이 스트레스를 덜 느끼는 경우가 많다는 것을 발견했다. 그들은 청소하고, 수리하고, 정리하는 데 시간을 덜 쓰며, 무엇을 입을지 무엇을 간직할지에 관해 날마다 내리는 결정도 더 적다. 한 연구에서는 옷장을 정리한 사람들이 일주일 안에 더 차분해졌다고 느꼈다. 일부는 더 작은 집에서 자신의 소지품을 지킬 걱정이 없어져 더 자유롭다고 말하기까지 한다. 그들이 아낀 시간과 관심은 관계와 취미에 쓰일 수 있고, 이것들은 또 하나의 새로운 구매보다 오래가는 행복을 가져올 가능성이 훨씬 높다. 그러므로 물건을 적게 가지면 우리는 중요한 것에 집중할 시간과 자유를 더 얻을 수 있다.",
+    "why": "물건이 적으면 관리에 드는 시간과 결정이 줄고, 그 시간을 관계와 취미에 쓸 수 있으므로 시간과 자유가 늘어납니다.",
     "optionNotes": [
-      "비싼 취미에 쓸 돈 이야기는 없습니다.",
-      "정답. 중요한 것에 집중할 시간과 자유입니다.",
-      "여분의 옷을 보관할 공간은 글과 반대입니다.",
-      "이웃과의 경쟁은 나오지 않습니다.",
-      "계절마다 새 물건을 사는 것은 글과 반대입니다."
+      "돈을 더 쓰는 내용은 글에 없습니다.",
+      "정답. 아낀 시간과 주의를 중요한 것에 쓸 수 있다는 결론입니다.",
+      "물건을 더 보관할 공간은 글과 관련이 없습니다.",
+      "이웃과의 경쟁은 언급되지 않았습니다.",
+      "새 물건을 사는 것은 글이 비판하는 방향입니다."
     ],
-    "trap": "'space'라는 낱말은 글에 나오지 않지만 ③은 물건 소유와 관련해 그럴듯합니다. 글의 이점은 시간과 주의입니다.",
-    "tip": "Therefore 앞 문장(The time and attention that they save ~)이 직접 근거입니다."
+    "trap": "①과 ⑤는 '소유'라는 앞부분의 주제에 끌려 고르기 쉽지만, 글의 결론은 소유를 줄여서 얻는 시간과 자유입니다.",
+    "tip": "Therefore 뒤의 빈칸은 바로 앞 문장(시간과 관심을 관계와 취미에 쓴다)의 결과를 일반화한 표현을 고르세요."
   },
   {
     "id": "m3-05-33",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Parkinson's Law states that work expands to fill the time available for its completion. If you give yourself a whole week to finish a report that you could complete in two days, it will somehow take the entire week. You will check the details again and again, and you will delay the real work. If you set a shorter deadline, however, you focus on what is important and avoid wasting time. In other words, setting a shorter deadline can __________.",
+    "passage": "Parkinson's Law states that work expands to fill the time available for its completion. If you give yourself a whole week to finish a report that you could complete in two days, it will somehow take the entire week. You will check the details again and again, you will rewrite sentences that were already fine, and you will delay the real work until the last day. If you set a shorter deadline, however, you focus on what is important and avoid wasting time on small things. Many successful writers and students use this trick by deciding in advance how long each task may take. In other words, setting a shorter deadline can __________.",
     "options": [
-      "make every task more difficult to start",
+      "make every task more difficult to start and easier to forget",
       "help us finish work more efficiently",
-      "reduce the quality of the final result",
-      "make us forget the details of our tasks",
-      "force us to ask other people for help"
+      "reduce the quality of the final result because we hurry too much",
+      "make us forget the details of our tasks and lose our notes",
+      "force us to ask other people for help with most of our work"
     ],
     "answer": 1,
-    "translation": "파킨슨의 법칙은 일이 완료에 쓸 수 있는 시간만큼 늘어난다고 말한다. 이틀이면 끝낼 수 있는 보고서를 마치는 데 일주일을 자신에게 주면 어쩐지 일주일 내내 걸린다. 세부 사항을 계속 확인하고 실제 작업을 미루게 된다. 하지만 더 짧은 마감 시한을 정하면 중요한 것에 집중하고 시간 낭비를 피한다. 다시 말해 더 짧은 마감 시한은 우리가 일을 더 효율적으로 끝내도록 도울 수 있다.",
-    "why": "짧은 마감 시한이 중요한 것에 집중하고 낭비를 피하게 한다고 했으므로 더 효율적으로 끝내도록 돕는다는 말이 알맞습니다.",
+    "translation": "파킨슨의 법칙은 일이 그것을 끝내는 데 주어진 시간만큼 늘어난다는 것이다. 이틀이면 끝낼 수 있는 보고서를 일주일 동안 쓰도록 스스로에게 주면 어찌 된 일인지 일주일 내내 걸릴 것이다. 세부 사항을 거듭 확인하고, 이미 괜찮았던 문장을 다시 쓰며, 진짜 작업을 마지막 날까지 미루게 된다. 그러나 더 짧은 마감 기한을 정하면 중요한 것에 집중하고 사소한 일에 시간을 낭비하지 않게 된다. 많은 성공한 작가와 학생이 각 과제에 걸릴 시간을 미리 정하는 이 요령을 쓴다. 다시 말해, 더 짧은 마감 기한을 정하면 우리가 일을 더 효율적으로 끝내도록 도울 수 있다.",
+    "why": "마감을 짧게 하면 중요한 것에 집중하고 시간 낭비를 피하므로 일을 더 효율적으로 끝낼 수 있습니다.",
     "optionNotes": [
-      "시작이 어려워진다는 내용은 없습니다.",
-      "정답. 일을 더 효율적으로 끝내도록 돕습니다.",
-      "결과의 질이 떨어진다는 내용은 없습니다.",
+      "과제를 시작하기 어렵게 만든다는 내용은 없습니다.",
+      "정답. 중요한 일에 집중하게 되어 더 효율적으로 끝낼 수 있습니다.",
+      "글은 서두름으로 질이 떨어진다고 하지 않고, 오히려 낭비를 줄인다고 합니다.",
       "세부 사항을 잊는다는 내용은 없습니다.",
-      "남에게 도움을 청한다는 내용은 없습니다."
+      "다른 사람의 도움은 언급되지 않았습니다."
     ],
-    "trap": "③은 마감이 짧으면 품질이 떨어진다는 흔한 통념을 이용한 보기이지만 글과 반대입니다.",
-    "tip": "However 뒤의 내용이 빈칸의 방향입니다."
+    "trap": "③은 '짧은 마감 = 서두름 = 질 저하'라는 상식에 끌려 고르기 쉽지만, 글은 오히려 집중과 시간 낭비 감소를 말합니다.",
+    "tip": "In other words 뒤의 빈칸은 앞의 대조(긴 마감 vs 짧은 마감)에서 짧은 마감의 결과를 한 문장으로 요약합니다."
   },
   {
     "id": "m3-05-34",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In a forest with many different species, each species plays its own role. If one species suffers from disease, others can take over its role, and the forest continues to function. In an ecosystem with only a few species, however, the loss of a single species can cause a chain of problems. Scientists call this protection against change the insurance effect. This is why scientists emphasize that a high level of biodiversity makes an ecosystem __________.",
+    "passage": "In a forest with many different species, each species plays its own role. If one species suffers from disease, others can take over its role, and the forest continues to function. For example, when one kind of tree dies out, another kind may provide the same shade and food for insects and birds. In an ecosystem with only a few species, however, the loss of a single species can cause a chain of problems, because nothing is left to replace it. Farmers know this too: a field with several kinds of crops is less likely to lose everything to a single disease. Scientists call this protection against change the insurance effect. This is why scientists emphasize that a high level of biodiversity makes an ecosystem __________.",
     "options": [
-      "more dependent on a single species",
-      "less attractive to tourists",
-      "easier to be damaged by disease",
+      "more dependent on a single species that fills every important role",
+      "less attractive to tourists who visit the forest every year",
+      "easier to be damaged by disease and changes in the climate",
       "more stable against sudden changes",
-      "more difficult to study and manage"
+      "more difficult for scientists to study and for governments to manage"
     ],
     "answer": 3,
-    "translation": "다양한 종이 있는 숲에서는 각 종이 자신의 역할을 한다. 한 종이 병으로 고통받아도 다른 종이 그 역할을 대신할 수 있어 숲은 계속 기능한다. 하지만 종이 몇 개뿐인 생태계에서는 한 종을 잃는 것이 연쇄적인 문제를 일으킬 수 있다. 과학자들은 변화에 대한 이런 보호를 보험 효과라고 부른다. 그래서 과학자들은 생물 다양성이 높을수록 생태계가 갑작스러운 변화에 더 안정적이라고 강조한다.",
-    "why": "한 종이 사라져도 다른 종이 역할을 대신하므로 변화에 더 안정적이라는 말이 알맞습니다.",
+    "translation": "다양한 종이 사는 숲에서는 각 종이 자기만의 역할을 한다. 한 종이 병으로 고통받으면 다른 종이 그 역할을 이어받을 수 있고 숲은 계속 기능한다. 예를 들어 한 종류의 나무가 사라지면 다른 종류가 곤충과 새를 위한 같은 그늘과 먹이를 제공할 수 있다. 그러나 종이 몇 가지뿐인 생태계에서는 대체할 것이 남아 있지 않기 때문에 하나의 종을 잃는 것이 연쇄적인 문제를 일으킬 수 있다. 농부들도 이것을 안다. 여러 종류의 작물을 심은 밭은 한 가지 병으로 모든 것을 잃을 가능성이 더 낮다. 과학자들은 변화에 대한 이러한 보호를 보험 효과라고 부른다. 이것이 과학자들이 높은 수준의 생물 다양성이 생태계를 갑작스러운 변화에 더 안정적으로 만든다고 강조하는 이유이다.",
+    "why": "종이 다양하면 한 종이 사라져도 다른 종이 역할을 이어받으므로 생태계가 갑작스러운 변화에 더 안정적입니다.",
     "optionNotes": [
-      "한 종에 더 의존한다는 것은 글과 반대입니다.",
-      "관광객 이야기는 나오지 않습니다.",
-      "병에 더 쉽게 손상된다는 것은 글과 반대입니다.",
-      "정답. 갑작스러운 변화에 더 안정적입니다.",
-      "연구와 관리가 더 어렵다는 내용은 없습니다."
+      "하나의 종에 더 의존하는 것은 종이 적은 생태계의 특징입니다.",
+      "관광객의 선호는 글에서 다루지 않습니다.",
+      "병에 더 쉽게 손상되는 것은 글의 내용과 반대입니다.",
+      "정답. 생물 다양성이 보험처럼 작용해 변화에 더 안정적입니다.",
+      "연구와 관리의 난이도는 글과 관련이 없습니다."
     ],
-    "trap": "①②는 반대 방향의 낱말을 가져온 보기입니다. 빈칸 앞 문장(others can take over)이 단서입니다.",
-    "tip": "대조(however) 구조에서 앞의 사례와 같은 방향이 빈칸의 답입니다."
+    "trap": "①과 ③은 빈칸 앞의 '종이 적은 생태계'의 특징입니다. 문제는 '다양성이 높을 때'를 묻고 있으므로 반대 방향입니다.",
+    "tip": "빈칸 문장의 주어(high biodiversity)를 확인하고, 앞의 대조(다양 vs 소수)에서 어느 쪽 이야기인지 정확히 골라내세요."
   },
   {
     "id": "m3-05-35",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Practicing gratitude can improve our well-being in many ways. ① People who keep a gratitude journal tend to sleep better at night. ② They also report feeling less stressed and more optimistic. ③ Many restaurants in the city offer special discounts on weekends. ④ Expressing thanks to others strengthens relationships and builds trust. ⑤ Thus, a simple habit of appreciating small things can make a big difference in our lives.",
+    "passage": "Practicing gratitude can improve our well-being in many ways. ① People who keep a gratitude journal tend to sleep better at night, because writing about good things calms the mind before bed. ② They also report feeling less stressed and more optimistic about the future, even when they face difficult situations at school or at work. ③ Keeping a journal of travel plans can also help people organize their weekends and holidays. ④ Expressing thanks to others strengthens relationships and builds trust, since people like to feel that their efforts are noticed. Even a short thank-you note can make a friend smile for the whole day. ⑤ Thus, a simple habit of appreciating small things can make a big difference in our lives.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "감사를 실천하면 여러 면에서 삶의 만족이 높아질 수 있다. ① 감사 일기를 쓰는 사람들은 밤에 더 잘 자는 경향이 있다. ② 그들은 스트레스를 덜 받고 더 낙관적이라고 말한다. ③ 도시의 많은 식당이 주말에 특별 할인을 제공한다. ④ 남에게 감사를 표현하면 관계가 강해지고 신뢰가 쌓인다. ⑤ 그러므로 작은 것에 감사하는 간단한 습관이 삶에 큰 차이를 만들 수 있다.",
-    "why": "글은 감사의 효과를 설명하는데 ③은 식당 할인 이야기라 흐름과 관계가 없습니다.",
+    "translation": "감사를 실천하면 여러 면에서 우리의 행복을 높일 수 있다. ① 감사 일기를 쓰는 사람들은 좋은 일을 쓰는 것이 잠자리에 들기 전 마음을 진정시키기 때문에 밤에 더 잘 자는 경향이 있다. ② 그들은 또한 스트레스를 덜 받고 미래에 대해, 학교나 직장에서 어려운 상황에 처할 때조차, 더 낙관적이라고 말한다. ③ 여행 계획을 적는 일기를 쓰면 사람들이 주말과 휴일을 계획하는 데도 도움이 될 수 있다. ④ 다른 사람에게 감사를 표현하면 사람들은 자신의 노력이 알아봐진다고 느끼기를 좋아하기 때문에 관계를 강화하고 신뢰를 쌓는다. 짧은 감사 쪽지만으로도 친구를 하루 종일 미소 짓게 할 수 있다. ⑤ 그러므로 작은 것에 감사하는 단순한 습관이 우리 삶에 큰 차이를 만들 수 있다.",
+    "why": "글의 중심은 감사 실천이 행복에 주는 효과입니다. ③은 일기라는 낱말은 같지만 여행 계획을 정리하는 내용으로 감사와 관련이 없습니다.",
     "optionNotes": [
-      "감사의 효과(수면)입니다.",
-      "감사의 효과(스트레스, 낙관)입니다.",
-      "정답(무관). 식당 할인 이야기입니다.",
-      "감사의 효과(관계)입니다.",
-      "결론입니다."
+      "감사 일기가 수면을 개선한다는 근거입니다.",
+      "스트레스 감소와 낙관성이라는 또 다른 효과입니다.",
+      "정답(무관). 여행 계획 일기는 감사의 효과와 관련이 없습니다.",
+      "감사 표현이 관계와 신뢰를 강화한다는 효과입니다.",
+      "'Thus'로 앞의 내용을 결론으로 정리합니다."
     ],
-    "trap": "'weekends' 같은 일상적 표현이라 자연스럽게 읽히지만 주제와 무관합니다.",
-    "tip": "무관한 문장은 주제어(gratitude)와의 연결 여부로 판단하세요."
+    "trap": "③은 ①의 'journal'이라는 낱말을 이어받아 자연스러워 보이지만, 감사가 아니라 여행 계획을 다룹니다.",
+    "tip": "무관한 문장 문제는 같은 낱말(journal)이 반복되어도 글의 논점(감사의 효과)을 뒷받침하는지 확인하세요."
   },
   {
     "id": "m3-05-36",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Coral reefs cover less than one percent of the ocean floor, a very small area. Many animals depend on them.\n(A) Yet they support about a quarter of all marine species, from tiny fish to large sharks.\n(B) Sadly, these vital ecosystems are now in danger because rising ocean temperatures cause corals to lose their color and die.\n(C) This is because the complex structure of a reef provides shelter and food for countless animals living in the water.",
+    "passage": "Coral reefs cover less than one percent of the ocean floor, which is a very small area compared with the open sea.\n(A) Yet they support about a quarter of all marine species, from tiny colorful fish to large sharks. Millions of people along the coasts of many countries also depend on reefs for food and income.\n(B) Sadly, these vital ecosystems are now in danger, because rising ocean temperatures cause corals to lose their color and die. Scientists call this process bleaching.\n(C) This is because the complex structure of a reef provides shelter and food for countless animals living in the water. Small fish hide among the corals, and larger fish come there to hunt, so the reef works like a busy underwater city.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 0,
-    "translation": "산호초는 해저의 1퍼센트도 되지 않는 면적을 차지한다. 매우 좁은 면적이다. 많은 동물이 그것에 의존한다. (A) 그런데도 작은 물고기에서 큰 상어까지 모든 해양 생물종의 약 4분의 1을 부양한다. (C) 이는 산호초의 복잡한 구조가 물속에 사는 수많은 동물에게 은신처와 먹이를 제공하기 때문이다. (B) 안타깝게도 이 중요한 생태계는 바다 수온 상승으로 산호가 색을 잃고 죽어 가면서 위험에 처해 있다.",
-    "why": "(A) 'Yet'으로 면적 대비 부양하는 종의 비율 → (C) 'This is because'로 이유 → (B) 'these vital ecosystems'의 위기 순서입니다.",
+    "translation": "산호초는 해저의 1퍼센트도 되지 않는 면적을 차지하는데, 이는 넓은 바다에 비하면 아주 작은 면적이다. (A) 그러나 산호초는 작고 알록달록한 물고기부터 큰 상어까지 모든 해양 생물종의 약 4분의 1을 지탱한다. 많은 나라 해안의 수백만 명도 먹거리와 소득을 산호초에 의존한다. (B) 안타깝게도 이 중요한 생태계는 지금 위험에 처해 있는데, 해수 온도가 오르면 산호가 색을 잃고 죽기 때문이다. 과학자들은 이 과정을 백화라고 부른다. (C) 이는 산호초의 복잡한 구조가 물속에 사는 수많은 동물에게 은신처와 먹이를 제공하기 때문이다. 작은 물고기는 산호 사이에 숨고 큰 물고기는 사냥하러 그곳에 오므로 산호초는 분주한 물속 도시처럼 기능한다.",
+    "why": "(A)의 'Yet'이 작은 면적과 대조되는 풍부한 생물을 말하고, (C)의 'This is because'가 그 이유를 설명하며, (B)의 'these vital ecosystems'가 중요성이 설명된 뒤 위기를 말합니다.",
     "optionNotes": [
-      "정답. 대비 → 이유 → 위기.",
-      "(B)의 'these vital ecosystems'가 가리킬 설명이 앞에 없습니다.",
-      "(B)의 'these vital ecosystems'가 가리킬 설명이 앞에 없습니다.",
-      "(C)의 'This is because'가 설명할 결과가 앞에 없습니다.",
-      "(C)의 'This is because'가 설명할 결과가 앞에 없습니다."
+      "정답. 작은 면적(주어진 글) → 그러나 많은 생물을 지탱(A) → 이유(C) → 위기(B).",
+      "(B)의 'these vital ecosystems'는 중요성이 설명되기 전에 쓰일 수 없고, (A)의 'Yet'도 대조할 앞 문장이 없습니다.",
+      "(B)가 앞서면 'vital'의 근거가 없고, (C)의 'This is because'가 가리킬 (A)가 뒤에 옵니다.",
+      "(C)의 'This is because'가 설명할 결과(A)가 앞에 없습니다.",
+      "(C)가 먼저 오면 'This is because'가 가리킬 결과가 없습니다."
     ],
-    "trap": "(B)의 'Sadly'가 전환처럼 보여 앞에 올 수 있다고 착각하기 쉽지만, 'these vital ecosystems'는 중요성이 설명된 뒤에 나옵니다.",
-    "tip": "Yet(대비) → This is because(이유) → these(지시어) 순서를 확인하세요."
+    "trap": "(A)와 (C)의 순서가 헷갈리면 'This is because'를 보세요. 이유를 설명하는 문장은 결과(A) 뒤에 옵니다.",
+    "tip": "Yet, This is because, Sadly, these 같은 연결 표현은 앞에 어떤 내용이 있어야 하는지 알려 줍니다."
   },
   {
     "id": "m3-05-37",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Humans have used maps for thousands of years to find their way and to record what they have seen, such as rivers, mountains, and roads.\n(A) Today, we rely on digital maps that update in real time through satellites and smartphones.\n(B) Later, explorers began to draw maps on paper to record the lands and seas that they visited.\n(C) The oldest known maps were carved on clay tablets by people in ancient Mesopotamia. Some of these maps are still kept in museums today.",
+    "passage": "Humans have used maps for thousands of years to find their way and to record what they have seen, such as rivers, mountains, and roads.\n(A) Compared with these paper maps, the digital maps that we use today update in real time through satellites and smartphones, and they can even guide us to the nearest café or around heavy traffic.\n(B) These clay maps could show only small areas, so later explorers began to draw maps on paper to record the lands and seas that they visited.\n(C) The oldest known maps were carved on clay tablets by people in ancient Mesopotamia. Some of these maps are still kept in museums today. They show fields, rivers, and the paths of the first cities.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 4,
-    "translation": "인류는 수천 년 동안 길을 찾고 본 것(강, 산, 길 같은 것)을 기록하려고 지도를 사용해 왔다. (C) 가장 오래된 것으로 알려진 지도는 고대 메소포타미아 사람들이 점토판에 새긴 것이다. 이 지도 중 일부는 오늘날에도 박물관에 보관되어 있다. (B) 나중에 탐험가들은 자신이 방문한 땅과 바다를 기록하려고 종이에 지도를 그리기 시작했다. (A) 오늘날 우리는 위성과 스마트폰으로 실시간 갱신되는 디지털 지도를 이용한다.",
-    "why": "시간 순서에 따라 (C) 가장 오래된 지도 → (B) Later 종이 지도 → (A) Today 디지털 지도 순서입니다.",
+    "translation": "인간은 수천 년 동안 길을 찾고 강, 산, 도로처럼 본 것을 기록하려고 지도를 사용해 왔다. (A) 이 종이 지도와 비교하면 오늘날 우리가 쓰는 디지털 지도는 위성과 스마트폰으로 실시간 갱신되며 가장 가까운 카페로 안내하거나 심한 교통 체증을 피해 안내해 주기까지 한다. (B) 이 점토 지도는 작은 지역만 보여 줄 수 있었기 때문에 후대의 탐험가들은 자신이 방문한 땅과 바다를 기록하려고 종이에 지도를 그리기 시작했다. (C) 가장 오래된 것으로 알려진 지도는 고대 메소포타미아 사람들이 점토판에 새긴 것이다. 이 지도 중 일부는 지금도 박물관에 보관되어 있다. 그 지도에는 밭과 강, 최초의 도시로 가는 길이 나타나 있다.",
+    "why": "(C)가 가장 오래된 점토 지도를 소개하고, (B)의 'These clay maps'가 이를 받아 종이 지도로 발전한 과정을 말하며, (A)의 'these paper maps'가 (B) 뒤에 디지털 지도와 비교합니다.",
     "optionNotes": [
-      "Today가 가장 마지막이어야 합니다.",
-      "Later(B)가 가장 오래된 지도(C)보다 앞설 수 없습니다.",
-      "Today가 Later 앞에 올 수 없습니다.",
-      "Later가 가장 오래된 지도 뒤에 와야 합니다.",
-      "정답. oldest → Later → Today."
+      "(A)의 'these paper maps'는 종이 지도가 소개되는 (B)보다 앞설 수 없습니다.",
+      "(B)의 'These clay maps'가 가리킬 점토 지도(C)가 먼저 나와야 합니다.",
+      "(B)가 앞서면 'These clay maps'의 대상(C)이 없습니다.",
+      "(A)의 'these paper maps'가 가리킬 종이 지도(B)가 앞에 없습니다.",
+      "정답. 점토판 지도(C) → 종이 지도(B) → 디지털 지도(A)."
     ],
-    "trap": "(B)의 'Later'가 시간 표현이므로 'oldest' 뒤에 와야 합니다.",
-    "tip": "시간 표현(oldest, Later, Today)을 표시해 연대순으로 정렬하세요."
+    "trap": "(A)의 'Today'가 나오지 않아 시간 순서만으로는 헷갈릴 수 있습니다. 'these paper maps'가 가리키는 대상이 (B)에서 처음 나온다는 점을 확인하세요.",
+    "tip": "지시어(These ... maps) 뒤에는 그 대상이 처음 소개된 문단이 앞에 있어야 합니다."
   },
   {
     "id": "m3-05-38",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nHowever, after several weeks, they began to notice a change in themselves.\n\n[글]\nResearchers taught a group of teenagers to take three slow breaths whenever they felt angry. ( ① ) The teens practiced this technique every day for a month. ( ② ) At first, many of them said it felt strange and silly. ( ③ ) Fewer students had angry outbursts at school. ( ④ ) The researchers concluded that simple breathing exercises can improve emotional control. ( ⑤ )",
+    "passage": "[주어진 문장]\nHowever, after several weeks, they began to notice a change in themselves.\n\n[글]\nResearchers taught a group of teenagers to take three slow breaths whenever they felt angry, and they explained how slow breathing calms the body. ( ① ) The teens practiced this technique every day for a month, even when they were not upset, and they wrote down their feelings in a notebook. ( ② ) At first, many of them said it felt strange and silly, and some forgot to do it at all. ( ③ ) They felt calmer during arguments with friends and family, and their teachers reported fewer angry outbursts at school. ( ④ ) The researchers compared them with students who did not practice and concluded that simple breathing exercises can improve emotional control. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "[주어진 문장] 하지만 몇 주 뒤 그들은 자신에게서 변화를 느끼기 시작했다. [글] 연구자들은 십 대 집단에게 화가 날 때마다 천천히 세 번 숨을 쉬도록 가르쳤다. 십 대들은 이 기법을 한 달 동안 매일 연습했다. 처음에 많은 학생들은 그것이 이상하고 어리석게 느껴진다고 말했다. 학교에서 화를 터뜨리는 학생이 줄었다. 연구자들은 간단한 호흡 운동이 감정 조절을 향상시킬 수 있다고 결론지었다.",
-    "why": "'However'는 '처음에는 이상하게 느꼈다'와 대비되어 '몇 주 뒤 변화를 느꼈다'로 이어지므로 ③에 들어갑니다.",
+    "translation": "[주어진 문장] 그러나 몇 주가 지나자 그들은 자신에게 변화가 생겼음을 알아차리기 시작했다. [글] 연구자들은 한 무리의 십 대에게 화가 날 때마다 천천히 세 번 숨을 쉬도록 가르치고, 느린 호흡이 몸을 어떻게 진정시키는지 설명했다. ( ① ) 십 대들은 화가 나지 않았을 때도 한 달 동안 매일 이 기술을 연습했고 자기 감정을 공책에 적었다. ( ② ) 처음에는 많은 학생이 그것이 이상하고 우스꽝스럽게 느껴진다고 말했고 일부는 아예 잊어버렸다. ( ③ ) 그들은 친구와 가족과 말다툼할 때도 더 차분하게 느꼈고, 교사들은 학교에서 화를 터뜨리는 일이 줄었다고 보고했다. ( ④ ) 연구자들은 그들을 연습하지 않은 학생들과 비교한 뒤 간단한 호흡 운동이 감정 조절을 향상시킬 수 있다고 결론지었다. ( ⑤ )",
+    "why": "주어진 문장의 'However'는 앞의 'At first ... strange and silly'와 대조되며, 뒤의 'They felt calmer'가 그 변화의 구체적 내용입니다. 따라서 ③입니다.",
     "optionNotes": [
-      "연습을 시작하기도 전이라 변화를 말할 수 없습니다.",
-      "연습한 직후 이어지면 'At first'로 이어지는 순서가 어색합니다.",
-      "정답. 처음의 어색함과 대비되는 변화입니다.",
-      "화를 터뜨린 학생이 줄었다는 결과 뒤에 변화를 처음 말하면 어색합니다.",
-      "결론 뒤라서 어색합니다."
+      "'However'가 대조할 앞의 부정적 반응이 아직 나오지 않았습니다.",
+      "'after several weeks'가 한 달 연습 중의 어느 때인지 앞의 내용(처음의 어색함)이 없어 대조가 성립하지 않습니다.",
+      "정답. 처음의 어색함과 대조해 변화를 말하고, 뒤의 'They felt calmer'로 이어집니다.",
+      "변화(They felt calmer)를 설명한 뒤에 'began to notice a change'가 오면 순서가 거꾸로입니다.",
+      "결론 뒤에 변화의 시작을 말하면 흐름이 맞지 않습니다."
     ],
-    "trap": "②도 시간 흐름상 가능해 보이지만 뒤에 'At first'가 오면 시간 순서가 뒤집힙니다.",
-    "tip": "'However'는 바로 앞 내용과 대비되고, 'at first ~ after several weeks'의 시간 순서도 확인하세요."
+    "trap": "④도 변화가 나오는 위치라 고르기 쉽지만, 주어진 문장은 변화를 '예고'하므로 구체적인 변화 설명(They felt calmer) 앞에 와야 합니다.",
+    "tip": "주어진 문장에 However가 있으면 바로 앞 문장에 그와 반대되는 내용(At first ... strange)이 있어야 합니다."
   },
   {
     "id": "m3-05-39",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nIn short, small daily habits can lead to big changes over time.\n\n[글]\nA man named James decided to read just ten pages every day. ( ① ) In the first month, it felt like nothing. ( ② ) But by the end of the year, he had finished more than twenty books. ( ③ ) His vocabulary and knowledge had grown, and he even began to write short essays. ( ④ ) Other people who knew him were surprised at how much he had changed. ( ⑤ )",
+    "passage": "[주어진 문장]\nIn short, small daily habits can lead to big changes over time.\n\n[글]\nA man named James, who worked in a busy office, decided to read just ten pages every day. ( ① ) In the first month, it felt like nothing, and he sometimes wondered if it was worth the effort. ( ② ) But by the end of the year, he had finished more than twenty books, which was more than he had read in the previous five years. ( ③ ) His vocabulary and knowledge had grown, and he even began to write short essays. ( ④ ) One friend said that she could hardly recognize the man who used to spend his evenings in front of the television, and other people were surprised at how much he had changed. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -295,26 +306,27 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 요컨대 작은 일상의 습관이 시간이 지나면 큰 변화로 이어질 수 있다. [글] 제임스라는 남자는 매일 단 열 쪽만 읽기로 했다. 첫 한 달은 아무것도 아닌 것 같았다. 하지만 일 년이 끝날 무렵 그는 스무 권이 넘는 책을 다 읽었다. 그의 어휘와 지식은 늘었고 짧은 에세이도 쓰기 시작했다. 그를 아는 사람들은 그가 얼마나 변했는지에 놀랐다.",
-    "why": "'In short'는 앞의 사례를 요약하는 표현이므로 사례가 모두 끝난 마지막 ⑤에 들어갑니다.",
+    "translation": "[주어진 문장] 요컨대, 작은 일상의 습관이 시간이 지나면 큰 변화를 가져올 수 있다. [글] 바쁜 사무실에서 일하는 제임스라는 남자는 매일 단 열 쪽만 읽기로 했다. ( ① ) 첫 달에는 아무것도 아닌 것처럼 느껴졌고 그는 이것이 노력할 가치가 있는지 가끔 의문이 들었다. ( ② ) 그러나 그해 말이 되자 그는 스무 권이 넘는 책을 다 읽었는데, 이는 지난 5년 동안 읽은 것보다 많았다. ( ③ ) 그의 어휘와 지식은 늘었고 짧은 글을 쓰기 시작하기까지 했다. ( ④ ) 한 친구는 저녁마다 텔레비전 앞에서 시간을 보내던 사람을 거의 알아볼 수 없을 정도라고 말했고, 다른 사람들도 그가 얼마나 변했는지에 놀랐다. ( ⑤ )",
+    "why": "'In short'는 앞의 사례(제임스의 변화)를 요약하는 표현이므로, 사례가 모두 끝난 마지막 ⑤에 들어가야 합니다.",
     "optionNotes": [
-      "사례가 시작되기도 전이라 요약할 수 없습니다.",
-      "첫 한 달 이야기만 나온 뒤라 요약하기 이릅니다.",
-      "일 년 후의 결과만 나왔고 이후 변화가 더 이어집니다.",
-      "변화가 더 이어지므로 요약하기 이릅니다.",
-      "정답. 사례를 모두 설명한 뒤 요약합니다."
+      "'In short'가 요약할 사례가 아직 나오지 않았습니다.",
+      "첫 달의 이야기 직전에 요약이 오면 앞뒤 사례가 요약의 근거가 되지 못합니다.",
+      "독서량의 결과가 나오기 전에 요약하는 것은 흐름에 맞지 않습니다.",
+      "지식과 글쓰기의 변화 뒤에도 주변 사람들의 반응이 이어지므로, 요약이 사례 중간에 끼게 됩니다.",
+      "정답. 사례가 모두 끝난 뒤 In short로 요약합니다."
     ],
-    "trap": "결론 표현(In short)을 문장 내용만 보고 중간에 넣지 마세요.",
-    "tip": "In short, Thus, Therefore는 글의 마지막 부분에 놓입니다."
+    "trap": "④도 요약처럼 읽힐 수 있지만, 뒤에 친구와 주변 사람들의 반응이 이어지므로 요약은 그 뒤에 와야 합니다.",
+    "tip": "In short, In conclusion은 보통 글의 끝에서 앞 내용을 요약합니다. 사례가 완전히 끝난 위치를 찾으세요."
   },
   {
     "id": "m3-05-40",
     "level": "m3",
     "set": "mock-05",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A company asked its employees to work only four days a week for six months, while keeping the same salary. Many managers worried that productivity would fall. However, the results were surprising. The employees completed just as much work as before, and their sales even increased slightly. At the same time, they reported lower stress and fewer cases of burnout, and fewer people left the company.\n\n▶ Reducing working days (A) productivity, while (B) employees' stress and burnout.",
+    "passage": "A company asked its employees to work only four days a week for six months, while keeping the same salary. Many managers worried that productivity would fall, and some of them expected customers to complain. However, the results were surprising. The employees completed just as much work as before, and their sales even increased slightly. They explained that they wasted less time in meetings and used the extra day to rest. Several managers later admitted that their own fears had been wrong. At the same time, they reported lower stress and fewer cases of burnout, and fewer people left the company, while the company received more job applications than ever before.\n\n▶ Reducing working days (A) productivity, while (B) employees' stress and burnout.",
     "options": [
       "(A) harmed — (B) raising",
       "(A) stopped — (B) hiding",
@@ -323,16 +335,16 @@
       "(A) delayed — (B) increasing"
     ],
     "answer": 3,
-    "translation": "한 회사는 직원들에게 같은 월급을 유지하면서 6개월 동안 주 4일만 일하게 했다. 많은 관리자들은 생산성이 떨어질까 봐 걱정했다. 그러나 결과는 놀라웠다. 직원들은 이전과 똑같은 양의 일을 끝냈고 매출은 오히려 약간 늘었다. 동시에 직원들은 스트레스와 번아웃이 줄었다고 보고했고 회사를 떠나는 사람도 줄었다. ▶ 근무 일수를 줄인 것은 생산성을 해치지 않으면서 직원들의 스트레스와 번아웃을 낮췄다.",
-    "why": "생산성은 유지되거나 약간 늘었고 스트레스와 번아웃은 줄었으므로 (A)는 did not harm, (B)는 lowering입니다.",
+    "translation": "한 회사는 직원들에게 같은 급여를 유지하면서 6개월 동안 일주일에 4일만 일하게 했다. 많은 관리자는 생산성이 떨어질 것을 걱정했고 일부는 고객이 불평할 것이라고 예상했다. 그러나 결과는 놀라웠다. 직원들은 전과 똑같은 양의 일을 끝냈고 매출은 오히려 약간 늘었다. 그들은 회의에 낭비하는 시간이 줄었고 여분의 하루를 쉬는 데 썼다고 설명했다. 몇몇 관리자는 나중에 자신들의 걱정이 틀렸음을 인정했다. 동시에 그들은 스트레스가 낮아졌고 번아웃이 줄었다고 보고했으며, 회사를 떠나는 사람도 줄었고, 회사에는 이전 어느 때보다 많은 입사 지원서가 들어왔다. ▶ 근무일을 줄이는 것은 생산성을 해치지 않으면서 직원의 스트레스와 번아웃을 낮추었다.",
+    "why": "근무일을 줄여도 생산성은 유지되었고(did not harm) 스트레스와 번아웃은 줄었습니다(lowering).",
     "optionNotes": [
-      "생산성을 해쳤다는 것은 글과 반대입니다.",
-      "생산성이 멈췄다는 것은 글과 반대입니다.",
-      "생산성이 두 배가 되었다는 내용은 없습니다.",
-      "정답. 생산성은 유지되고 스트레스는 줄었습니다.",
-      "생산성이 지연되었다는 것은 글과 반대입니다."
+      "(A)가 틀립니다. 생산성이 해를 입지 않았고, (B)도 스트레스가 높아진 것이 아닙니다.",
+      "(A)가 틀립니다. 생산성이 멈추지 않았고, (B)의 숨김은 글에 없습니다.",
+      "(A)가 틀립니다. 생산성이 두 배가 된 것은 아니고, (B)의 무시도 글에 없습니다.",
+      "정답. 생산성은 해치지 않고 스트레스와 번아웃은 낮추었습니다.",
+      "(A)가 틀립니다. 생산성이 늦어진 것이 아니고, (B)도 스트레스가 늘지 않았습니다."
     ],
-    "trap": "(B)가 lowering인 보기와 increasing인 보기를 구분하세요. 스트레스는 줄었습니다.",
-    "tip": "요약문은 두 가지 결과(생산성 유지, 스트레스 감소)를 각각 짝지으세요."
+    "trap": "'harmed'와 'did not harm'을 헷갈리면 ①을 고르게 됩니다. (A)와 (B)가 모두 본문과 맞는지 따로 확인하세요.",
+    "tip": "요약문의 두 빈칸은 각각 본문의 결과(생산성 유지, 스트레스 감소)와 대응시키세요. 한쪽만 맞는 선택지는 걸러 냅니다."
   }
 ]
