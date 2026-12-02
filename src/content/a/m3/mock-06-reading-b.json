@@ -3,10 +3,11 @@
     "id": "m3-06-29",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Many young people find it difficult {1|to concentrate} on one task for a long time. One reason is that smartphones {2|constantly} send notifications. Each time we check them, our attention {3|is} broken, and it takes several minutes {4|to be returned} to the original task. As a result, we feel tired and make more mistakes, even though we {5|have worked} for hours.",
+    "passage": "Many young people find it difficult {1|to concentrate} on one task for a long time. One reason is that smartphones {2|constantly} send notifications, such as messages, news alerts, and game reminders. Each time we check them, our attention {3|is} broken, and it takes several minutes {4|to be returned} to the original task. Researchers say that even a short glance at the screen can reduce the quality of our thinking for a while. As a result, we feel tired and make more mistakes, even though we {5|have worked} for hours. To protect their attention, some students turn off all notifications while they study, and they check their phones only during short breaks.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "많은 젊은이들이 한 가지 일에 오랫동안 집중하기 어렵다고 느낀다. 한 가지 이유는 스마트폰이 끊임없이 알림을 보내기 때문이다. 알림을 확인할 때마다 주의가 끊기고 원래 일로 돌아오는 데 몇 분이 걸린다. 그 결과 우리는 피곤해지고 몇 시간 동안 일했는데도 더 많은 실수를 한다.",
-    "why": "'It takes + 시간 + to V'에서 to부정사는 능동이어야 하므로 'to be returned'가 아니라 'to return'이어야 합니다.",
+    "translation": "많은 젊은이가 한 가지 일에 오랫동안 집중하는 것을 어려워한다. 한 가지 이유는 스마트폰이 메시지, 뉴스 알림, 게임 알림 같은 알림을 끊임없이 보내기 때문이다. 우리가 그것을 확인할 때마다 주의가 끊기고, 원래 하던 일로 돌아오는 데 몇 분이 걸린다. 연구자들은 화면을 잠깐 쳐다보기만 해도 한동안 사고의 질이 떨어질 수 있다고 말한다. 그 결과 우리는 피곤해지고 몇 시간째 일했는데도 더 많은 실수를 한다. 주의력을 지키려고 일부 학생은 공부하는 동안 모든 알림을 끄고 짧은 휴식 시간에만 휴대전화를 확인한다.",
+    "why": "'it takes + 시간 + to부정사' 구문에서 to부정사의 의미상 주어는 사람(we)이며 '돌아오다'는 능동의 의미이므로 to be returned가 아니라 to return이어야 합니다.",
     "optionNotes": [
-      "가목적어 it의 진목적어 to concentrate가 맞습니다.",
-      "동사 send를 수식하는 부사 constantly가 맞습니다.",
-      "주어 our attention에 맞는 수동태 is broken이 맞습니다.",
-      "정답(틀린 것). 사람이 돌아오는 것이므로 능동 to return이어야 합니다.",
-      "현재완료 have worked가 맞습니다."
+      "'find it difficult + to부정사' 구문에서 진주어 to concentrate가 맞습니다.",
+      "동사 send를 꾸미는 부사 constantly가 맞습니다.",
+      "주어 our attention(단수)에 맞는 수동태 is broken입니다.",
+      "정답(틀린 것). 'it takes several minutes to return'으로 능동이어야 하며 to be returned는 수동이라 어색합니다.",
+      "현재까지 몇 시간째 일해 왔다는 현재완료 have worked가 맞습니다."
     ],
-    "trap": "'attention'이 주어인 앞 문장의 수동태에 이끌려 수동 부정사로 착각하기 쉽습니다.",
-    "tip": "to부정사의 의미상 주어(we)가 동작을 하는지, 받는지 확인해 능동/수동을 정하세요."
+    "trap": "'return'을 '되돌리다'로 보면 수동태가 자연스러워 보입니다. 하지만 여기서는 '우리가 돌아오다'라는 자동사 용법이므로 능동입니다.",
+    "tip": "to부정사의 의미상 주어가 스스로 하는 동작이면 능동(to return), 당하는 동작이면 수동(to be returned)입니다. 동사가 자동사인지 확인하세요."
   },
   {
     "id": "m3-06-30",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Honey is one of the few foods that never spoil. Archaeologists have found honey in ancient tombs that was still {1|edible} after three thousand years. The secret lies in its low {2|moisture} and its natural acidity, which make it {3|easy} for bacteria to live in it. Bees also add a special substance that {4|kills} germs. Because of these properties, honey has been used as medicine {5|since} ancient times.",
+    "passage": "Honey is one of the few foods that never spoil. Archaeologists have found honey in ancient tombs that was still {1|edible} after three thousand years. The secret lies in its low {2|moisture} and its natural acidity, which make it {3|easy} for bacteria to live in it. Bees also add a special substance that {4|kills} germs while they turn nectar into honey. Because of these properties, honey has been used as medicine {5|since} ancient times, and doctors still use it today to help wounds heal. However, honey should be kept in a tightly closed jar, because it can absorb water from the air and then lose its power to protect itself.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "꿀은 상하지 않는 몇 안 되는 음식 중 하나이다. 고고학자들은 3천 년이 지나도 여전히 먹을 수 있는 꿀을 고대 무덤에서 발견했다. 비밀은 낮은 수분과 천연의 산성에 있으며, 이 때문에 박테리아가 그 안에서 살기 어렵다. 벌은 또한 세균을 죽이는 특별한 물질을 더한다. 이런 특성 때문에 꿀은 고대부터 약으로 쓰여 왔다.",
-    "why": "꿀이 상하지 않는 이유를 설명하므로 박테리아가 살기 '쉽다(easy)'가 아니라 '어렵다(difficult)'여야 합니다.",
+    "translation": "꿀은 결코 상하지 않는 몇 안 되는 음식 중 하나이다. 고고학자들은 고대 무덤에서 3천 년이 지나고도 여전히 먹을 수 있는 꿀을 발견했다. 비밀은 낮은 수분과 천연 산성에 있으며, 이 때문에 세균이 그 안에서 살기 어렵다. 벌은 또한 꽃의 꿀을 벌꿀로 바꾸는 동안 병균을 죽이는 특별한 물질을 더한다. 이런 특성 때문에 꿀은 고대부터 약으로 쓰여 왔고 의사들은 지금도 상처가 낫도록 돕는 데 그것을 쓴다. 그러나 꿀은 공기 중의 수분을 흡수하면 스스로를 보호하는 힘을 잃을 수 있으므로 꽉 닫은 병에 보관해야 한다.",
+    "why": "꿀이 상하지 않는 이유는 수분이 적고 산성이어서 세균이 살기 '어렵기(hard)' 때문입니다. easy는 문맥과 반대입니다.",
     "optionNotes": [
-      "먹을 수 있다는 의미로 edible이 알맞습니다.",
-      "낮은 수분이라는 의미로 moisture가 알맞습니다.",
-      "정답(부적절). 상하지 않는 이유이므로 difficult가 알맞습니다.",
-      "세균을 죽인다는 의미로 kills가 알맞습니다.",
-      "고대부터라는 의미로 since가 알맞습니다."
+      "3천 년 뒤에도 먹을 수 있다는 의미로 edible이 적절합니다.",
+      "수분이 낮다는 의미로 moisture가 적절합니다.",
+      "정답(부적절). 세균이 살기 어렵게 만들어야 하므로 easy가 아니라 hard(difficult)여야 합니다.",
+      "병균을 죽이는 물질이라는 의미로 kills가 적절합니다.",
+      "'고대부터'를 뜻하는 since가 적절합니다."
     ],
-    "trap": "'make it easy for ~ to ...'라는 구조가 자연스러워 의미를 놓치기 쉽습니다.",
-    "tip": "설명 글의 원인-결과(꿀이 상하지 않음) 방향과 낱말이 맞는지 확인하세요."
+    "trap": "make it easy for ~ 구문 자체는 문법적으로 자연스러워 보입니다. 하지만 꿀이 상하지 않는다는 흐름과 의미가 반대입니다.",
+    "tip": "원인 문장에 쓰인 낱말은 결과(꿀이 상하지 않음)와 방향이 맞는지 확인하세요."
   },
   {
     "id": "m3-06-31",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In some languages, there are no words for \"left\" or \"right.\" Speakers of these languages use directions such as north and south to describe where things are. This system is taught to children from a very young age. They practice it daily, even when they are inside a house. For example, they might say, \"There is an ant on your southwest leg.\" As a result, these people always know which direction they are facing, even in unfamiliar places. This suggests that the language we speak can __________.",
+    "passage": "In some languages, there are no words for \"left\" or \"right.\" Speakers of these languages use directions such as north and south to describe where things are. This system is taught to children from a very young age, and they practice it daily, even when they are inside a house. Even a five-year-old can point to the north without any help. For example, they might say, \"There is an ant on your southwest leg.\" As a result, these people always know which direction they are facing, even in unfamiliar places or in a dark room. Visitors from other cultures, who usually rely on landmarks, often get lost in the same places. This suggests that the language we speak can __________.",
     "options": [
-      "decide the color of our skin",
-      "limit the number of friends we make",
+      "decide the color of our skin and the way we look",
+      "limit the number of friends we can make in our lives",
       "shape how we think about the world",
-      "determine the size of our brain",
-      "change the speed at which we walk"
+      "determine the size of our brain from the day we are born",
+      "change the speed at which we walk through busy cities"
     ],
     "answer": 2,
-    "translation": "어떤 언어에는 '왼쪽'이나 '오른쪽'을 뜻하는 낱말이 없다. 이런 언어의 화자들은 물건이 어디에 있는지 설명할 때 북쪽, 남쪽 같은 방위를 사용한다. 이 방식은 아주 어릴 때부터 아이들에게 가르쳐진다. 그들은 집 안에서도 매일 이를 연습한다. 예를 들어 \"네 남서쪽 다리에 개미가 있어.\"라고 말할 수 있다. 그 결과 이들은 낯선 곳에서도 자신이 어느 방향을 향하는지 항상 안다. 이는 우리가 쓰는 언어가 세상을 생각하는 방식을 형성할 수 있음을 시사한다.",
-    "why": "언어가 방위 감각을 달라지게 한다는 사례이므로 세상을 생각하는 방식을 형성한다는 말이 알맞습니다.",
+    "translation": "어떤 언어에는 \"왼쪽\"이나 \"오른쪽\"이라는 낱말이 없다. 이 언어의 화자들은 사물이 어디 있는지 말할 때 북쪽과 남쪽 같은 방위를 사용한다. 이 체계는 아주 어린 나이부터 아이들에게 가르쳐지며, 아이들은 집 안에 있을 때조차 매일 그것을 연습한다. 다섯 살짜리 아이도 도움 없이 북쪽을 가리킬 수 있다. 예를 들어 그들은 \"네 남서쪽 다리에 개미가 있어.\"라고 말할 수 있다. 그 결과 이 사람들은 낯선 장소나 어두운 방에서도 항상 자신이 어느 방향을 보고 있는지 안다. 보통 지형지물에 의존하는 다른 문화의 방문객들은 같은 장소에서 길을 잃는 경우가 많다. 이는 우리가 쓰는 언어가 우리가 세계를 생각하는 방식을 형성할 수 있음을 시사한다.",
+    "why": "방위로 말하는 언어의 화자는 늘 방향 감각을 가지고 있으므로, 언어가 세계를 생각하는 방식을 형성합니다.",
     "optionNotes": [
-      "피부색은 나오지 않습니다.",
-      "친구 수는 나오지 않습니다.",
-      "정답. 언어가 사고방식을 형성합니다.",
-      "뇌 크기는 나오지 않습니다.",
-      "걷는 속도는 나오지 않습니다."
+      "피부색과 외모는 글과 관련이 없습니다.",
+      "친구의 수는 글과 관련이 없습니다.",
+      "정답. 언어가 사고방식과 세계를 인식하는 방식을 형성합니다.",
+      "뇌의 크기는 글과 관련이 없습니다.",
+      "걷는 속도는 글과 관련이 없습니다."
     ],
-    "trap": "①④⑤는 신체 특성이라 언어와 어울리지 않는 보기입니다.",
-    "tip": "빈칸이 'This suggests that ~'이면 사례의 공통 결과를 일반화하세요."
+    "trap": "②나 ⑤는 '언어가 신체나 행동에 영향을 준다'는 막연한 연결에 끌려 고르기 쉽습니다. 글의 근거는 방향 감각, 곧 사고방식입니다.",
+    "tip": "This suggests that 뒤의 빈칸은 사례(방위 언어 → 항상 방향을 앎)를 일반화한 표현입니다."
   },
   {
     "id": "m3-06-32",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Cities are often several degrees hotter than the surrounding countryside. This is called the urban heat island effect. Dark roads and roofs absorb the sun's heat, and there are few trees to provide shade. Roads and buildings also release the heat slowly at night, so the air does not cool down. However, research shows that planting trees and painting roofs white can reflect sunlight and cool the air. These changes are inexpensive and easy to introduce. Thus, simple changes in how we build can __________.",
+    "passage": "Cities are often several degrees hotter than the surrounding countryside. This is called the urban heat island effect. Dark roads and roofs absorb the sun's heat, and there are few trees to provide shade. Roads and buildings also release the heat slowly at night, so the air does not cool down, and people have difficulty sleeping on hot summer nights. Doctors warn that long periods of heat are especially dangerous for older people. However, research shows that planting trees and painting roofs white can reflect sunlight and cool the air. In one city, white roofs lowered the temperature inside buildings by several degrees. These changes are inexpensive and easy to introduce. Thus, simple changes in how we build can __________.",
     "options": [
-      "make tall buildings look more modern",
-      "increase the price of houses in cities",
-      "move more people to the countryside",
-      "significantly lower the temperature of crowded cities",
-      "reduce the need for public transportation"
+      "make tall buildings look more modern and attractive",
+      "increase the price of houses in the center of cities",
+      "move more people from crowded cities to the countryside",
+      "significantly lower the temperature of crowded cities during the hot summer months",
+      "reduce the need for public transportation in large cities"
     ],
     "answer": 3,
-    "translation": "도시는 주변 시골보다 기온이 몇 도 더 높은 경우가 많다. 이를 도시 열섬 효과라고 한다. 어두운 도로와 지붕은 햇빛의 열을 흡수하고 그늘을 제공하는 나무는 적다. 도로와 건물은 밤에도 열을 천천히 내보내 공기가 식지 않는다. 하지만 연구에 따르면 나무를 심고 지붕을 흰색으로 칠하면 햇빛이 반사되어 공기가 시원해질 수 있다. 이런 변화는 비용이 적게 들고 도입하기 쉽다. 그러므로 건축 방식의 간단한 변화가 붐비는 도시의 온도를 크게 낮출 수 있다.",
-    "why": "나무를 심고 지붕을 흰색으로 칠하면 공기가 시원해진다고 했으므로 도시의 온도를 낮출 수 있다는 말이 알맞습니다.",
+    "translation": "도시는 흔히 주변 시골보다 몇 도 더 덥다. 이것을 도시 열섬 효과라고 한다. 어두운 도로와 지붕은 태양의 열을 흡수하고 그늘을 만들어 줄 나무도 거의 없다. 도로와 건물은 또 밤에 열을 천천히 내보내므로 공기가 식지 않고, 사람들은 더운 여름밤에 잠들기 어려워한다. 의사들은 오래 계속되는 더위가 특히 노인에게 위험하다고 경고한다. 그러나 연구에 따르면 나무를 심고 지붕을 흰색으로 칠하면 햇빛을 반사해 공기를 식힐 수 있다. 한 도시에서는 흰 지붕이 건물 내부 온도를 몇 도 낮췄다. 이러한 변화는 비용이 적게 들고 도입하기 쉽다. 그러므로 우리가 짓는 방식의 간단한 변화가 붐비는 도시의 기온을 크게 낮출 수 있다.",
+    "why": "나무 심기와 흰 지붕이 햇빛을 반사해 공기를 식히므로, 건축 방식의 간단한 변화가 도시의 기온을 크게 낮출 수 있습니다.",
     "optionNotes": [
-      "건물의 현대적 인상은 나오지 않습니다.",
-      "집값은 나오지 않습니다.",
-      "인구 이동은 나오지 않습니다.",
-      "정답. 도시의 온도를 크게 낮춥니다.",
-      "대중교통 이야기는 나오지 않습니다."
+      "건물의 외관은 글과 관련이 없습니다.",
+      "집값은 글과 관련이 없습니다.",
+      "시골로 이주하는 사람에 관한 내용은 없습니다.",
+      "정답. 나무 심기와 흰 지붕으로 도시의 기온을 낮출 수 있다는 결론입니다.",
+      "대중교통은 글과 관련이 없습니다."
     ],
-    "trap": "도시와 관련된 일반적인 주제(집값, 교통)를 고르지 마세요. 글은 온도 이야기입니다.",
-    "tip": "빈칸 앞의 해결책(planting trees, white roofs)의 효과가 빈칸입니다."
+    "trap": "빈칸 앞의 'simple changes in how we build'를 보면 건물 외관(①)에 끌릴 수 있지만, 글의 초점은 기온입니다.",
+    "tip": "Thus 뒤의 빈칸은 바로 앞에서 제시한 해결책(나무, 흰 지붕)의 결과를 일반화합니다."
   },
   {
     "id": "m3-06-33",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Many people believe that procrastination is a result of laziness or bad time management. However, psychologists have found that people usually delay tasks to avoid unpleasant feelings such as anxiety, boredom, or fear of failure. For example, a student may suddenly clean the desk instead of starting a difficult essay. Such actions give a temporary sense of relief. In the short term, avoiding the task makes us feel better, but the stress becomes worse as the deadline approaches. Therefore, procrastination is really a problem of __________.",
+    "passage": "Many people believe that procrastination is a result of laziness or bad time management. However, psychologists have found that people usually delay tasks to avoid unpleasant feelings such as anxiety, boredom, or fear of failure. For example, a student may suddenly clean the desk instead of starting a difficult essay. Such actions give a temporary sense of relief. Others scroll through their phones or watch videos for hours, even though they know the deadline is near. In the short term, avoiding the task makes us feel better, but the stress becomes worse as the deadline approaches. Researchers also report that students who forgive themselves for putting things off tend to start sooner the next time. Therefore, procrastination is really a problem of __________.",
     "options": [
-      "choosing the right place to study",
+      "choosing the right place and time to study",
       "buying the proper tools for work",
-      "finding enough time in a day",
-      "managing our emotions rather than managing our time",
+      "finding enough hours in a day to work",
+      "managing our unpleasant emotions rather than managing our time and schedules",
       "remembering the dates of our schedules"
     ],
     "answer": 3,
-    "translation": "많은 사람들은 미루는 것이 게으름이나 시간 관리를 못해서 생긴다고 믿는다. 하지만 심리학자들은 사람들이 보통 불안, 지루함, 실패에 대한 두려움 같은 불쾌한 감정을 피하려고 일을 미룬다는 것을 발견했다. 예를 들어 학생은 어려운 에세이를 시작하는 대신 갑자기 책상을 청소할 수 있다. 이런 행동은 일시적인 안도감을 준다. 단기적으로는 일을 피하면 기분이 나아지지만 마감이 다가올수록 스트레스는 더 심해진다. 그러므로 미루는 습관은 사실 시간 관리가 아니라 감정을 다스리는 문제이다.",
-    "why": "불쾌한 감정을 피하려고 일을 미룬다고 했으므로 시간 관리가 아니라 감정을 다스리는 문제라는 말이 알맞습니다.",
+    "translation": "많은 사람은 미루는 습관이 게으름이나 서투른 시간 관리의 결과라고 믿는다. 그러나 심리학자들은 사람들이 보통 불안, 지루함, 실패에 대한 두려움 같은 불쾌한 감정을 피하려고 일을 미룬다는 것을 발견했다. 예를 들어 학생은 어려운 에세이를 시작하는 대신 갑자기 책상을 청소할 수 있다. 이러한 행동은 일시적인 안도감을 준다. 다른 사람들은 마감이 가까운 것을 알면서도 몇 시간씩 휴대전화를 넘겨 보거나 영상을 본다. 단기적으로는 일을 피하는 것이 우리를 더 기분 좋게 하지만, 마감이 다가올수록 스트레스는 더 심해진다. 연구자들은 또한 일을 미룬 자신을 용서하는 학생이 다음에 더 일찍 시작하는 경향이 있다고 보고한다. 그러므로 미루기는 사실 시간을 관리하는 문제라기보다 감정을 관리하는 문제이다.",
+    "why": "사람들이 불쾌한 감정을 피하려고 일을 미루므로, 미루기는 시간 관리보다 감정 관리의 문제입니다.",
     "optionNotes": [
-      "공부 장소 선택은 나오지 않습니다.",
-      "도구 구입은 나오지 않습니다.",
-      "시간 부족은 글이 반박한 통념입니다.",
-      "정답. 감정을 다스리는 문제입니다.",
-      "일정 날짜 기억은 나오지 않습니다."
+      "공부 장소와 시작 시각은 글과 관련이 없습니다.",
+      "도구 구입은 글과 관련이 없습니다.",
+      "시간 부족은 글이 부정하는 원인(시간 관리)에 해당합니다.",
+      "정답. 불쾌한 감정을 다루는 문제라는 글의 결론입니다.",
+      "일정과 날짜를 기억하는 것은 글과 관련이 없습니다."
     ],
-    "trap": "③은 시간 관리의 통념으로 첫 문장에서 반박된 내용입니다.",
-    "tip": "However 이후에 제시된 진짜 원인이 빈칸의 정답입니다."
+    "trap": "③은 글 첫 문장에서 부정되는 통념(시간 관리 문제)을 그대로 쓴 오답입니다. 'However' 뒤가 필자의 입장입니다.",
+    "tip": "빈칸이 Therefore 뒤에 있고 앞에 'However'가 있을 때는 통념을 뒤집은 쪽이 정답입니다."
   },
   {
     "id": "m3-06-34",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Trees that grow fast, such as pines and poplars, produce soft wood that is light and easy to cut. Slow-growing trees, such as oaks, produce hard, dense wood that lasts for hundreds of years. For this reason, furniture makers have long preferred oak for expensive pieces. In nature, speed often comes at the cost of strength. The same principle applies to many human activities. When we rush to finish something, we often lose quality. In other words, what is gained in speed is frequently __________.",
+    "passage": "Trees that grow fast, such as pines and poplars, produce soft wood that is light and easy to cut. Slow-growing trees, such as oaks, produce hard, dense wood that lasts for hundreds of years. For this reason, furniture makers have long preferred oak for expensive pieces, and old oak ships and beams are still standing in some countries. In nature, speed often comes at the cost of strength. The same principle applies to many human activities. A student who copies an answer quickly learns far less than one who works it out slowly. When we rush to finish something, we often lose quality, and the result may need repair sooner than we expect. In other words, what is gained in speed is frequently __________.",
     "options": [
-      "added to the value of the product",
-      "shared among a larger number of people",
-      "recorded in the history of nature",
-      "needed for rapid economic growth",
+      "added to the value of the product that we make",
+      "shared among a larger number of people around us",
+      "recorded in the history of nature for later study",
+      "needed for rapid economic growth in every country",
       "lost in durability and quality"
     ],
     "answer": 4,
-    "translation": "소나무와 포플러처럼 빨리 자라는 나무는 가볍고 자르기 쉬운 부드러운 목재를 만든다. 참나무처럼 천천히 자라는 나무는 수백 년을 가는 단단하고 촘촘한 목재를 만든다. 이 때문에 가구 제작자들은 오래전부터 비싼 가구에 참나무를 선호해 왔다. 자연에서 속도는 흔히 강도를 희생한 대가로 얻어진다. 같은 원리가 많은 인간 활동에도 적용된다. 서두르면 우리는 흔히 품질을 잃는다. 다시 말해 속도에서 얻은 것은 흔히 내구성과 품질에서 잃게 된다.",
-    "why": "빨리 자란 나무는 약하고 서두르면 품질을 잃는다는 내용이므로 내구성과 품질에서 잃는다는 말이 알맞습니다.",
+    "translation": "소나무나 포플러처럼 빨리 자라는 나무는 가볍고 자르기 쉬운 무른 목재를 만든다. 떡갈나무처럼 느리게 자라는 나무는 수백 년 동안 가는 단단하고 조밀한 목재를 만든다. 이런 이유로 가구 제작자들은 오래전부터 값비싼 작품에 떡갈나무를 선호해 왔고, 일부 나라에는 오래된 떡갈나무 배와 들보가 아직도 남아 있다. 자연에서 속도는 흔히 강도를 희생시킨다. 같은 원리가 많은 인간 활동에도 적용된다. 답을 빨리 베끼는 학생은 천천히 풀어 내는 학생보다 훨씬 덜 배운다. 우리는 무언가를 서둘러 끝낼 때 흔히 질을 잃고, 결과물은 예상보다 일찍 수리가 필요할 수 있다. 다시 말해, 속도로 얻은 것은 흔히 내구성과 질에서 잃게 된다.",
+    "why": "빨리 자란 나무는 무르고 서두르면 질을 잃으므로, 속도로 얻은 것은 내구성과 품질에서 잃게 됩니다.",
     "optionNotes": [
-      "상품의 가치가 더해진다는 것은 글과 반대입니다.",
-      "더 많은 사람과 나눈다는 내용은 없습니다.",
-      "자연의 역사에 기록된다는 내용은 없습니다.",
-      "경제 성장은 나오지 않습니다.",
-      "정답. 속도의 대가로 내구성과 품질을 잃습니다."
+      "제품의 가치가 더해진다는 내용은 글과 반대입니다.",
+      "더 많은 사람과 나눈다는 내용은 글에 없습니다.",
+      "자연의 역사에 기록된다는 내용은 글에 없습니다.",
+      "경제 성장에 필요하다는 내용은 글에 없습니다.",
+      "정답. 속도의 대가로 내구성과 질을 잃는다는 결론입니다."
     ],
-    "trap": "①은 'gained'에 이끌린 긍정적인 보기이지만 글은 대가를 말합니다.",
-    "tip": "'at the cost of'와 'lose'가 빈칸의 방향(잃음)을 알려 줍니다."
+    "trap": "①은 'gained'라는 낱말과 어울리는 긍정적 선택지라 끌리지만, 글은 속도의 대가(cost)를 말하고 있습니다.",
+    "tip": "'speed comes at the cost of strength' 같은 문장이 있으면 빈칸은 그 대가(잃는 것)를 일반화한 표현입니다."
   },
   {
     "id": "m3-06-35",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Keeping a regular routine helps teenagers manage stress. ① A consistent schedule reduces the number of decisions they must make each day. ② It also makes it easier to fall asleep and wake up at the same time. ③ Cultural festivals are held in many cities every autumn. ④ Knowing what comes next gives them a sense of control over their lives. ⑤ As a result, they can focus their energy on the things that matter most.",
+    "passage": "Keeping a regular routine helps teenagers manage stress. ① A consistent schedule reduces the number of decisions they must make each day, so they have more energy left for studying. ② It also makes it easier to fall asleep and wake up at the same time, which keeps the mind clear. Students who sleep regularly also feel less tired in the morning. ③ Teenagers who play team sports often make close friends at school. ④ Knowing what comes next gives them a sense of control over their lives, even when unexpected problems appear. They can plan their days and rest when they need it. ⑤ As a result, they can focus their energy on the things that matter most, such as their friendships and hobbies.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "규칙적인 일과를 유지하면 십 대가 스트레스를 관리하는 데 도움이 된다. ① 일정한 시간표는 하루에 내려야 하는 결정의 수를 줄여 준다. ② 또한 같은 시간에 잠들고 일어나기가 더 쉬워진다. ③ 문화 축제는 많은 도시에서 가을마다 열린다. ④ 다음에 무엇이 오는지 알면 삶에 대한 통제감을 준다. ⑤ 그 결과 가장 중요한 일에 에너지를 집중할 수 있다.",
-    "why": "글은 규칙적인 일과의 이점을 설명하는데 ③은 문화 축제 이야기라 흐름과 관계가 없습니다.",
+    "translation": "규칙적인 일과를 유지하면 십 대가 스트레스를 관리하는 데 도움이 된다. ① 일관된 일정은 매일 내려야 하는 결정의 수를 줄여 주므로 공부에 쓸 에너지가 더 남는다. ② 또한 같은 시간에 잠들고 일어나기가 쉬워져서 마음이 맑게 유지된다. 규칙적으로 자는 학생은 아침에도 덜 피곤하다고 느낀다. ③ 팀 스포츠를 하는 십 대는 학교에서 친한 친구를 사귀는 경우가 많다. ④ 다음에 무엇이 오는지 아는 것은 예상치 못한 문제가 생겨도 삶에 대한 통제감을 준다. 그들은 하루를 계획하고 필요할 때 쉴 수 있다. ⑤ 그 결과 그들은 친구 관계와 취미처럼 가장 중요한 일에 에너지를 집중할 수 있다.",
+    "why": "글의 중심은 규칙적인 일과가 스트레스 관리에 주는 도움입니다. ③은 팀 스포츠와 친구 사귀기로, 일과와 스트레스 관리와 관련이 없습니다.",
     "optionNotes": [
-      "일과의 이점(결정 감소)입니다.",
-      "일과의 이점(수면)입니다.",
-      "정답(무관). 문화 축제 이야기입니다.",
-      "일과의 이점(통제감)입니다.",
-      "결과를 정리한 문장입니다."
+      "일정이 결정의 수를 줄여 준다는 이점입니다.",
+      "규칙적으로 자고 일어나기 쉬워진다는 이점입니다.",
+      "정답(무관). 팀 스포츠와 친구 사귀기는 일과의 이점과 관련이 없습니다.",
+      "예측 가능성이 통제감을 준다는 이점입니다.",
+      "'As a result'로 앞 내용을 정리합니다."
     ],
-    "trap": "'autumn' 같은 일정 관련 표현이 있어 어색함을 놓치기 쉽습니다.",
-    "tip": "무관한 문장은 주제(routine)와의 인과 연결이 없습니다."
+    "trap": "③은 '십 대'라는 같은 대상이 나와 자연스러워 보이지만, 일과와 스트레스 관리라는 논점을 뒷받침하지 않습니다.",
+    "tip": "무관한 문장은 같은 대상(teenagers)을 다루어도 글의 논점(일과의 이점)과 연결되지 않으면 정답입니다."
   },
   {
     "id": "m3-06-36",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Antibiotics are medicines that kill bacteria. They have saved millions of lives since they were discovered in the twentieth century.\n(A) However, they have no effect on viruses, such as the ones that cause colds and the flu. Viruses are much smaller than bacteria.\n(B) In particular, overuse allows bacteria to become resistant to the drugs, which has become a serious global problem.\n(C) Therefore, using them for a cold does not help you recover, and it may even cause harm.",
+    "passage": "Antibiotics are medicines that kill bacteria. They have saved millions of lives since they were discovered in the twentieth century, and doctors prescribe them every day.\n(A) However, they have no effect on viruses, such as the ones that cause colds and the flu. Viruses are much smaller than bacteria and live in a different way.\n(B) Worse, this kind of overuse allows bacteria to become resistant to the drugs, which has become a serious global problem. Some infections can no longer be cured by the strongest medicines.\n(C) Therefore, using them for a cold does not help you recover, and it may even cause harm because the medicine can destroy helpful bacteria in your body.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 0,
-    "translation": "항생제는 박테리아를 죽이는 약이며 20세기에 발견된 이래 수백만 명의 목숨을 구했다. (A) 하지만 항생제는 감기나 독감을 일으키는 바이러스에는 효과가 없다. (C) 그러므로 감기에 항생제를 쓰는 것은 회복에 도움이 되지 않으며 오히려 해가 될 수도 있다. (B) 특히 남용은 박테리아가 약에 내성을 갖게 하여 심각한 세계적 문제가 되었다.",
-    "why": "(A) 'However' 바이러스에는 효과 없음 → (C) 'Therefore' 감기에 쓰면 도움이 안 됨 → (B) 'In particular' 남용의 문제 순서입니다.",
+    "translation": "항생제는 세균을 죽이는 약이다. 항생제는 20세기에 발견된 이후 수백만 명의 생명을 구했고, 의사들은 날마다 항생제를 처방한다. (A) 그러나 항생제는 감기와 독감을 일으키는 것 같은 바이러스에는 효과가 없다. 바이러스는 세균보다 훨씬 작고 다른 방식으로 산다. (B) 더 나쁜 것은 이런 과용이 세균이 약에 내성을 갖게 한다는 점인데, 이는 심각한 세계적 문제가 되었다. 일부 감염은 가장 강한 약으로도 더 이상 치료되지 않는다. (C) 그러므로 감기에 항생제를 쓰는 것은 회복에 도움이 되지 않으며, 약이 몸속의 이로운 세균을 파괴할 수 있어 해로울 수도 있다.",
+    "why": "(A)가 항생제가 바이러스에 효과가 없다고 말하고, (C)의 'Therefore'가 그 결과를 이어받으며, (B)의 'this kind of overuse'가 (C)의 '감기에 쓰는 것'을 받아 내성 문제를 말합니다.",
     "optionNotes": [
-      "정답. 반전 → 결과 → 구체적 문제.",
-      "(B)의 'overuse'가 앞의 사용 문제를 이어받지 못합니다.",
-      "(B)가 (A)보다 앞서면 'However'가 대비할 내용이 없습니다.",
-      "(C)의 'Therefore'가 근거 없이 처음에 올 수 없습니다.",
-      "(C)의 'Therefore'가 근거 없이 처음에 올 수 없습니다."
+      "정답. 항생제의 장점 → 바이러스에는 효과 없음(A) → 그러므로 감기에 쓰면 해로움(C) → 이런 과용은 내성 문제(B).",
+      "(B)의 'this kind of overuse'가 가리킬 과용 사례(C)가 앞에 없습니다.",
+      "(B)가 먼저 오면 'this kind of overuse'의 대상이 없습니다.",
+      "(C)의 'Therefore'가 이어받을 근거(A)가 앞에 없습니다.",
+      "(C)가 먼저 오면 'Therefore'의 근거(A)가 없고 (B)가 설명할 과용 사례가 뒤에 나옵니다."
     ],
-    "trap": "(B)가 심각한 결과라 마지막으로 보이지만 'In particular'가 앞의 사용 문제를 구체화합니다.",
-    "tip": "However → Therefore → In particular의 논리 연결 순서를 확인하세요."
+    "trap": "(B)의 'In particular'가 아니라 'this kind of overuse'라는 표현에 주목하세요. 과용의 구체적 예(C)가 먼저 나와야 합니다.",
+    "tip": "Therefore, this kind of 같은 표현은 앞 문단의 구체적 내용을 요약해서 받습니다. 그 내용이 있는 문단을 앞에 두세요."
   },
   {
     "id": "m3-06-37",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Before the invention of the clock, people measured time by the position of the sun. They used simple tools to follow its movement.\n(A) This problem led people to invent water clocks and, later, mechanical clocks. These clocks were much more reliable and could be used day and night.\n(B) However, they were useless on cloudy days and at night, when the sun could not be seen.\n(C) Sundials, for example, used the shadow of a stick to show the hour.",
+    "passage": "Before the invention of the clock, people measured time by the position of the sun. They used simple tools to follow its movement across the sky.\n(A) This problem led people to invent water clocks and, later, mechanical clocks. These clocks were much more reliable and could be used day and night, in any weather.\n(B) However, they were useless on cloudy days and at night, when the sun could not be seen. People could not know the hour whenever the sky was dark.\n(C) Sundials, for example, used the shadow of a stick to show the hour. In some towns, a large sundial stood in the middle of the square so that everyone could check the time.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 4,
-    "translation": "시계가 발명되기 전 사람들은 해의 위치로 시간을 쟀다. (C) 예를 들어 해시계는 막대기의 그림자로 시각을 알려 주었다. (B) 하지만 해시계는 흐린 날과 밤에는 쓸모가 없었다. (A) 이 문제 때문에 사람들은 물시계와 나중에는 기계식 시계를 발명했다.",
-    "why": "(C) 'for example' 해시계 → (B) 'However, they' 한계 → (A) 'This problem' 해결을 위한 발명 순서입니다.",
+    "translation": "시계가 발명되기 전에 사람들은 태양의 위치로 시간을 쟀다. 그들은 하늘을 가로지르는 태양의 움직임을 따라가는 간단한 도구를 사용했다. (A) 이 문제는 사람들이 물시계와 나중에는 기계식 시계를 발명하게 했다. 이 시계들은 훨씬 더 믿을 만했고 날씨와 상관없이 낮과 밤에 쓸 수 있었다. (B) 그러나 그것들은 흐린 날과 태양을 볼 수 없는 밤에는 쓸모가 없었다. 하늘이 어두울 때마다 사람들은 몇 시인지 알 수 없었다. (C) 예를 들어 해시계는 막대기의 그림자로 시각을 알려 주었다. 일부 마을에서는 모두가 시간을 확인할 수 있도록 광장 한가운데에 큰 해시계가 서 있었다.",
+    "why": "(C)가 태양을 이용한 도구(해시계)를 예로 들고, (B)의 'they'가 해시계를 받아 단점을 말하며, (A)의 'This problem'이 그 단점을 해결하려는 시도를 설명합니다.",
     "optionNotes": [
-      "(A)의 'This problem'이 가리킬 문제가 앞에 없습니다.",
-      "(B)의 'they'가 가리킬 해시계가 앞에 없습니다.",
-      "(B)가 (C) 앞에 오면 'they'의 대상이 없습니다.",
-      "(A)가 (B)보다 앞서면 'This problem'이 가리킬 문제가 없습니다.",
-      "정답. 예시 → 한계 → 해결 발명."
+      "(C)의 해시계 소개가 없어 (B)의 'they'와 (A)의 'This problem'이 가리킬 대상이 없습니다.",
+      "(B)의 'they'가 가리킬 도구(해시계)가 앞에 없습니다.",
+      "(B)가 앞서면 'they'의 대상이 없고, (A)의 'This problem'도 (B) 뒤여야 합니다.",
+      "(A)의 'This problem'이 가리킬 문제(B)가 앞에 없습니다.",
+      "정답. 해시계 소개(C) → 흐린 날과 밤에는 쓸모없음(B) → 이 문제 때문에 물시계와 기계식 시계 발명(A)."
     ],
-    "trap": "(A)의 'This problem'은 (B)에서 나온 한계를 가리킵니다.",
-    "tip": "they, This problem 같은 지시어가 가리키는 앞 내용이 있는지 확인하세요."
+    "trap": "(A)는 결과(시계의 발명)라서 마지막에 와야 하지만, 'This problem'이 (B)의 단점을 가리킨다는 점을 확인해야 안전하게 고를 수 있습니다.",
+    "tip": "This problem, they 같은 지시어가 가리키는 대상이 처음 나온 문단을 앞에 두세요."
   },
   {
     "id": "m3-06-38",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nSurprisingly, this habit is quite harmful to our well-being.\n\n[글]\nMany people check their phones right after waking up. ( ① ) Doing so can make us feel anxious even before the day begins. ( ② ) The brain is flooded with messages, news, and other people's demands. ( ③ ) Experts suggest waiting at least thirty minutes before looking at the screen. ( ④ ) Instead, they recommend stretching or drinking a glass of water. ( ⑤ )",
+    "passage": "[주어진 문장]\nSurprisingly, this habit is quite harmful to our well-being.\n\n[글]\nMany people check their phones right after waking up, often before they even get out of bed. ( ① ) The reason is that the brain is flooded with messages, news, and other people's demands before it has had time to wake up properly. ( ② ) As a result, we may feel anxious even before the day begins, and the feeling often stays with us until the afternoon. ( ③ ) Experts suggest waiting at least thirty minutes before looking at the screen, so that the brain can start the day calmly. ( ④ ) Instead, they recommend stretching, drinking a glass of water, or simply looking out of the window at the morning light. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 놀랍게도 이 습관은 우리의 건강에 상당히 해롭다. [글] 많은 사람들은 일어나자마자 휴대전화를 확인한다. 그렇게 하면 하루가 시작되기도 전에 불안해질 수 있다. 뇌는 메시지, 뉴스, 다른 사람들의 요구로 넘쳐 난다. 전문가들은 화면을 보기 전에 최소 30분을 기다리라고 권한다. 대신 스트레칭을 하거나 물 한 잔을 마시라고 권장한다.",
-    "why": "주어진 문장의 'this habit'은 첫 문장의 '일어나자마자 휴대전화를 확인하는 습관'을 가리키므로 ①에 들어갑니다.",
+    "translation": "[주어진 문장] 놀랍게도 이 습관은 우리의 건강에 상당히 해롭다. [글] 많은 사람이 일어나자마자, 흔히 침대에서 나오기도 전에 휴대전화를 확인한다. ( ① ) 그 이유는 뇌가 제대로 깨기도 전에 메시지, 뉴스, 다른 사람들의 요구로 가득 차기 때문이다. ( ② ) 그 결과 우리는 하루가 시작되기도 전에 불안해질 수 있고 그 느낌은 오후까지 이어지는 경우가 많다. ( ③ ) 전문가들은 뇌가 하루를 차분하게 시작할 수 있도록 화면을 보기 전에 적어도 30분을 기다리라고 제안한다. ( ④ ) 대신에 그들은 스트레칭을 하거나 물 한 잔을 마시거나 그저 아침 햇살이 비치는 창밖을 내다보라고 권한다. ( ⑤ )",
+    "why": "주어진 문장의 'this habit'은 첫 문장의 휴대전화 확인 습관을 가리키고, 뒤의 'The reason is that ...'이 해로운 이유를 설명합니다. 따라서 ①입니다.",
     "optionNotes": [
-      "정답. 첫 문장의 습관을 바로 가리킵니다.",
-      "이미 해로움이 설명된 뒤라 어색합니다.",
-      "설명 도중이라 흐름이 끊깁니다.",
-      "전문가의 권고 뒤라 어색합니다.",
-      "결론 부분이라 어색합니다."
+      "정답. 'this habit'이 첫 문장을 받고, 다음 문장의 'The reason'이 해로운 이유를 설명합니다.",
+      "'The reason'이 설명할 '해롭다'는 말이 없는 채로 먼저 나오게 됩니다.",
+      "앞 문장들이 이미 불안이라는 해로움을 말한 뒤에 'Surprisingly'가 어색합니다.",
+      "전문가의 제안이 이어지는 흐름 사이에서 'this habit'이 가리키는 대상이 불분명합니다.",
+      "대안 제시 뒤에 'this habit is harmful'을 말하면 흐름이 거꾸로입니다."
     ],
-    "trap": "'harmful'이 나오는 내용 부근을 고르기 쉽지만 'this habit'은 처음에 제시된 습관을 가리킵니다.",
-    "tip": "'this + 명사'는 바로 앞에 그 내용이 나온 문장 뒤에 놓입니다."
+    "trap": "'The reason is that ...'이 앞의 주장(해롭다)을 전제한다는 점을 놓치면 ②를 고를 수 있습니다.",
+    "tip": "주어진 문장의 this habit 같은 지시어는 바로 앞 문장의 행동을 받고, 뒤 문장의 The reason이 이를 설명합니다."
   },
   {
     "id": "m3-06-39",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nAs a result, the muscles suddenly feel heavy, and the mind wants to stop.\n\n[글]\nMarathon runners often hit a \"wall\" near the thirty-kilometer point. ( ① ) At that point, the body has used up most of its stored sugar. ( ② ) Runners can avoid this problem by eating small snacks during the race. ( ③ ) Training the body to burn fat also helps. ( ④ ) With careful preparation, the \"wall\" does not have to be the end of the race. ( ⑤ )",
+    "passage": "[주어진 문장]\nAs a result, the muscles suddenly feel heavy, and the mind wants to stop.\n\n[글]\nMarathon runners often hit a \"wall\" near the thirty-kilometer point, and even experienced athletes find it hard to continue. ( ① ) At that point, the body has used up most of its stored sugar, which is its main source of quick energy. ( ② ) Runners can avoid this problem by eating small snacks, such as bananas or sports drinks, during the race. ( ③ ) Training the body to burn fat also helps, because fat lasts much longer than sugar. ( ④ ) With careful preparation and a steady pace, the \"wall\" does not have to be the end of the race, and many first-time runners cross the finish line smiling. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -295,26 +306,27 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 그 결과 근육이 갑자기 무겁게 느껴지고 마음은 멈추고 싶어 한다. [글] 마라톤 선수들은 흔히 30킬로미터 지점 부근에서 '벽'에 부딪힌다. 그 시점에서 몸은 저장된 당을 대부분 써 버린 상태이다. 선수들은 경기 중 간식을 조금씩 먹어 이 문제를 피할 수 있다. 몸이 지방을 태우도록 훈련하는 것도 도움이 된다. 신중한 준비가 있다면 '벽'이 경기의 끝일 필요는 없다.",
-    "why": "'As a result'는 바로 앞의 원인(저장된 당을 다 씀)에 이어지고, 뒤의 'this problem'이 그 결과를 가리키므로 ②에 들어갑니다.",
+    "translation": "[주어진 문장] 그 결과 근육이 갑자기 무겁게 느껴지고 마음은 멈추고 싶어진다. [글] 마라톤 선수들은 흔히 30킬로미터 지점 근처에서 \"벽\"을 만나며, 경험 많은 운동선수도 계속 달리기 어려워한다. ( ① ) 그 시점에 몸은 저장된 당을 대부분 소모했는데, 당은 빠른 에너지의 주된 공급원이다. ( ② ) 주자들은 경기 중 바나나나 스포츠 음료 같은 간식을 조금씩 먹어 이 문제를 피할 수 있다. ( ③ ) 몸이 지방을 태우도록 훈련하는 것도 도움이 되는데, 지방은 당보다 훨씬 오래가기 때문이다. ( ④ ) 신중하게 준비하고 일정한 속도로 달리면 \"벽\"이 경기의 끝일 필요는 없으며, 처음 뛰는 많은 주자도 웃으며 결승선을 통과한다. ( ⑤ )",
+    "why": "'As a result'는 원인(저장된 당을 거의 다 썼다)을 받아 결과(근육이 무겁고 멈추고 싶다)를 나타냅니다. 따라서 ②입니다.",
     "optionNotes": [
-      "원인(당을 다 씀)이 나오기 전이라 'As a result'가 어색합니다.",
-      "정답. 원인 뒤에 결과가 오고 뒤의 'this problem'이 이를 가리킵니다.",
-      "'this problem'이 가리킬 문제가 아직 나오지 않아 어색합니다.",
-      "문제 해결 설명 도중이라 어색합니다.",
-      "결론 부분이라 어색합니다."
+      "'As a result'의 원인이 아직 나오지 않았습니다.",
+      "정답. 당이 소진된 것(원인)에 이어 근육이 무거워지는 결과를 나타냅니다.",
+      "해결책(간식) 뒤에 문제의 결과가 오면 흐름이 거꾸로입니다.",
+      "지방 훈련의 이점 사이에 문제의 결과가 끼면 흐름이 끊깁니다.",
+      "준비하면 극복할 수 있다는 결론 뒤에 문제의 결과가 오면 어색합니다."
     ],
-    "trap": "③도 가능해 보이지만 'this problem'이 가리킬 문제 설명이 먼저 나와야 합니다.",
-    "tip": "'As a result' 앞에는 원인이, 'this problem' 앞에는 문제 설명이 와야 합니다."
+    "trap": "①도 'wall'을 만난다는 문장 뒤라 결과처럼 보이지만, 'As a result'의 원인은 당의 소진을 설명한 문장입니다.",
+    "tip": "As a result는 바로 앞 문장이 원인이어야 합니다. 원인 → 결과 순서를 확인하세요."
   },
   {
     "id": "m3-06-40",
     "level": "m3",
     "set": "mock-06",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Researchers divided volunteers into three groups to study how they could achieve their goals. The first group only thought about their goals. The second group wrote down their goals and the steps to achieve them. The third group wrote down their goals and steps, and then sent a weekly report to a friend. After four weeks, the third group achieved the most goals, and the first group achieved the fewest. The researchers concluded that being accountable to another person increased commitment.\n\n▶ Sharing (A) with a friend and reporting (B) progress helps people achieve more.",
+    "passage": "Researchers divided volunteers into three groups to study how they could achieve their goals. The first group only thought about their goals. The second group wrote down their goals and the steps to achieve them. The third group wrote down their goals and steps, and then sent a weekly report to a friend. After four weeks, the third group achieved the most goals, and the first group achieved the fewest. Members of the third group said that they did not want to disappoint their friends. Several of them even said that they felt proud when they sent the reports. The researchers concluded that being accountable to another person increased commitment.\n\n▶ Sharing (A) with a friend and reporting (B) progress helps people achieve more.",
     "options": [
       "(A) secrets — (B) regularly",
       "(A) worries — (B) rarely",
@@ -323,16 +335,16 @@
       "(A) mistakes — (B) never"
     ],
     "answer": 2,
-    "translation": "연구자들은 목표를 이루는 방법을 연구하려고 자원자들을 세 집단으로 나누었다. 첫 번째 집단은 목표를 생각만 했다. 두 번째 집단은 목표와 이를 이루는 단계를 적었다. 세 번째 집단은 목표와 단계를 적은 뒤 친구에게 매주 보고서를 보냈다. 4주 뒤 세 번째 집단이 가장 많은 목표를 이루었고 첫 번째 집단이 가장 적게 이루었다. 연구자들은 다른 사람에게 책임을 지는 것이 몰입을 높였다고 결론지었다. ▶ 목표를 친구와 공유하고 진행 상황을 매주 보고하면 사람들이 더 많이 이루도록 돕는다.",
-    "why": "목표를 적어 친구와 공유하고 매주 보고한 집단이 가장 잘했으므로 (A)는 goals, (B)는 weekly입니다.",
+    "translation": "연구자들은 자원자들이 목표를 어떻게 이룰 수 있는지 연구하려고 그들을 세 집단으로 나누었다. 첫 번째 집단은 목표에 대해 생각만 했다. 두 번째 집단은 목표와 그것을 이루기 위한 단계를 적었다. 세 번째 집단은 목표와 단계를 적은 뒤 친구에게 주간 보고서를 보냈다. 4주 뒤 세 번째 집단이 가장 많은 목표를 이루었고 첫 번째 집단이 가장 적게 이루었다. 세 번째 집단의 구성원들은 친구를 실망시키고 싶지 않았다고 말했다. 몇몇은 보고서를 보낼 때 뿌듯했다고까지 말했다. 연구자들은 다른 사람에게 책임을 지는 것이 실행 의지를 높였다고 결론지었다. ▶ 친구와 목표를 공유하고 진행 상황을 주 단위로 보고하면 사람들이 더 많이 이루도록 돕는다.",
+    "why": "세 번째 집단은 목표(goals)를 적고 친구에게 매주(weekly) 보고했을 때 가장 많이 이루었습니다.",
     "optionNotes": [
-      "secrets는 글에 나오지 않습니다.",
-      "worries와 rarely는 글에 나오지 않습니다.",
+      "(A)의 secrets는 글에 없습니다. regularly는 비슷하지만 (A)가 틀립니다.",
+      "(A)의 worries와 (B)의 rarely 모두 글과 맞지 않습니다.",
       "정답. 목표를 공유하고 매주 보고합니다.",
-      "feelings와 secretly는 글에 나오지 않습니다.",
-      "mistakes와 never는 글에 나오지 않습니다."
+      "(A)의 feelings와 (B)의 secretly 모두 글과 맞지 않습니다.",
+      "(A)의 mistakes와 (B)의 never 모두 글과 맞지 않습니다."
     ],
-    "trap": "①은 (B)가 regularly로 비슷하지만 (A)가 목표가 아닙니다.",
-    "tip": "요약문은 공유한 내용(goals)과 보고 방식(weekly)을 글에서 그대로 찾으세요."
+    "trap": "①의 'regularly'는 'weekly'와 비슷해 보여 (B)만 보면 고를 수 있습니다. (A)의 secrets가 본문에 없으므로 틀립니다.",
+    "tip": "요약문 문제는 (A), (B)를 각각 본문의 핵심어와 대응시키고, 한쪽만 맞는 선택지를 걸러 내세요."
   }
 ]
