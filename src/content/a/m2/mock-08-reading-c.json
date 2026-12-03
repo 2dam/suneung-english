@@ -1,104 +1,152 @@
 [
   {
-    "id": "m2-08-41", "level": "m2", "set": "mock-08", "no": 41, "type": "long", "group": "m2-08-g41",
+    "id": "m2-08-41",
+    "level": "m2",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 41,
+    "type": "long",
+    "group": "m2-08-g41",
     "stem": "[41~42] 윗글의 제목으로 가장 적절한 것을 고르시오.",
-    "passage": "Under our feet, soil is full of life. A handful of soil can contain more living things than there are people on Earth. These tiny creatures {1|break} down dead leaves and turn them into food for plants. Earthworms {2|block} the soil so that air and water can reach the roots. Fungi connect with plant roots and help them {3|absorb} water. Healthy soil also {4|stores} carbon and keeps it out of the air. Farmers and scientists now work to {5|protect} the soil, because without it, we could not grow the food that we eat.",
+    "passage": "In some mountain villages, the nearest hospital is two hours away by car, and many roads are too narrow or rough for a car at all. When someone falls ill, families once had to carry the patient on their backs. A few years ago, a volunteer group introduced a simple {1|solution}: a bicycle with a padded bed on wheels attached behind it. Compared with a motor ambulance, it is very {2|expensive} to build, and it needs no fuel. It can pass along paths that a larger vehicle could never use. Local people learn to ride it and to {3|repair} it with ordinary tools. This matters, because a machine that no one nearby can fix soon becomes useless. The bicycle ambulance certainly has {4|limits}. It is slow, it is hard to pedal up steep hills, and it cannot offer the treatment that a doctor can. Still, it can bring a patient to the main road, where a faster vehicle is waiting. The villagers do not see it as a perfect answer. They see it as a way to {5|save} precious hours. Sometimes the most helpful invention is not the most advanced one but the one that people can actually use.",
     "options": [
-      "How Farmers Choose Their Tools",
-      "The Most Dangerous Insects in the World",
-      "Why Plants Need Sunlight to Grow",
-      "The Hidden World Beneath Our Feet",
-      "A Day in the Life of a Farmer"
+      "Why Mountain Villages Need Wider Highways",
+      "The Newest Technology in City Hospitals",
+      "How to Win a Bicycle Race on Steep Hills",
+      "A Simple Bicycle That Carries Patients to Help",
+      "The Dangers of Riding Bicycles in the Mountains"
     ],
     "answer": 3,
-    "translation": "우리 발밑의 흙은 생명으로 가득하다. 한 줌의 흙에는 지구의 인구보다 더 많은 생물이 들어 있을 수 있다. 이 작은 생물들은 죽은 잎을 분해해 식물의 양분으로 바꾼다. 지렁이는 공기와 물이 뿌리에 닿도록 흙을 막는다. 균류는 식물 뿌리와 연결되어 물을 흡수하도록 돕는다. 건강한 흙은 또한 탄소를 저장해 공기 밖에 둔다. 농부와 과학자들은 이제 흙을 보호하려고 노력한다. 흙이 없다면 우리가 먹는 식량을 기를 수 없기 때문이다.",
-    "why": "흙 속에 사는 생물과 그 역할을 다루므로 ④가 제목입니다.",
+    "translation": "어떤 산골 마을은 가장 가까운 병원이 차로 두 시간 거리이고 많은 길은 너무 좁거나 험해서 차가 아예 다닐 수 없다. 누군가 아프면 가족은 한때 환자를 업고 가야 했다. 몇 년 전 한 자원봉사 단체가 간단한 해결책을 들여왔다. 푹신한 바퀴 침대를 뒤에 단 자전거였다. 자동차 구급차에 비해 만드는 데 비용이 아주 적게 들고 연료도 필요 없다. 큰 차가 결코 지날 수 없는 길도 지날 수 있다. 주민들은 그것을 타는 법과 흔한 도구로 고치는 법을 배운다. 근처에 고칠 사람이 없는 기계는 곧 쓸모없어지므로 이것은 중요하다. 자전거 구급차에는 분명 한계가 있다. 느리고 가파른 언덕에서는 페달 밟기가 힘들며 의사가 하는 치료를 해 줄 수 없다. 그래도 더 빠른 차가 기다리는 큰길까지 환자를 데려갈 수 있다. 마을 사람들은 그것을 완벽한 답으로 보지 않는다. 귀중한 시간을 아끼는 방법으로 본다. 때로 가장 도움이 되는 발명품은 가장 앞선 것이 아니라 사람들이 실제로 쓸 수 있는 것이다.",
+    "why": "자전거 구급차라는 간단한 해결책을 소개하므로 ④가 알맞습니다.",
     "optionNotes": [
-      "농기구 이야기는 나오지 않습니다.",
-      "위험한 곤충은 나오지 않습니다.",
-      "식물과 햇빛은 나오지 않습니다.",
-      "정답. 발밑 흙 속의 숨은 세계입니다.",
-      "농부의 하루는 나오지 않습니다."
+      "도로 확장을 주장하는 글이 아닙니다.",
+      "첨단 기술이 아니라 쓸 수 있는 기술을 말합니다.",
+      "자전거 경주와 관계가 없습니다.",
+      "정답. 환자를 도움에 데려다주는 자전거입니다.",
+      "자전거의 위험성을 말하지 않습니다."
     ],
-    "trap": "'farmers'가 나오지만 글의 중심은 흙 속의 생명입니다.",
-    "tip": "제목은 글 전체의 대상(soil, hidden life)을 담으세요."
+    "trap": "②는 'invention'만 보고 첨단 기술로 읽은 오답입니다.",
+    "tip": "마지막 문장의 평가가 제목의 방향입니다."
   },
   {
-    "id": "m2-08-42", "level": "m2", "set": "mock-08", "no": 42, "type": "long", "group": "m2-08-g41",
+    "id": "m2-08-42",
+    "level": "m2",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 42,
+    "type": "long",
+    "group": "m2-08-g41",
     "stem": "[41~42] 밑줄 친 ①~⑤ 중에서 문맥상 낱말의 쓰임이 적절하지 않은 것을 고르시오.",
-    "passage": "Under our feet, soil is full of life. A handful of soil can contain more living things than there are people on Earth. These tiny creatures {1|break} down dead leaves and turn them into food for plants. Earthworms {2|block} the soil so that air and water can reach the roots. Fungi connect with plant roots and help them {3|absorb} water. Healthy soil also {4|stores} carbon and keeps it out of the air. Farmers and scientists now work to {5|protect} the soil, because without it, we could not grow the food that we eat.",
-    "options": ["①", "②", "③", "④", "⑤"],
-    "answer": 1,
-    "translation": "(41번 지문과 같은 글입니다.)",
-    "why": "공기와 물이 뿌리에 닿도록 해야 하므로 흙을 '막는다(block)'가 아니라 '느슨하게 한다(loosen)'여야 합니다.",
-    "optionNotes": [
-      "죽은 잎을 분해한다는 의미로 break가 알맞습니다.",
-      "정답(부적절). 공기와 물이 닿도록 흙을 느슨하게 해야 합니다.",
-      "물을 흡수하도록 돕는다는 의미로 absorb가 알맞습니다.",
-      "탄소를 저장한다는 의미로 stores가 알맞습니다.",
-      "흙을 보호한다는 의미로 protect가 알맞습니다."
-    ],
-    "trap": "'so that air and water can reach the roots'라는 결과가 뒤에 있어 앞 동사의 의미를 놓치기 쉽습니다.",
-    "tip": "목적을 나타내는 so that 절의 내용과 동사의 방향이 맞는지 확인하세요."
-  },
-  {
-    "id": "m2-08-43", "level": "m2", "set": "mock-08", "no": 43, "type": "long", "group": "m2-08-g43",
-    "stem": "[43~45] 주어진 글 (A)에 이어질 내용을 순서에 맞게 배열한 것으로 가장 적절한 것을 고르시오.",
-    "passage": "(A) Jaemin became the goalkeeper of his school team, but he let in five goals in his first match. After the game, {1|he} felt that everyone was disappointed in him.\n(B) In the final match a month later, {2|he} saved the last shot of the other team. His teammates ran to him and hugged him.\n(C) The next morning, Jaemin arrived at the field early. {3|He} practiced catching balls for an hour without a break.\n(D) That evening, Coach Bae called Jaemin and said, \"Everyone makes mistakes. Come early tomorrow.\" {4|He} nodded in the dark room. {5|She} smiled and ended the call.",
-    "options": ["(B)-(D)-(C)", "(C)-(B)-(D)", "(C)-(D)-(B)", "(D)-(B)-(C)", "(D)-(C)-(B)"],
-    "answer": 4,
-    "translation": "(A) 재민은 학교 팀의 골키퍼가 되었지만 첫 경기에서 다섯 골을 허용했다. 경기 후 그는 모두가 자신에게 실망했다고 느꼈다. (D) 그날 저녁 배 코치가 재민에게 전화해 말했다. \"누구나 실수를 해. 내일 일찍 오렴.\" 그는 어두운 방에서 고개를 끄덕였다. 그녀는 미소 지으며 전화를 끊었다. (C) 다음 날 아침 재민은 일찍 운동장에 도착했다. 그는 한 시간 동안 쉬지 않고 공 잡는 연습을 했다. (B) 한 달 뒤 결승전에서 그는 상대 팀의 마지막 슛을 막았다. 팀 동료들이 달려와 그를 안아 주었다.",
-    "why": "(A) 첫 경기 실패 → (D) 그날 저녁 코치의 전화 → (C) 다음 날 아침 연습 → (B) 한 달 뒤 결승전 순서입니다.",
-    "optionNotes": [
-      "(B)의 결승전이 처음에 올 수 없습니다.",
-      "(B)가 (D)보다 앞서면 위로받기 전에 결승전이 됩니다.",
-      "(C)가 (D)보다 앞서면 코치가 오라고 하기 전에 일찍 도착하게 됩니다.",
-      "(D) 뒤에 (B)가 오면 연습(C)이 빠져 결과가 갑작스럽습니다.",
-      "정답. 코치의 전화 → 다음 날 연습 → 한 달 뒤 결승전."
-    ],
-    "trap": "(C)의 'The next morning'은 (D)의 'That evening' 다음 날입니다.",
-    "tip": "That evening → The next morning → a month later의 시간 순서를 따르세요."
-  },
-  {
-    "id": "m2-08-44", "level": "m2", "set": "mock-08", "no": 44, "type": "long", "group": "m2-08-g43",
-    "stem": "[43~45] 밑줄 친 ①~⑤ 중에서 가리키는 대상이 나머지 넷과 다른 것을 고르시오.",
-    "passage": "(A) Jaemin became the goalkeeper of his school team, but he let in five goals in his first match. After the game, {1|he} felt that everyone was disappointed in him.\n(B) In the final match a month later, {2|he} saved the last shot of the other team. His teammates ran to him and hugged him.\n(C) The next morning, Jaemin arrived at the field early. {3|He} practiced catching balls for an hour without a break.\n(D) That evening, Coach Bae called Jaemin and said, \"Everyone makes mistakes. Come early tomorrow.\" {4|He} nodded in the dark room. {5|She} smiled and ended the call.",
-    "options": ["①", "②", "③", "④", "⑤"],
-    "answer": 4,
-    "translation": "(43번 지문과 같은 글입니다.)",
-    "why": "⑤의 She는 미소 지으며 전화를 끊은 배 코치이고, 나머지 ①②③④는 모두 재민을 가리킵니다.",
-    "optionNotes": [
-      "he는 실망했다고 느낀 재민입니다.",
-      "he는 마지막 슛을 막은 재민입니다.",
-      "He는 공 잡는 연습을 한 재민입니다.",
-      "He는 고개를 끄덕인 재민입니다.",
-      "정답. She는 배 코치입니다."
-    ],
-    "trap": "(D)에서 코치와 재민이 나와 ④⑤가 헷갈리기 쉽습니다. he/she로 구분됩니다.",
-    "tip": "대명사는 직전 동작의 주어와 성별을 함께 확인하세요."
-  },
-  {
-    "id": "m2-08-45", "level": "m2", "set": "mock-08", "no": 45, "type": "long", "group": "m2-08-g43",
-    "stem": "[43~45] 윗글에 관한 내용으로 적절하지 않은 것을 고르시오.",
-    "passage": "(A) Jaemin became the goalkeeper of his school team, but he let in five goals in his first match. After the game, {1|he} felt that everyone was disappointed in him.\n(B) In the final match a month later, {2|he} saved the last shot of the other team. His teammates ran to him and hugged him.\n(C) The next morning, Jaemin arrived at the field early. {3|He} practiced catching balls for an hour without a break.\n(D) That evening, Coach Bae called Jaemin and said, \"Everyone makes mistakes. Come early tomorrow.\" {4|He} nodded in the dark room. {5|She} smiled and ended the call.",
+    "passage": "In some mountain villages, the nearest hospital is two hours away by car, and many roads are too narrow or rough for a car at all. When someone falls ill, families once had to carry the patient on their backs. A few years ago, a volunteer group introduced a simple {1|solution}: a bicycle with a padded bed on wheels attached behind it. Compared with a motor ambulance, it is very {2|expensive} to build, and it needs no fuel. It can pass along paths that a larger vehicle could never use. Local people learn to ride it and to {3|repair} it with ordinary tools. This matters, because a machine that no one nearby can fix soon becomes useless. The bicycle ambulance certainly has {4|limits}. It is slow, it is hard to pedal up steep hills, and it cannot offer the treatment that a doctor can. Still, it can bring a patient to the main road, where a faster vehicle is waiting. The villagers do not see it as a perfect answer. They see it as a way to {5|save} precious hours. Sometimes the most helpful invention is not the most advanced one but the one that people can actually use.",
     "options": [
-      "재민은 첫 경기에서 다섯 골을 허용했다.",
-      "재민은 코치의 전화를 받은 뒤 축구를 그만두기로 마음먹고 팀을 떠났다.",
-      "재민은 다음 날 아침 일찍 운동장에 도착했다.",
-      "재민은 한 달 뒤 결승전에서 마지막 슛을 막았다.",
-      "팀 동료들은 재민을 안아 주었다."
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
     ],
     "answer": 1,
-    "translation": "(43번 지문과 같은 글입니다.)",
-    "why": "재민은 코치의 전화를 받은 뒤 다음 날 일찍 연습했고 결승전에서 활약했으므로 팀을 떠났다는 ②는 일치하지 않습니다.",
+    "translation": "어떤 산골 마을은 가장 가까운 병원이 차로 두 시간 거리이고 많은 길은 너무 좁거나 험해서 차가 아예 다닐 수 없다. 누군가 아프면 가족은 한때 환자를 업고 가야 했다. 몇 년 전 한 자원봉사 단체가 간단한 해결책을 들여왔다. 푹신한 바퀴 침대를 뒤에 단 자전거였다. 자동차 구급차에 비해 만드는 데 비용이 아주 적게 들고 연료도 필요 없다. 큰 차가 결코 지날 수 없는 길도 지날 수 있다. 주민들은 그것을 타는 법과 흔한 도구로 고치는 법을 배운다. 근처에 고칠 사람이 없는 기계는 곧 쓸모없어지므로 이것은 중요하다. 자전거 구급차에는 분명 한계가 있다. 느리고 가파른 언덕에서는 페달 밟기가 힘들며 의사가 하는 치료를 해 줄 수 없다. 그래도 더 빠른 차가 기다리는 큰길까지 환자를 데려갈 수 있다. 마을 사람들은 그것을 완벽한 답으로 보지 않는다. 귀중한 시간을 아끼는 방법으로 본다. 때로 가장 도움이 되는 발명품은 가장 앞선 것이 아니라 사람들이 실제로 쓸 수 있는 것이다.",
+    "why": "연료도 필요 없는 간단한 해결책이라는 흐름이므로 만드는 데 '비싸다(expensive)'가 아니라 '싸다(cheap)'여야 합니다.",
     "optionNotes": [
-      "let in five goals와 일치합니다.",
-      "정답(불일치). 코치의 격려로 다시 연습했습니다.",
-      "arrived at the field early와 일치합니다.",
-      "saved the last shot과 일치합니다.",
-      "hugged him과 일치합니다."
+      "문제에 대한 해결책(solution)이 적절합니다.",
+      "정답(부적절). cheap이어야 합니다.",
+      "고치는 법을 배운다는 repair가 적절합니다.",
+      "뒤에 단점이 나오므로 limits가 적절합니다.",
+      "시간을 아낀다는 save가 적절합니다."
     ],
-    "trap": "처음의 실망에 이끌려 그만두었을 것이라 짐작하기 쉽습니다.",
-    "tip": "불일치 문제는 인물의 이후 행동(다음 날 연습)과 모순되는 보기를 찾으세요."
+    "trap": "구급차는 비싸다는 생각 때문에 지나치기 쉽습니다. 'Compared with a motor ambulance'의 방향을 보세요.",
+    "tip": "'and it needs no fuel'과 같은 방향의 낱말이어야 합니다."
+  },
+  {
+    "id": "m2-08-43",
+    "level": "m2",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 43,
+    "type": "long",
+    "group": "m2-08-g43",
+    "stem": "[43~45] 주어진 글 (A)에 이어질 내용을 순서에 맞게 배열한 것으로 가장 적절한 것을 고르시오.",
+    "passage": "(A) When Kihoon's family moved to a house by the sea, he spent the first month indoors with his games. From his window he could see a boy about his age sitting on the rocks with a fishing rod every evening. The sun went down, the waves grew loud, and gulls circled overhead, but the boy hardly moved at all. Not once did {1|he} look up toward the house. Kihoon wondered how anyone could sit so still for so long, and why anyone would want to.\n(B) A fish took the line just as the sun touched the water. The rod bent sharply, and Kihoon was so surprised that he almost let go. The other boy did not take it from him, although he could easily have done so. {2|He} only said, \"Slowly, slowly,\" until a small silver fish lay shining on the rock. Kihoon had never felt so proud of anything he had done.\n(C) The boy, whose name was Taeo, did not talk much. He showed Kihoon how to tie a strong knot and where the water was deep enough, and then {3|he} sat down again to wait. For three evenings, nothing at all happened. Kihoon began to think that he was wasting his time, but something made him come back.\n(D) One day, Kihoon's ball bounced down to the rocks, and he had to go after it. The boy picked it up, dried it on his shirt, and held it out. \"You're always watching from up there,\" {4|he} said. Kihoon's face turned red, but {5|he} did not deny it.",
+    "options": [
+      "(B)-(D)-(C)",
+      "(C)-(B)-(D)",
+      "(C)-(D)-(B)",
+      "(D)-(B)-(C)",
+      "(D)-(C)-(B)"
+    ],
+    "answer": 4,
+    "translation": "(A) 기훈이네 가족이 바닷가 집으로 이사했을 때 그는 첫 달을 게임을 하며 실내에서 보냈다. 창에서는 또래로 보이는 한 소년이 매일 저녁 낚싯대를 들고 바위에 앉아 있는 것이 보였다. 해가 지고 파도 소리가 커지고 갈매기가 머리 위를 돌아도 소년은 거의 움직이지 않았다. 그는 한 번도 집 쪽을 올려다보지 않았다. 기훈은 어떻게 사람이 그렇게 오래 가만히 앉아 있을 수 있는지, 왜 그러고 싶은지 궁금했다. (B) 해가 물에 닿을 때 물고기가 줄을 물었다. 낚싯대가 크게 휘었고 기훈은 너무 놀라 놓칠 뻔했다. 다른 소년은 쉽게 그럴 수 있었는데도 그것을 빼앗지 않았다. 작은 은빛 물고기가 바위 위에서 반짝일 때까지 \"천천히, 천천히\"라고만 말했다. 기훈은 자기가 한 어떤 일에도 그렇게 뿌듯한 적이 없었다. (C) 태오라는 이름의 그 소년은 말이 많지 않았다. 튼튼한 매듭 묶는 법과 물이 충분히 깊은 곳을 기훈에게 보여 주고는 다시 앉아 기다렸다. 사흘 저녁 동안 아무 일도 일어나지 않았다. 기훈은 시간을 낭비하고 있다고 생각하기 시작했지만 무언가가 그를 다시 오게 했다. (D) 어느 날 기훈의 공이 바위 쪽으로 튀어 내려가 그는 공을 따라가야 했다. 소년이 공을 주워 셔츠에 닦아 내밀었다. \"너 늘 저 위에서 보고 있더라.\" 그가 말했다. 기훈은 얼굴이 빨개졌지만 부인하지 않았다.",
+    "why": "(A)에서 지켜보던 기훈이, (D)에서 공 때문에 소년을 만나고, (C)에서 낚시를 배우며 기다리고, (B)에서 물고기를 잡습니다.",
+    "optionNotes": [
+      "(B)의 'The other boy'는 두 사람이 함께 있어야 합니다.",
+      "(C)의 'The boy ~ Taeo'는 만난 (D) 뒤여야 자연스럽습니다.",
+      "(C)가 먼저 오면 어떻게 만났는지 알 수 없습니다.",
+      "(D)-(B)-(C)는 배우기 전에 물고기를 잡게 됩니다.",
+      "정답. 만남(D) → 배우고 기다림(C) → 잡음(B)."
+    ],
+    "trap": "(C)의 'The boy'를 (A)의 소년에 바로 잇기 쉽지만, 직접 만나는 장면이 먼저 필요합니다.",
+    "tip": "사흘 동안의 허탕(C) 뒤에 성공(B)이 옵니다."
+  },
+  {
+    "id": "m2-08-44",
+    "level": "m2",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 44,
+    "type": "long",
+    "group": "m2-08-g43",
+    "stem": "[43~45] 밑줄 친 ①~⑤ 중에서 가리키는 대상이 나머지 넷과 다른 것을 고르시오.",
+    "passage": "(A) When Kihoon's family moved to a house by the sea, he spent the first month indoors with his games. From his window he could see a boy about his age sitting on the rocks with a fishing rod every evening. The sun went down, the waves grew loud, and gulls circled overhead, but the boy hardly moved at all. Not once did {1|he} look up toward the house. Kihoon wondered how anyone could sit so still for so long, and why anyone would want to.\n(B) A fish took the line just as the sun touched the water. The rod bent sharply, and Kihoon was so surprised that he almost let go. The other boy did not take it from him, although he could easily have done so. {2|He} only said, \"Slowly, slowly,\" until a small silver fish lay shining on the rock. Kihoon had never felt so proud of anything he had done.\n(C) The boy, whose name was Taeo, did not talk much. He showed Kihoon how to tie a strong knot and where the water was deep enough, and then {3|he} sat down again to wait. For three evenings, nothing at all happened. Kihoon began to think that he was wasting his time, but something made him come back.\n(D) One day, Kihoon's ball bounced down to the rocks, and he had to go after it. The boy picked it up, dried it on his shirt, and held it out. \"You're always watching from up there,\" {4|he} said. Kihoon's face turned red, but {5|he} did not deny it.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "translation": "(A) 기훈이네 가족이 바닷가 집으로 이사했을 때 그는 첫 달을 게임을 하며 실내에서 보냈다. 창에서는 또래로 보이는 한 소년이 매일 저녁 낚싯대를 들고 바위에 앉아 있는 것이 보였다. 해가 지고 파도 소리가 커지고 갈매기가 머리 위를 돌아도 소년은 거의 움직이지 않았다. 그는 한 번도 집 쪽을 올려다보지 않았다. 기훈은 어떻게 사람이 그렇게 오래 가만히 앉아 있을 수 있는지, 왜 그러고 싶은지 궁금했다. (B) 해가 물에 닿을 때 물고기가 줄을 물었다. 낚싯대가 크게 휘었고 기훈은 너무 놀라 놓칠 뻔했다. 다른 소년은 쉽게 그럴 수 있었는데도 그것을 빼앗지 않았다. 작은 은빛 물고기가 바위 위에서 반짝일 때까지 \"천천히, 천천히\"라고만 말했다. 기훈은 자기가 한 어떤 일에도 그렇게 뿌듯한 적이 없었다. (C) 태오라는 이름의 그 소년은 말이 많지 않았다. 튼튼한 매듭 묶는 법과 물이 충분히 깊은 곳을 기훈에게 보여 주고는 다시 앉아 기다렸다. 사흘 저녁 동안 아무 일도 일어나지 않았다. 기훈은 시간을 낭비하고 있다고 생각하기 시작했지만 무언가가 그를 다시 오게 했다. (D) 어느 날 기훈의 공이 바위 쪽으로 튀어 내려가 그는 공을 따라가야 했다. 소년이 공을 주워 셔츠에 닦아 내밀었다. \"너 늘 저 위에서 보고 있더라.\" 그가 말했다. 기훈은 얼굴이 빨개졌지만 부인하지 않았다.",
+    "why": "①~④의 he는 태오를 가리키지만, ⑤의 he는 얼굴이 빨개졌어도 부인하지 않은 기훈을 가리킵니다.",
+    "optionNotes": [
+      "집 쪽을 올려다보지 않은 태오입니다.",
+      "\"천천히\"라고 말한 태오입니다.",
+      "가르쳐 주고 다시 앉은 태오입니다.",
+      "\"늘 보고 있더라\"고 말한 태오입니다.",
+      "정답. 얼굴이 빨개졌지만 부인하지 않은 기훈입니다."
+    ],
+    "trap": "⑤는 바로 앞 ④와 같은 문장 흐름에 있어 같은 사람으로 읽기 쉽습니다. 'but'으로 이어지는 주어를 확인하세요.",
+    "tip": "대화 장면에서는 말한 사람과 반응한 사람을 구분하세요."
+  },
+  {
+    "id": "m2-08-45",
+    "level": "m2",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 45,
+    "type": "long",
+    "group": "m2-08-g43",
+    "stem": "[43~45] 윗글에 관한 내용으로 적절하지 않은 것을 고르시오.",
+    "passage": "(A) When Kihoon's family moved to a house by the sea, he spent the first month indoors with his games. From his window he could see a boy about his age sitting on the rocks with a fishing rod every evening. The sun went down, the waves grew loud, and gulls circled overhead, but the boy hardly moved at all. Not once did {1|he} look up toward the house. Kihoon wondered how anyone could sit so still for so long, and why anyone would want to.\n(B) A fish took the line just as the sun touched the water. The rod bent sharply, and Kihoon was so surprised that he almost let go. The other boy did not take it from him, although he could easily have done so. {2|He} only said, \"Slowly, slowly,\" until a small silver fish lay shining on the rock. Kihoon had never felt so proud of anything he had done.\n(C) The boy, whose name was Taeo, did not talk much. He showed Kihoon how to tie a strong knot and where the water was deep enough, and then {3|he} sat down again to wait. For three evenings, nothing at all happened. Kihoon began to think that he was wasting his time, but something made him come back.\n(D) One day, Kihoon's ball bounced down to the rocks, and he had to go after it. The boy picked it up, dried it on his shirt, and held it out. \"You're always watching from up there,\" {4|he} said. Kihoon's face turned red, but {5|he} did not deny it.",
+    "options": [
+      "기훈은 이사 온 첫 달 동안 주로 실내에서 지냈다.",
+      "기훈은 낚시를 배우려고 먼저 바위로 내려가 말을 걸었다.",
+      "태오는 기훈에게 매듭 묶는 법을 보여 주었다.",
+      "처음 사흘 저녁 동안에는 아무것도 잡히지 않았다.",
+      "태오는 기훈의 낚싯대를 빼앗지 않고 말로 도왔다."
+    ],
+    "answer": 1,
+    "translation": "(A) 기훈이네 가족이 바닷가 집으로 이사했을 때 그는 첫 달을 게임을 하며 실내에서 보냈다. 창에서는 또래로 보이는 한 소년이 매일 저녁 낚싯대를 들고 바위에 앉아 있는 것이 보였다. 해가 지고 파도 소리가 커지고 갈매기가 머리 위를 돌아도 소년은 거의 움직이지 않았다. 그는 한 번도 집 쪽을 올려다보지 않았다. 기훈은 어떻게 사람이 그렇게 오래 가만히 앉아 있을 수 있는지, 왜 그러고 싶은지 궁금했다. (B) 해가 물에 닿을 때 물고기가 줄을 물었다. 낚싯대가 크게 휘었고 기훈은 너무 놀라 놓칠 뻔했다. 다른 소년은 쉽게 그럴 수 있었는데도 그것을 빼앗지 않았다. 작은 은빛 물고기가 바위 위에서 반짝일 때까지 \"천천히, 천천히\"라고만 말했다. 기훈은 자기가 한 어떤 일에도 그렇게 뿌듯한 적이 없었다. (C) 태오라는 이름의 그 소년은 말이 많지 않았다. 튼튼한 매듭 묶는 법과 물이 충분히 깊은 곳을 기훈에게 보여 주고는 다시 앉아 기다렸다. 사흘 저녁 동안 아무 일도 일어나지 않았다. 기훈은 시간을 낭비하고 있다고 생각하기 시작했지만 무언가가 그를 다시 오게 했다. (D) 어느 날 기훈의 공이 바위 쪽으로 튀어 내려가 그는 공을 따라가야 했다. 소년이 공을 주워 셔츠에 닦아 내밀었다. \"너 늘 저 위에서 보고 있더라.\" 그가 말했다. 기훈은 얼굴이 빨개졌지만 부인하지 않았다.",
+    "why": "(D)에서 기훈은 공을 따라 내려갔다가 만난 것이므로, 낚시를 배우려고 먼저 말을 걸었다는 ②는 일치하지 않습니다.",
+    "optionNotes": [
+      "(A)의 내용과 일치합니다.",
+      "정답(불일치). 공을 주우러 내려갔고 말은 소년이 먼저 했습니다.",
+      "(C)의 내용과 일치합니다.",
+      "(C)의 내용과 일치합니다.",
+      "(B)의 내용과 일치합니다."
+    ],
+    "trap": "창에서 지켜본 것 때문에 먼저 다가갔다고 착각하기 쉽습니다.",
+    "tip": "만남이 이루어진 계기를 정확히 확인하세요."
   }
 ]
