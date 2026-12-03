@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "When we feel that time is short, we often try to do two jobs at once. It seems a clever way to {1|waste} minutes. For some pairs, such as walking while talking, this works well, because one of them needs almost no {2|attention}. Writing a message while following a lesson is another matter. Both use language, and the mind must {3|switch} between them. Each switch costs a moment to remember where we were. The moments are so small that we hardly {4|notice} them. At the end, however, both tasks have taken longer, and each shows more {5|errors}.",
+    "passage": "Bananas and apples keep changing even after they are picked. As they ripen, many fruits give off a gas that we cannot see, and this gas {1|slows} the ripening of other fruit nearby. That is why an apple placed in a paper bag with a hard pear can make the pear soft sooner. The bag {2|holds} the gas close around both of them. The same effect can also be a {3|nuisance}. If ripe apples sit beside vegetables for several days, the vegetables may turn yellow or {4|spoil}. Knowing this, we can decide which foods to keep together and which to keep {5|apart}.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "시간이 모자란다고 느낄 때 우리는 흔히 두 일을 한꺼번에 하려 한다. 시간을 낭비하는(→아끼는) 영리한 방법처럼 보인다. 걸으며 말하기 같은 어떤 짝은 한쪽이 주의가 거의 필요 없어 잘된다. 수업을 따라가며 메시지를 쓰는 것은 다른 문제이다. 둘 다 언어를 써서 마음이 오가야 한다. 오갈 때마다 어디였는지 떠올리는 순간이 든다. 순간이 너무 짧아 거의 알아채지 못한다. 그러나 끝에는 두 일 모두 더 오래 걸리고 실수도 더 많다.",
-    "why": "동시에 하려는 것은 시간을 아끼려는 것이므로 ① waste는 save여야 합니다.",
+    "translation": "바나나와 사과는 딴 뒤에도 계속 변한다. 익으면서 많은 과일은 눈에 보이지 않는 기체를 내놓는데, 이 기체는 근처의 다른 과일이 익는 것을 빠르게 한다. 그래서 단단한 배와 함께 종이봉투에 넣은 사과는 배를 더 빨리 물러지게 할 수 있다. 봉투는 그 기체를 둘 다의 주위에 붙잡아 둔다. 같은 효과가 골칫거리가 될 수도 있다. 익은 사과가 며칠 동안 채소 옆에 있으면 채소가 누렇게 되거나 상할 수 있다. 이를 알면 어떤 식품을 함께 두고 어떤 것을 따로 둘지 정할 수 있다.",
+    "why": "기체 때문에 배가 더 빨리 물러지므로 slows는 speeds가 되어야 합니다.",
     "optionNotes": [
-      "정답(부적절). save여야 합니다.",
-      "주의가 필요 없다는 attention이 적절합니다.",
-      "오간다는 switch가 적절합니다.",
-      "알아채지 못한다는 notice가 적절합니다.",
-      "실수라는 errors가 적절합니다."
+      "정답(부적절). 다른 과일의 숙성을 앞당기므로 speeds가 알맞습니다.",
+      "봉투는 기체를 '붙잡아' 둡니다.",
+      "채소를 상하게 하니 '골칫거리'가 됩니다.",
+      "채소가 누렇게 되거나 '상한다'는 흐름입니다.",
+      "함께 둘 것과 '따로' 둘 것을 대비합니다."
     ],
-    "trap": "결과가 시간 낭비라서 ①이 맞아 보이지만 '의도'를 말하는 문장입니다.",
-    "tip": "'It seems a clever way to'의 목적을 생각하세요."
+    "trap": "봉투 안에 가둔다는 말 때문에 '늦춘다'로 생각하기 쉽습니다.",
+    "tip": "다음 문장의 make the pear soft sooner가 방향을 알려 줍니다."
   },
   {
     "id": "m2-25-31",
@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThis feeling of knowing, however, can be badly mistaken.\n\n[글]\nAfter reading a chapter twice from start to finish, many students close the book feeling that they have fully mastered it. ( ① ) The sentences have become familiar by now, and the eye slides over them without any effort. ( ② ) Familiarity is easy to confuse with the ability to produce an idea on one's own. ( ③ ) A simple test reveals the difference. ( ④ ) Cover the page and try to explain the main points aloud. ( ⑤ ) The places where the words will not come are exactly the places that still need work.",
+    "passage": "[주어진 문장]\nIf a piece of iron or a magnet is brought close, however, the needle swings toward it instead.\n\n[글]\nA compass seems wonderfully simple: a thin magnetic needle turns freely until it lines up with the Earth's magnetic field. ( ① ) A hiker who does not notice this may walk confidently in the wrong direction. ( ② ) For the same reason, early sailors on iron ships found that their compasses could no longer be trusted without correction. ( ③ ) Engineers learned to place other pieces of metal around the instrument to cancel the pull of the hull. ( ④ ) Even today, it is wise to hold a compass well away from keys, phones, and belt buckles. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -277,17 +277,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 그러나 안다는 이 느낌은 크게 틀릴 수 있다. [글] 한 단원을 처음부터 끝까지 두 번 읽고 나면 많은 학생이 완전히 익혔다고 느끼며 책을 덮는다. 문장이 익숙해져 눈이 힘들이지 않고 지나간다. 익숙함은 생각을 스스로 꺼내는 능력과 혼동하기 쉽다. 간단한 시험이 차이를 드러낸다. 쪽을 가리고 요점을 소리 내 설명해 보라. 말이 나오지 않는 곳이 바로 아직 공부가 필요한 곳이다.",
-    "why": "'This feeling of knowing'은 첫 문장의 'feeling that they have mastered it'을 받으므로 ①입니다.",
+    "translation": "[주어진 문장] 그러나 쇳조각이나 자석을 가까이 가져가면, 바늘은 대신 그쪽으로 돌아간다. [글] 나침반은 놀랄 만큼 단순해 보인다. 가는 자석 바늘이 자유롭게 돌다가 지구의 자기장에 맞춰 선다. 이를 알아차리지 못한 등산객은 자신 있게 엉뚱한 방향으로 걸을 수 있다. 같은 이유로, 철로 만든 배의 초기 선원들은 보정 없이는 나침반을 더는 믿을 수 없다는 것을 알게 되었다. 기술자들은 선체의 끌림을 상쇄하려고 기기 주위에 다른 금속 조각을 놓는 법을 배웠다. 오늘날에도 나침반은 열쇠, 휴대 전화, 허리띠 버클에서 멀리 두고 잡는 것이 현명하다.",
+    "why": "둘째 문장의 this는 바늘이 쇠 쪽으로 돌아가는 현상이므로, 정상 작동을 설명한 첫 문장 뒤에 주어진 문장이 와야 합니다.",
     "optionNotes": [
-      "정답. 'This feeling'이 첫 문장을 받습니다.",
-      "'This feeling'과 멀어집니다.",
-      "혼동 설명이 이미 시작된 뒤입니다.",
-      "시험 제시 뒤라 늦습니다.",
-      "방법 설명 중간입니다."
+      "정답. 둘째 문장의 this는 바늘이 쇠 쪽으로 돌아가는 현상이므로, 정상 작동을 설명한 첫 문장 뒤에 주어진 문장이 와야 합니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'notice this'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'notice this'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'notice this'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'notice this'가 놓인 앞쪽 흐름을 전제로 이어집니다."
     ],
-    "trap": "②에 넣으면 익숙함 설명 뒤라 그럴듯하지만 'This feeling'이 멀어집니다.",
-    "tip": "'This feeling of knowing'이 가리키는 말을 찾으세요."
+    "trap": "첫 문장만 보면 this가 정상 작동을 가리키는 것으로 오해해 '엉뚱한 방향'과 어긋납니다.",
+    "tip": "however는 앞의 정상 상태와 대비되는 예외를 이끕니다."
   },
   {
     "id": "m2-25-39",
@@ -297,7 +297,7 @@
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThen one winter the owner tried removing the trays altogether.\n\n[글]\nA school canteen threw away a surprising amount of food every day. ( ① ) Posters about hungry children were put up, but the bins stayed just as full. ( ② ) The staff tried smaller serving spoons, with only a slight effect. ( ③ ) Students still filled every space on their trays, whether or not they were hungry. ( ④ ) Carrying a single plate, they took what they wanted to eat and came back if they wanted more. ( ⑤ ) Within a month, the weight of wasted food had fallen by almost a third.",
+    "passage": "[주어진 문장]\nSo the school decided to try a month without any bells and put a large clock in every room.\n\n[글]\nFor as long as anyone could remember, a loud bell marked the end of every lesson at Hillside School. ( ① ) Teachers complained that it often cut off a discussion just when it was getting interesting. ( ② ) Students, for their part, began packing their bags as soon as they sensed it was near. ( ③ ) The principal came to feel that a sound meant to help had begun to rule the whole day. ( ④ ) Some had feared that classes would now run late, but most lessons ended calmly and on time. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -306,17 +306,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 그러던 어느 겨울 운영자가 식판을 아예 없애 보았다. [글] 한 학교 급식실은 날마다 놀랄 만큼 많은 음식을 버렸다. 굶주린 아이들에 관한 포스터를 붙였지만 통은 똑같이 찼다. 직원들이 더 작은 배식 국자를 써 보았지만 효과는 조금이었다. 학생들은 배고프든 아니든 식판의 칸을 다 채웠다. 접시 하나만 들고, 먹고 싶은 것을 담고 더 원하면 다시 왔다. 한 달 안에 버린 음식의 무게가 거의 3분의 1 줄었다.",
-    "why": "'Carrying a single plate'는 식판을 없앤 뒤의 모습이므로 ④입니다.",
+    "translation": "[주어진 문장] 그래서 학교는 한 달 동안 종 없이 지내 보기로 하고 모든 교실에 큰 시계를 걸었다. [글] 누구의 기억에도, 힐사이드 학교에서는 큰 종소리가 모든 수업의 끝을 알렸다. 교사들은 토론이 재미있어지려는 바로 그때 종이 자주 끊는다고 불평했다. 학생들은 학생들대로 종이 가까워졌다 싶으면 가방을 싸기 시작했다. 교장은 돕자고 만든 소리가 하루 전체를 지배하기 시작했다고 느끼게 되었다. 어떤 이들은 이제 수업이 늘어질까 걱정했지만, 대부분의 수업은 차분하게 제시간에 끝났다.",
+    "why": "다섯째 문장의 now는 종을 없앤 뒤를 가리키므로, 그 결정이 담긴 주어진 문장이 바로 앞에 와야 합니다.",
     "optionNotes": [
-      "문제 설명 중간입니다.",
-      "아직 다른 시도가 이어집니다.",
-      "'Students still filled ... trays'가 식판이 있을 때의 일입니다.",
-      "정답. 'single plate' 앞에 식판 제거가 필요합니다.",
-      "'single plate'의 까닭이 사라집니다."
+      "'would now start late'가 받을 내용이 아직 다 나오지 않았습니다.",
+      "'would now start late'가 받을 내용이 아직 다 나오지 않았습니다.",
+      "'would now start late'가 받을 내용이 아직 다 나오지 않았습니다.",
+      "정답. 다섯째 문장의 now는 종을 없앤 뒤를 가리키므로, 그 결정이 담긴 주어진 문장이 바로 앞에 와야 합니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'would now start late'가 놓인 앞쪽 흐름을 전제로 이어집니다."
     ],
-    "trap": "③에 넣으면 뒤의 'trays'가 이미 없어진 것이 됩니다.",
-    "tip": "'trays'가 마지막으로 나오는 곳과 'single plate' 사이를 보세요."
+    "trap": "앞쪽에 넣으면 문제와 교장의 판단이 설명되기 전에 결정이 나옵니다.",
+    "tip": "So 앞에는 문제들이, 뒤에는 그 결정에 대한 반응이 옵니다."
   },
   {
     "id": "m2-25-40",

@@ -210,7 +210,7 @@
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Our class wanted to find out how much food was thrown away in the school cafeteria, so we planned a small study.\n(A) When the five days were over, we added up the numbers and drew a graph. The result was much larger than any of us had guessed.\n(B) First, we borrowed a scale from the science room and placed it next to the trash bins near the cafeteria door.\n(C) Then, for five days, two students stood beside it after lunch, weighing the leftovers and writing down the amount each day.",
+    "passage": "Our science class had to build a bridge from a single sheet of paper that could hold as many coins as possible.\n(A) Our teacher then asked why folding made such a difference. We learned that the upright parts of each fold resist bending far better than a flat surface does.\n(B) At first, most teams simply laid the flat sheet between two stacks of books. It sagged in the middle and fell after only a few coins.\n(C) Seeing this, our team folded the paper back and forth to make narrow ridges, like a fan. The same sheet suddenly held more than fifty coins.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -219,17 +219,17 @@
       "(C)-(B)-(A)"
     ],
     "answer": 2,
-    "translation": "우리 반은 학교 급식실에서 음식이 얼마나 버려지는지 알고 싶어서 작은 조사를 계획했다. (A) 5일이 끝나자 우리는 수치를 모두 더해 그래프를 그렸다. 결과는 우리 중 누가 짐작한 것보다도 훨씬 컸다. (B) 먼저 우리는 과학실에서 저울을 빌려 급식실 문 근처 쓰레기통 옆에 놓았다. (C) 그런 다음 5일 동안 두 학생이 점심 뒤 그 옆에 서서 남은 음식의 무게를 재고 그날그날의 양을 적었다.",
-    "why": "(B)의 'First'에서 저울을 놓고, (C)의 'it'이 저울을 받아 5일 동안 재며, (A)의 'the five days were over'가 마지막입니다.",
+    "translation": "과학 시간에 우리는 종이 한 장으로 동전을 최대한 많이 받칠 수 있는 다리를 만들어야 했다. (A) 그러자 선생님이 접는 것이 왜 그런 차이를 만들었는지 물었다. 우리는 접힌 곳마다 서 있는 부분이 평평한 면보다 훨씬 잘 휘지 않는다는 것을 배웠다. (B) 처음에 대부분의 모둠은 평평한 종이를 두 책 더미 사이에 그냥 걸쳐 놓았다. 가운데가 처져 동전 몇 개 만에 떨어졌다. (C) 이를 보고 우리 모둠은 종이를 부채처럼 앞뒤로 접어 좁은 골을 만들었다. 같은 종이가 갑자기 쉰 개가 넘는 동전을 받쳤다.",
+    "why": "과제를 받고, 평평한 종이가 실패한 뒤, 그것을 보고 접어서 성공하고, 그 차이의 이유를 배웁니다. 따라서 (B) → (C) → (A) 순서입니다.",
     "optionNotes": [
-      "(A)의 'the five days'는 (C)에서 처음 정해집니다.",
-      "(A)가 먼저 오면 'the five days'가 무엇인지 알 수 없습니다.",
-      "정답. 저울 설치(B) → 5일 측정(C) → 정리(A).",
-      "(C)의 'beside it'이 가리킬 저울이 없습니다.",
-      "(C)의 'it'은 (B)의 저울이며 (A)보다 (C)가 먼저 와야 합니다."
+      "(A)의 'such a difference'는 (C)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다.",
+      "(A)의 'such a difference'는 (C)의 내용을 받으므로 (B) 바로 뒤에 올 수 없습니다. 그 자리에는 (C)가 와야 합니다.",
+      "정답. (B) → (C) → (A) 순서입니다. 과제를 받고, 평평한 종이가 실패한 뒤, 그것을 보고 접어서 성공하고, 그 차이의 이유를 배웁니다.",
+      "(C)의 'Seeing this'는 (B)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다.",
+      "(C)의 'Seeing this'는 (B)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다."
     ],
-    "trap": "(C)의 'Then'을 첫 문장에 바로 붙이면 'it'이 가리킬 것이 없습니다.",
-    "tip": "'First → Then → When ~ were over' 순서를 따라가세요."
+    "trap": "such a difference는 실패와 성공이 모두 나온 뒤에야 쓸 수 있습니다.",
+    "tip": "At first → Seeing this → then의 순서를 따릅니다."
   },
   {
     "id": "m2-05-37",
