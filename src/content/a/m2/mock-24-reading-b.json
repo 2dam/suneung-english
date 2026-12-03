@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nPreparing that opposite wave takes a moment, so steady sounds are removed far better than sudden ones.\n\n[글]\nSome headphones can make the roar of an airplane engine almost disappear. ( ① ) They do not simply cover the ears with thick padding. ( ② ) A tiny microphone on the outside picks up the noise as it arrives. ( ③ ) An electronic circuit then creates a second wave that is the mirror image of the first. ( ④ ) Where one wave pushes the air, the other pulls it, and the two largely cancel each other. ( ⑤ ) That is why the engine fades away, while a baby's sudden cry can still reach you.",
+    "passage": "[주어진 문장]\nWith the two sides so nearly balanced, the motor only has to handle the difference, which saves a great deal of energy.\n\n[글]\nRiding an elevator, we may imagine that a motor is dragging the whole weight of the car and its passengers upward. ( ① ) In most tall buildings, that is not quite what happens. ( ② ) The car hangs from strong cables that pass over a large wheel at the top. ( ③ ) A heavy block called a counterweight hangs at the other end and goes down as the car goes up. ( ④ ) Its weight is usually set to equal the car plus about half of the largest load allowed. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -277,17 +277,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 그 반대 파동을 준비하는 데는 잠깐이 걸려서, 일정한 소리는 갑작스러운 소리보다 훨씬 잘 제거된다. [글] 어떤 헤드폰은 비행기 엔진의 굉음을 거의 사라지게 할 수 있다. 단순히 두꺼운 패드로 귀를 덮는 것이 아니다. 바깥의 작은 마이크가 도착하는 소음을 잡는다. 그러면 전자 회로가 첫 파동의 거울상인 둘째 파동을 만든다. 한 파동이 공기를 밀면 다른 파동은 당겨 둘이 대부분 상쇄된다. 그래서 엔진 소리는 사라지지만 아기의 갑작스러운 울음은 여전히 들릴 수 있다.",
-    "why": "'That is why ... sudden cry'의 이유가 주어진 문장이므로 ⑤입니다.",
+    "translation": "[주어진 문장] 양쪽이 이렇게 거의 균형을 이루므로 전동기는 차이만 감당하면 되고, 그래서 에너지가 크게 절약된다. [글] 승강기를 타면 전동기가 칸과 승객의 무게 전부를 끌어 올린다고 상상할 수 있다. 대부분의 높은 건물에서는 꼭 그렇지 않다. 칸은 꼭대기의 큰 바퀴를 넘어가는 튼튼한 케이블에 매달려 있다. 균형추라고 하는 무거운 덩어리가 반대쪽 끝에 매달려, 칸이 올라가면 내려간다. 그것의 무게는 대개 칸 무게에 최대 허용 하중의 약 절반을 더한 것과 같게 맞춘다.",
+    "why": "the two sides는 칸과 균형추를, so nearly balanced는 무게를 맞춘 설명을 받으므로 마지막에 와야 합니다.",
     "optionNotes": [
-      "'that opposite wave'가 아직 없습니다.",
-      "'that opposite wave'가 아직 없습니다.",
-      "'that opposite wave'가 아직 없습니다.",
-      "파동의 상쇄 설명이 끝나기 전입니다.",
-      "정답. 'That is why'의 근거가 됩니다."
+      "'the two sides'가 받을 내용이 아직 다 나오지 않았습니다.",
+      "'the two sides'가 받을 내용이 아직 다 나오지 않았습니다.",
+      "'the two sides'가 받을 내용이 아직 다 나오지 않았습니다.",
+      "'the two sides'가 받을 내용이 아직 다 나오지 않았습니다.",
+      "정답. the two sides는 칸과 균형추를, so nearly balanced는 무게를 맞춘 설명을 받으므로 마지막에 와야 합니다."
     ],
-    "trap": "④도 'second wave' 뒤라 그럴듯하지만 ④ 뒤 문장이 상쇄 원리를 마저 설명합니다.",
-    "tip": "'That is why ... sudden'의 원인을 찾으세요."
+    "trap": "균형추가 처음 나온 직후에 넣으면 아직 무게가 얼마인지 몰라 '거의 균형'이라 할 수 없습니다.",
+    "tip": "so nearly balanced의 so가 가리키는 설명이 모두 끝난 자리를 찾습니다."
   },
   {
     "id": "m2-24-39",
@@ -326,25 +326,25 @@
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Researchers set up a table of jams in a food store. On some days it held twenty-four kinds, and on others only six. The large display drew more shoppers to stop and look. When it came to buying, however, the result was reversed: far more of those who saw six jars took one home. Faced with two dozen, many people seemed unable to decide and simply walked away. Having plenty to choose from had felt pleasant, but choosing from it had not.\n\n▶ Offering more choices may __(A)__ attention, yet it can make people less likely to __(B)__ a decision.",
+    "passage": "A university shop let students pay either with coins and notes or by tapping a card. For one month a researcher recorded what each customer bought. Students who paid by card tended to add more items, especially small treats that they had not planned to buy. The prices were identical for both methods. In interviews, several card users could not say how much they had just spent, while most cash users remembered it closely. The researcher suggested that handing over notes and seeing the wallet grow thinner makes the cost easier to feel, whereas a tap leaves almost no trace in the mind.\n\n▶ Paying by card may make spending feel less __(A)__, so that people become more likely to __(B)__.",
     "options": [
-      "(A) lose — (B) avoid",
-      "(A) lose — (B) make",
-      "(A) attract — (B) delay",
-      "(A) attract — (B) reach",
-      "(A) disturb — (B) regret"
+      "(A) fun — (B) save money",
+      "(A) real — (B) count coins",
+      "(A) quick — (B) leave the shop early",
+      "(A) real — (B) buy extra things",
+      "(A) safe — (B) pay in cash"
     ],
     "answer": 3,
-    "translation": "연구자들이 식료품점에 잼 판매대를 차렸다. 어떤 날은 24종, 어떤 날은 6종이었다. 큰 판매대에 더 많은 손님이 멈춰 보았다. 그러나 구매에서는 결과가 뒤집혔다. 여섯 병을 본 사람이 훨씬 많이 하나를 사 갔다. 24종 앞에서 많은 이는 못 정하고 그냥 간 듯하다. 고를 것이 많은 것은 즐거웠지만 거기서 고르는 것은 아니었다. ▶ 선택지를 더 주면 주의는 끌지 몰라도 결정에 이를 가능성은 낮출 수 있다.",
-    "why": "많은 잼이 눈길은 끌었지만 구매 결정은 줄었으므로 attract, reach입니다.",
+    "translation": "한 대학 매점은 학생들이 동전과 지폐로 내거나 카드를 대어 낼 수 있게 했다. 한 달 동안 연구자는 각 손님이 산 것을 기록했다. 카드로 낸 학생들은 더 많은 품목, 특히 살 계획이 없던 작은 간식을 더하는 경향이 있었다. 두 방식의 가격은 똑같았다. 면담에서 카드 사용자 몇몇은 방금 얼마를 썼는지 말하지 못했지만, 현금 사용자 대부분은 거의 정확히 기억했다. 연구자는 지폐를 건네고 지갑이 얇아지는 것을 보면 비용을 느끼기 쉬운 반면, 카드를 대는 것은 마음에 거의 흔적을 남기지 않는다고 제안했다. ▶ 카드 결제는 지출을 덜 (A) 실감 나게 만들어 사람들이 (B) 추가로 물건을 살 가능성을 높일 수 있다.",
+    "why": "카드 사용자가 더 많이 샀고 금액을 실감하지 못했으므로 (A) real, (B) buy extra things입니다.",
     "optionNotes": [
-      "두 말 모두 맞지 않습니다.",
-      "(A)가 반대입니다.",
-      "(B)가 반대 의미가 됩니다.",
-      "정답. 주의 끌기와 결정 도달입니다.",
-      "두 말 모두 맞지 않습니다."
+      "저축이 늘었다는 결과가 아닙니다.",
+      "동전을 세게 된 것이 아닙니다.",
+      "속도나 퇴장은 논점이 아닙니다.",
+      "정답. 실감이 줄고 추가 구매가 늘었다는 결과입니다.",
+      "현금으로 바꾼 것이 아닙니다."
     ],
-    "trap": "'delay'를 넣으면 '덜 미룬다'가 되어 반대입니다.",
-    "tip": "'less likely to' 뒤에 넣어 뜻을 확인하세요."
+    "trap": "(A)가 real인 선택지가 둘이므로 (B)를 확인합니다.",
+    "tip": "leaves almost no trace는 less real로 바꿔 표현됩니다."
   }
 ]

@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Many people think that a tidy room and a tidy mind always go together. The relationship is not so simple. A completely empty desk can be {1|calming} for one person and distracting for another. Some creative workers say that scattered notes {2|remind} them of ideas they have not finished. Still, a space becomes a problem when things can no longer be {3|found}. Searching for a lost key or a missing form eats up time and {4|restores} energy that could have been used elsewhere. The goal, then, is not perfect order but a room in which what you need is within {5|reach}.",
+    "passage": "In many villages around the Mediterranean Sea, houses are painted bright white. This is not only a matter of {1|beauty}. Dark surfaces take in much of the sunlight that strikes them and turn it into {2|heat}. A white wall, in contrast, sends a large part of that light back. As a result, the rooms inside stay {3|cooler} during long summer afternoons. People can therefore rest more comfortably and use {4|more} electricity for fans or air conditioners. Some modern cities have borrowed this old idea and {5|coat} flat roofs with white paint.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "많은 사람은 정돈된 방과 정돈된 마음이 늘 함께 간다고 생각한다. 관계는 그리 단순하지 않다. 완전히 빈 책상은 어떤 이에게는 차분하게, 다른 이에게는 산만하게 할 수 있다. 어떤 창작자는 흩어진 메모가 끝내지 못한 생각을 일깨운다고 말한다. 그래도 물건을 더는 찾을 수 없을 때 공간은 문제가 된다. 잃은 열쇠나 서류를 찾는 일은 시간을 잡아먹고 다른 데 쓸 수 있었던 에너지를 되살린다(→빼앗는다). 그러니 목표는 완벽한 정돈이 아니라 필요한 것이 손에 닿는 방이다.",
-    "why": "찾는 일은 에너지를 '되살리는(restores)' 것이 아니라 '빼앗는(drains)' 것이므로 ④가 부적절합니다.",
+    "translation": "지중해 주변의 많은 마을에서는 집을 새하얗게 칠한다. 이는 아름다움만의 문제가 아니다. 어두운 표면은 닿는 햇빛의 많은 부분을 흡수해 열로 바꾼다. 반면 흰 벽은 그 빛의 큰 부분을 되돌려 보낸다. 그 결과 긴 여름 오후에도 실내는 더 시원하게 유지된다. 그래서 사람들은 더 편히 쉬고 선풍기나 냉방기에 전기를 덜 쓸 수 있다. 일부 현대 도시는 이 오래된 생각을 빌려 평평한 지붕에 흰 페인트를 칠한다.",
+    "why": "실내가 시원하면 냉방 전기를 '덜' 쓰므로 more는 less가 되어야 합니다.",
     "optionNotes": [
-      "차분하게 한다는 calming이 적절합니다.",
-      "생각을 일깨운다는 remind가 적절합니다.",
-      "찾을 수 없다는 found가 적절합니다.",
-      "정답(부적절). drains여야 합니다.",
-      "손에 닿는다는 reach가 적절합니다."
+      "'아름다움'만이 아니라는 도입이 맞습니다.",
+      "어두운 면은 빛을 '열'로 바꿉니다.",
+      "빛을 반사하면 실내가 '더 시원'합니다.",
+      "정답(부적절). 시원하면 전기를 덜 쓰므로 less가 알맞습니다.",
+      "지붕에 흰 페인트를 '칠한다'는 말이 맞습니다."
     ],
-    "trap": "'eats up time and' 뒤에는 같은 방향(손해)의 낱말이 와야 합니다.",
-    "tip": "'and'로 이어진 두 동사의 방향이 같은지 확인하세요."
+    "trap": "electricity라는 낱말과 air conditioners 때문에 more가 익숙할 수 있습니다.",
+    "tip": "As a result 뒤의 흐름(시원함)에 맞는지 확인합니다."
   },
   {
     "id": "m2-17-31",
@@ -152,26 +152,26 @@
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "When a friend tells us about a problem, we are often eager to offer a solution. We hear that a test went badly and immediately suggest a study plan. The advice may be sound, yet the friend grows quiet. At that moment, what many people need first is not a plan but the feeling of being understood. \"That must have been really disappointing\" costs little and can do a great deal. Once the person feels heard, they are far more willing to consider what to do next. Good help, in other words, often __________.",
+    "passage": "When someone we know is having a hard time, we often say, \"Let me know if you need anything.\" The words are sincere, yet they rarely lead to anything. The person must now think of a task, decide whether it is too much to ask, and then find the courage to call. Someone who is tired or worried has little energy for that. Compare it with a neighbor who says, \"I am going to the market on Saturday. Shall I bring you rice and vegetables?\" All that remains is to say yes or no. If we truly want to help, it is often better to __________.",
     "options": [
-      "avoids talking about the problem altogether",
-      "gives the answer before the story has ended",
-      "begins by listening before it offers advice",
-      "compares the friend's trouble with our own",
-      "leaves the person alone until the matter is solved"
+      "wait quietly until the person finally asks for a favor",
+      "tell them how others solved similar problems",
+      "offer something specific that is easy to accept",
+      "promise to do whatever they can imagine",
+      "visit often without saying why you came"
     ],
     "answer": 2,
-    "translation": "친구가 문제를 말하면 우리는 흔히 해결책을 주고 싶어 안달이다. 시험을 망쳤다는 말에 곧바로 학습 계획을 제안한다. 조언은 타당할 수 있지만 친구는 조용해진다. 그 순간 많은 사람에게 먼저 필요한 것은 계획이 아니라 이해받는 느낌이다. \"정말 속상했겠다\"는 말은 거의 비용이 들지 않고 큰일을 할 수 있다. 들어 주었다고 느끼면 다음에 무엇을 할지 훨씬 기꺼이 생각한다. 다시 말해 좋은 도움은 흔히 조언을 주기 전에 먼저 듣는 것으로 시작한다.",
-    "why": "먼저 이해받아야 해결책을 받아들이므로 ③이 알맞습니다.",
+    "translation": "아는 사람이 힘든 시간을 보낼 때 우리는 흔히 \"필요한 게 있으면 알려 줘\"라고 말한다. 진심 어린 말이지만 좀처럼 아무 일로도 이어지지 않는다. 그 사람은 이제 할 일을 생각해 내고, 너무 큰 부탁인지 판단한 뒤, 전화할 용기를 내야 한다. 지치거나 걱정에 빠진 사람은 그럴 힘이 거의 없다. \"토요일에 장에 가는데, 쌀이랑 채소를 사다 드릴까요?\"라고 말하는 이웃과 비교해 보라. 남은 일은 예, 아니요뿐이다. 진정으로 돕고 싶다면, 받아들이기 쉬운 구체적인 것을 제안하는 편이 흔히 낫다.",
+    "why": "구체적 제안은 예/아니요만 하면 되므로 '받기 쉬운 구체적인 것을 제안'이 알맞습니다.",
     "optionNotes": [
-      "문제를 피하라는 말이 아닙니다.",
-      "끝나기 전에 답을 주는 것이 문제였습니다.",
-      "정답. 조언 전에 먼저 듣습니다.",
-      "비교는 도움이 되지 않습니다.",
-      "혼자 두라는 내용이 아닙니다."
+      "기다리면 부담이 상대에게 남습니다.",
+      "남의 해결 사례는 논점이 아닙니다.",
+      "정답. 이웃의 예를 일반화한 내용입니다.",
+      "막연한 약속은 처음 말과 같은 문제입니다.",
+      "이유 없는 방문은 언급되지 않았습니다."
     ],
-    "trap": "②는 도움을 '빨리 해결해 주기'로 본 오답입니다.",
-    "tip": "'not a plan but ~' 문장의 흐름을 따르세요."
+    "trap": "'진심'이라는 말 때문에 막연한 약속을 고르지 않아야 합니다.",
+    "tip": "Compare it with 뒤의 예가 정답의 방향입니다."
   },
   {
     "id": "m2-17-35",
@@ -181,7 +181,7 @@
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Many small towns have started to hold a monthly \"repair day,\" where people bring broken items to be fixed. ① Some shops in large cities sell expensive new appliances with long warranties. ② Volunteers with practical skills sit at tables and look at toasters, clothes, and chairs. ③ Visitors are encouraged to watch and, if possible, to try the repair themselves. ④ At the end of the afternoon, many items that would have been thrown away go home working again. ⑤ The events also bring together neighbors of different ages who might not otherwise meet or talk.",
+    "passage": "Keeping a weather diary is a simple way to learn how the sky behaves where you live. ① Many people enjoy talking about the weather when they meet someone for the first time. ② Each morning, you note the temperature, the shape of the clouds, and the direction of the wind. ③ After a few weeks, you may notice that certain clouds often arrive before rain. ④ Comparing your notes with the official forecast shows how conditions differ in your own area. ⑤ Over a whole year, the pages reveal patterns that are easy to miss from day to day.",
     "options": [
       "①",
       "②",
@@ -190,17 +190,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "많은 작은 읍이 고장 난 물건을 고치러 가져오는 월간 \"수리의 날\"을 열기 시작했다. ① 대도시의 어떤 가게는 긴 보증 기간의 값비싼 새 가전을 판다. ② 실용 기술이 있는 자원봉사자들이 탁자에 앉아 토스터, 옷, 의자를 살핀다. ③ 방문객은 지켜보고 가능하면 직접 고쳐 보도록 권장받는다. ④ 오후가 끝날 무렵 버려졌을 많은 물건이 다시 작동해 집으로 간다. ⑤ 이 행사는 그러지 않으면 만나지 않았을 다른 나이의 이웃도 모이게 한다.",
-    "why": "수리의 날을 말하는 글에서 새 가전 판매인 ①은 관계가 없습니다.",
+    "translation": "날씨 일기를 쓰는 것은 사는 곳의 하늘이 어떻게 움직이는지 배우는 간단한 방법이다. ① 많은 사람은 처음 만난 사람과 날씨 이야기를 하는 것을 즐긴다. ② 매일 아침 기온, 구름 모양, 바람의 방향을 적는다. ③ 몇 주가 지나면 특정 구름이 비가 오기 전에 자주 나타난다는 것을 알아챌 수 있다. ④ 자신의 기록을 공식 예보와 비교하면 자기 지역의 상황이 어떻게 다른지 알 수 있다. ⑤ 한 해 내내 쓰면, 하루하루에서는 놓치기 쉬운 규칙이 드러난다.",
+    "why": "글은 날씨 일기를 쓰며 배우는 것을 말하므로, 첫 만남의 날씨 화제는 무관합니다.",
     "optionNotes": [
-      "정답(무관). 새 가전 판매는 수리의 날과 상관없습니다.",
-      "행사의 방식입니다.",
-      "방문객의 참여입니다.",
-      "효과입니다.",
-      "또 다른 효과입니다."
+      "정답(무관). 첫 만남의 대화 소재는 날씨 일기와 관계가 없습니다.",
+      "무엇을 적는지 설명합니다.",
+      "몇 주 뒤에 알게 되는 점입니다.",
+      "예보와 비교하는 활용입니다.",
+      "한 해 기록의 가치로 마무리합니다."
     ],
-    "trap": "①에도 가전이 나오지만 판매 이야기입니다.",
-    "tip": "첫 문장의 화제와 맞는지 확인하세요."
+    "trap": "weather라는 낱말만 보고 지나치지 않아야 합니다.",
+    "tip": "'기록해서 배우는 것'에서 벗어난 문장을 찾습니다."
   },
   {
     "id": "m2-17-36",

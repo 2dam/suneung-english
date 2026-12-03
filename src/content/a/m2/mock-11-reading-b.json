@@ -239,7 +239,7 @@
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Have you ever wondered how the salt in seawater can end up as white crystals on your table? In some coastal places, people still make it with the help of the sun.\n(A) Day by day, the sun and wind carry the water away as vapor. The remaining liquid becomes saltier and saltier.\n(B) First, workers let seawater flow into wide, shallow ponds along the shore. The shallow depth lets a large surface face the air.\n(C) At last, the salt can no longer stay dissolved, and crystals begin to form on the bottom. The workers then rake them into small piles to dry.",
+    "passage": "The smooth silk of a fine scarf begins with a small insect. A silkworm spends its early weeks eating mulberry leaves almost without stopping.\n(A) Workers collect these finished cases, called cocoons, and place them in hot water. The heat softens the natural glue that holds the thread together.\n(B) When it has grown large enough, it begins to spin a case around itself. It moves its head back and forth for days, producing one very long thread that hardens in the air.\n(C) Once the glue is loose, the end of the thread can be found and pulled out. Several such threads are twisted together to make one strong enough to weave into cloth.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -248,17 +248,17 @@
       "(C)-(B)-(A)"
     ],
     "answer": 1,
-    "translation": "바닷물 속 소금이 어떻게 식탁의 하얀 결정이 되는지 궁금한 적이 있는가? 어떤 해안 지역에서는 지금도 해의 도움으로 만든다. (A) 날이 갈수록 해와 바람이 물을 수증기로 날려 보낸다. 남은 액체는 점점 더 짜진다. (B) 먼저 일꾼들은 바닷가의 넓고 얕은 못으로 바닷물이 흘러들게 한다. 얕은 깊이 덕에 넓은 표면이 공기와 만난다. (C) 마침내 소금이 더는 녹아 있지 못하고 바닥에 결정이 생기기 시작한다. 일꾼들은 긁어 작은 더미로 모아 말린다.",
-    "why": "(B)에서 물을 들이고, (A)에서 증발해 짜지며, (C)의 'At last'에 결정이 생깁니다.",
+    "translation": "고운 스카프의 매끄러운 비단은 작은 곤충에서 시작된다. 누에는 처음 몇 주 동안 거의 쉬지 않고 뽕잎을 먹으며 보낸다. (A) 일꾼들은 고치라고 불리는 이 완성된 집을 모아 뜨거운 물에 넣는다. 열은 실을 붙여 놓은 천연 접착 성분을 부드럽게 한다. (B) 충분히 크게 자라면 자기 둘레에 집을 짓기 시작한다. 며칠 동안 머리를 앞뒤로 움직이며, 공기 중에서 굳는 아주 긴 실 한 가닥을 뽑아낸다. (C) 접착 성분이 풀리면 실의 끝을 찾아 뽑아낼 수 있다. 그런 실 여러 가닥을 함께 꼬아 천을 짤 만큼 튼튼한 한 가닥을 만든다.",
+    "why": "누에가 잎을 먹고 자란 뒤 고치를 짓고, 고치를 뜨거운 물에 넣어 접착 성분을 풀고, 실을 뽑아 꼽니다. 따라서 (B) → (A) → (C) 순서입니다.",
     "optionNotes": [
-      "(A)의 증발은 물을 들인 뒤여야 합니다.",
-      "정답. 물 들이기(B) → 증발(A) → 결정(C).",
-      "(C)의 'At last'는 증발(A) 뒤여야 합니다.",
-      "(C)가 먼저 오면 결정이 어디서 생기는지 알 수 없습니다.",
-      "(C), (B), (A)는 마지막 결과가 처음에 옵니다."
+      "(A)의 'these finished cases'는 (B)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다.",
+      "정답. (B) → (A) → (C) 순서입니다. 누에가 잎을 먹고 자란 뒤 고치를 짓고, 고치를 뜨거운 물에 넣어 접착 성분을 풀고, 실을 뽑아 꼽니다.",
+      "(C)의 'Once the glue is loose'는 (A)의 내용을 받으므로 (B) 바로 뒤에 올 수 없습니다. 그 자리에는 (A)가 와야 합니다.",
+      "(C)의 'Once the glue is loose'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다.",
+      "(C)의 'Once the glue is loose'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다."
     ],
-    "trap": "(A)의 'the water'를 첫 문장의 바닷물에 바로 잇기 쉽지만 'First'가 먼저입니다.",
-    "tip": "'First'와 'At last'를 먼저 고정하세요."
+    "trap": "these finished cases는 고치를 짓는 설명 뒤에 와야 합니다.",
+    "tip": "it, these cases, the glue가 앞에 나온 대상인지 확인합니다."
   },
   {
     "id": "m2-11-38",

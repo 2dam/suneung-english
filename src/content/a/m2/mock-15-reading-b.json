@@ -239,7 +239,7 @@
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Paper made from old newspapers does not appear by magic. It passes through several steps before it can be used again.\n(A) The soft mixture, which is called pulp, is then carefully cleaned. This removes ink, metal staples, and bits of plastic that were stuck to the pages.\n(B) The clean pulp is spread thinly on a moving screen. Rollers press it to squeeze out water, and heat dries it into long sheets.\n(C) First, the collected newspapers are torn into small pieces. They are then mixed with warm water in a large tank until they break apart.",
+    "passage": "A glass bottle that you drop into a collection bin can return to a store shelf as a new bottle.\n(A) Each sorted group is then crushed into small pieces. This crushed glass, together with some fresh materials, is melted in a very hot furnace.\n(B) The glowing liquid that comes out of the furnace is dropped into molds, and air is blown in to give it a bottle shape. After slow cooling, it is ready to be filled again.\n(C) First, the collected glass is sorted by color, since mixing brown, green, and clear pieces would spoil the color of the result. Caps and other unwanted bits are removed.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -248,17 +248,17 @@
       "(C)-(B)-(A)"
     ],
     "answer": 3,
-    "translation": "헌 신문지로 만든 종이는 마술처럼 나타나지 않는다. 다시 쓰이기까지 여러 단계를 거친다. (A) 펄프라고 하는 부드러운 혼합물은 그다음 꼼꼼히 세척된다. 이로써 잉크, 금속 철심, 종이에 붙어 있던 플라스틱 조각이 없어진다. (B) 깨끗한 펄프를 움직이는 체에 얇게 편다. 롤러가 눌러 물을 짜내고 열이 긴 종이로 말린다. (C) 먼저 모은 신문지를 작게 찢는다. 그런 다음 큰 통의 따뜻한 물에 풀어질 때까지 섞는다.",
-    "why": "(C)의 'First'로 시작해 (A)에서 세척하고, (B)의 'The clean pulp'가 이어받습니다.",
+    "translation": "수거함에 넣은 유리병은 새 병이 되어 가게 선반으로 돌아올 수 있다. (A) 나뉜 각 무리는 작은 조각으로 부순다. 이 부순 유리를 약간의 새 원료와 함께 매우 뜨거운 용광로에서 녹인다. (B) 용광로에서 나온 빨갛게 빛나는 액체를 틀에 떨어뜨리고, 공기를 불어 넣어 병 모양을 만든다. 천천히 식힌 뒤에는 다시 채울 준비가 된다. (C) 먼저 모은 유리를 색깔별로 나누는데, 갈색, 녹색, 투명 조각이 섞이면 결과물의 색을 망치기 때문이다. 뚜껑과 다른 불필요한 조각은 제거한다.",
+    "why": "색깔별로 나눈 뒤, 부수어 녹이고, 녹은 액체를 틀에 넣어 병을 만듭니다. 따라서 (C) → (A) → (B) 순서입니다.",
     "optionNotes": [
-      "(A)의 'The soft mixture'가 가리킬 것이 없습니다.",
-      "(B)의 'The clean pulp'가 세척 뒤여야 합니다.",
-      "(B)가 먼저 오면 깨끗한 펄프가 어디서 왔는지 알 수 없습니다.",
-      "정답. 풀기(C) → 세척(A) → 성형·건조(B).",
-      "(C), (B), (A)는 말린 뒤 세척합니다."
+      "(A)의 'Each sorted group'는 (C)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (C)가 와야 합니다.",
+      "(B)의 'The glowing liquid'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (C)가 와야 합니다.",
+      "(B)의 'The glowing liquid'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (C)가 와야 합니다.",
+      "정답. (C) → (A) → (B) 순서입니다. 색깔별로 나눈 뒤, 부수어 녹이고, 녹은 액체를 틀에 넣어 병을 만듭니다.",
+      "(B)의 'The glowing liquid'는 (A)의 내용을 받으므로 (C) 바로 뒤에 올 수 없습니다. 그 자리에는 (A)가 와야 합니다."
     ],
-    "trap": "(A)를 첫 문장 뒤에 두면 'pulp'가 갑자기 나옵니다.",
-    "tip": "'The soft mixture', 'The clean pulp'의 앞선 상태를 확인하세요."
+    "trap": "Each sorted group은 분류 단계 뒤에, glowing liquid는 녹인 뒤에 와야 합니다.",
+    "tip": "sorted → crushed → melted의 순서를 따릅니다."
   },
   {
     "id": "m2-15-38",
@@ -326,25 +326,25 @@
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In an experiment, people were asked to estimate the number of beans in a large glass jar. Some guessed far too high, and others far too low. Hardly anyone came very close. Yet when researchers added up all the guesses and divided by the number of people, the average was remarkably near the true figure. The errors in one direction had balanced the errors in the other. This happens best when people guess on their own, without hearing what others have said. Once they begin to follow one another, their mistakes tend to lean the same way, and the average loses its accuracy.\n\n▶ The average of many (A) guesses can be accurate, but it becomes less so when people (B) one another.",
+    "passage": "Researchers wanted to know whether background music affects how people eat. In a restaurant, they changed the music on different evenings while keeping the menu and prices the same. On some evenings the songs were slow and gentle; on others they were fast and lively. Diners stayed noticeably longer at their tables when the music was slow, and they also took more time over each bite. When asked afterward what had influenced them, almost no one mentioned the music. Many could not even say what kind of songs had been playing. The researchers concluded that a sound we hardly notice can still set the pace of what we do.\n\n▶ The speed of background music may __(A)__ how quickly people eat, even when they pay little __(B)__ to it.",
     "options": [
-      "(A) careless — (B) forget",
-      "(A) independent — (B) are influenced by",
-      "(A) independent — (B) ignore",
-      "(A) similar — (B) help",
-      "(A) shared — (B) leave"
+      "(A) hide — (B) money",
+      "(A) influence — (B) attention",
+      "(A) influence — (B) respect",
+      "(A) predict — (B) objection",
+      "(A) ignore — (B) attention"
     ],
     "answer": 1,
-    "translation": "한 실험에서 사람들에게 큰 유리병 속 콩의 수를 추측해 보게 했다. 어떤 이는 훨씬 많게, 어떤 이는 훨씬 적게 말했다. 아주 가까이 맞힌 사람은 거의 없었다. 그러나 모든 추측을 더해 사람 수로 나누니 평균이 실제 수치에 놀랄 만큼 가까웠다. 한쪽의 오차가 다른 쪽의 오차를 상쇄한 것이다. 사람들이 남의 말을 듣지 않고 혼자 추측할 때 가장 잘 일어난다. 서로 따라 하기 시작하면 실수가 같은 쪽으로 기울어 평균은 정확성을 잃는다. ▶ 여러 독립적인 추측의 평균은 정확할 수 있지만 서로의 영향을 받으면 덜 정확해진다.",
-    "why": "혼자 추측할 때 정확하고 서로 따라 하면 부정확해지므로 independent, are influenced by가 알맞습니다.",
+    "translation": "연구자들은 배경 음악이 사람들의 식사 방식에 영향을 주는지 알고자 했다. 한 식당에서 차림표와 가격은 그대로 두고 저녁마다 음악을 바꾸었다. 어떤 저녁에는 노래가 느리고 잔잔했고, 다른 저녁에는 빠르고 경쾌했다. 음악이 느릴 때 손님들은 눈에 띄게 더 오래 식탁에 머물렀고, 한 입 한 입도 더 천천히 먹었다. 나중에 무엇에 영향을 받았는지 묻자 거의 아무도 음악을 말하지 않았다. 많은 이는 어떤 노래가 흘렀는지도 말하지 못했다. 연구자들은 거의 알아차리지 못하는 소리도 우리 행동의 속도를 정할 수 있다고 결론지었다. ▶ 배경 음악의 빠르기는 사람들이 그것에 (B) 주의를 거의 기울이지 않을 때조차 얼마나 빨리 먹는지에 (A) 영향을 줄 수 있다.",
+    "why": "느린 음악에서 천천히 먹었고 음악을 의식하지 못했으므로 (A) influence, (B) attention입니다.",
     "optionNotes": [
-      "부주의하다는 조건이 아닙니다.",
-      "정답. 독립적일 때 정확하고 영향받으면 떨어집니다.",
-      "(B)가 반대입니다.",
-      "비슷한 추측이 조건이 아닙니다.",
-      "(A)가 반대입니다."
+      "속도를 숨긴다는 말은 성립하지 않습니다.",
+      "정답. 음악이 영향을 주었고 주의를 기울이지 않았다는 결과입니다.",
+      "존경이 아니라 주의의 문제입니다.",
+      "예측이나 반대는 실험 내용이 아닙니다.",
+      "무시한다는 것은 결과와 반대입니다."
     ],
-    "trap": "③은 (A)만 맞습니다. 'follow one another'를 확인하세요.",
-    "tip": "'on their own'을 한 낱말로 바꾼 것을 찾으세요."
+    "trap": "(B)만 attention으로 맞는 ④를 조심해야 합니다.",
+    "tip": "hardly notice를 pay little attention으로 바꿔 표현했습니다."
   }
 ]

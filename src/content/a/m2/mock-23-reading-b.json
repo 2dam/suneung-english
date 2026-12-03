@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Fire drills can feel like a nuisance, especially when they interrupt a lesson. We already know where the door is, so practicing the walk seems {1|unnecessary}. In a real emergency, however, people often think far less clearly than usual. Smoke, noise, and fear make it {2|easier} to compare choices, and many people simply freeze or follow others. A route that has been walked many times needs little thought. The body can {3|carry} it out while the mind is still catching up. This is why good drills are {4|repeated} and sometimes include a blocked exit, so that people learn a {5|second} way out as well.",
+    "passage": "Many passengers fasten a seat belt in the front of a car but not in the back. The back seat feels {1|safer}, surrounded as it is by soft cushions. In a sudden stop, however, a body keeps moving forward at the {2|same} speed the car had a moment before. Without a belt, a back-seat rider can strike the seat ahead and {3|injure} the person sitting in it. The belt holds the body in place and spreads the force over its {4|stronger} parts, such as the hips and chest. Fastening it takes a few seconds, and it protects {5|everyone} in the car, not only the person wearing it.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "소방 훈련은 특히 수업을 끊을 때 성가시게 느껴질 수 있다. 문이 어디인지 이미 아니 걸어 나가는 연습은 불필요해 보인다. 그러나 실제 비상 상황에서 사람은 흔히 평소보다 훨씬 흐리게 생각한다. 연기, 소음, 공포는 선택지를 비교하기 더 쉽게(→어렵게) 만들고 많은 이가 얼어붙거나 남을 따라간다. 여러 번 걸어 본 길은 생각이 거의 필요 없다. 마음이 아직 따라잡는 동안 몸이 해낼 수 있다. 그래서 좋은 훈련은 반복되고 때로 막힌 출구를 넣어 두 번째 길도 익히게 한다.",
-    "why": "생각이 흐려진다는 흐름이므로 ② easier는 harder여야 합니다.",
+    "translation": "많은 승객은 차의 앞자리에서는 안전띠를 매지만 뒷자리에서는 매지 않는다. 뒷자리는 푹신한 쿠션에 둘러싸여 있어 더 안전하게 느껴진다. 그러나 급정거 때 몸은 직전에 차가 가졌던 것과 같은 속도로 계속 앞으로 움직인다. 띠가 없으면 뒷좌석 승객은 앞좌석에 부딪혀 거기 앉은 사람을 다치게 할 수 있다. 띠는 몸을 제자리에 잡고, 힘을 엉덩이뼈와 가슴 같은 더 튼튼한 부위에 나눈다. 매는 데는 몇 초면 되고, 맨 사람만이 아니라 차 안의 모두를 보호한다.",
+    "why": "관성 때문에 몸은 차와 '같은' 속도로 계속 움직이므로 lower는 same이 되어야 합니다.",
     "optionNotes": [
-      "불필요해 보인다는 unnecessary가 적절합니다.",
-      "정답(부적절). harder여야 합니다.",
-      "해낸다는 carry out이 적절합니다.",
-      "반복된다는 repeated가 적절합니다.",
-      "다른 길이라는 second가 적절합니다."
+      "쿠션에 둘러싸여 '더 안전하게' 느낀다는 말이 맞습니다.",
+      "정답(부적절). 몸은 차와 같은 속도로 계속 움직이므로 same이 알맞습니다.",
+      "앞사람을 '다치게' 할 수 있습니다.",
+      "힘을 '튼튼한' 부위에 나눕니다.",
+      "차 안의 '모두'를 보호합니다."
     ],
-    "trap": "①은 글의 주장과 반대라 틀렸다고 보기 쉽지만 'seems'가 있습니다.",
-    "tip": "'many people simply freeze'와 맞춰 보세요."
+    "trap": "급정거라서 속도가 줄 것이라는 생각에 lower를 지나치기 쉽습니다.",
+    "tip": "누구의 속도인지(차인지 몸인지)를 구분해 읽습니다."
   },
   {
     "id": "m2-23-31",
@@ -65,26 +65,26 @@
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A subway map is wrong in many ways. The lines run perfectly straight, the stations are spaced evenly, and rivers become smooth curves. Measured against the real city, almost every distance is false. Yet riders find it far easier to use than an accurate map would be. They need to know which line to take, where to change, and how many stops remain. Exact shapes and distances would only bury these facts. A useful picture of the world, then, is not the one that shows the most but the one that __________.",
+    "passage": "A cartoonist drawing a famous singer does not copy the face exactly. The chin that is slightly long becomes very long, the thick eyebrows grow thicker, and features that are ordinary almost disappear. Measured with a ruler, the result is badly wrong. Yet people often recognize such a drawing quickly, sometimes faster than a careful, accurate sketch. The reason is that we tell faces apart mainly by the ways in which they differ from an average face. By stretching exactly those differences, the artist hands the viewer the most useful clues and removes the rest. A good caricature shows that a picture can be less accurate and yet __________.",
     "options": [
-      "copies every street",
-      "uses the brightest colors",
-      "is printed on the largest paper",
-      "was drawn the most recently",
-      "keeps what the user needs and leaves out the rest"
+      "take much longer for a viewer to read",
+      "hide who the person really is",
+      "look exactly like a photograph",
+      "show every feature with equal care",
+      "make its subject much easier to recognize"
     ],
     "answer": 4,
-    "translation": "지하철 노선도는 여러모로 틀렸다. 선은 완벽히 곧고 역은 고르게 떨어져 있으며 강은 매끈한 곡선이 된다. 실제 도시와 견주면 거의 모든 거리가 거짓이다. 그런데도 승객은 정확한 지도보다 훨씬 쓰기 쉽다고 느낀다. 어느 노선을 타고, 어디서 갈아타고, 몇 정거장 남았는지 알면 된다. 정확한 모양과 거리는 이 사실들을 묻어 버릴 뿐이다. 그러므로 세상에 관한 쓸모 있는 그림은 가장 많이 보여 주는 것이 아니라 쓰는 이에게 필요한 것을 남기고 나머지를 뺀 것이다.",
-    "why": "정확성을 버리고 필요한 정보만 남겨 쓰기 쉬우므로 ⑤가 알맞습니다.",
+    "translation": "유명 가수를 그리는 만화가는 얼굴을 똑같이 베끼지 않는다. 약간 긴 턱은 아주 길어지고, 짙은 눈썹은 더 짙어지며, 평범한 부분은 거의 사라진다. 자로 재면 결과는 심하게 틀렸다. 그러나 사람들은 흔히 그런 그림을 빨리 알아보고, 때로는 세심하고 정확한 스케치보다 빠르게 알아본다. 그 이유는 우리가 얼굴을 주로 평균 얼굴과 다른 점으로 구별하기 때문이다. 바로 그 차이를 늘림으로써 화가는 보는 사람에게 가장 쓸모 있는 단서를 건네고 나머지는 없앤다. 좋은 캐리커처는 그림이 덜 정확하면서도 대상을 더 알아보기 쉽게 만들 수 있음을 보여 준다.",
+    "why": "차이를 과장해 더 빨리 알아보므로 '대상을 더 알아보기 쉽게 한다'가 알맞습니다.",
     "optionNotes": [
-      "모두 담는 것은 글과 반대입니다.",
-      "색 이야기가 아닙니다.",
-      "크기 이야기가 아닙니다.",
-      "최신성 이야기가 아닙니다.",
-      "정답. 필요한 것만 남깁니다."
+      "오히려 더 빨리 알아본다고 했습니다.",
+      "누구인지 숨기는 것이 아닙니다.",
+      "사진처럼 보인다는 것과 반대입니다.",
+      "평범한 부분은 거의 사라진다고 했습니다.",
+      "정답. 부정확하지만 식별이 쉽다는 내용입니다."
     ],
-    "trap": "①은 'accurate'를 좋은 것으로 단정한 오답입니다.",
-    "tip": "'not the one that shows the most'의 반대를 찾으세요."
+    "trap": "badly wrong이라는 말에 부정적 선택지를 고르지 않아야 합니다.",
+    "tip": "less accurate and yet 뒤에는 긍정적 결과가 와야 합니다."
   },
   {
     "id": "m2-23-32",
@@ -297,7 +297,7 @@
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nFew drivers, however, can hold exactly the same speed for long.\n\n[글]\nOn an open highway with no accident and no road work, one might expect cars to flow along without ever stopping. ( ① ) One driver brakes a little, perhaps after coming too close to the car ahead. ( ② ) The driver behind sees the red lights and brakes slightly harder, to be safe. ( ③ ) Each car in turn slows more than the one before it. ( ④ ) Far back in the line, vehicles come to a complete stop for no visible reason. ( ⑤ ) The jam then drifts backward along the road, long after the first driver has gone.",
+    "passage": "[주어진 문장]\nTo solve this problem, builders use a long box of water with a gate at each end, called a lock.\n\n[글]\nA canal that crosses hilly land cannot simply run up and down like a road, because water will not stay on a slope. ( ① ) A boat enters the box, and the gate behind it is closed. ( ② ) Water is then slowly let in from the higher side, lifting the boat as the level rises. ( ③ ) When the water inside is as high as the water ahead, the front gate opens and the boat sails on. ( ④ ) Going downhill, the same steps happen in reverse, with water being let out instead of in. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -306,17 +306,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 그러나 똑같은 속도를 오래 유지할 수 있는 운전자는 거의 없다. [글] 사고도 공사도 없는 트인 고속도로에서는 차가 한 번도 멈추지 않고 흐를 것으로 기대할 수 있다. 한 운전자가 앞차에 너무 붙은 뒤인지 살짝 브레이크를 밟는다. 뒤 운전자는 빨간 등을 보고 안전하게 조금 더 세게 밟는다. 차례로 앞차보다 더 느려진다. 줄의 한참 뒤에서는 차들이 보이는 이유 없이 완전히 선다. 그러면 정체는 첫 운전자가 떠난 한참 뒤에도 길을 따라 뒤로 흘러간다.",
-    "why": "'however'로 막힘없이 흐를 것이라는 기대를 뒤집고 'One driver brakes'로 이어지므로 ①입니다.",
+    "translation": "[주어진 문장] 이 문제를 해결하려고, 건설자들은 갑문이라고 하는, 양 끝에 문이 달린 긴 물상자를 사용한다. [글] 구릉지를 가로지르는 운하는 도로처럼 그냥 오르내릴 수 없는데, 물은 비탈에 머물지 않기 때문이다. 배가 상자 안으로 들어가면 뒤쪽 문이 닫힌다. 그런 다음 높은 쪽에서 물을 천천히 들여보내, 수위가 오르며 배를 들어 올린다. 안의 물이 앞쪽 물과 같은 높이가 되면 앞문이 열리고 배는 계속 나아간다. 내리막에서는 같은 단계가 거꾸로 일어나는데, 물을 들이는 대신 빼낸다.",
+    "why": "둘째 문장의 the box는 주어진 문장의 긴 물상자(갑문)를 가리키므로 첫 문장 뒤에 와야 합니다.",
     "optionNotes": [
-      "정답. 기대를 뒤집고 예시로 이어집니다.",
-      "첫 운전자의 예가 이미 나온 뒤입니다.",
-      "연쇄 반응이 시작된 뒤입니다.",
-      "연쇄 설명 중간입니다.",
-      "결과가 나온 뒤라 늦습니다."
+      "정답. 둘째 문장의 the box는 주어진 문장의 긴 물상자(갑문)를 가리키므로 첫 문장 뒤에 와야 합니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'the box'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'the box'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'the box'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'the box'가 놓인 앞쪽 흐름을 전제로 이어집니다."
     ],
-    "trap": "②도 가능해 보이지만 'however'로 뒤집을 기대가 앞에 없습니다.",
-    "tip": "'however'가 반대하는 내용을 찾으세요."
+    "trap": "this problem이 받을 문제(비탈에 물이 머물지 않음)가 바로 앞에 있어야 합니다.",
+    "tip": "the box처럼 정관사가 붙은 말이 처음 소개되는 곳을 찾습니다."
   },
   {
     "id": "m2-23-40",
@@ -326,25 +326,25 @@
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Researchers showed volunteers a short video of people passing a ball and asked them to count the passes carefully. Halfway through, a person in a gorilla costume walked into the middle of the group, beat its chest, and walked off. About half of the viewers did not notice it at all. When they watched the video again without counting, many could hardly believe that it was the same one. The gorilla had been in plain view the whole time. Their eyes had been open, but their minds had been busy elsewhere.\n\n▶ When attention is __(A)__ on one task, even obvious things can go __(B)__.",
+    "passage": "In a well-known study, people watched a short film of a traffic accident and then answered questions about it. Some were asked how fast the cars were going when they smashed into each other. Others were asked the same question with the word \"hit\" in place of \"smashed.\" Those who heard \"smashed\" gave higher speeds. A week later, the participants were asked whether they had seen any broken glass. There had been none in the film, yet people in the first group were more likely to say that they had. The researchers argued that the wording of a question can become mixed with what a person actually saw.\n\n▶ A single word in a question may __(A)__ people's memory of an event, leading them to report details that were __(B)__.",
     "options": [
-      "(A) concentrated — (B) unnoticed",
-      "(A) lost — (B) well",
-      "(A) spread — (B) wrong",
-      "(A) fixed — (B) wild",
-      "(A) wasted — (B) viral"
+      "(A) reshape — (B) never there",
+      "(A) improve — (B) correct",
+      "(A) erase — (B) obvious",
+      "(A) reshape — (B) visible",
+      "(A) confirm — (B) missing"
     ],
     "answer": 0,
-    "translation": "연구자들이 자원자에게 사람들이 공을 주고받는 짧은 영상을 보여 주고 패스를 꼼꼼히 세게 했다. 중간에 고릴라 옷을 입은 사람이 무리 한가운데로 걸어와 가슴을 치고 나갔다. 시청자의 절반쯤은 전혀 알아채지 못했다. 세지 않고 다시 보자 많은 이가 같은 영상이라는 것을 믿기 어려워했다. 고릴라는 내내 훤히 보였다. 눈은 뜨고 있었지만 마음은 다른 데 바빴다. ▶ 주의가 한 과제에 집중되면 뻔한 것조차 눈에 띄지 않은 채 지나갈 수 있다.",
-    "why": "패스 세기에 집중해 고릴라를 놓쳤으므로 concentrated, unnoticed입니다.",
+    "translation": "잘 알려진 한 연구에서 사람들은 교통사고를 담은 짧은 영상을 보고 그에 관한 질문에 답했다. 어떤 이들은 차들이 서로 '박살 낼' 때 얼마나 빨리 달리고 있었느냐는 질문을 받았다. 다른 이들은 '박살 내다' 대신 '부딪치다'라는 낱말로 같은 질문을 받았다. '박살 내다'를 들은 사람들은 더 높은 속도를 답했다. 일주일 뒤 참가자들에게 깨진 유리를 보았느냐고 물었다. 영상에는 없었지만 첫 번째 집단이 보았다고 말할 가능성이 더 높았다. 연구자들은 질문의 표현이 실제로 본 것과 뒤섞일 수 있다고 주장했다. ▶ 질문 속 낱말 하나가 사건에 대한 기억을 (A) 다시 빚어, (B) 전혀 없었던 세부를 말하게 할 수 있다.",
+    "why": "표현이 기억을 바꿔 없던 유리를 보았다고 했으므로 (A) reshape, (B) never there입니다.",
     "optionNotes": [
-      "정답. 집중과 알아채지 못함입니다.",
-      "(A)가 반대입니다.",
-      "(A)가 반대입니다.",
-      "(B)가 맞지 않습니다.",
-      "두 말 모두 맞지 않습니다."
+      "정답. 기억이 바뀌고 없던 것을 말했다는 결과입니다.",
+      "기억이 정확해진 것이 아닙니다.",
+      "기억이 지워졌다기보다 덧붙여졌습니다.",
+      "유리는 영상에 없었습니다.",
+      "질문이 기억을 확인해 준 것이 아닙니다."
     ],
-    "trap": "'fixed'만 보고 ④를 고르면 (B)가 틀립니다.",
-    "tip": "두 빈칸을 모두 확인하세요."
+    "trap": "(A)만 맞는 ④를 고르지 않아야 합니다.",
+    "tip": "There had been none이 (B)의 근거입니다."
   }
 ]
