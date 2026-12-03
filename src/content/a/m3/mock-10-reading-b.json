@@ -181,7 +181,7 @@
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Public libraries offer far more than books, and they serve people of every age. ① Many of them provide free internet access and computers for people who do not have them at home, which helps students finish their homework online. ② They hold classes, such as language lessons and job training for adults, and some of the classes are free for everyone in the town. ③ Libraries also serve as safe places where students can study quietly after school, and many of them stay open late during exam periods. ④ In some towns, libraries even lend tools and musical instruments. A family can borrow a drill for a weekend instead of buying one. ⑤ Electric cars are becoming more popular in many countries every year.",
+    "passage": "Have you ever wondered why so many manhole covers in city streets are round rather than square? ① One good reason is safety, since a round cover cannot fall through its own opening no matter how it is turned. ② A square lid, by contrast, could slip into the hole if it were held upright and tilted along the diagonal. ③ A round cover is also easy to move, because a worker can roll it on its edge instead of lifting it. ④ Finally, it fits back in place from any angle, so nobody has to line up the corners. ⑤ Some cities decorate their covers with pictures of local flowers or famous buildings, and tourists enjoy photographing them.",
     "options": [
       "①",
       "②",
@@ -190,17 +190,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "공공 도서관은 책보다 훨씬 많은 것을 제공하며 모든 연령대의 사람을 위한 곳이다. ① 많은 도서관은 집에 인터넷과 컴퓨터가 없는 사람들을 위해 무료 인터넷과 컴퓨터를 제공하여 학생들이 온라인으로 숙제를 마치도록 돕는다. ② 도서관은 언어 수업과 성인을 위한 직업 교육 같은 강좌를 열며, 일부 강좌는 마을의 모든 사람에게 무료이다. ③ 도서관은 또한 학생들이 방과 후에 조용히 공부할 수 있는 안전한 장소의 역할을 하고, 많은 도서관이 시험 기간에는 늦게까지 문을 연다. ④ 일부 마을에서는 도서관이 공구와 악기를 빌려주기까지 한다. 가족은 드릴을 사는 대신 주말 동안 빌릴 수 있다. ⑤ 전기 자동차는 해마다 많은 나라에서 더 인기를 얻고 있다.",
-    "why": "글의 중심은 공공 도서관이 책 외에도 제공하는 것들입니다. ⑤는 전기 자동차에 관한 내용으로 글의 흐름과 관계가 없습니다.",
+    "translation": "도시 거리의 맨홀 뚜껑은 왜 그토록 많은 것이 네모가 아니라 둥근지 궁금해한 적이 있는가? ① 한 가지 좋은 이유는 안전인데, 둥근 뚜껑은 어떻게 돌려도 자기 구멍 속으로 빠질 수 없기 때문이다. ② 반면 네모난 뚜껑은 세워서 대각선 방향으로 기울이면 구멍 속으로 미끄러져 들어갈 수 있다. ③ 둥근 뚜껑은 옮기기도 쉬운데, 일꾼이 들어 올리지 않고 가장자리로 굴릴 수 있기 때문이다. ④ 마지막으로 어떤 각도에서도 제자리에 맞으므로, 아무도 모서리를 맞출 필요가 없다. ⑤ 어떤 도시는 뚜껑을 지역의 꽃이나 유명 건물 그림으로 꾸미고, 관광객들은 그것을 즐겨 사진에 담는다.",
+    "why": "글은 맨홀 뚜껑이 둥근 실용적 이유를 나열하므로, 그림 장식 이야기는 무관합니다.",
     "optionNotes": [
-      "무료 인터넷과 컴퓨터를 제공한다는 도서관의 역할입니다.",
-      "강좌와 직업 교육을 연다는 도서관의 역할입니다.",
-      "방과 후 조용히 공부할 장소를 제공한다는 도서관의 역할입니다.",
-      "공구와 악기를 빌려준다는 도서관의 역할입니다.",
-      "정답(무관). 전기 자동차의 인기는 도서관이 제공하는 것과 관계가 없습니다."
+      "첫 번째 이유인 안전을 소개합니다.",
+      "네모 뚜껑과 대비해 안전 이유를 뒷받침합니다.",
+      "두 번째 이유인 운반의 편리함입니다.",
+      "마지막 이유인 맞추기 쉬움입니다.",
+      "정답(무관). 장식 그림과 관광객은 둥근 모양의 이유와 관계가 없습니다."
     ],
-    "trap": "⑤도 'every year'처럼 앞 문장들과 비슷한 문체라 자연스러워 보이지만, 도서관과는 관계가 없는 소재입니다.",
-    "tip": "무관한 문장은 글의 중심 소재(도서관)가 문장에서 완전히 사라지는 곳을 찾으세요."
+    "trap": "manhole covers라는 소재가 같아도 '모양의 이유'에서 벗어납니다.",
+    "tip": "도입의 why 질문에 답이 되는지 문장마다 확인합니다."
   },
   {
     "id": "m3-10-36",
@@ -210,7 +210,7 @@
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "The Great Barrier Reef, which lies off the coast of Australia, is the largest coral reef system in the world and is home to thousands of species of fish.\n(A) This process, called bleaching, weakens corals. It can eventually kill them if the heat continues for a long time, and the fish that depend on them also lose their homes.\n(B) However, rising ocean temperatures have caused large areas of it to lose their color and turn pale white, especially during the warm summer months.\n(C) Scientists are therefore testing methods to help corals survive in warmer water. One example is breeding heat-resistant species, and another is moving healthy corals to damaged areas.",
+    "passage": "Pour hot soup into an ordinary cup and it will be lukewarm within half an hour. In a good vacuum flask, the same soup can still be steaming at lunchtime.\n(A) A flask is built to block each of these routes. It has two walls with the space between them emptied of air, so that there is almost nothing there to conduct heat or to carry it off.\n(B) The difference lies in how heat escapes. It can pass directly through a solid or liquid, it can be carried away by moving air, and it can leave in the form of invisible radiation.\n(C) That empty space cannot stop radiation, which needs no material to travel through. For this reason the walls facing the gap are often given a shiny surface that reflects much of the heat back.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -219,17 +219,17 @@
       "(C)-(B)-(A)"
     ],
     "answer": 1,
-    "translation": "호주 해안에 있는 그레이트 배리어 리프는 세계에서 가장 큰 산호초 지대이며 수천 종의 물고기의 서식지이다. (A) 백화라고 불리는 이 과정은 산호를 약하게 만든다. 열이 오랫동안 계속되면 결국 산호를 죽일 수 있고, 산호에 의존하는 물고기도 집을 잃는다. (B) 그러나 바다 온도가 오르면서 특히 따뜻한 여름철에 산호초의 넓은 지역이 색을 잃고 창백한 흰색으로 변했다. (C) 그래서 과학자들은 산호가 더 따뜻한 물에서 살아남도록 돕는 방법을 시험하고 있다. 한 예는 열에 강한 종을 번식시키는 것이고, 또 다른 예는 건강한 산호를 손상된 지역으로 옮기는 것이다.",
-    "why": "(B)의 'However'가 산호초가 색을 잃었다는 문제를 제시하고, (A)의 'This process, called bleaching'이 그 변화를 받아 설명하며, (C)의 'therefore'가 대응책을 이어 갑니다.",
+    "translation": "평범한 컵에 뜨거운 수프를 부으면 30분 안에 미지근해진다. 좋은 보온병에서는 같은 수프가 점심때까지도 김이 날 수 있다. (A) 보온병은 이 경로 하나하나를 막도록 만들어진다. 벽이 두 겹이고 그 사이의 공간에서 공기를 빼내어, 열을 전도하거나 실어 갈 것이 거의 없게 한다. (B) 그 차이는 열이 빠져나가는 방식에 있다. 열은 고체나 액체를 직접 통과할 수 있고, 움직이는 공기에 실려 갈 수 있으며, 눈에 보이지 않는 복사의 형태로 떠날 수 있다. (C) 그 빈 공간은 지나가는 데 물질이 필요 없는 복사를 막지 못한다. 이 때문에 틈을 마주한 벽면은 흔히 열의 상당 부분을 되돌려 반사하는 반짝이는 표면으로 만든다.",
+    "why": "컵과 보온병의 차이를 제시한 뒤, 열이 빠져나가는 세 경로, 그 경로를 막는 이중벽, 빈 공간이 못 막는 복사를 위한 반짝이는 면이 이어집니다. 따라서 (B) → (A) → (C) 순서입니다.",
     "optionNotes": [
-      "(A)의 'This process'가 가리킬 과정(B)이 앞에 없습니다.",
-      "정답. 색을 잃음(B) → 백화라는 과정(A) → 그래서 대응책(C).",
-      "(C)의 'therefore'가 이어받을 문제(A)가 (B)와 (A)보다 앞에 올 수 없습니다.",
-      "(C)가 먼저 오면 'therefore'의 근거가 없습니다.",
-      "(C)가 먼저 오면 'therefore'의 근거와 'However'의 대비 대상이 모두 사라집니다."
+      "(A)의 'each of these routes'는 (B)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다.",
+      "정답. (B) → (A) → (C) 순서입니다. 컵과 보온병의 차이를 제시한 뒤, 열이 빠져나가는 세 경로, 그 경로를 막는 이중벽, 빈 공간이 못 막는 복사를 위한 반짝이는 면이 이어집니다.",
+      "(C)의 'That empty space'는 (A)의 내용을 받으므로 (B) 바로 뒤에 올 수 없습니다. 그 자리에는 (A)가 와야 합니다.",
+      "(C)의 'That empty space'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다.",
+      "(C)의 'That empty space'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다."
     ],
-    "trap": "(B)의 'However'는 앞에 긍정적인 내용(가장 큰 산호초)이 있어야 하므로 주어진 글 바로 뒤에 옵니다. (A)의 'This process'도 (B) 뒤여야 합니다.",
-    "tip": "However(반전) → This process(설명) → therefore(대응)의 연결어 순서를 따라가세요."
+    "trap": "each of these routes는 세 가지 경로가 먼저 나와야 합니다.",
+    "tip": "these, That이 가리키는 말을 앞 덩어리에서 찾습니다."
   },
   {
     "id": "m3-10-37",

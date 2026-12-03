@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Fast fashion has {1|reduced} the amount of clothing that ends up in landfills. Because cheap clothes are made quickly, people buy more and {2|wear} each item for a shorter time. A typical garment is now worn only seven or eight times before it is thrown away. Some brands now {3|encourage} customers to repair and reuse their clothes, and a few even offer free repair services in their stores. Governments are also {4|considering} new rules that make companies {5|responsible} for the waste they create. Meanwhile, many young people have begun to buy second-hand clothes, which they find cheaper and more interesting. Several cities even hold clothing swap events, where people exchange clothes for free.",
+    "passage": "Why is the sky blue on a clear day? Sunlight looks white, but it is really a {1|single} of many colors, each with its own wavelength. As it passes through the air, it meets countless tiny gas molecules, and these {2|scatter} the shorter blue waves much more strongly than the longer red ones. Blue light is therefore sent in every direction and {3|reaches} our eyes from all parts of the sky. At sunset the situation changes. The sun is low, so its light must travel a much {4|longer} path through the air to reach us. By that time most of the blue has been scattered away from the direct beam, and what {5|remains} is mainly orange and red.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "패스트 패션은 매립지에 버려지는 옷의 양을 늘렸다. 값싼 옷은 빨리 만들어지기 때문에 사람들은 더 많이 사고 각 옷을 더 짧은 시간 동안 입는다. 전형적인 옷은 이제 버려지기 전까지 일고여덟 번밖에 입히지 않는다. 일부 브랜드는 이제 고객에게 옷을 수선해 다시 쓰도록 권장하며, 몇몇은 매장에서 무료 수선 서비스를 제공하기도 한다. 정부들은 또한 기업이 만든 쓰레기에 책임지게 하는 새 규칙을 검토하고 있다. 한편 많은 젊은이는 더 싸고 더 흥미롭다고 여기는 중고 옷을 사기 시작했다. 몇몇 도시는 사람들이 옷을 무료로 교환하는 옷 교환 행사까지 연다.",
-    "why": "값싼 옷을 더 많이 사고 짧게 입는다고 했으므로 매립지로 가는 옷의 양은 '늘었습니다(increased)'. reduced는 문맥과 반대입니다.",
+    "translation": "맑은 날 하늘은 왜 파랄까? 햇빛은 희게 보이지만 사실은 저마다 파장이 다른 여러 색의 혼합물이다. 햇빛이 공기를 지나면서 수많은 아주 작은 기체 분자를 만나는데, 이 분자들은 파장이 긴 붉은 빛보다 짧은 파란 빛을 훨씬 강하게 흩뜨린다. 그래서 파란 빛은 모든 방향으로 보내져 하늘 곳곳에서 우리 눈에 닿는다. 해 질 녘에는 상황이 달라진다. 해가 낮게 있어서 빛이 우리에게 오려면 공기 속을 훨씬 긴 거리로 지나야 한다. 그때쯤에는 파란 빛의 대부분이 직진하는 빛줄기에서 흩어져 나가고, 남는 것은 주로 주황빛과 붉은빛이다.",
+    "why": "햇빛은 여러 색이 '섞인 것'이므로 single은 mixture가 되어야 합니다.",
     "optionNotes": [
-      "정답(부적절). 더 많이 사고 짧게 입으므로 매립지의 옷이 reduced가 아니라 increased여야 합니다.",
-      "각 옷을 더 짧은 시간 입는다는 흐름에 wear가 적절합니다.",
-      "옷을 수선해 다시 쓰도록 권장한다는 흐름에 encourage가 적절합니다.",
-      "새 규칙을 검토한다는 흐름에 considering이 적절합니다.",
-      "기업이 쓰레기에 책임지게 한다는 흐름에 responsible이 적절합니다."
+      "정답(부적절). 여러 색으로 이루어졌으므로 mixture가 알맞습니다.",
+      "분자가 파란 빛을 '흩뜨리는' 것이 원리입니다.",
+      "흩어진 빛이 사방에서 눈에 '닿습니다'.",
+      "해가 낮으면 지나는 길이 '더 길어'집니다.",
+      "흩어지고 '남은' 빛이 붉은색 계열입니다."
     ],
-    "trap": "reduced는 환경 기사의 긍정적인 표현이라 자연스러워 보이지만, 바로 뒤의 'people buy more'와 의미가 충돌합니다.",
-    "tip": "첫 문장의 낱말은 뒤따르는 문장(원인과 결과)과 방향이 일치하는지 확인하세요."
+    "trap": "a ... of many colors 구조를 놓치면 첫 밑줄을 지나치기 쉽습니다.",
+    "tip": "of many colors, each with ... 와 어울리는 명사인지 확인합니다."
   },
   {
     "id": "m3-13-31",
