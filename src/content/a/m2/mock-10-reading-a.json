@@ -3,236 +3,247 @@
     "id": "m2-10-18",
     "level": "m2",
     "set": "mock-10",
+    "rev": 2,
     "no": 18,
     "type": "purpose",
     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?",
-    "passage": "Dear Mr. Mayor,\nI am a student at Hanbit Middle School. Every morning, hundreds of students cross the road in front of our school, but there is no crosswalk or traffic light. Cars often drive fast, and last month a student was almost hit. I kindly ask you to install a crosswalk and a traffic light there. Thank you for your attention.\nSincerely,\nJina Park",
+    "passage": "Dear Mr. Danvers,\nMy name is Yerin Oh, and I lead the dance club at Westfield Middle School. For the past year we have practiced in the hallway behind the music room, where there is barely enough space for six people. This spring our club has grown to fourteen members, and we are preparing for the city youth festival in June. I have noticed that the small gym is empty on Monday and Thursday afternoons. Would it be possible for us to use it on those days until the festival is over? We promise to clean the floor and lock the doors after every practice. Thank you for considering our request.\nSincerely,\nYerin Oh",
     "options": [
-      "학교 앞 도로의 공사 일정을 문의하려고",
-      "시내 교통 요금 인하를 건의하려고",
-      "학교 앞 횡단보도와 신호등 설치를 요청하려고",
-      "학생들을 위한 교통 안전 교육 프로그램을 널리 홍보하려고",
-      "교통사고 피해에 대한 보상을 요구하려고"
+      "댄스 동아리의 새 부원 모집 홍보를 부탁하려고",
+      "6월에 열리는 시 청소년 축제에 동아리가 참가할 수 있도록 추천해 달라고 요청하려고",
+      "비어 있는 시간에 소체육관을 사용하게 해 달라고 요청하려고",
+      "음악실 뒤 복도의 소음 문제를 해결해 줄 것을 건의하려고",
+      "체육관 청소 당번이 바뀐 것을 알리려고"
     ],
     "answer": 2,
-    "translation": "시장님께. 저는 한빛 중학교 학생입니다. 매일 아침 수백 명의 학생이 학교 앞 도로를 건너지만 횡단보도도 신호등도 없습니다. 자동차는 종종 빠르게 달리고 지난달에는 한 학생이 차에 치일 뻔했습니다. 그곳에 횡단보도와 신호등을 설치해 주시기를 정중히 요청합니다. 관심을 가져 주셔서 감사합니다. 박지나 드림.",
-    "why": "'I kindly ask you to install a crosswalk and a traffic light'에서 설치를 요청하는 글입니다.",
+    "translation": "댄버스 선생님께. 제 이름은 오예린이고 웨스트필드 중학교 댄스 동아리를 이끌고 있습니다. 지난 1년간 우리는 음악실 뒤 복도에서 연습했는데 여섯 명이 겨우 설 공간밖에 없습니다. 올봄 동아리는 14명으로 늘었고 6월 시 청소년 축제를 준비하고 있습니다. 소체육관이 월요일과 목요일 오후에 비어 있는 것을 알게 되었습니다. 축제가 끝날 때까지 그 요일에 사용할 수 있을까요? 연습 때마다 바닥을 청소하고 문을 잠그겠다고 약속합니다. 요청을 검토해 주셔서 감사합니다. 오예린 드림.",
+    "why": "'Would it be possible for us to use it on those days ~?'에서 체육관 사용을 요청합니다.",
     "optionNotes": [
-      "공사 일정 문의가 아닙니다.",
-      "교통 요금은 나오지 않습니다.",
-      "정답. 횡단보도와 신호등 설치를 요청합니다.",
-      "교육 홍보가 아닙니다.",
-      "보상 요구가 아닙니다."
+      "부원은 이미 늘었고 모집 홍보 요청은 없습니다.",
+      "추천 요청이 아니라 연습 장소 요청입니다.",
+      "정답. 빈 시간에 소체육관 사용을 요청합니다.",
+      "복도는 좁다는 배경 설명이지 소음 문제가 아닙니다.",
+      "청소는 약속일 뿐 당번 변경 안내가 아닙니다."
     ],
-    "trap": "사고 이야기는 요청의 이유일 뿐이므로 ⑤를 고르지 마세요.",
-    "tip": "목적 문제는 'I kindly ask you to ~'를 찾으세요."
+    "trap": "②는 'youth festival'만 보고 고른 오답입니다.",
+    "tip": "'Would it be possible ~?'가 요청의 핵심입니다."
   },
   {
     "id": "m2-10-19",
     "level": "m2",
     "set": "mock-10",
+    "rev": 2,
     "no": 19,
     "type": "mood",
     "stem": "다음 글에 드러난 'I'의 심경 변화로 가장 적절한 것은?",
-    "passage": "I had waited for the school trip for weeks. I packed my bag the night before and could hardly sleep. In the morning, I ran to the classroom with a big smile. Then the teacher said, \"I'm sorry, but the trip is canceled because of the heavy rain.\" I looked out of the window. My smile slowly disappeared, and I sat down at my desk without a word.",
+    "passage": "All week I had been counting the days until Saturday. Dad had promised to take me to see the meteor shower from the hill outside town. I packed a blanket, two cups, and a flask of warm chocolate, and I even drew a little map of the sky. We reached the top just after nine. I lay back and waited for the first streak of light. Instead, a thick sheet of clouds slid in from the west and covered every star. We waited for two hours. The clouds did not move. On the way home, I stared out of the car window and did not say a word.",
     "options": [
       "excited → disappointed",
+      "nervous → proud",
       "bored → curious",
-      "angry → grateful",
-      "proud → ashamed",
-      "relaxed → nervous and worried"
+      "embarrassed → delighted",
+      "frightened → calm"
     ],
     "answer": 0,
-    "translation": "나는 몇 주 동안 학교 소풍을 기다렸다. 전날 밤 가방을 싸고 잠을 거의 자지 못했다. 아침에 나는 활짝 웃으며 교실로 뛰어갔다. 그때 선생님이 \"미안하지만 폭우 때문에 소풍이 취소되었어요.\"라고 말씀하셨다. 나는 창밖을 보았다. 내 미소는 서서히 사라졌고 나는 말없이 자리에 앉았다.",
-    "why": "소풍을 기대하며 들떠 있다가(excited), 취소 소식에 실망했습니다(disappointed).",
+    "translation": "일주일 내내 나는 토요일까지 날을 세고 있었다. 아빠가 마을 밖 언덕에서 유성우를 보여 주겠다고 약속했었다. 담요와 컵 두 개, 따뜻한 초콜릿 보온병을 챙기고 작은 하늘 지도까지 그렸다. 아홉 시가 막 지나 꼭대기에 닿았다. 나는 누워 첫 빛줄기를 기다렸다. 그러나 두꺼운 구름 장막이 서쪽에서 밀려와 모든 별을 덮었다. 두 시간을 기다렸다. 구름은 움직이지 않았다. 집에 오는 길에 나는 차창만 바라보며 한마디도 하지 않았다.",
+    "why": "날을 세며 기대하다가(excited) 구름 때문에 보지 못해 실망(disappointed)합니다.",
     "optionNotes": [
-      "정답. 들뜸에서 실망으로 변했습니다.",
-      "지루함에서 호기심이 아닙니다.",
-      "화남에서 감사가 아닙니다.",
-      "자랑스러움에서 부끄러움이 아닙니다.",
-      "편안함에서 긴장이 아닙니다."
+      "정답. 기대에서 실망으로 바뀝니다.",
+      "긴장이나 자부심의 흐름이 아닙니다.",
+      "처음부터 지루하지 않았습니다.",
+      "화가 났다가 고마워하지 않습니다.",
+      "겁먹은 상황이 아닙니다."
     ],
-    "trap": "마지막의 'without a word'를 보고 angry로 오해하지 마세요.",
-    "tip": "처음의 기대감과 마지막의 행동(smile disappeared)을 비교하세요."
+    "trap": "③은 두 시간의 기다림을 지루함으로 읽은 오답입니다. 처음 상태를 확인하세요.",
+    "tip": "'Instead' 앞뒤의 상태를 비교하세요."
   },
   {
     "id": "m2-10-20",
     "level": "m2",
     "set": "mock-10",
+    "rev": 2,
     "no": 20,
     "type": "claim",
     "stem": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
-    "passage": "Most classes are held indoors, and students spend hours looking at desks and screens. However, research shows that students who spend time in nature feel less stressed and pay more attention afterward. Outdoor activities also give students a chance to move their bodies and enjoy fresh air. These benefits cannot be gained in a closed classroom. Therefore, schools should hold some of their classes outdoors.",
+    "passage": "A message arrives in your class group chat: the school will be closed tomorrow because of a broken water pipe. It is exciting news, and your finger is already on the button that forwards it. Wait a moment. Where did the message come from? Did the school announce it, or did someone only hear it from a cousin of a friend? If it is false, some students may stay home and miss a test, and you will have helped to spread the mistake. Passing something on takes one second, but taking it back is nearly impossible. Before you share news that you have not confirmed, you need to check whether it is true.",
     "options": [
-      "학생들은 학교 수업 시간 내내 하루 종일 야외에서 지내야 한다.",
-      "수업 시간은 지금보다 늘려야 한다.",
-      "화면을 보는 시간을 완전히 없애야 한다.",
-      "학교 건물은 새로 지어야 한다.",
-      "학교는 수업의 일부를 야외에서 진행해야 한다."
+      "학급 대화방에서는 공지와 잡담을 나누어 사용해야 한다.",
+      "학교는 휴업처럼 중요한 소식을 모든 학생에게 지금보다 더 빨리 알려야 한다.",
+      "친구에게 받은 메시지에는 되도록 빨리 답해야 한다.",
+      "시험이 있는 날에는 대화방을 확인하지 않는 것이 좋다.",
+      "확인되지 않은 소식은 전하기 전에 사실인지 살펴야 한다."
     ],
     "answer": 4,
-    "translation": "대부분의 수업은 실내에서 이루어지고 학생들은 책상과 화면을 보며 몇 시간을 보낸다. 그러나 연구에 따르면 자연에서 시간을 보낸 학생은 스트레스를 덜 느끼고 이후에 더 집중한다. 야외 활동은 몸을 움직이고 신선한 공기를 즐길 기회도 준다. 이런 이점은 닫힌 교실에서는 얻을 수 없다. 그러므로 학교는 수업의 일부를 야외에서 해야 한다.",
-    "why": "마지막 문장 'schools should hold some of their classes outdoors'가 필자의 주장입니다.",
+    "translation": "학급 대화방에 메시지가 도착한다. 수도관이 터져 내일 학교가 쉰다는 것이다. 신나는 소식이라 손가락은 벌써 전달 버튼 위에 있다. 잠깐 기다려라. 그 메시지는 어디서 왔는가? 학교가 알렸는가, 아니면 누군가 친구의 사촌에게서 들었을 뿐인가? 거짓이라면 어떤 학생은 집에 있다가 시험을 놓칠 수 있고, 당신은 실수를 퍼뜨리는 데 도운 셈이 된다. 무언가를 전하는 데는 1초면 되지만 되돌리기는 거의 불가능하다. 확인하지 않은 소식을 나누기 전에 사실인지 확인해야 한다.",
+    "why": "마지막 문장 'Before you share news that you have not confirmed, you need to check ~'이 주장입니다.",
     "optionNotes": [
-      "하루 종일 야외에서 지내라는 내용은 없습니다.",
-      "수업 시간은 나오지 않습니다.",
-      "화면 시간 제거는 나오지 않습니다.",
-      "건물 신축은 나오지 않습니다.",
-      "정답. 수업의 일부를 야외에서 해야 합니다."
+      "대화방 사용 구분은 다루지 않습니다.",
+      "학교의 공지 속도가 아니라 전달하는 사람의 태도를 말합니다.",
+      "빨리 전하지 말라는 내용입니다.",
+      "시험은 거짓 소식의 피해 예입니다.",
+      "정답. 전하기 전에 사실을 확인해야 합니다."
     ],
-    "trap": "'some of'를 놓치면 하루 종일 야외 수업을 주장한다고 오해하기 쉽습니다.",
-    "tip": "주장 문제는 'Therefore, ~ should ...' 문장을 찾으세요."
+    "trap": "②는 소재(휴업 소식)만 보고 고른 오답입니다.",
+    "tip": "'you need to ~' 문장이 주장입니다."
   },
   {
     "id": "m2-10-21",
     "level": "m2",
     "set": "mock-10",
+    "rev": 2,
     "no": 21,
     "type": "implied",
     "stem": "밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?",
-    "passage": "We were planning a surprise party for Mom's birthday. We promised to keep it secret. But my little brother {u|spilled the beans} at breakfast and told her everything. Mom pretended to be surprised, but she was smiling.",
+    "passage": "Dohyun and Sera had argued for a week about who should have spoken first. At last Dohyun wrote her a long letter. He explained that he had been hurt when she left him out of the project, and he also admitted that his own words had been unkind. He said he missed working with her and hoped they could start again. He did not ask for an answer by any certain date. When their friend Juno asked what would happen next, Dohyun shrugged. \"I've said everything I can,\" he replied. \"{u|The ball is in her court} now.\"",
     "options": [
-      "dropped beans on the kitchen floor",
-      "cooked a big dinner for the family",
-      "bought a birthday present for Mom",
-      "prepared a speech for the party",
-      "told the secret by mistake"
+      "she has taken the ball to the playground",
+      "he wants to play a game with her soon",
+      "a judge will decide who was wrong",
+      "she has no way to reply to his letter",
+      "it is her turn to decide what to do next"
     ],
     "answer": 4,
-    "translation": "우리는 엄마의 생신을 위한 깜짝 파티를 계획하고 있었다. 우리는 비밀로 하기로 약속했다. 하지만 어린 동생이 아침 식사 때 비밀을 털어놓아 엄마에게 모든 것을 말해 버렸다. 엄마는 놀란 척했지만 미소 짓고 있었다.",
-    "why": "비밀로 하기로 한 일을 동생이 엄마에게 말해 버렸으므로 'spilled the beans'는 실수로 비밀을 말했다는 뜻입니다.",
+    "translation": "도현과 세라는 누가 먼저 말했어야 했는지를 두고 일주일 동안 다투었다. 마침내 도현은 세라에게 긴 편지를 썼다. 세라가 과제에서 자기를 뺐을 때 상처받았다고 설명하고, 자기 말도 불친절했다고 인정했다. 함께 작업하던 것이 그립고 다시 시작하기를 바란다고 했다. 언제까지 답해 달라고는 하지 않았다. 친구 주노가 이제 어떻게 되느냐고 묻자 도현은 어깨를 으쓱했다. \"내가 할 수 있는 말은 다 했어.\" 그가 답했다. \"이제 결정은 그 애 몫이야.\"",
+    "why": "할 말을 다 하고 답을 기다리므로, 이제 다음 행동은 상대방이 정할 차례라는 뜻입니다.",
     "optionNotes": [
-      "콩을 떨어뜨렸다는 뜻이 아닙니다.",
-      "저녁을 요리했다는 뜻이 아닙니다.",
-      "선물을 샀다는 뜻이 아닙니다.",
-      "연설을 준비했다는 뜻이 아닙니다.",
-      "정답. 실수로 비밀을 말했다는 뜻입니다."
+      "실제 공 이야기가 아닙니다.",
+      "놀이를 하자는 뜻이 아닙니다.",
+      "'court'를 법정으로 오해한 것입니다.",
+      "답장할 수 있으며 답을 기다립니다.",
+      "정답. 다음 결정은 그녀의 차례입니다."
     ],
-    "trap": "'beans'를 문자 그대로 해석하면 ①을 고르게 됩니다.",
-    "tip": "관용 표현은 뒤 문장(told her everything)에서 의미를 확인하세요."
+    "trap": "③은 'court'의 다른 뜻에 이끌린 오답입니다.",
+    "tip": "운동에서 공이 상대 쪽에 있으면 상대가 쳐야 합니다."
   },
   {
     "id": "m2-10-22",
     "level": "m2",
     "set": "mock-10",
+    "rev": 2,
     "no": 22,
     "type": "gist",
     "stem": "다음 글의 요지로 가장 적절한 것은?",
-    "passage": "Many people try to hide their mistakes because they are afraid of being blamed. However, studies of workplaces show something different. Teams that openly talk about their mistakes tend to improve faster. When mistakes are shared, other members can learn from them and avoid the same problems. A mistake that is hidden is likely to be repeated, but a mistake that is shared becomes a lesson for everyone.",
+    "passage": "You read the chapter on how rain is formed, and every sentence made sense. You closed the book feeling satisfied. Then your younger brother asks, \"Why does rain fall?\" You begin confidently: water goes up, it becomes clouds, and then it comes down. \"But why does it come down?\" he asks. Suddenly you have nothing to say. Following someone else's explanation is much easier than building your own, so the first can give you a false sense of mastery. When you try to explain a topic in simple words, the missing links show themselves at once, and you know exactly what to study again.",
     "options": [
-      "실수를 숨기지 않고 공유하면 구성원 모두가 배워 더 빨리 발전할 수 있다.",
-      "실수를 한 사람은 반드시 책임을 져야 한다.",
-      "같은 실수를 반복하는 사람은 팀에서 나가야 한다.",
-      "팀원들은 서로의 일에 간섭하지 않아야 한다.",
-      "실수를 하지 않으려면 일을 천천히 해야 한다."
+      "남에게 쉬운 말로 설명해 보면 자신이 모르는 부분이 분명히 드러난다.",
+      "동생의 질문에는 짧고 쉽게 대답해 주어야 한다.",
+      "과학 원리는 책을 여러 번 읽으면 저절로 이해된다.",
+      "자신 있게 말하는 습관이 설명 능력을 길러 준다.",
+      "비가 내리는 원리를 알려면 실험을 해야 한다."
     ],
     "answer": 0,
-    "translation": "많은 사람들은 비난받을까 두려워 실수를 숨기려 한다. 그러나 직장에 대한 연구는 다른 점을 보여 준다. 자신의 실수를 공개적으로 이야기하는 팀이 더 빨리 발전하는 경향이 있다. 실수가 공유되면 다른 구성원들이 그것에서 배우고 같은 문제를 피할 수 있다. 숨겨진 실수는 반복될 가능성이 높지만 공유된 실수는 모두를 위한 교훈이 된다.",
-    "why": "실수를 공유하면 서로 배워 더 빨리 발전한다는 것이 요지입니다.",
+    "translation": "당신은 비가 어떻게 만들어지는지에 관한 단원을 읽었고 모든 문장이 이해되었다. 만족하며 책을 덮었다. 그때 어린 동생이 \"비는 왜 내려?\"라고 묻는다. 당신은 자신 있게 시작한다. 물이 올라가서 구름이 되고, 그다음 내려와. \"그런데 왜 내려와?\" 동생이 묻는다. 갑자기 할 말이 없다. 남의 설명을 따라가는 것은 자기 설명을 만드는 것보다 훨씬 쉬워서, 전자는 통달했다는 착각을 줄 수 있다. 어떤 주제를 쉬운 말로 설명하려 하면 빠진 연결 고리가 바로 드러나고, 무엇을 다시 공부해야 할지 정확히 알게 된다.",
+    "why": "마지막 문장 'When you try to explain ~, the missing links show themselves'가 요지입니다.",
     "optionNotes": [
-      "정답. 실수를 공유하면 모두가 배워 발전합니다.",
-      "책임 이야기는 나오지 않습니다.",
-      "팀에서 나가라는 내용은 없습니다.",
-      "간섭하지 말라는 내용은 없습니다.",
-      "천천히 하라는 내용은 없습니다."
+      "정답. 설명해 보면 모르는 부분이 드러납니다.",
+      "동생은 예시 인물입니다.",
+      "읽기만으로는 착각이 생긴다고 했습니다.",
+      "자신감 있게 시작했지만 막혔습니다.",
+      "실험은 언급되지 않습니다."
     ],
-    "trap": "첫 문장의 'hide their mistakes'를 필자의 주장으로 오해하지 마세요.",
-    "tip": "However 뒤의 연구 결과와 마지막 문장을 요지로 고르세요."
+    "trap": "④는 'You begin confidently'만 본 오답입니다.",
+    "tip": "사례 뒤의 일반화 문장을 찾으세요."
   },
   {
     "id": "m2-10-23",
     "level": "m2",
     "set": "mock-10",
+    "rev": 2,
     "no": 23,
     "type": "topic",
     "stem": "다음 글의 주제로 가장 적절한 것은?",
-    "passage": "A cat's whiskers are not just stiff hairs. They are very sensitive, and they help the cat sense changes in the air. In the dark, whiskers tell a cat whether there is a wall or an obstacle ahead. A cat also uses its whiskers to decide whether its body can fit through a small opening. In short, whiskers work like tools that allow a cat to understand the world around it.",
+    "passage": "On the frozen land of Antarctica, winter winds can be strong enough to knock a person over. Emperor penguins face them while taking care of their eggs, and they have no nest or shelter. Their answer is to stand very close together in a huge group. Those in the middle are warmed by the bodies around them, while those on the windy edge feel the cold most sharply. Remarkably, the group is always slowly moving. Birds from the outside gradually make their way inward, and warmed birds drift out. In this way, no single penguin has to bear the worst of the weather for the whole winter.",
     "options": [
-      "why cats sleep most of the day",
-      "how cats clean their fur with their tongues",
-      "what makes a cat's eyes shine at night",
-      "how a cat's whiskers help it understand the world around it",
-      "why cats are afraid of water"
+      "why penguins cannot build nests on the ice",
+      "how penguins find food under the frozen sea",
+      "reasons why Antarctic winds are becoming weaker",
+      "how penguins share warmth by standing together in a moving group",
+      "ways that people dress to survive in the cold"
     ],
     "answer": 3,
-    "translation": "고양이의 수염은 단순히 뻣뻣한 털이 아니다. 매우 민감해서 고양이가 공기의 변화를 느끼도록 돕는다. 어둠 속에서 수염은 앞에 벽이나 장애물이 있는지 알려 준다. 고양이는 수염을 사용해 자기 몸이 좁은 틈을 통과할 수 있는지도 판단한다. 요컨대 수염은 고양이가 주변 세계를 이해하게 해 주는 도구처럼 작동한다.",
-    "why": "고양이의 수염이 주변을 이해하는 데 어떻게 도움이 되는지 설명하는 글입니다.",
+    "translation": "남극의 얼어붙은 땅에서 겨울바람은 사람을 쓰러뜨릴 만큼 강할 수 있다. 황제펭귄은 알을 돌보며 그 바람을 맞는데 둥지도 피난처도 없다. 그들의 답은 거대한 무리로 아주 가까이 붙어 서는 것이다. 가운데 있는 펭귄은 주변의 몸으로 따뜻해지고 바람 부는 가장자리의 펭귄은 추위를 가장 날카롭게 느낀다. 놀랍게도 무리는 늘 천천히 움직인다. 바깥의 새들은 점차 안으로 들어가고 따뜻해진 새들은 밖으로 밀려난다. 이렇게 해서 어느 한 펭귄도 겨울 내내 최악의 날씨를 감당할 필요가 없다.",
+    "why": "가까이 모여 서고 자리를 바꾸며 온기를 나누는 방식을 설명합니다.",
     "optionNotes": [
-      "잠은 나오지 않습니다.",
-      "털 손질은 나오지 않습니다.",
-      "눈의 반사는 나오지 않습니다.",
-      "정답. 수염이 주변 세계를 이해하게 돕습니다.",
-      "물을 무서워하는 이유는 나오지 않습니다."
+      "둥지가 없다는 것은 배경입니다.",
+      "먹이 찾기는 다루지 않습니다.",
+      "바람이 약해진다는 내용은 없습니다.",
+      "정답. 움직이는 무리로 온기를 나눕니다.",
+      "사람의 옷차림과 관계가 없습니다."
     ],
-    "trap": "①②③⑤는 고양이에 관한 상식이지만 글의 내용이 아닙니다.",
-    "tip": "마지막 문장 'In short'가 주제를 요약합니다."
+    "trap": "①은 'no nest'만 보고 고른 오답입니다.",
+    "tip": "'Their answer is ~' 뒤가 주제입니다."
   },
   {
     "id": "m2-10-24",
     "level": "m2",
     "set": "mock-10",
+    "rev": 2,
     "no": 24,
     "type": "title",
     "stem": "다음 글의 제목으로 가장 적절한 것은?",
-    "passage": "Every evening, a small bakery in Gwangju puts all of its unsold bread into paper bags before closing time. The owner then leaves the bags outside the door with a sign that reads, \"Take what you need.\" Many people who cannot afford dinner come and take a bag. Some regular customers have started to leave small notes of thanks. Others have begun to buy extra bread to help the shop continue its kind habit.",
+    "passage": "Look down at the sidewalk on your way to school. In a crack no wider than a pencil, a small green plant may be growing. It gets no one's care. Shoes step on it, the summer sun bakes the stone around it, and winter salt burns its edges. Yet there it is again each spring. Many of these plants have low, flat leaves that survive being walked on, and long roots that reach down to water hidden beneath the pavement. Their seeds are tiny and numerous, ready to settle in any gap. We call them weeds and hardly notice them, but they are masters of living where others cannot.",
     "options": [
-      "How to Bake Bread at Home",
-      "The Best Bakery for Delicious Cakes and Cookies in Gwangju City",
-      "Why Bread Prices Keep Rising",
-      "A Day in the Life of a Delivery Driver",
-      "Sharing Warm Bread: A Bakery's Small Act of Kindness"
+      "Why Sidewalks Crack So Easily in the Summer Heat",
+      "How to Remove Every Weed from Your School Road",
+      "The Salt That Keeps Our Winter Streets Safe",
+      "Growing Flowers in Pots: A Guide for Beginners",
+      "Small Survivors in the Cracks of the Sidewalk"
     ],
     "answer": 4,
-    "translation": "매일 저녁 광주의 한 작은 빵집은 문을 닫기 전에 팔리지 않은 빵을 모두 종이봉투에 담는다. 주인은 그 봉투를 \"필요한 만큼 가져가세요.\"라고 적힌 표지판과 함께 문 밖에 둔다. 저녁을 해결하기 어려운 많은 사람들이 와서 봉투를 가져간다. 일부 단골손님은 작은 감사 쪽지를 남기기 시작했다. 다른 이들은 빵집이 친절한 습관을 이어 가도록 빵을 더 사기 시작했다.",
-    "why": "팔리지 않은 빵을 나누는 빵집의 친절을 소개하므로 ⑤가 제목입니다.",
+    "translation": "학교 가는 길에 보도를 내려다보라. 연필 너비도 안 되는 틈에 작은 초록 식물이 자라고 있을 수 있다. 아무도 돌봐 주지 않는다. 신발이 밟고, 여름 해가 주위의 돌을 굽고, 겨울의 소금이 가장자리를 태운다. 그래도 봄마다 다시 그 자리에 있다. 이런 식물 다수는 밟혀도 견디는 낮고 납작한 잎과 보도 아래 숨은 물까지 닿는 긴 뿌리를 가졌다. 씨앗은 작고 많아 어떤 틈에든 자리 잡을 준비가 되어 있다. 우리는 잡초라 부르며 거의 눈길을 주지 않지만, 이들은 다른 것이 살 수 없는 곳에서 사는 데 달인이다.",
+    "why": "보도 틈에서 살아남는 작은 식물을 다루므로 ⑤가 알맞습니다.",
     "optionNotes": [
-      "빵 굽는 방법은 나오지 않습니다.",
-      "케이크 이야기는 나오지 않습니다.",
-      "빵 가격은 나오지 않습니다.",
-      "배달 기사 이야기는 나오지 않습니다.",
-      "정답. 빵을 나누는 빵집의 작은 친절입니다."
+      "보도가 갈라지는 이유를 설명하지 않습니다.",
+      "제거법이 아니라 생존력을 말합니다.",
+      "소금은 식물이 견디는 어려움의 하나입니다.",
+      "화분 재배와 관계가 없습니다.",
+      "정답. 보도 틈의 작은 생존자입니다."
     ],
-    "trap": "'bakery'가 들어간 ②에 이끌리지 마세요. 핵심은 나눔입니다.",
-    "tip": "제목은 핵심 행동(sharing)과 대상(bakery)을 함께 담으세요."
+    "trap": "②는 'weeds'를 없애야 할 대상으로 본 오답입니다.",
+    "tip": "'masters of living where others cannot'를 제목으로 옮긴 것을 고르세요."
   },
   {
     "id": "m2-10-25",
     "level": "m2",
     "set": "mock-10",
+    "rev": 2,
     "no": 25,
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
+    "passage": "The graph shows the number of visitors to five places in a city in 2022 and 2024. ① The park received the most visitors in both years. ② The zoo was the only place that had fewer visitors in 2024 than in 2022. ③ The museum and the aquarium each gained fifteen thousand visitors. ④ In 2022, the museum and the aquarium together had more visitors than the zoo. ⑤ The library had the same number of visitors in the two years.",
     "chart": {
-      "title": "Favorite Season of Boys and Girls (%)",
-      "unit": "%",
+      "title": "Visitors to Five Places in a City (thousands)",
+      "unit": "thousand visitors",
       "labels": [
-        "Spring",
-        "Summer",
-        "Autumn",
-        "Winter"
+        "Museum",
+        "Zoo",
+        "Aquarium",
+        "Park",
+        "Library"
       ],
       "series": [
         {
-          "name": "Boys",
+          "name": "2022",
           "values": [
-            20,
-            35,
-            25,
-            20
+            40,
+            70,
+            30,
+            80,
+            50
           ]
         },
         {
-          "name": "Girls",
+          "name": "2024",
           "values": [
-            30,
-            25,
-            30,
-            15
+            55,
+            60,
+            45,
+            90,
+            50
           ]
         }
       ]
     },
-    "passage": "The graph shows the favorite seasons of boys and girls in a middle school. ① Summer was the most popular season among boys. ② Girls chose spring and autumn at the same rate. ③ Among girls, winter was the least popular season. ④ Autumn was chosen by girls at a rate ten percentage points higher than boys. ⑤ Spring was chosen by a higher percentage of girls than boys.",
     "options": [
       "①",
       "②",
@@ -241,100 +252,103 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "그래프는 한 중학교 남학생과 여학생이 좋아하는 계절을 보여 준다. ① 남학생 사이에서 가장 인기 있는 계절은 여름이었다. ② 여학생은 봄과 가을을 같은 비율로 선택했다. ③ 여학생 사이에서 겨울이 가장 인기가 적었다. ④ 가을은 여학생이 남학생보다 10퍼센트포인트 더 높은 비율로 선택했다. ⑤ 봄은 남학생보다 여학생이 더 높은 비율로 선택했다.",
-    "why": "가을은 여학생 30%, 남학생 25%이므로 차이는 5퍼센트포인트입니다. 10퍼센트포인트라는 ④는 일치하지 않습니다.",
+    "translation": "이 도표는 2022년과 2024년에 한 도시의 다섯 장소를 방문한 사람 수를 보여 준다. ① 공원은 두 해 모두 방문객이 가장 많았다. ② 동물원은 2024년 방문객이 2022년보다 적은 유일한 곳이었다. ③ 박물관과 수족관은 각각 1만 5천 명이 늘었다. ④ 2022년에 박물관과 수족관을 합하면 동물원보다 방문객이 많았다. ⑤ 도서관은 두 해의 방문객 수가 같았다.",
+    "why": "2022년 박물관 40과 수족관 30의 합은 70으로 동물원(70)과 같으므로 ④는 일치하지 않습니다.",
     "optionNotes": [
-      "남학생은 여름 35%로 가장 많습니다.",
-      "여학생은 봄 30%, 가을 30%로 같습니다.",
-      "여학생은 겨울 15%로 가장 적습니다.",
-      "정답(불일치). 차이는 5퍼센트포인트입니다.",
-      "봄은 여학생 30%, 남학생 20%입니다."
+      "80, 90으로 두 해 모두 가장 많습니다.",
+      "동물원만 70에서 60으로 줄었습니다.",
+      "40→55, 30→45로 각각 15 늘었습니다.",
+      "정답(불일치). 합이 70으로 동물원과 같습니다.",
+      "50으로 같습니다."
     ],
-    "trap": "수치 차이(10 vs 5)를 확인하지 않으면 놓치기 쉽습니다.",
-    "tip": "차이를 말하는 보기는 두 수를 직접 빼서 확인하세요."
+    "trap": "'more than'은 같은 경우를 포함하지 않습니다.",
+    "tip": "합을 비교할 때는 정확히 계산하세요."
   },
   {
     "id": "m2-10-26",
     "level": "m2",
     "set": "mock-10",
+    "rev": 2,
     "no": 26,
     "type": "match",
-    "stem": "Amina Yusuf에 관한 다음 글의 내용과 일치하는 것은?",
-    "passage": "Dr. Amina Yusuf is a marine engineer from Nigeria. When she was a child, she watched fishermen near her house throw away broken nets. She wondered if these nets could be reused. After studying engineering in college, she developed a method to turn old fishing nets into strong ropes and carpets. Her company now employs more than two hundred local people. Most of them are women who used to have no regular job.",
+    "stem": "Kofi Mensah에 관한 다음 글의 내용과 일치하는 것은?",
+    "passage": "Kofi Mensah was born into a family of drum makers in a village in Ghana. As a boy he disliked the smell of the wood and dreamed of becoming a bus driver. He drove a bus for six years in the capital. When his father fell ill, Kofi returned home to finish three drums that had already been ordered. He found that his hands remembered the work. He stayed, and today he runs the workshop with his two daughters. They use only wood from trees that have fallen naturally. Musicians from several countries now order his drums, which take about a month each to complete.",
     "options": [
-      "어릴 때 어부가 되고 싶어 했다.",
-      "대학에서 요리를 공부했다.",
-      "그물을 새로 만드는 방법을 개발했다.",
-      "회사에서 일하는 사람은 대부분 남성이다.",
-      "버려진 어망을 튼튼한 밧줄과 카펫으로 바꾸는 방법을 개발해 지역 주민 이백 명 넘게 고용하고 있다."
+      "어릴 때부터 북 만드는 일을 몹시 좋아했다.",
+      "수도에서 16년 동안 버스를 운전했다.",
+      "아버지가 은퇴를 권해 고향으로 돌아왔다.",
+      "북을 만들기 위해 살아 있는 나무를 벤다.",
+      "지금은 두 딸과 함께 작업장을 운영하며 쓰러진 나무만 사용한다."
     ],
     "answer": 4,
-    "translation": "아미나 유수프 박사는 나이지리아 출신의 해양 공학자이다. 어릴 때 그녀는 집 근처 어부들이 찢어진 그물을 버리는 것을 보았다. 그녀는 이 그물을 재사용할 수 있을지 궁금했다. 대학에서 공학을 공부한 뒤 그녀는 낡은 어망을 튼튼한 밧줄과 카펫으로 바꾸는 방법을 개발했다. 그녀의 회사는 이제 이백 명이 넘는 지역 주민을 고용하며 대부분은 이전에 정규 직업이 없던 여성이다.",
-    "why": "'turn old fishing nets into strong ropes and carpets'와 'employs more than two hundred local people'과 일치합니다.",
+    "translation": "코피 멘사는 가나의 한 마을에서 북 만드는 집안에 태어났다. 소년 시절 그는 나무 냄새를 싫어했고 버스 기사가 되기를 꿈꾸었다. 그는 수도에서 6년 동안 버스를 몰았다. 아버지가 병들자 코피는 이미 주문받은 북 세 개를 마무리하러 고향에 돌아왔다. 그는 손이 일을 기억하고 있음을 알게 되었다. 그는 남았고 지금은 두 딸과 작업장을 운영한다. 자연히 쓰러진 나무만 쓴다. 이제 여러 나라의 음악가들이 그의 북을 주문하며, 하나를 완성하는 데 약 한 달이 걸린다.",
+    "why": "'he runs the workshop with his two daughters. They use only wood from trees that have fallen naturally.'에서 ⑤가 일치합니다.",
     "optionNotes": [
-      "어부가 되고 싶어 했다는 내용은 없습니다.",
-      "공학을 공부했습니다.",
-      "그물을 새로 만든 것이 아니라 재활용합니다.",
-      "대부분은 여성입니다.",
-      "정답. 어망을 재활용해 이백 명 넘게 고용합니다."
+      "어릴 때 나무 냄새를 싫어했습니다.",
+      "6년 동안 운전했습니다.",
+      "아버지가 병이 나서 돌아왔습니다.",
+      "자연히 쓰러진 나무만 씁니다.",
+      "정답. 두 딸과 운영하며 쓰러진 나무를 씁니다."
     ],
-    "trap": "'만든다(make)'와 '재활용한다(reuse)'를 혼동하지 마세요.",
-    "tip": "일치 문제는 보기의 핵심 단어(전공, 사업 내용, 직원 수)를 하나씩 대조하세요."
+    "trap": "②는 six를 sixteen으로 바꾼 것입니다.",
+    "tip": "숫자와 이유를 본문과 대조하세요."
   },
   {
     "id": "m2-10-27",
     "level": "m2",
     "set": "mock-10",
+    "rev": 2,
     "no": 27,
     "type": "notice",
-    "stem": "Starlight Science Night에 관한 다음 안내문의 내용과 일치하는 것은?",
-    "passage": "Starlight Science Night\nWatch the stars through real telescopes!\nDate: Friday, October 11\nTime: 7:30 p.m. – 9:30 p.m.\nPlace: Riverside Park (Hanbit Middle School gym in case of rain)\nWho: Students and families\nFee: Free (a registration form is required)\nBring: A warm jacket and a blanket\nNote: Children under 10 must be accompanied by an adult.",
+    "stem": "Winter Coat Exchange에 관한 다음 안내문의 내용과 일치하는 것은?",
+    "passage": "Winter Coat Exchange\nGive a coat you no longer wear and find one that fits!\nDate: Saturday, November 9\nTime: 10:00 a.m. – 2:00 p.m.\nPlace: Community Center, Room 2\nHow it works: Each clean coat you bring earns one ticket. One ticket gets one coat.\nFor those with no coat to give: You may take one coat for free after 12:30 p.m.\nNote: Torn or stained coats will not be accepted. Leftover coats go to a shelter.",
     "options": [
-      "비가 오면 학교 체육관에서 한다.",
-      "참가비는 5달러이다.",
-      "저녁 6시에 시작한다.",
-      "망원경은 직접 가져와야 한다.",
-      "10세 미만도 혼자 참가할 수 있다."
+      "가져온 코트가 없어도 12시 30분 이후에 받을 수 있다.",
+      "깨끗한 코트 한 벌을 내면 원하는 코트를 두 벌까지 가져갈 수 있다.",
+      "찢어진 코트도 수선해서 받아 준다.",
+      "행사는 오후 내내 계속된다.",
+      "남은 코트는 기증한 사람에게 돌려준다."
     ],
     "answer": 0,
-    "translation": "별빛 과학의 밤. 진짜 망원경으로 별을 보세요! 날짜: 10월 11일 금요일. 시간: 오후 7시 30분~9시 30분. 장소: 강변 공원(비가 오면 한빛 중학교 체육관). 대상: 학생과 가족. 참가비: 무료(신청서 필요). 준비물: 따뜻한 겉옷과 담요. 유의: 10세 미만 어린이는 어른과 함께해야 합니다.",
-    "why": "'Hanbit Middle School gym in case of rain'과 일치합니다.",
+    "translation": "겨울 외투 교환. 더 이상 입지 않는 외투를 내고 맞는 것을 찾으세요! 날짜: 11월 9일 토요일. 시간: 오전 10시 – 오후 2시. 장소: 주민 센터 2번 방. 방법: 깨끗한 외투 한 벌마다 교환권 한 장, 교환권 한 장으로 외투 한 벌. 낼 외투가 없는 분: 12시 30분 이후에 한 벌을 무료로 가져갈 수 있습니다. 유의 사항: 찢어지거나 얼룩진 외투는 받지 않습니다. 남은 외투는 보호 시설에 보냅니다.",
+    "why": "'You may take one coat for free after 12:30 p.m.'에서 ①이 일치합니다.",
     "optionNotes": [
-      "정답. 비가 오면 학교 체육관에서 합니다.",
-      "무료입니다.",
-      "오후 7시 30분에 시작합니다.",
-      "망원경은 행사에서 제공하며 가져올 것은 겉옷과 담요입니다.",
-      "10세 미만은 어른과 함께해야 합니다."
+      "정답. 12시 30분 이후 무료로 받습니다.",
+      "교환권 한 장에 한 벌입니다.",
+      "찢어진 코트는 받지 않습니다.",
+      "오후 2시에 끝납니다.",
+      "남은 코트는 보호 시설에 갑니다."
     ],
-    "trap": "'Free'와 'registration form'을 혼동해 ②를 고르지 마세요.",
-    "tip": "안내문은 괄호 안의 정보(in case of rain)도 확인하세요."
+    "trap": "②는 교환 비율을 바꾼 오답입니다.",
+    "tip": "예외 대상(낼 것이 없는 사람)의 규칙을 찾으세요."
   },
   {
     "id": "m2-10-28",
     "level": "m2",
     "set": "mock-10",
+    "rev": 2,
     "no": 28,
     "type": "notice",
-    "stem": "Rooftop Garden Day에 관한 다음 안내문의 내용과 일치하는 것은?",
-    "passage": "Rooftop Garden Day\nHelp us grow vegetables on the school roof!\nDate: Saturday, April 20\nTime: 10:00 a.m. – 1:00 p.m.\nPlace: Hanbit Middle School rooftop\nWho: Students and parents\nWhat to do: Plant seeds, water the plants, and make signs\nProvided: Tools, soil, and sandwiches\nNote: Please wear shoes that can get dirty.",
+    "stem": "Family Breakfast Cooking Class에 관한 다음 안내문의 내용과 일치하는 것은?",
+    "passage": "Family Breakfast Cooking Class\nCook a warm breakfast with someone at home.\nWhen: Sunday, May 18, 8:30 a.m. – 10:30 a.m.\nWhere: Greenway School Kitchen\nWho: Pairs of one student and one adult\nFee: 8,000 won per pair (ingredients included)\nWhat to bring: An apron. Knives and pans are provided.\nHow to join: Apply online by May 10. Only fifteen pairs will be accepted.\nNote: Please tell us about any food allergies when you apply.",
     "options": [
-      "학생과 학부모가 함께 참여할 수 있다.",
-      "옥상이 아닌 운동장에서 한다.",
-      "씨앗과 공구와 흙은 모두 각자 집에서 가져와야 한다.",
-      "오후 늦게 시작한다.",
-      "점심은 개인이 준비해야 한다."
+      "학생 한 명과 어른 한 명이 짝을 지어 참여한다.",
+      "요리에 쓰는 재료비는 8,000원의 참가비와 별도로 내야 한다.",
+      "칼과 팬은 각자 가져와야 한다.",
+      "당일 현장에서 신청할 수 있다.",
+      "모두 서른 쌍을 받는다."
     ],
     "answer": 0,
-    "translation": "옥상 정원의 날. 학교 옥상에서 채소를 키우는 것을 도와주세요! 날짜: 4월 20일 토요일. 시간: 오전 10시~오후 1시. 장소: 한빛 중학교 옥상. 대상: 학생과 학부모. 할 일: 씨앗 심기, 식물에 물 주기, 표지판 만들기. 제공: 공구, 흙, 샌드위치. 유의: 더러워져도 되는 신발을 신으세요.",
-    "why": "'Who: Students and parents'와 일치합니다.",
+    "translation": "가족 아침 식사 요리 교실. 집의 누군가와 따뜻한 아침을 만들어 보세요. 때: 5월 18일 일요일 오전 8시 30분 – 10시 30분. 장소: 그린웨이 학교 조리실. 대상: 학생 1명과 어른 1명의 짝. 참가비: 짝당 8,000원(재료 포함). 준비물: 앞치마. 칼과 팬은 제공합니다. 신청: 5월 10일까지 온라인. 15쌍만 받습니다. 유의 사항: 신청할 때 식품 알레르기를 알려 주세요.",
+    "why": "'Pairs of one student and one adult'에서 ①이 일치합니다.",
     "optionNotes": [
-      "정답. 학생과 학부모가 참여합니다.",
-      "옥상에서 합니다.",
-      "공구와 흙은 제공됩니다.",
-      "오전 10시에 시작합니다.",
-      "샌드위치가 제공됩니다."
+      "정답. 학생과 어른이 짝입니다.",
+      "재료비는 참가비에 포함됩니다.",
+      "칼과 팬은 제공됩니다.",
+      "5월 10일까지 온라인 신청입니다.",
+      "15쌍(30명)만 받습니다."
     ],
-    "trap": "'Provided' 항목을 놓치면 ③⑤를 고르기 쉽습니다.",
-    "tip": "Provided(제공)와 Bring(준비물)을 구분해 확인하세요."
+    "trap": "⑤는 '15쌍'을 '30쌍'으로 바꾼 오답입니다.",
+    "tip": "'included'와 'provided'를 확인하세요."
   }
 ]
