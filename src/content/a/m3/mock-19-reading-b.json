@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nTo reduce this problem, some cities now ask building owners to cover their roofs with plants or light-colored paint.\n\n[글]\n( ① ) In big cities, summer temperatures can be several degrees higher than in the surrounding countryside, because dark roofs and asphalt roads absorb a great deal of sunlight. ( ② ) Plants, for example, cool the air by releasing water vapor, and light colors reflect sunlight instead of absorbing it. ( ③ ) Lower temperatures on the roof also mean that less heat enters the rooms below. ( ④ ) As a result, people use less air conditioning, which saves both energy and money. ( ⑤ ) Rooftop plants can also provide a small home for birds and insects, which makes the city more pleasant for residents.",
+    "passage": "[주어진 문장]\nSound, on the other hand, travels through air far more slowly, covering only about a third of a kilometer each second.\n\n[글]\nDuring a storm, we often see a flash of lightning first and hear the thunder several seconds later. ( ① ) In fact the two are produced at the same moment, since thunder is simply the noise of the air expanding suddenly around the hot path of the lightning. ( ② ) The light from the flash travels so fast that it reaches our eyes almost instantly, even from many kilometers away. ( ③ ) The farther off the storm is, the longer the gap between what we see and what we hear. ( ④ ) By counting the seconds between the two and dividing by three, we can therefore make a rough estimate of the distance in kilometers. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -277,17 +277,17 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 이 문제를 줄이려고 일부 도시는 이제 건물 소유주에게 옥상을 식물이나 밝은색 페인트로 덮도록 요청한다. [글] ( ① ) 대도시에서는 어두운 지붕과 아스팔트 도로가 많은 햇빛을 흡수하기 때문에 여름 기온이 주변 시골보다 몇 도 더 높을 수 있다. ( ② ) 예를 들어 식물은 수증기를 내보내 공기를 식히고 밝은 색은 햇빛을 흡수하지 않고 반사한다. ( ③ ) 옥상의 낮은 온도는 또한 아래 방으로 들어오는 열이 적다는 뜻이다. ( ④ ) 그 결과 사람들은 에어컨을 덜 사용하며 이는 에너지와 돈을 모두 아껴 준다. ( ⑤ ) 옥상 식물은 또한 새와 곤충에게 작은 보금자리를 제공하여 도시를 주민들에게 더 쾌적하게 만들 수 있다.",
-    "why": "'this problem'은 ① 문장의 도시 열 문제를 가리키고, 뒤의 'Plants, for example'이 주어진 문장의 plants를 예로 설명하므로 ②에 와야 합니다.",
+    "translation": "[주어진 문장] 반면 소리는 공기 속을 훨씬 느리게 이동해, 1초에 약 3분의 1킬로미터밖에 가지 못한다. [글] 폭풍이 칠 때 우리는 흔히 번개가 번쩍이는 것을 먼저 보고, 몇 초 뒤에 천둥소리를 듣는다. 사실 둘은 같은 순간에 생기는데, 천둥은 번개가 지나간 뜨거운 길 주위의 공기가 갑자기 팽창하며 나는 소리일 뿐이기 때문이다. 번쩍이는 빛은 매우 빨리 이동해서, 몇 킬로미터 떨어진 곳에서도 거의 즉시 우리 눈에 닿는다. 폭풍이 멀수록 우리가 보는 것과 듣는 것 사이의 간격은 길어진다. 따라서 둘 사이의 초를 세어 3으로 나누면 거리를 킬로미터 단위로 대략 추정할 수 있다.",
+    "why": "빛이 거의 즉시 도달한다는 문장 뒤에 '반면 소리는 느리다'가 와야 그 뒤의 간격 설명이 이어집니다.",
     "optionNotes": [
-      "글의 맨 앞이라 'this problem'이 가리킬 문제가 아직 나오지 않았습니다.",
-      "정답. 열 문제(①) 뒤에 해결책이 오고, 'Plants, for example'이 그 해결책의 식물을 받습니다.",
-      "'Plants, for example'이 가리킬 plants가 앞에 나오지 않은 상태가 되어 어색합니다.",
-      "'As a result'가 받을 앞 문장(옥상 온도 하락)과 떨어져 인과가 끊깁니다.",
-      "해결책이 이미 설명된 뒤라 문제 완화책을 처음 소개하는 위치로 맞지 않습니다."
+      "'on the other hand'가 받을 내용이 아직 다 나오지 않았습니다.",
+      "정답. 빛이 거의 즉시 도달한다는 문장 뒤에 '반면 소리는 느리다'가 와야 그 뒤의 간격 설명이 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'on the other hand'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'on the other hand'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'on the other hand'가 놓인 앞쪽 흐름을 전제로 이어집니다."
     ],
-    "trap": "③이나 ④ 앞도 해결책이 자연스러워 보입니다. 하지만 ②의 'Plants, for example'은 앞에 plants가 먼저 나와야 합니다.",
-    "tip": "주어진 문장의 'this + 명사'와, 뒤 문장의 'for example'처럼 앞 내용을 전제하는 표현이 모두 맞는 위치를 찾으세요."
+    "trap": "둘이 같은 순간에 생긴다는 문장 뒤에 넣으면 on the other hand가 대비할 빛의 속도가 아직 없습니다.",
+    "tip": "on the other hand는 바로 앞에 대조 대상(빛의 속도)이 있어야 합니다."
   },
   {
     "id": "m3-19-39",
@@ -326,25 +326,25 @@
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "In a well-known experiment, shoppers at a grocery store were offered a tasting table of jam. On some days, the table displayed twenty-four kinds of jam, and on other days, only six. The larger display attracted more people to stop and taste. However, only about three percent of those who saw the large display bought a jar, while nearly thirty percent of those who saw the small display made a purchase. Researchers explained that too many options make decisions harder and cause people to worry that they might choose the wrong one. As a result, many people leave without choosing anything.\n\n▶ When customers are given too (A) options, they become (B) likely to make a purchase.",
+    "passage": "Researchers at a supermarket set up a small table near the entrance and compared two arrangements on different weekends. On some days a sign simply invited shoppers to look at a new brand of crackers and take a leaflet about it. On other days a staff member offered each passing shopper a free cracker to taste, without asking for anything in return. Far more of the people who had tasted the free cracker later put a box into their carts. Interviews showed that many of them had not especially liked the taste. Several said that after accepting something from the friendly employee, walking away without buying anything felt a little rude. The researchers concluded that even a very small gift can create a sense that something should be given back.\n\n▶ Shoppers who received a free sample were more likely to buy the product, partly because accepting a gift made them feel __(A)__ to __(B)__ the favor.",
     "options": [
-      "(A) few — (B) more",
-      "(A) few — (B) less",
-      "(A) many — (B) more",
-      "(A) many — (B) less",
-      "(A) similar — (B) equally"
+      "(A) free — (B) forget",
+      "(A) unable — (B) accept",
+      "(A) too proud — (B) refuse",
+      "(A) obliged — (B) return",
+      "(A) reluctant — (B) remember"
     ],
     "answer": 3,
-    "translation": "한 유명한 실험에서 식료품점 손님들에게 잼 시식대가 제공되었다. 어떤 날에는 시식대에 24종의 잼이 진열되었고 다른 날에는 6종만 진열되었다. 더 큰 진열대는 더 많은 사람이 멈춰 서서 맛보게 했다. 그러나 큰 진열대를 본 사람 중 약 3퍼센트만 한 병을 샀고, 작은 진열대를 본 사람 중에서는 거의 30퍼센트가 구매했다. 연구자들은 선택지가 너무 많으면 결정이 더 어려워지고 잘못된 것을 고를까 봐 걱정하게 된다고 설명했다. 그 결과 많은 사람이 아무것도 고르지 않고 떠난다. ▶ 고객에게 선택지가 너무 많이 주어지면 구매할 가능성이 더 낮아진다.",
-    "why": "24종을 본 사람은 3%만 샀고 6종을 본 사람은 약 30%가 샀으므로, (A)는 many, (B)는 less가 알맞습니다.",
+    "translation": "연구자들은 한 슈퍼마켓 입구 가까이에 작은 탁자를 놓고, 서로 다른 주말에 두 가지 방식을 비교했다. 어떤 날에는 표지판이 단지 새 크래커 브랜드를 구경하고 안내지를 가져가라고 권했다. 다른 날에는 직원이 지나가는 손님마다 아무 대가도 요구하지 않고 시식용 크래커를 하나씩 건넸다. 무료 크래커를 맛본 사람들이 나중에 상자를 카트에 담는 경우가 훨씬 많았다. 면담해 보니 그중 많은 이가 맛을 특별히 좋아한 것은 아니었다. 몇몇은 친절한 직원에게서 무언가를 받고 나서 아무것도 사지 않고 가 버리는 것이 조금 무례하게 느껴졌다고 말했다. 연구자들은 아주 작은 선물이라도 무언가 돌려주어야 한다는 느낌을 만들어 낼 수 있다고 결론지었다. ▶ 무료 시식품을 받은 손님은 그 제품을 살 가능성이 더 높았는데, 부분적으로는 선물을 받은 것이 호의에 (B) 보답해야 한다는 (A) 의무감을 느끼게 했기 때문이다.",
+    "why": "작은 선물을 받으면 돌려주어야 한다고 느끼므로 (A) obliged, (B) return이 알맞습니다.",
     "optionNotes": [
-      "few options는 구매율이 낮은 쪽(24종)이 아니라 높은 쪽의 조건입니다.",
-      "(A)가 few이면 구매 가능성이 더 높아야 하므로 less와 맞지 않습니다.",
-      "(A)는 맞지만 많은 선택지가 구매 가능성을 높인다는 것은 글과 반대입니다.",
-      "정답. 선택지가 너무 많으면 구매할 가능성이 낮아집니다.",
-      "similar options와 equally는 실험 결과와 관계가 없습니다."
+      "자유롭게 느꼈다거나 호의를 잊는다는 것은 결론과 반대입니다.",
+      "호의를 받아들일 수 없었다는 내용은 없습니다.",
+      "자존심 때문에 거절했다는 흐름이 아닙니다.",
+      "정답. 받은 호의를 갚아야 한다는 부담을 느꼈다는 결론과 일치합니다.",
+      "기억하기를 꺼렸다는 내용은 근거가 없습니다."
     ],
-    "trap": "③은 'attracted more people'에 끌린 오답입니다. 더 많이 멈춰 선 것과 더 많이 산 것은 다릅니다.",
-    "tip": "요약문의 (A)는 실험 조건(24종 = many), (B)는 결과(3% vs 30% → less likely)에 대응시키세요."
+    "trap": "맛이 좋아서 샀다고 단정하기 쉽지만 면담 결과가 이를 부정합니다.",
+    "tip": "요약문은 실험의 마지막 해석 문장(something should be given back)을 바꿔 말합니다."
   }
 ]

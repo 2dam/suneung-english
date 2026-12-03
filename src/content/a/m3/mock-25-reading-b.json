@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "On a summer evening, a walk from a city center to the surrounding fields can feel like entering another season. Cities are often several degrees warmer than the countryside around them. Dark roads and roofs {1|absorb} sunlight during the day and release the heat slowly after sunset. Tall buildings trap it by limiting the {2|flow} of wind, and engines and air conditioners add warmth of their own. Meanwhile there is {3|little} vegetation to cool the air as plants do when water evaporates from their leaves. Some measures can help. Roofs painted in pale colors {4|reflect} more of the sun. Trees along streets provide shade and moisture. Even a small park can lower the temperature nearby. Planners who ignore these tools may find that each new hot summer is {5|easier} for residents to bear than the last.",
+    "passage": "When the tomato first arrived in Europe from the Americas, many people were {1|suspicious} of it. It belonged to the same family as several poisonous plants, and its leaves, which are indeed {2|unsafe} to eat in quantity, looked much like theirs. For a long time wealthy households grew it mainly as a {3|decoration} rather than as food. Stories also spread that rich diners had fallen ill after eating tomatoes from metal plates containing lead, which the acid in the fruit may have {4|drawn} out. Gradually, cooks in southern Europe, where the plant grew well, discovered how good it was in sauces. Once ordinary people had eaten it for years without harm, the old fear {5|strengthened}, and today it is hard to imagine many dishes without it.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "여름 저녁 도심에서 둘레 들판까지 걸으면 다른 계절에 들어서는 느낌일 수 있다. 도시는 흔히 주변 시골보다 몇 도 따뜻하다. 어두운 도로와 지붕은 낮에 햇빛을 흡수하고 해 진 뒤 열을 천천히 내놓는다. 높은 건물은 바람의 흐름을 막아 열을 가두고, 엔진과 냉방기는 제 열을 더한다. 한편 잎에서 물이 증발하며 공기를 식히는 식물은 거의 없다. 몇 가지 조치가 도움이 된다. 옅은 색 지붕은 햇빛을 더 반사한다. 가로수는 그늘과 습기를 준다. 작은 공원도 주변 온도를 낮출 수 있다. 이런 수단을 무시하는 계획가는 새 더운 여름마다 주민이 지난해보다 견디기 쉽다는(→어렵다는) 것을 알게 될 수 있다.",
-    "why": "대책을 무시하면 견디기 더 어려워지므로 ⑤ easier는 harder여야 합니다.",
+    "translation": "토마토가 아메리카에서 유럽에 처음 들어왔을 때, 많은 사람이 그것을 의심스럽게 여겼다. 토마토는 여러 독초와 같은 과에 속했고, 실제로 많이 먹으면 안전하지 않은 그 잎은 독초의 잎과 아주 비슷해 보였다. 오랫동안 부유한 집안은 그것을 식품이라기보다 주로 장식용으로 길렀다. 또 부자들이 납이 든 금속 접시에 담긴 토마토를 먹고 병이 났다는 이야기도 퍼졌는데, 열매의 산이 납을 녹여 냈을 수 있다. 점차 토마토가 잘 자라는 남유럽의 요리사들이 그것이 소스에 얼마나 좋은지 알아냈다. 보통 사람들이 여러 해 동안 아무 해 없이 먹고 나자 오래된 두려움은 사라졌고, 오늘날에는 토마토 없는 요리를 상상하기 어렵다.",
+    "why": "해 없이 오래 먹고 나면 두려움은 '사라져야' 하므로 strengthened는 faded가 되어야 합니다.",
     "optionNotes": [
-      "흡수한다는 absorb가 적절합니다.",
-      "바람의 흐름이라는 flow가 적절합니다.",
-      "식물이 거의 없다는 little이 적절합니다.",
-      "반사한다는 reflect가 적절합니다.",
-      "정답(부적절). harder여야 합니다."
+      "처음에 '의심스럽게' 여겼다는 말은 뒤의 이유와 맞습니다.",
+      "많이 먹으면 '안전하지 않은' 잎이 독초 같아 보였다는 흐름입니다.",
+      "식품이 아닌 '장식'으로 길렀다는 대조가 자연스럽습니다.",
+      "산이 납을 '녹여 냈을' 수 있어 병이 났다는 설명입니다.",
+      "정답(부적절). 해 없이 먹은 뒤에는 두려움이 faded해야 합니다."
     ],
-    "trap": "④는 어두운 색의 absorb와 대비되어 맞습니다.",
-    "tip": "'Planners who ignore'의 결과를 생각하세요."
+    "trap": "앞에서 두려움의 근거가 여러 번 나와 strengthened가 익숙하게 느껴집니다.",
+    "tip": "and today ... 처럼 현재의 결과와 맞는지 마지막 낱말을 점검합니다."
   },
   {
     "id": "m3-25-31",
@@ -297,7 +297,7 @@
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nWhen seawater later seeps into such a crack, it dissolves some of this lime, which then hardens again and fills the gap.\n\n[글]\nSome harbor walls built by the Romans have stood in the sea for two thousand years, while many modern structures need repair after a few decades. ( ① ) Researchers examining samples found that the Roman mixture was made with volcanic ash and lime. ( ② ) Scattered through it were small white lumps that had often been dismissed as a sign of careless mixing. ( ③ ) These lumps turned out to be a reserve of lime. ( ④ ) In effect, the wall is able to mend itself. ( ⑤ ) Engineers are now testing whether the idea can lengthen the life of new buildings.",
+    "passage": "[주어진 문장]\nOne day, according to the usual story, Goodyear accidentally let some of his mixture touch a hot stove.\n\n[글]\nIn the early nineteenth century, natural rubber was a disappointing material, because it became sticky in summer and cracked in winter. ( ① ) An American named Charles Goodyear was determined to fix this and spent years mixing rubber with one substance after another, often at great cost to his family. ( ② ) Most attempts failed completely, and many people around him thought that he should give up. ( ③ ) Instead of melting into a useless mess, it became firm yet stretchy, like leather that could spring back. ( ④ ) He then worked patiently to find the right amount of heat and sulfur, and the process he developed made rubber suitable for tires, boots, and countless other goods. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -306,17 +306,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 나중에 바닷물이 그런 틈에 스며들면 이 석회 일부를 녹이고, 그것이 다시 굳어 틈을 메운다. [글] 로마인이 지은 어떤 항구 벽은 2천 년을 바다에 서 있었는데 많은 현대 구조물은 몇십 년 뒤 수리가 필요하다. 표본을 조사한 연구자는 로마의 배합이 화산재와 석회로 만들어졌음을 발견했다. 그 안에 흩어진 작은 흰 덩어리는 흔히 대충 섞은 표시로 치부됐다. 이 덩어리는 석회의 비축분으로 드러났다. 사실상 벽은 스스로를 고칠 수 있다. 공학자는 이제 이 생각이 새 건물의 수명을 늘릴지 시험하고 있다.",
-    "why": "'this lime'은 'a reserve of lime'을 받고 'mend itself'의 근거이므로 ④입니다.",
+    "translation": "[주어진 문장] 흔히 전해지는 이야기에 따르면, 어느 날 굿이어는 실수로 자신의 혼합물 일부가 뜨거운 난로에 닿게 했다. [글] 19세기 초에 천연 고무는 여름에는 끈적거리고 겨울에는 갈라져서 실망스러운 재료였다. 찰스 굿이어라는 미국인은 이를 고치겠다고 결심하고, 가족에게 큰 부담을 주면서도 몇 년 동안 고무를 이런저런 물질과 섞었다. 대부분의 시도는 완전히 실패했고, 주변의 많은 사람은 그가 포기해야 한다고 생각했다. 그것은 녹아서 쓸모없는 덩어리가 되는 대신, 되튀는 가죽처럼 단단하면서도 잘 늘어나게 되었다. 그 후 그는 끈기 있게 알맞은 열과 황의 양을 찾아냈고, 그가 개발한 공정 덕분에 고무는 타이어, 장화, 그 밖의 수많은 물건에 알맞게 되었다.",
+    "why": "넷째 문장의 it은 난로에 닿은 혼합물을 가리키므로, 주어진 문장은 그 문장 바로 앞에 와야 합니다.",
     "optionNotes": [
-      "'this lime'이 가리킬 말이 없습니다.",
-      "덩어리가 소개되기 전입니다.",
-      "석회 비축분이 아직 밝혀지지 않았습니다.",
-      "정답. 'reserve of lime' 뒤, 결론 앞입니다.",
-      "'mend itself'의 근거가 뒤에 오게 됩니다."
+      "'it became firm'가 받을 내용이 아직 다 나오지 않았습니다.",
+      "'it became firm'가 받을 내용이 아직 다 나오지 않았습니다.",
+      "'it became firm'가 받을 내용이 아직 다 나오지 않았습니다.",
+      "정답. 넷째 문장의 it은 난로에 닿은 혼합물을 가리키므로, 주어진 문장은 그 문장 바로 앞에 와야 합니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'it became firm'가 놓인 앞쪽 흐름을 전제로 이어집니다."
     ],
-    "trap": "③에 넣으면 'this lime'이 가리킬 말이 약합니다.",
-    "tip": "'this lime'과 'mend itself'를 이으세요."
+    "trap": "첫 두 문장 뒤에도 Goodyear가 나오지만, 실패가 이어졌다는 문장 뒤의 전환점이어야 합니다.",
+    "tip": "Instead of melting이 말하는 '녹을 만한 상황'이 앞에 있어야 합니다."
   },
   {
     "id": "m3-25-40",

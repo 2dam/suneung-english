@@ -239,7 +239,7 @@
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Honeybees are known for their remarkable way of sharing information with other members of the hive.\n(A) The angle of the dance shows the direction of the flowers, and the length of the central line shows the distance. A longer line means that the flowers are farther away.\n(B) When a worker bee finds a good source of flowers, it returns to the hive. There, it performs a special dance in front of the other bees, moving in a figure-eight pattern.\n(C) Using the direction and distance shown by the dance, the other bees fly straight to the flowers without searching. This saves the hive a great deal of time and energy, especially when flowers are far away.",
+    "passage": "A salmon begins life in a small stream, swims out to the ocean, and may spend several years there, thousands of kilometers from home. When it is ready to lay eggs, however, it finds its way back to the very stream where it was born.\n(A) The first tool seems to be the Earth's magnetic field, which differs slightly from place to place. By sensing these differences, the salmon can head toward the right part of the coast, but this sense is not precise enough to pick out one particular stream.\n(B) How can a fish manage such a difficult journey? Scientists believe that it uses two different tools, one for the open sea and another for the last part of the trip.\n(C) That final choice appears to depend on smell. Each stream has its own mix of soil, plants, and minerals, and young salmon remember it. When researchers blocked the noses of returning fish, many of them swam up the wrong branch of the river.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -248,17 +248,17 @@
       "(C)-(B)-(A)"
     ],
     "answer": 1,
-    "translation": "꿀벌은 벌집의 다른 구성원들과 정보를 공유하는 놀라운 방식으로 유명하다. (A) 춤의 각도는 꽃의 방향을 보여 주고, 중앙선의 길이는 거리를 보여 준다. 선이 길수록 꽃이 더 멀리 있다는 뜻이다. (B) 일벌이 좋은 꽃 밭을 찾으면 벌집으로 돌아온다. 거기서 다른 벌들 앞에서 8자 모양으로 움직이며 특별한 춤을 춘다. (C) 춤이 보여 주는 방향과 거리를 이용해 다른 벌들은 찾아 헤매지 않고 곧장 꽃으로 날아간다. 이는 특히 꽃이 멀리 있을 때 벌집의 많은 시간과 에너지를 절약해 준다.",
-    "why": "(B)가 춤을 소개하고, (A)의 'The angle of the dance'가 그 춤의 의미를 설명하며, (C)가 춤이 보여 준 방향과 거리를 이용한 결과를 말합니다.",
+    "translation": "연어는 작은 개울에서 삶을 시작해 바다로 나가, 고향에서 수천 킬로미터 떨어진 곳에서 몇 년을 보내기도 한다. 그러나 알을 낳을 때가 되면, 자신이 태어난 바로 그 개울로 돌아오는 길을 찾아낸다. (A) 첫 번째 도구는 장소마다 조금씩 다른 지구의 자기장인 것으로 보인다. 이 차이를 감지해 연어는 해안의 알맞은 지역으로 향할 수 있지만, 이 감각은 특정한 개울 하나를 골라낼 만큼 정밀하지는 않다. (B) 물고기가 어떻게 이런 어려운 여정을 해낼 수 있을까? 과학자들은 연어가 두 가지 서로 다른 도구를 쓴다고 믿는데, 하나는 먼바다용이고 다른 하나는 여정의 마지막 부분용이다. (C) 그 마지막 선택은 냄새에 달려 있는 듯하다. 개울마다 흙, 식물, 광물이 섞인 고유한 냄새가 있고, 어린 연어는 그것을 기억한다. 연구자들이 돌아오는 물고기의 코를 막자, 많은 수가 강의 잘못된 지류로 헤엄쳐 올라갔다.",
+    "why": "고향 개울로 돌아온다는 사실 뒤에, 어떻게 가능한지 묻고 두 가지 도구를 예고한 다음, 첫 번째 도구(자기장), 그것으로 부족한 마지막 선택(냄새)이 이어집니다. 따라서 (B) → (A) → (C) 순서입니다.",
     "optionNotes": [
-      "(A)의 'the dance'가 가리킬 춤이 (B)에서 처음 소개되기 전입니다.",
-      "정답. 춤을 춤(B) → 춤이 뜻하는 방향과 거리(A) → 그 정보를 이용한 비행(C).",
-      "(C)의 'the direction and distance shown by the dance'는 (A)에서 설명된 뒤에야 이해됩니다.",
-      "(C)가 먼저 오면 'the dance'의 정보가 아직 소개되지 않았습니다.",
-      "(C)가 먼저 오면 (B)의 춤과 (A)의 설명이 결과 뒤로 밀립니다."
+      "(A)의 'The first tool'는 (B)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다.",
+      "정답. (B) → (A) → (C) 순서입니다. 고향 개울로 돌아온다는 사실 뒤에, 어떻게 가능한지 묻고 두 가지 도구를 예고한 다음, 첫 번째 도구(자기장), 그것으로 부족한 마지막 선택(냄새)이 이어집니다.",
+      "(C)의 'That final choice'는 (A)의 내용을 받으므로 (B) 바로 뒤에 올 수 없습니다. 그 자리에는 (A)가 와야 합니다.",
+      "(C)의 'That final choice'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다.",
+      "(C)의 'That final choice'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다."
     ],
-    "trap": "(C)의 결과가 흥미로워 (B) 다음에 올 수 있다고 생각하기 쉽지만, 'direction and distance'는 (A)에서 설명된 정보입니다.",
-    "tip": "순서 문제에서는 뒤 문장이 쓰는 구체적 용어(direction, distance)가 처음 설명된 문단을 앞에 두세요."
+    "trap": "The first tool은 '두 가지 도구'가 먼저 소개된 뒤에야 나올 수 있습니다.",
+    "tip": "two ... tools → The first tool → That final choice처럼 예고와 나열의 연결을 따라갑니다."
   },
   {
     "id": "m3-04-38",
