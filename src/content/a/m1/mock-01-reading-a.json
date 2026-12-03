@@ -1,266 +1,344 @@
 [
   {
-    "id": "m1-01-18", "level": "m1", "set": "mock-01", "no": 18, "type": "purpose",
+    "id": "m1-01-18",
+    "level": "m1",
+    "set": "mock-01",
+    "rev": 2,
+    "no": 18,
+    "type": "purpose",
     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?",
-    "passage": "Dear students,\nThe school bazaar will be held on Friday, October 18. Please bring used books, toys, or clothes that you don't use. You can sell them or exchange them with other students. All the money will go to children in need. If you want to join, please sign up at the student council room by October 15.\nStudent Council",
+    "passage": "Dear Students,\nDo you have picture books that you do not read anymore? The children's room at Green Hospital needs them. Many young patients stay there for weeks, and they have read all the books on the shelf. Please bring clean books without torn pages to the library by next Friday. Our book club will carry them to the hospital on Saturday. A book that is old to you can be new to them.\nFrom the Book Club",
     "options": [
-      "학교 도서관 이용 시간을 안내하려고",
-      "분실물 찾기 행사를 알리려고",
-      "학생 회장 선거를 홍보하려고",
-      "학교 바자회 참가를 안내하려고",
-      "기부금 모금 결과를 보고하려고"
+      "병원 어린이실의 방문 시간을 알리려고",
+      "도서관에서 새로 산 책을 소개하려고",
+      "독서 동아리의 새 회원을 뽑으려고",
+      "병원 어린이 환자에게 보낼 그림책 기부를 부탁하려고",
+      "찢어진 책을 고치는 방법을 알리려고"
     ],
     "answer": 3,
-    "translation": "학생 여러분께. 학교 바자회가 10월 18일 금요일에 열립니다. 쓰지 않는 헌 책, 장난감, 옷을 가져오세요. 그것들을 팔거나 다른 학생들과 교환할 수 있어요. 모든 수익금은 도움이 필요한 아이들에게 갑니다. 참가하고 싶다면 10월 15일까지 학생회실에서 신청하세요. 학생회.",
-    "why": "바자회의 날짜, 가져올 물건, 참가 신청 방법을 안내하는 글이므로 학교 바자회 참가를 안내하는 것이 목적입니다.",
+    "translation": "학생 여러분, 이제 읽지 않는 그림책이 있나요? 그린 병원의 어린이실에 필요합니다. 많은 어린 환자가 몇 주 동안 머무르며 책꽂이의 책을 다 읽었습니다. 다음 주 금요일까지 찢어진 곳이 없는 깨끗한 책을 도서관으로 가져와 주세요. 토요일에 독서 동아리가 병원으로 옮깁니다. 여러분에게 낡은 책이 그들에게는 새 책이 될 수 있습니다. 독서 동아리 드림.",
+    "why": "'Please bring clean books ~ to the library'에서 그림책 기부를 부탁합니다.",
     "optionNotes": [
-      "도서관 이용 시간 이야기는 없습니다.",
-      "분실물 행사가 아니라 바자회입니다.",
-      "선거 이야기는 없습니다.",
-      "정답. bazaar, sign up이 단서입니다.",
-      "돈이 어디로 가는지만 말했을 뿐, 모금 결과를 보고하는 글이 아닙니다."
+      "방문 시간 안내가 아닙니다.",
+      "새 책 소개가 아닙니다.",
+      "회원 모집이 아닙니다.",
+      "정답. 어린이 환자에게 보낼 책을 부탁합니다.",
+      "책 수리법이 아닙니다."
     ],
-    "trap": "'All the money will go to children in need'를 보고 모금 보고서로 착각하기 쉽습니다. 이것은 행사의 부가 설명입니다.",
-    "tip": "안내문의 목적은 '무엇을(bazaar), 언제, 어떻게 참여하는가(sign up)'를 종합해 파악하세요."
+    "trap": "⑤는 'torn pages'만 보고 고른 오답입니다.",
+    "tip": "'Please ~' 문장이 목적입니다."
   },
   {
-    "id": "m1-01-19", "level": "m1", "set": "mock-01", "no": 19, "type": "mood",
+    "id": "m1-01-19",
+    "level": "m1",
+    "set": "mock-01",
+    "rev": 2,
+    "no": 19,
+    "type": "mood",
     "stem": "다음 글에 드러난 'I'의 심경 변화로 가장 적절한 것은?",
-    "passage": "I stood in front of the class. My hands were cold, and my heart was beating fast. It was my first English speech. I took a deep breath and started to speak. When I finished, my classmates clapped loudly. My teacher smiled and said, \"Great job!\" I felt proud of myself, and a big smile came to my face.",
+    "passage": "It was my first time buying bread alone in a foreign country. I practiced one sentence in my head again and again. When my turn came, my voice shook and the words got mixed up. The baker leaned forward and said, \"Sorry?\" I wanted to run out of the shop. Then I pointed at the bread and tried once more, slowly. The baker smiled, repeated my sentence correctly, and handed me a warm loaf. \"Good job!\" he said. I walked home with a big smile, hugging the bag.",
     "options": [
-      "bored → excited",
+      "bored → angry",
       "nervous → proud",
-      "angry → sorry",
-      "lonely → grateful",
-      "worried → jealous"
+      "happy → sad",
+      "curious → sleepy",
+      "relaxed and calm → worried"
     ],
     "answer": 1,
-    "translation": "나는 반 앞에 섰다. 손이 차가웠고 심장이 빠르게 뛰었다. 첫 영어 발표였다. 나는 심호흡을 하고 말하기 시작했다. 끝나자 반 친구들이 크게 박수를 쳤다. 선생님은 미소 지으며 \"잘했어요!\"라고 말했다. 나는 내가 자랑스러웠고, 얼굴에 큰 미소가 번졌다.",
-    "why": "처음에는 손이 차갑고 심장이 빨리 뛰어 긴장했고(nervous), 발표를 마치고 칭찬을 받은 뒤 자랑스러워졌습니다(proud).",
+    "translation": "외국에서 혼자 빵을 사는 것은 처음이었다. 나는 머릿속으로 한 문장을 몇 번이고 연습했다. 내 차례가 되자 목소리가 떨리고 말이 뒤섞였다. 빵집 주인이 몸을 숙이며 \"뭐라고?\" 했다. 나는 가게에서 뛰쳐나가고 싶었다. 그러다 빵을 가리키며 천천히 한 번 더 해 보았다. 주인은 웃으며 내 문장을 바르게 되풀이하고 따뜻한 빵을 건넸다. \"잘했어!\" 나는 봉지를 안고 활짝 웃으며 집으로 걸었다.",
+    "why": "긴장하다가 성공하고 자랑스러워(proud)합니다.",
     "optionNotes": [
-      "지루함을 나타내는 표현이 없습니다.",
-      "정답. 긴장 → 자랑스러움.",
-      "화가 났다는 표현이 없습니다.",
-      "외로움을 나타내는 표현이 없습니다.",
-      "질투를 나타내는 표현이 없습니다."
+      "지루함이나 화는 아닙니다.",
+      "정답. 긴장에서 뿌듯함으로 바뀝니다.",
+      "처음에 행복하지 않았습니다.",
+      "졸림은 없습니다.",
+      "처음에 편안하지 않았습니다."
     ],
-    "trap": "'worried'와 'nervous'가 비슷해 보이지만, 뒷부분의 감정은 질투가 아니라 자랑스러움입니다.",
-    "tip": "심경 변화는 앞부분의 몸의 반응(cold hands, fast heart)과 뒷부분의 반응(clapped, smile)을 비교하세요."
+    "trap": "③은 순서가 반대입니다.",
+    "tip": "처음과 끝의 몸짓을 비교하세요."
   },
   {
-    "id": "m1-01-20", "level": "m1", "set": "mock-01", "no": 20, "type": "claim",
+    "id": "m1-01-20",
+    "level": "m1",
+    "set": "mock-01",
+    "rev": 2,
+    "no": 20,
+    "type": "claim",
     "stem": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
-    "passage": "Many students use their phones during meals. They watch videos or chat with friends. But meal time is a good chance to talk with family. When you put your phone away, you can enjoy the food more. You can also hear about your family members' day. So, you should not use your phone while eating.",
+    "passage": "After art class, our room is often a mess. Brushes lie in dirty water, and caps are missing from the glue. \"Someone will clean it,\" we think, and we run out for lunch. But that someone is usually one or two students who cannot stand the mess. This is not fair to them. If each person washes one brush and closes one cap, the work takes only two minutes. Everyone who uses the art room should clean up their own place before leaving.",
     "options": [
-      "가족과 함께 식사하는 횟수를 늘려야 한다.",
-      "건강을 위해 채소를 많이 먹어야 한다.",
-      "스마트폰 사용 시간을 정해야 한다.",
-      "친구와 자주 연락해야 한다.",
-      "식사 중에는 스마트폰을 사용하지 말아야 한다."
+      "도구를 정리할 시간이 부족해지므로 미술 시간은 점심시간 바로 앞에 두지 않아야 한다.",
+      "미술실 청소는 당번 두 명이 맡아야 한다.",
+      "학생들은 자기 붓을 집에서 가져와야 한다.",
+      "미술 선생님이 수업 뒤에 도구를 직접 점검해야 한다.",
+      "미술실을 쓴 사람은 떠나기 전에 자기 자리를 치워야 한다."
     ],
     "answer": 4,
-    "translation": "많은 학생들이 식사 중에 휴대전화를 사용한다. 그들은 동영상을 보거나 친구와 채팅한다. 하지만 식사 시간은 가족과 이야기할 좋은 기회이다. 휴대전화를 치우면 음식을 더 즐길 수 있다. 가족들의 하루 이야기도 들을 수 있다. 그러니 식사하는 동안에는 휴대전화를 사용하지 않아야 한다.",
-    "why": "마지막 문장 'you should not use your phone while eating'이 필자의 주장입니다.",
+    "translation": "미술 수업 뒤 교실은 자주 엉망이다. 붓은 더러운 물에 있고 풀 뚜껑은 없어진다. \"누가 치우겠지\" 생각하고 점심을 먹으러 뛰어나간다. 그러나 그 누군가는 대개 어지러움을 못 견디는 한두 명이다. 그들에게 공평하지 않다. 각자 붓 하나를 씻고 뚜껑 하나를 닫으면 2분이면 된다. 미술실을 쓴 모두는 떠나기 전에 자기 자리를 치워야 한다.",
+    "why": "마지막 문장 'should clean up their own place'가 주장입니다.",
     "optionNotes": [
-      "가족과 식사하는 '횟수'가 아니라 식사 '중'의 행동에 대한 주장입니다.",
-      "채소 이야기는 없습니다.",
-      "사용 시간이 아니라 식사 중 사용 자체를 하지 말라는 주장입니다.",
-      "친구와의 연락은 문제 상황으로만 나옵니다.",
-      "정답. 식사 중 스마트폰 사용을 하지 말아야 한다는 주장입니다."
+      "시간표를 말하지 않습니다.",
+      "당번에게 맡기는 것은 불공평하다고 했습니다.",
+      "붓을 가져오라는 말은 없습니다.",
+      "선생님의 점검이 아닙니다.",
+      "정답. 각자 자기 자리를 치워야 합니다."
     ],
-    "trap": "③은 '스마트폰'이라는 같은 소재이지만, 글의 주장은 '시간 제한'이 아니라 '식사 중 금지'입니다.",
-    "tip": "주장 문제는 'should ~', 'So, ~'가 들어간 마지막 문장을 가장 먼저 확인하세요."
+    "trap": "②는 일부 학생이 치우는 현실을 주장으로 읽은 오답입니다.",
+    "tip": "'should' 문장을 찾으세요."
   },
   {
-    "id": "m1-01-21", "level": "m1", "set": "mock-01", "no": 21, "type": "implied",
+    "id": "m1-01-21",
+    "level": "m1",
+    "set": "mock-01",
+    "rev": 2,
+    "no": 21,
+    "type": "implied",
     "stem": "밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?",
-    "passage": "Mina was afraid of the math test. Yesterday, she studied for three hours with her friend. Today, the test questions were all from her notes. After the test, her friend asked, \"How was it?\" Mina smiled and said, \"The test was {u|a piece of cake}.\"",
+    "passage": "Junho was worried about the school cooking test. He had to make an egg sandwich in fifteen minutes. His grandmother had shown him how to do it every weekend for two months. On the test day, his hands moved without thinking. He finished in eight minutes and even had time to wash the pan. His friend asked, \"Was it hard?\" Junho shook his head and smiled. \"Not at all. It was {u|a piece of cake}.\"",
     "options": [
-      "very long",
-      "very boring",
-      "very easy",
-      "very expensive",
-      "very scary"
+      "a sweet food made for dessert",
+      "something he had to share with friends",
+      "something very easy to do",
+      "a small part of a large meal",
+      "a test that took a very long time"
     ],
     "answer": 2,
-    "translation": "미나는 수학 시험이 두려웠다. 어제 그녀는 친구와 세 시간 동안 공부했다. 오늘 시험 문제는 모두 그녀의 노트에서 나왔다. 시험이 끝난 뒤 친구가 \"어땠어?\"라고 물었다. 미나는 웃으며 \"시험은 식은 죽 먹기였어.\"라고 말했다.",
-    "why": "열심히 공부했고 문제가 노트에서 나왔다는 내용으로 보아 'a piece of cake'은 아주 쉬웠다는 뜻입니다.",
+    "translation": "준호는 학교 요리 시험이 걱정이었다. 15분 안에 달걀 샌드위치를 만들어야 했다. 할머니는 두 달 동안 주말마다 방법을 보여 주었다. 시험 날 손이 생각 없이 움직였다. 8분 만에 끝내고 팬까지 씻을 시간이 있었다. 친구가 \"어려웠어?\" 물었다. 준호는 고개를 저으며 웃었다. \"전혀. 식은 죽 먹기였어.\"",
+    "why": "8분 만에 쉽게 끝냈으므로 a piece of cake는 아주 쉬운 일입니다.",
     "optionNotes": [
-      "시험이 길었다는 단서가 없습니다.",
-      "지루했다는 단서가 없습니다.",
-      "정답. a piece of cake = 아주 쉬운 일.",
-      "값에 관한 이야기가 아닙니다.",
-      "시험을 두려워했던 것은 시험 전의 감정입니다."
+      "실제 케이크가 아닙니다.",
+      "나눠 먹는다는 뜻이 아닙니다.",
+      "정답. 아주 쉬운 일입니다.",
+      "식사의 일부가 아닙니다.",
+      "짧게 끝냈습니다."
     ],
-    "trap": "글 처음의 'afraid'만 보고 ⑤(scary)를 고르기 쉽습니다. 시험 '후'의 결과를 설명하는 부분을 확인하세요.",
-    "tip": "관용 표현 문제는 앞뒤 문장의 원인(열심히 공부함, 노트에서 출제)과 결과를 연결해 의미를 추론하세요."
+    "trap": "①은 직역한 오답입니다.",
+    "tip": "'Not at all' 뒤의 말은 '어렵다'의 반대입니다."
   },
   {
-    "id": "m1-01-22", "level": "m1", "set": "mock-01", "no": 22, "type": "gist",
+    "id": "m1-01-22",
+    "level": "m1",
+    "set": "mock-01",
+    "rev": 2,
+    "no": 22,
+    "type": "gist",
     "stem": "다음 글의 요지로 가장 적절한 것은?",
-    "passage": "Some people think that they must be good at something before they begin. But nobody is perfect at the beginning. A baby falls down many times before walking. A singer makes many mistakes before a good performance. Mistakes are a natural part of learning. So, do not be afraid of making mistakes. Just try again and again.",
+    "passage": "Sora wanted to learn the recorder. On Sunday she practiced for three hours. Her fingers hurt, and she did not touch it again until the next Sunday. By then she had forgotten much of it. Her brother practiced for only ten minutes, but he did it every day. After a month, he could play two whole songs. A little practice that continues is often stronger than a lot of practice done at once.",
     "options": [
-      "실수를 두려워하지 말고 계속 시도해야 한다.",
-      "아기들은 걸음마를 일찍 시작해야 한다.",
-      "가수가 되려면 노래 연습을 많이 해야 한다.",
-      "잘하는 일을 먼저 찾아야 한다.",
-      "다른 사람의 실수를 이해해야 한다."
+      "한 번에 많이 하는 것보다 조금씩 꾸준히 연습하는 것이 낫다.",
+      "악기를 처음 배울 때에는 손가락이 아프기 시작하면 며칠 동안 반드시 연습을 쉬어야 한다.",
+      "형제가 함께 연습하면 실력이 빨리 는다.",
+      "주말에 몰아서 연습하면 시간을 아낄 수 있다.",
+      "노래를 많이 아는 것이 연주 실력보다 중요하다."
     ],
     "answer": 0,
-    "translation": "어떤 사람들은 시작하기 전에 무언가를 잘해야 한다고 생각한다. 하지만 처음부터 완벽한 사람은 없다. 아기는 걷기 전에 여러 번 넘어진다. 가수는 좋은 공연을 하기 전에 많은 실수를 한다. 실수는 배움의 자연스러운 부분이다. 그러니 실수하는 것을 두려워하지 마라. 그저 계속 다시 시도하라.",
-    "why": "'do not be afraid of making mistakes. Just try again and again.'이 글의 핵심입니다.",
+    "translation": "소라는 리코더를 배우고 싶었다. 일요일에 세 시간 연습했다. 손가락이 아파 다음 일요일까지 다시 만지지 않았다. 그때는 많이 잊어버렸다. 오빠는 10분만 연습했지만 날마다 했다. 한 달 뒤 그는 곡 두 개를 온전히 연주했다. 계속되는 적은 연습은 흔히 한꺼번에 하는 많은 연습보다 강하다.",
+    "why": "마지막 문장이 꾸준한 적은 연습의 힘을 말합니다.",
     "optionNotes": [
-      "정답. 실수를 두려워하지 않고 계속 시도하라는 요지입니다.",
-      "아기의 걸음마는 예시일 뿐 걸음마를 일찍 시작해야 한다는 말은 아닙니다.",
-      "가수는 예시일 뿐 연습량에 대한 주장이 아닙니다.",
-      "글은 처음부터 잘해야 한다는 생각을 반박합니다.",
-      "남의 실수 이해는 언급되지 않았습니다."
+      "정답. 조금씩 꾸준히가 낫습니다.",
+      "휴식 규칙이 아닙니다.",
+      "함께 연습한 것이 아닙니다.",
+      "몰아서 한 소라는 잊었습니다.",
+      "곡의 수가 주제가 아닙니다."
     ],
-    "trap": "예시(baby, singer)를 요지로 착각하지 마세요. 예시는 주장을 뒷받침하는 도구입니다.",
-    "tip": "요지는 'So, ~', 'Just ~'처럼 결론을 이끄는 문장에서 찾으세요."
+    "trap": "②는 손가락이 아팠다는 세부만 읽은 오답입니다.",
+    "tip": "두 사람의 비교가 말하려는 것을 찾으세요."
   },
   {
-    "id": "m1-01-23", "level": "m1", "set": "mock-01", "no": 23, "type": "topic",
+    "id": "m1-01-23",
+    "level": "m1",
+    "set": "mock-01",
+    "rev": 2,
+    "no": 23,
+    "type": "topic",
     "stem": "다음 글의 주제로 가장 적절한 것은?",
-    "passage": "Animals sleep in many different ways. Horses can sleep while standing up. Bats sleep upside down in dark caves. Sea otters hold hands when they sleep, so they do not float away from each other. Dolphins sleep with half of their brain, and the other half stays awake. These ways help each animal stay safe while it rests.",
+    "passage": "An elephant's trunk is a nose, but it does much more than smell. With the tip, an elephant can pick up a single peanut. With the whole trunk, it can lift a heavy log. It can draw water into the trunk and pour it into its mouth. On hot days it sprays water over its back to stay cool. Mothers also use their trunks to touch and calm their babies. Without it, an elephant would find life very hard.",
     "options": [
-      "the foods animals like to eat",
-      "how animals take care of their babies",
-      "why some animals live in caves",
-      "different ways animals sleep",
-      "how animals find their friends"
+      "how elephants find water in the desert",
+      "why elephants live in large families",
+      "ways to protect baby elephants from lions",
+      "many different uses of an elephant's trunk",
+      "the reasons why elephants have very large ears"
     ],
     "answer": 3,
-    "translation": "동물들은 여러 가지 다른 방식으로 잔다. 말은 서서 잘 수 있다. 박쥐는 어두운 동굴에서 거꾸로 매달려 잔다. 해달은 잘 때 서로 손을 잡아서 서로에게서 떠내려가지 않는다. 돌고래는 뇌의 절반으로 자고 나머지 절반은 깨어 있다. 이런 방식은 각 동물이 쉬는 동안 안전하게 지내도록 돕는다.",
-    "why": "말, 박쥐, 해달, 돌고래의 서로 다른 잠자는 방식을 소개하므로 주제는 동물들이 자는 다양한 방식입니다.",
+    "translation": "코끼리의 코는 코지만 냄새 맡기보다 훨씬 많은 일을 한다. 끝으로 땅콩 한 알을 집을 수 있다. 코 전체로는 무거운 통나무를 들 수 있다. 코에 물을 빨아들여 입에 부을 수 있다. 더운 날에는 등에 물을 뿌려 더위를 식힌다. 어미는 코로 새끼를 만져 달래기도 한다. 코가 없다면 코끼리의 삶은 몹시 힘들 것이다.",
+    "why": "코의 여러 쓰임을 설명합니다.",
     "optionNotes": [
-      "먹이 이야기는 없습니다.",
-      "새끼를 돌보는 이야기는 없습니다.",
-      "동굴은 박쥐 예시에서만 나옵니다.",
-      "정답. 여러 동물의 다양한 수면 방식을 설명합니다.",
-      "친구를 찾는 이야기는 없습니다."
+      "사막의 물 찾기가 아닙니다.",
+      "가족생활이 주제가 아닙니다.",
+      "사자 이야기는 없습니다.",
+      "정답. 코의 다양한 쓰임입니다.",
+      "귀 이야기는 없습니다."
     ],
-    "trap": "③은 'caves'라는 단어가 나오지만 하나의 예시일 뿐입니다.",
-    "tip": "주제는 여러 예시를 묶는 공통어(sleep, ways)를 찾아 한 문장으로 묶어 보세요."
+    "trap": "①은 물 이야기만 보고 고른 오답입니다.",
+    "tip": "여러 예를 묶는 말(trunk의 쓰임)을 찾으세요."
   },
   {
-    "id": "m1-01-24", "level": "m1", "set": "mock-01", "no": 24, "type": "title",
+    "id": "m1-01-24",
+    "level": "m1",
+    "set": "mock-01",
+    "rev": 2,
+    "no": 24,
+    "type": "title",
     "stem": "다음 글의 제목으로 가장 적절한 것은?",
-    "passage": "Do you throw away empty plastic bottles? Wait! They can become new things. Factories can change old bottles into soft cloth for T-shirts and bags. Some bottles even become toys and chairs. When we recycle bottles, we make less trash and save the earth. A small action like recycling can make a big difference.",
+    "passage": "Today you can buy a sandwich almost anywhere, but how did it get its name? According to a well-known story, an English noble called the Earl of Sandwich was very busy. He did not want to leave his table for a meal. So he asked for meat between two pieces of bread. He could eat it with one hand and keep working. Other people began to ask for \"the same as Sandwich.\" The name has stayed ever since.",
     "options": [
-      "The History of Plastic Bottles",
-      "New Life for Empty Bottles",
-      "Why Plastic Is Dangerous",
-      "How to Make a Good T-shirt",
-      "The Best Toys for Children"
+      "Why English People Love Meat So Much",
+      "How the Sandwich Got Its Name",
+      "The Best Bread for a Healthy Lunch",
+      "Table Manners of English Nobles",
+      "Eating with One Hand Is Dangerous"
     ],
     "answer": 1,
-    "translation": "빈 플라스틱 병을 버리나요? 잠깐! 그것들은 새로운 물건이 될 수 있어요. 공장은 오래된 병을 티셔츠와 가방을 만드는 부드러운 천으로 바꿀 수 있어요. 어떤 병은 장난감과 의자가 되기도 해요. 병을 재활용하면 쓰레기가 줄고 지구를 구할 수 있어요. 재활용 같은 작은 행동이 큰 변화를 만들 수 있어요.",
-    "why": "빈 플라스틱 병이 재활용되어 새로운 물건이 된다는 내용이므로 '빈 병의 새 삶'이 제목으로 적절합니다.",
+    "translation": "오늘날 샌드위치는 거의 어디서나 살 수 있지만 이름은 어떻게 생겼을까? 잘 알려진 이야기에 따르면 샌드위치 백작이라는 영국 귀족은 몹시 바빴다. 식사하러 자리를 뜨고 싶지 않았다. 그래서 빵 두 조각 사이에 고기를 넣어 달라고 했다. 한 손으로 먹으며 계속 일할 수 있었다. 다른 사람들도 \"샌드위치와 같은 것\"을 달라고 하기 시작했다. 그 이름이 지금까지 남았다.",
+    "why": "샌드위치 이름의 유래를 말하므로 ②가 알맞습니다.",
     "optionNotes": [
-      "병의 역사는 다루지 않습니다.",
-      "정답. 병이 새로운 물건으로 다시 태어난다는 내용입니다.",
-      "플라스틱의 위험성은 다루지 않습니다.",
-      "티셔츠 만드는 법은 아닙니다.",
-      "장난감은 예시 중 하나입니다."
+      "고기 선호가 주제가 아닙니다.",
+      "정답. 이름이 생긴 과정입니다.",
+      "빵 고르기가 아닙니다.",
+      "식사 예절이 아닙니다.",
+      "위험을 말하지 않습니다."
     ],
-    "trap": "④와 ⑤는 글에 나오는 예시(T-shirts, toys)를 제목으로 만든 것이라 범위가 너무 좁습니다.",
-    "tip": "제목은 예시가 아니라 글 전체를 아우르는 표현이어야 합니다."
+    "trap": "④는 'table'만 보고 고른 오답입니다.",
+    "tip": "첫 문장의 질문이 제목이 됩니다."
   },
   {
-    "id": "m1-01-25", "level": "m1", "set": "mock-01", "no": 25, "type": "chart",
+    "id": "m1-01-25",
+    "level": "m1",
+    "set": "mock-01",
+    "rev": 2,
+    "no": 25,
+    "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
+    "passage": "The graph shows the favorite sports of thirty students in Class 3. ① Soccer is the most popular sport. ② Basketball is the second most popular. ③ Badminton is twice as popular as swimming. ④ Baseball is the least popular sport. ⑤ Soccer is liked by as many students as basketball and baseball together.",
     "chart": {
-      "title": "How Students in Class 1-3 Go to School",
+      "title": "Favorite Sports of Students in Class 3",
       "unit": "students",
-      "labels": ["Walk", "Bus", "Bike", "Subway", "Car"],
-      "series": [{ "name": "Students", "values": [12, 9, 4, 3, 2] }]
+      "labels": [
+        "Soccer",
+        "Basketball",
+        "Badminton",
+        "Swimming",
+        "Baseball"
+      ],
+      "series": [
+        {
+          "name": "Students",
+          "values": [
+            10,
+            8,
+            6,
+            4,
+            2
+          ]
+        }
+      ]
     },
-    "passage": "The graph shows how the students in Class 1-3 go to school. ① Walking is the most popular way. ② More students take the bus than ride a bike. ③ The same number of students ride a bike and take the subway. ④ Only two students go to school by car. ⑤ More than half of the students walk or take the bus.",
-    "options": ["①", "②", "③", "④", "⑤"],
-    "answer": 2,
-    "translation": "그래프는 1학년 3반 학생들이 학교에 가는 방법을 보여 준다. ① 걷는 것이 가장 인기 있는 방법이다. ② 버스를 타는 학생이 자전거를 타는 학생보다 많다. ③ 자전거를 타는 학생 수와 지하철을 타는 학생 수는 같다. ④ 차를 타고 학교에 가는 학생은 두 명뿐이다. ⑤ 학생의 절반 이상이 걷거나 버스를 탄다.",
-    "why": "자전거는 4명, 지하철은 3명으로 수가 서로 다르므로 ③이 도표와 일치하지 않습니다.",
-    "optionNotes": [
-      "걷기 12명이 가장 많습니다. 일치합니다.",
-      "버스 9명, 자전거 4명이므로 일치합니다.",
-      "정답(불일치). 자전거 4명, 지하철 3명으로 같지 않습니다.",
-      "자동차 2명으로 일치합니다.",
-      "걷기 12 + 버스 9 = 21명으로 전체 30명의 절반 이상입니다. 일치합니다."
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
     ],
-    "trap": "③은 두 값이 비슷해 보여서(4와 3) 같다고 착각하기 쉽습니다. 숫자를 정확히 비교하세요.",
-    "tip": "도표 문제는 보기마다 해당하는 막대의 숫자를 도표에서 읽어 직접 비교하세요."
+    "answer": 2,
+    "translation": "이 도표는 3반 학생 30명이 좋아하는 운동을 보여 준다. ① 축구가 가장 인기 있다. ② 농구가 두 번째이다. ③ 배드민턴은 수영보다 두 배 인기 있다. ④ 야구가 가장 인기 없다. ⑤ 축구를 좋아하는 학생 수는 농구와 야구를 합한 수와 같다.",
+    "why": "배드민턴 6명은 수영 4명의 두 배(8명)가 아니므로 ③은 일치하지 않습니다.",
+    "optionNotes": [
+      "10명으로 가장 많습니다.",
+      "8명으로 두 번째입니다.",
+      "정답(불일치). 6명은 4명의 두 배가 아닙니다.",
+      "2명으로 가장 적습니다.",
+      "8 + 2 = 10으로 같습니다."
+    ],
+    "trap": "⑤처럼 보이는 합계 문장은 맞는 경우도 있으니 계산하세요.",
+    "tip": "'twice'는 두 배인지 곱해 보세요."
   },
   {
-    "id": "m1-01-26", "level": "m1", "set": "mock-01", "no": 26, "type": "match",
-    "stem": "Jenny에 관한 다음 글의 내용과 일치하는 것은?",
-    "passage": "Jenny is a 13-year-old girl from Busan. She loves swimming. She started swimming when she was seven years old. Now she practices every morning before school. Last year, she won first prize in a city swimming contest. Her dream is to become a swimming coach.",
+    "id": "m1-01-26",
+    "level": "m1",
+    "set": "mock-01",
+    "rev": 2,
+    "no": 26,
+    "type": "match",
+    "stem": "Minho에 관한 다음 글의 내용과 일치하는 것은?",
+    "passage": "Minho is a fourteen-year-old boy who lives in a small town near the sea. He likes taking pictures of birds. His first camera was a present from his aunt. He gets up early on Sundays and walks to the beach with it. He never feeds the birds to bring them closer. Last month, one of his photos won a prize at the town hall. He used the prize money to buy a book about sea birds.",
     "options": [
-      "서울에 산다.",
-      "열 살에 수영을 시작했다.",
-      "방과 후에 연습한다.",
-      "작년 대회에서 2등을 했다.",
-      "수영 코치가 되는 것이 꿈이다."
+      "큰 도시의 중심에 산다.",
+      "첫 카메라는 부모님이 사 주셨다.",
+      "토요일 저녁마다 해변에 간다.",
+      "새를 가까이 부르려고 먹이를 준다.",
+      "상금으로 바닷새에 관한 책을 샀다."
     ],
     "answer": 4,
-    "translation": "Jenny는 부산에 사는 열세 살 소녀이다. 그녀는 수영을 매우 좋아한다. 일곱 살 때 수영을 시작했다. 지금은 매일 아침 학교 가기 전에 연습한다. 작년에 시 수영 대회에서 1등을 했다. 그녀의 꿈은 수영 코치가 되는 것이다.",
-    "why": "마지막 문장 'Her dream is to become a swimming coach.'와 일치합니다.",
+    "translation": "민호는 바다 근처 작은 읍에 사는 열네 살 소년이다. 새 사진 찍기를 좋아한다. 첫 카메라는 이모가 준 선물이었다. 일요일마다 일찍 일어나 카메라를 들고 해변으로 걷는다. 새를 가까이 오게 하려고 먹이를 주는 일은 결코 없다. 지난달 사진 한 장이 읍사무소에서 상을 받았다. 상금으로 바닷새에 관한 책을 샀다.",
+    "why": "'used the prize money to buy a book about sea birds'에서 ⑤가 일치합니다.",
     "optionNotes": [
-      "부산에 산다고 했습니다.",
-      "일곱 살에 시작했습니다.",
-      "학교 가기 전 아침에 연습합니다.",
-      "1등(first prize)을 했습니다.",
-      "정답. 수영 코치가 되는 것이 꿈입니다."
+      "작은 읍에 삽니다.",
+      "이모의 선물입니다.",
+      "일요일 아침에 갑니다.",
+      "먹이를 주지 않습니다.",
+      "정답. 바닷새 책을 샀습니다."
     ],
-    "trap": "숫자·장소·시간을 하나씩 바꾼 보기들입니다. 'seven', 'before school', 'first prize'를 정확히 확인하세요.",
-    "tip": "일치 문제는 보기 순서가 글의 순서와 같은 경우가 많습니다. 문장을 읽을 때마다 보기에 체크하세요."
+    "trap": "④는 'never'를 놓친 오답입니다.",
+    "tip": "부정어를 꼭 확인하세요."
   },
   {
-    "id": "m1-01-27", "level": "m1", "set": "mock-01", "no": 27, "type": "notice",
-    "stem": "Weekend Cooking Class에 관한 다음 안내문의 내용과 일치하는 것은?",
-    "passage": "Weekend Cooking Class\nMake your own pizza with us!\nWhen: Saturday, June 8, 10:00 a.m. – 12:00 p.m.\nWhere: Sunshine Community Center, Room 3\nWho: Middle school students (grades 1 to 3)\nFee: $5 (food is included)\nBring: an apron and a bottle of water\nSign up: by June 5, at the front desk",
+    "id": "m1-01-27",
+    "level": "m1",
+    "set": "mock-01",
+    "rev": 2,
+    "no": 27,
+    "type": "notice",
+    "stem": "School Movie Night에 관한 다음 안내문의 내용과 일치하는 것은?",
+    "passage": "School Movie Night\nWatch a fun movie under the stars!\nWhen: Friday, September 20, 7:00 p.m. – 9:00 p.m.\nWhere: School playground (gym if it rains)\nWho: Students and their families\nFee: Free\nBring: A mat and a blanket. Chairs are not provided.\nSnacks: Popcorn is sold at 1,000 won a cup.",
     "options": [
-      "6월 8일 토요일 오전에 열린다.",
-      "참가비는 없다.",
-      "앞치마는 센터에서 빌려준다.",
-      "6월 8일까지 신청해야 한다.",
-      "초등학생만 참가할 수 있다."
+      "비가 오면 체육관에서 열린다.",
+      "이 학교에 다니는 학생만 신청할 수 있고 가족은 함께 참여할 수 없다.",
+      "입장료는 1,000원이다.",
+      "의자는 학교에서 제공한다.",
+      "팝콘은 무료로 나눠 준다."
     ],
     "answer": 0,
-    "translation": "주말 요리 교실. 우리와 함께 나만의 피자를 만들어요! 일시: 6월 8일 토요일 오전 10시~낮 12시. 장소: Sunshine 주민센터 3호실. 대상: 중학생(1~3학년). 참가비: 5달러(음식 포함). 준비물: 앞치마와 물 한 병. 신청: 6월 5일까지 안내 데스크에서.",
-    "why": "'Saturday, June 8, 10:00 a.m. – 12:00 p.m.'이므로 6월 8일 토요일 오전에 열립니다.",
+    "translation": "학교 영화의 밤. 별 아래에서 재미있는 영화를! 일시: 9월 20일 금요일 오후 7시 – 9시. 장소: 학교 운동장(비가 오면 체육관). 대상: 학생과 가족. 참가비: 무료. 준비물: 돗자리와 담요. 의자는 제공하지 않습니다. 간식: 팝콘 한 컵 1,000원.",
+    "why": "'gym if it rains'에서 ①이 일치합니다.",
     "optionNotes": [
-      "정답. Saturday, June 8, 10:00 a.m.과 일치합니다.",
-      "참가비는 5달러입니다.",
-      "앞치마는 직접 가져와야 합니다.",
-      "신청 마감은 6월 5일입니다.",
-      "대상은 중학생입니다."
+      "정답. 비가 오면 체육관입니다.",
+      "가족도 참여합니다.",
+      "입장은 무료입니다.",
+      "의자는 없습니다.",
+      "팝콘은 팝니다."
     ],
-    "trap": "'June 8'(수업 날)과 'June 5'(신청 마감)를 혼동하지 마세요.",
-    "tip": "안내문 문제는 항목(When, Fee, Bring, Sign up)별로 보기를 연결해 확인하세요."
+    "trap": "③은 팝콘값을 입장료로 읽은 오답입니다.",
+    "tip": "금액이 무엇의 값인지 확인하세요."
   },
   {
-    "id": "m1-01-28", "level": "m1", "set": "mock-01", "no": 28, "type": "notice",
-    "stem": "Winter Book Fair에 관한 다음 안내문의 내용과 일치하지 않는 것은?",
-    "passage": "Winter Book Fair\nFind your favorite books at special prices!\nDate: December 10 – 12\nTime: 9:00 a.m. – 4:00 p.m.\nPlace: School Library\nSpecial: All books are 20% off. Buy 3 books and get a free bookmark.\nNote: You can pay only by cash. Please do not bring food or drinks into the library.",
+    "id": "m1-01-28",
+    "level": "m1",
+    "set": "mock-01",
+    "rev": 2,
+    "no": 28,
+    "type": "notice",
+    "stem": "Kids' Gardening Class에 관한 다음 안내문의 내용과 일치하지 않는 것은?",
+    "passage": "Kids' Gardening Class\nGrow your own salad!\nDates: Every Saturday in May\nTime: 10:00 a.m. – 11:30 a.m.\nPlace: Rooftop garden of the community center\nAge: 11 to 15\nFee: 5,000 won for all classes (seeds included)\nWhat to Wear: Old clothes and shoes that can get dirty\nGloves: We lend them for free.\nSign up online by April 25.",
     "options": [
-      "3일 동안 열린다.",
-      "학교 도서관에서 열린다.",
-      "모든 책을 20% 할인한다.",
-      "카드로 결제할 수 있다.",
-      "도서관에 음식을 가져갈 수 없다."
+      "5월 매주 토요일에 수업이 있다.",
+      "11세부터 15세까지 참여할 수 있다.",
+      "참가비에 씨앗이 포함된다.",
+      "장갑은 각자 가져와야 한다.",
+      "신청은 온라인으로 한다."
     ],
     "answer": 3,
-    "translation": "겨울 도서 박람회. 특별한 가격으로 좋아하는 책을 찾아보세요! 날짜: 12월 10일~12일. 시간: 오전 9시~오후 4시. 장소: 학교 도서관. 특별 혜택: 모든 책 20% 할인. 책 3권을 사면 책갈피를 무료로 드립니다. 유의 사항: 현금으로만 결제할 수 있습니다. 도서관에 음식이나 음료를 가져오지 마세요.",
-    "why": "'You can pay only by cash.'이므로 카드로 결제할 수 있다는 ④는 일치하지 않습니다.",
+    "translation": "어린이 원예 교실. 나만의 샐러드를 길러요! 날짜: 5월의 매주 토요일. 시간: 오전 10시 – 11시 30분. 장소: 주민 센터 옥상 정원. 나이: 11~15세. 참가비: 전체 수업 5,000원(씨앗 포함). 복장: 더러워져도 되는 옷과 신발. 장갑: 무료로 빌려줍니다. 4월 25일까지 온라인 신청.",
+    "why": "장갑은 'We lend them for free'라 했으므로 ④는 일치하지 않습니다.",
     "optionNotes": [
-      "December 10 – 12이므로 3일입니다. 일치합니다.",
-      "Place: School Library와 일치합니다.",
-      "All books are 20% off와 일치합니다.",
-      "정답(불일치). 현금으로만 결제할 수 있습니다.",
-      "do not bring food or drinks와 일치합니다."
+      "매주 토요일입니다.",
+      "11~15세입니다.",
+      "씨앗이 포함됩니다.",
+      "정답(불일치). 장갑은 빌려줍니다.",
+      "온라인 신청입니다."
     ],
-    "trap": "'only'라는 단어를 놓치면 결제 방법이 하나가 아니라고 착각하게 됩니다.",
-    "tip": "only, all, free 같은 한정어는 일치 문제의 핵심입니다. 보기의 반대 의미인지 확인하세요."
+    "trap": "옷은 각자 준비해야 해서 장갑도 그렇다고 여기기 쉽습니다.",
+    "tip": "항목별로 누가 준비하는지 확인하세요."
   }
 ]
