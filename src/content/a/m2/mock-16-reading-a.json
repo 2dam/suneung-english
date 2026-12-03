@@ -3,229 +3,247 @@
     "id": "m2-16-18",
     "level": "m2",
     "set": "mock-16",
+    "rev": 2,
     "no": 18,
     "type": "purpose",
     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?",
-    "passage": "Dear Ms. Wilson,\nI am writing about my reservation at the Seaside Hotel, confirmation number 4821. I booked a room for two nights, from July 10 to July 12. Unfortunately, my flight has been delayed by one day, so I will not be able to arrive until July 11. I would like to change my reservation to July 11 – 13 if possible. Could you please let me know whether a room is available on those dates? I look forward to your reply.\nSincerely,\nTom Baker",
+    "passage": "Dear Ms. Park,\nI am a second-year student at Greenfield Middle School and I usually eat school lunch in the cafeteria. I enjoy the food very much. However, I do not eat meat, and on some days there is almost nothing on the tray that I can have except rice and fruit. Several of my friends have the same difficulty. For some it is a matter of health, and for others it is their family's habit. I would like to ask whether the school could offer one meat-free dish on the menu each week. I am happy to share recipes that students have said they would enjoy. Thank you for taking the time to read this.\nSincerely,\nYuri Jang",
     "options": [
-      "호텔 객실 요금을 문의하려고",
-      "호텔 서비스에 대한 불만을 제기하려고",
-      "숙박 예약 날짜의 변경을 요청하려고",
-      "항공편 예약 취소를 요청하려고",
-      "호텔 직원 채용 정보를 문의하려고"
+      "급식실의 점심 시간이 짧다는 불만을 전하려고",
+      "학생들에게 건강한 식습관의 중요성을 알리기 위해 학교에서 여는 행사를 소개하려고",
+      "급식에 고기 없는 메뉴를 추가해 달라고 요청하려고",
+      "친구들의 음식 알레르기를 학교에 알리려고",
+      "급식 조리법을 책으로 만들자고 제안하려고"
     ],
     "answer": 2,
-    "translation": "윌슨 씨께. 시사이드 호텔 예약(확인 번호 4821)에 관해 씁니다. 저는 7월 10일부터 12일까지 2박으로 객실을 예약했습니다. 안타깝게도 항공편이 하루 지연되어 7월 11일에야 도착할 수 있습니다. 가능하다면 예약을 7월 11일~13일로 변경하고 싶습니다. 해당 날짜에 객실이 있는지 알려 주시겠습니까? 답장을 기다리겠습니다. 톰 베이커 드림.",
-    "why": "항공편 지연으로 숙박 예약 날짜를 변경해 달라고 요청하는 글입니다.",
+    "translation": "박 선생님께. 저는 그린필드 중학교 2학년이며 대개 급식실에서 점심을 먹습니다. 음식을 아주 좋아하지만 저는 고기를 먹지 않아서, 어떤 날은 밥과 과일 말고는 먹을 것이 거의 없습니다. 친구 몇 명도 같은 어려움이 있습니다. 건강 때문인 경우도 있고 가족의 식습관 때문인 경우도 있습니다. 학교가 매주 고기 없는 요리 하나를 메뉴에 넣을 수 있는지 여쭙고 싶습니다. 학생들이 좋아하겠다고 한 조리법도 기꺼이 드리겠습니다. 읽어 주셔서 감사합니다. 장유리 드림.",
+    "why": "'whether the school could offer one meat-free dish on the menu each week'에서 고기 없는 메뉴를 요청합니다.",
     "optionNotes": [
-      "요금 문의가 아닙니다.",
-      "불만 제기가 아닙니다.",
-      "정답. 예약 날짜 변경을 요청합니다.",
-      "항공편 취소가 아니라 지연입니다.",
-      "채용 문의가 아닙니다."
+      "시간 불만은 없습니다.",
+      "행사 소개가 아닙니다.",
+      "정답. 고기 없는 메뉴 추가를 요청합니다.",
+      "알레르기 이야기는 없습니다.",
+      "조리법은 제공하겠다는 말일 뿐 책 제안이 아닙니다."
     ],
-    "trap": "항공편 지연(delayed)은 변경의 이유일 뿐 목적이 아닙니다.",
-    "tip": "목적 문제는 'I would like to ~' 문장을 찾으세요."
+    "trap": "⑤는 'share recipes'를 책 만들기로 확대한 오답입니다.",
+    "tip": "'I would like to ask whether ~'가 요청 표현입니다."
   },
   {
     "id": "m2-16-19",
     "level": "m2",
     "set": "mock-16",
+    "rev": 2,
     "no": 19,
     "type": "mood",
-    "stem": "다음 글에 드러난 Min의 심경 변화로 가장 적절한 것은?",
-    "passage": "Min had spent the whole afternoon trying to fix his bike chain. His fingers were black with oil, and the chain kept slipping off. \"This is impossible!\" he shouted and almost threw the wrench. Then he remembered his grandfather's advice: \"Slow down and look carefully.\" He took a deep breath, found a bent link, and straightened it. The chain clicked into place. Min spun the pedal and smiled at the smooth sound.",
+    "stem": "다음 글에 드러난 'I'의 심경 변화로 가장 적절한 것은?",
+    "passage": "For the third year in a row, my painting did not make the town art exhibition. I read the short notice twice, folded it into a tiny square, and pushed my brushes to the back of the drawer. What was the point? A week later, a plain envelope arrived. One of the judges had written to say that my use of light was unusual and that the sky in the corner was the best part of the picture. She suggested trying a larger canvas. I took the brushes out again, laid out every color on the table, and began to sketch a sky that would fill the whole page.",
     "options": [
-      "frustrated → satisfied",
-      "bored → sleepy",
-      "nervous → ashamed",
-      "lonely → extremely excited",
-      "proud → deeply disappointed"
+      "discouraged → motivated",
+      "proud → disappointed",
+      "calm → frightened",
+      "excited → embarrassed and ashamed",
+      "curious → bored"
     ],
     "answer": 0,
-    "translation": "민은 오후 내내 자전거 체인을 고치려고 애썼다. 손가락은 기름으로 까맣게 되었고 체인은 계속 빠졌다. \"이건 불가능해!\" 그는 소리치며 렌치를 던질 뻔했다. 그때 할아버지의 조언이 떠올랐다. \"천천히 하고 자세히 보렴.\" 그는 숨을 깊이 쉬고 휘어진 고리를 찾아 폈다. 체인이 딸깍 제자리에 들어갔다. 민은 페달을 돌려 보고 부드러운 소리에 미소 지었다.",
-    "why": "체인이 계속 빠져 답답해하다가(frustrated), 고친 뒤 만족했습니다(satisfied).",
+    "translation": "3년 연속으로 내 그림은 읍 미술 전시에 뽑히지 못했다. 짧은 통지를 두 번 읽고 작은 네모로 접은 뒤 붓을 서랍 깊숙이 밀어 넣었다. 무슨 소용인가? 일주일 뒤 평범한 봉투가 왔다. 심사위원 한 분이 내 빛 사용이 남다르고 구석의 하늘이 그림에서 가장 좋은 부분이라고 썼다. 더 큰 캔버스를 시도해 보라고 했다. 나는 붓을 다시 꺼내 탁자에 모든 색을 늘어놓고 종이 전체를 채울 하늘을 스케치하기 시작했다.",
+    "why": "의욕을 잃었다가(discouraged) 격려를 받고 다시 그리기 시작합니다(motivated).",
     "optionNotes": [
-      "정답. 답답함에서 만족으로 변했습니다.",
-      "지루함에서 졸림이 아닙니다.",
-      "긴장에서 부끄러움이 아닙니다.",
-      "외로움에서 신남이 아닙니다.",
-      "자랑스러움에서 실망이 아닙니다."
+      "정답. 낙심에서 의욕으로 바뀝니다.",
+      "처음에 자랑스럽지 않았습니다.",
+      "겁먹은 상황이 아닙니다.",
+      "처음부터 신나지 않았습니다.",
+      "지루해지지 않았습니다."
     ],
-    "trap": "'shouted'만 보고 마지막까지 화가 난 상태로 판단하지 마세요.",
-    "tip": "전환점(Then he remembered ...)을 기준으로 앞뒤 감정을 비교하세요."
+    "trap": "②는 마지막이 아니라 처음 상태만 읽은 오답입니다.",
+    "tip": "붓을 넣는 행동과 꺼내는 행동을 비교하세요."
   },
   {
     "id": "m2-16-20",
     "level": "m2",
     "set": "mock-16",
+    "rev": 2,
     "no": 20,
     "type": "claim",
     "stem": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
-    "passage": "Many young people do not know how to manage money. They learn to use credit cards and online payments before they learn how to make a budget. As a result, some adults fall into debt in their twenties. Understanding savings, interest, and spending plans is as important as learning math or science. Therefore, schools should teach students how to manage money.",
+    "passage": "You have had a strange pain for two weeks, and at last you are sitting in the doctor's office. \"So, what brings you here today?\" the doctor asks. Suddenly your mind goes blank. You mention that your stomach has hurt, but you forget when it began, what made it worse, and the question you most wanted to ask. You remember all of it on the bus home. A few minutes of preparation could have prevented this. Before a visit, note when the problem started, what you have already tried, and what you want to know. Everyone should write these down before going to see a doctor.",
     "options": [
-      "학생은 받은 용돈을 한 푼도 쓰지 않고 모두 저축해야 한다.",
-      "신용카드 사용은 금지되어야 한다.",
-      "학교에서 돈을 관리하는 방법을 가르쳐야 한다.",
-      "수학과 과학 수업 시간을 늘려야 한다.",
-      "성인이 되어 스스로 돈을 벌기 전까지는 돈을 쓰지 말아야 한다."
+      "몸이 아플 때에는 괜찮아지기를 기다리며 참지 말고 바로 병원에 가야 한다.",
+      "의사는 환자의 말을 끝까지 들어야 한다.",
+      "병원에 가기 전에 증상과 궁금한 점을 미리 적어 두어야 한다.",
+      "약을 먹기 전에는 설명서를 꼼꼼히 읽어야 한다.",
+      "버스 안에서는 중요한 내용을 정리하지 말아야 한다."
     ],
     "answer": 2,
-    "translation": "많은 젊은이는 돈을 관리하는 방법을 모른다. 그들은 예산을 세우는 법을 배우기 전에 신용카드와 온라인 결제를 쓰는 법부터 배운다. 그 결과 일부 성인은 20대에 빚에 빠진다. 저축, 이자, 지출 계획을 이해하는 것은 수학이나 과학을 배우는 것만큼 중요하다. 그러므로 학교는 학생들에게 돈을 관리하는 방법을 가르쳐야 한다.",
-    "why": "마지막 문장 'schools should teach students how to manage money'가 필자의 주장입니다.",
+    "translation": "2주째 이상한 통증이 있어 마침내 진료실에 앉았다. \"오늘은 어디가 불편해서 오셨나요?\" 의사가 묻는다. 갑자기 머릿속이 하얘진다. 배가 아팠다고 말하지만 언제 시작했는지, 무엇이 악화시켰는지, 가장 묻고 싶던 질문을 잊는다. 집으로 가는 버스에서야 다 떠오른다. 몇 분의 준비로 막을 수 있었다. 방문 전에 문제가 언제 시작됐는지, 이미 무엇을 해 봤는지, 무엇을 알고 싶은지 메모하라. 모든 사람은 의사를 보러 가기 전에 이것들을 적어야 한다.",
+    "why": "마지막 문장 'Everyone should write these down before going to see a doctor.'가 주장입니다.",
     "optionNotes": [
-      "저축 의무는 나오지 않습니다.",
-      "사용 금지는 나오지 않습니다.",
-      "정답. 학교가 돈 관리를 가르쳐야 합니다.",
-      "수업 시간 증가는 나오지 않습니다.",
-      "돈을 쓰지 말라는 내용은 아닙니다."
+      "즉시 병원행을 주장하지 않습니다.",
+      "의사의 태도가 아니라 환자의 준비를 말합니다.",
+      "정답. 증상과 궁금한 점을 미리 적습니다.",
+      "약 설명서는 다루지 않습니다.",
+      "버스는 기억이 난 장소일 뿐입니다."
     ],
-    "trap": "'as important as math'를 수학 수업 확대 주장으로 오해하지 마세요.",
-    "tip": "주장 문제는 'Therefore, ~ should ...' 문장을 찾으세요."
+    "trap": "①은 병원 이야기라서 고른 오답입니다.",
+    "tip": "마지막의 'should' 문장을 확인하세요."
   },
   {
     "id": "m2-16-21",
     "level": "m2",
     "set": "mock-16",
+    "rev": 2,
     "no": 21,
     "type": "implied",
     "stem": "밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?",
-    "passage": "I wanted to buy the new smartphone, but it {u|costs an arm and a leg}. I looked at the price tag again. Then I decided to wait until the price goes down.",
+    "passage": "Our family is almost never all at home for dinner. My mother works late shifts at the hospital. My father often travels. My sister has rehearsals nearly every evening. So when all four of us happened to be free last Saturday, we cooked a big meal and ate at the table for three hours without looking at our phones. My grandmother, hearing about it on the telephone, laughed and said that such a thing happens only {u|once in a blue moon}. She added that we had better remember it, because we might wait a long while for the next one.",
     "options": [
-      "makes you lose your hands",
-      "is difficult to carry",
-      "is available only in some countries",
-      "breaks easily when dropped",
-      "is extremely expensive"
+      "only when the sky turns an unusual color",
+      "at exactly the same time every month",
+      "while people are eating dinner outside",
+      "whenever someone telephones the family",
+      "very rarely, hardly ever"
     ],
     "answer": 4,
-    "translation": "나는 새 스마트폰을 사고 싶었지만 값이 엄청나게 비싸다. 가격표를 다시 보았다. 그리고 가격이 내려갈 때까지 기다리기로 했다.",
-    "why": "가격표를 보고 기다리기로 했다고 했으므로 'costs an arm and a leg'는 매우 비싸다는 뜻입니다.",
+    "translation": "우리 가족이 모두 저녁에 집에 있는 일은 거의 없다. 어머니는 병원 야간 근무를 하고, 아버지는 자주 출장을 가며, 언니는 거의 매일 저녁 리허설이 있다. 그래서 지난 토요일 넷 다 우연히 시간이 났을 때 우리는 큰 식사를 만들고 휴대폰을 보지 않고 3시간 동안 식탁에 앉았다. 전화로 이 이야기를 들은 할머니는 웃으며 그런 일은 아주 드물게 일어난다고 했다. 다음 번까지 오래 기다릴 수 있으니 잘 기억해 두라고 덧붙였다.",
+    "why": "가족이 모두 모이는 일이 거의 없다고 했으므로 'once in a blue moon'은 아주 드물게라는 뜻입니다.",
     "optionNotes": [
-      "손을 잃는다는 문자 그대로의 뜻이 아닙니다.",
-      "휴대하기 어렵다는 뜻이 아닙니다.",
-      "일부 나라에서만 구한다는 뜻이 아닙니다.",
-      "잘 깨진다는 뜻이 아닙니다.",
-      "정답. 매우 비싸다는 뜻입니다."
+      "실제 달 색 이야기가 아닙니다.",
+      "매달 정확히 일어나는 일이 아닙니다.",
+      "야외 식사와 관계가 없습니다.",
+      "전화할 때마다라는 뜻이 아닙니다.",
+      "정답. 아주 드물게라는 뜻입니다."
     ],
-    "trap": "'arm', 'leg'를 문자 그대로 해석하지 마세요.",
-    "tip": "관용 표현은 뒤 문장(price tag, wait until the price goes down)에서 의미를 확인하세요."
+    "trap": "①은 'blue moon'을 문자 그대로 읽은 오답입니다.",
+    "tip": "'almost never', 'wait a long while'이 단서입니다."
   },
   {
     "id": "m2-16-22",
     "level": "m2",
     "set": "mock-16",
+    "rev": 2,
     "no": 22,
     "type": "gist",
     "stem": "다음 글의 요지로 가장 적절한 것은?",
-    "passage": "Many people believe that they should only share good news on social media. However, researchers found that people who openly share their struggles often receive more support. They also feel closer to others. This is because honesty makes others feel safe to open up as well. Of course, there is no need to share everything. But showing a bit of vulnerability can build deeper relationships than a perfect image.",
+    "passage": "\"Could I go ahead of you in the line?\" a person asks at a copy machine. Many people say no, or hesitate. Now the person says, \"Could I go ahead of you? My class starts in five minutes.\" The answer is far more often yes. The second request is no longer a bare demand; it explains why the favor matters. In a well-known study, people were more willing to give way when a reason was offered, even a simple one. This does not mean any excuse will work in every case. Still, when you ask for help, saying why you need it usually makes others more willing to lend it.",
     "options": [
-      "솔직하게 어려움을 드러내는 것이 사람들과의 관계를 더 깊게 만들 수 있다.",
-      "소셜 미디어에서는 좋은 소식만 올려야 한다.",
-      "모든 개인 정보를 공개하는 것이 좋다.",
-      "완벽한 이미지가 인간관계를 좋게 한다.",
-      "어려움은 혼자 해결해야 한다."
+      "부탁할 때 이유를 함께 말하면 상대가 더 기꺼이 도와줄 가능성이 높아진다.",
+      "줄을 서 있을 때에는 어떤 부탁도 하지 말아야 한다.",
+      "급한 일이 있으면 미리 준비해 두어야 한다.",
+      "변명을 자주 하면 신뢰를 잃게 된다.",
+      "복사기는 순서를 정해 사용해야 한다."
     ],
     "answer": 0,
-    "translation": "많은 사람은 소셜 미디어에 좋은 소식만 공유해야 한다고 믿는다. 그러나 연구자들은 자신의 어려움을 진솔하게 나누는 사람이 흔히 더 많은 지지를 받는다는 것을 발견했다. 그들은 다른 사람과 더 가깝게 느끼기도 한다. 이는 솔직함이 다른 사람들도 마음을 열어도 안전하다고 느끼게 하기 때문이다. 물론 모든 것을 공유할 필요는 없다. 하지만 약간의 취약함을 보이는 것은 완벽한 이미지보다 더 깊은 관계를 만들 수 있다.",
-    "why": "솔직하게 어려움을 나누는 것이 더 깊은 관계를 만든다는 것이 요지입니다.",
+    "translation": "\"제가 먼저 해도 될까요?\" 복사기 앞에서 누군가 묻는다. 많은 사람은 안 된다고 하거나 머뭇거린다. 이제 그 사람이 \"제가 먼저 해도 될까요? 수업이 5분 뒤에 시작해요.\"라고 말한다. 대답은 훨씬 자주 \"네\"이다. 두 번째 부탁은 이제 맨 요구가 아니라 왜 호의가 중요한지 설명한다. 잘 알려진 연구에서 사람들은 간단한 이유라도 제시되면 더 기꺼이 양보했다. 어떤 변명이든 모든 경우에 통한다는 뜻은 아니다. 그래도 도움을 청할 때 왜 필요한지 말하면 대개 남이 더 기꺼이 돕는다.",
+    "why": "마지막 문장 'saying why you need it usually makes others more willing to lend it'이 요지입니다.",
     "optionNotes": [
-      "정답. 솔직한 공개가 관계를 깊게 합니다.",
-      "첫 문장의 통념이며 글에서 반박됩니다.",
-      "모든 것을 공유할 필요는 없다고 합니다.",
-      "완벽한 이미지보다 솔직함이 낫다고 합니다.",
-      "글과 반대입니다."
+      "정답. 이유를 말하면 기꺼이 돕습니다.",
+      "부탁을 하지 말라는 내용은 없습니다.",
+      "준비의 중요성을 말하지 않습니다.",
+      "변명의 위험을 말하지 않습니다.",
+      "복사기 순서는 예시입니다."
     ],
-    "trap": "첫 문장의 통념(only good news)을 필자의 생각으로 착각하지 마세요.",
-    "tip": "However 뒤의 문장과 결론 문장이 요지를 담습니다."
+    "trap": "④는 'any excuse will work'를 잘못 읽은 오답입니다.",
+    "tip": "마지막 문장이 연구 결과를 일반화합니다."
   },
   {
     "id": "m2-16-23",
     "level": "m2",
     "set": "mock-16",
+    "rev": 2,
     "no": 23,
     "type": "topic",
     "stem": "다음 글의 주제로 가장 적절한 것은?",
-    "passage": "In many parts of the world, wetlands are being drained to create farmland and cities. However, wetlands play an important role in nature. They store large amounts of rainwater, which reduces the damage of floods. They also filter pollutants from the water and provide homes for countless species of birds, fish, and plants. Because of these functions, scientists call wetlands \"nature's kidneys.\"",
+    "passage": "A cactus in the desert may go many months without a drop of rain, yet it stays green. Its thick stem works like a water tank, swelling after rare storms and slowly shrinking in dry times. Instead of broad leaves, many cacti carry sharp spines, which lose almost no water and also keep thirsty animals away. A waxy coating on the skin seals moisture inside. Even their breathing is unusual: they open tiny openings mostly at night, when the air is cool and less water escapes. Each part of the plant is a way of holding on to what the desert so seldom provides.",
     "options": [
-      "how floods can be predicted with satellite images",
-      "why farmland needs more water in the dry season",
-      "which animals live only in cold wetlands",
-      "what kinds of pollutants come from big cities",
-      "the important roles that wetlands play in protecting nature and people"
+      "why deserts receive so little rain each year",
+      "animals that live among the rocks of the desert",
+      "how to grow a small cactus in a house",
+      "the history of people crossing dry lands",
+      "how a cactus is built to save water in the desert"
     ],
     "answer": 4,
-    "translation": "세계 많은 지역에서 습지는 농지와 도시를 만들기 위해 물이 빠지고 있다. 그러나 습지는 자연에서 중요한 역할을 한다. 습지는 많은 양의 빗물을 저장해 홍수 피해를 줄인다. 또한 물에서 오염 물질을 걸러 내고 수많은 새, 물고기, 식물의 서식지가 된다. 이런 기능 때문에 과학자들은 습지를 '자연의 신장'이라고 부른다.",
-    "why": "습지가 자연과 사람을 보호하는 여러 역할을 한다는 내용이므로 ⑤가 주제입니다.",
+    "translation": "사막의 선인장은 몇 달 동안 비 한 방울 없이 지낼 수 있는데도 푸르다. 굵은 줄기는 물탱크처럼 드문 폭우 뒤에 부풀고 건조한 때에 천천히 줄어든다. 넓은 잎 대신 많은 선인장은 날카로운 가시를 지녀 물을 거의 잃지 않고 목마른 동물도 쫓는다. 껍질의 밀랍 코팅이 수분을 가둔다. 숨 쉬는 방식도 남다르다. 공기가 시원해 물이 덜 날아가는 밤에 주로 작은 구멍을 연다. 식물의 각 부분이 사막이 좀처럼 주지 않는 것을 붙드는 방법이다.",
+    "why": "선인장이 물을 아끼는 구조를 설명합니다.",
     "optionNotes": [
-      "홍수 예측은 나오지 않습니다.",
-      "농지의 물 필요는 나오지 않습니다.",
-      "추운 습지의 동물은 나오지 않습니다.",
-      "오염 물질의 종류는 나오지 않습니다.",
-      "정답. 습지의 중요한 역할입니다."
+      "비가 적은 이유는 다루지 않습니다.",
+      "동물은 가시의 효과로만 언급됩니다.",
+      "실내 재배법이 아닙니다.",
+      "사람의 이동 역사는 없습니다.",
+      "정답. 물을 아끼는 선인장의 구조입니다."
     ],
-    "trap": "'floods'만 보고 ①을 고르지 마세요. 홍수는 습지 역할 중 하나입니다.",
-    "tip": "주제는 글 전체의 공통 내용(습지의 역할)을 포괄하는 보기를 고르세요."
+    "trap": "②는 'animals'를 주제로 삼은 오답입니다.",
+    "tip": "'Each part ~' 문장이 앞 설명을 묶습니다."
   },
   {
     "id": "m2-16-24",
     "level": "m2",
     "set": "mock-16",
+    "rev": 2,
     "no": 24,
     "type": "title",
     "stem": "다음 글의 제목으로 가장 적절한 것은?",
-    "passage": "In a small town in Italy, people who walk to work receive a free cup of coffee. The idea began when the mayor noticed that morning traffic was making the air dirty and the streets noisy. Local cafés joined the project. Walkers only have to show an app that counts their steps. After six months, car use in the town center dropped by fifteen percent. Café owners reported more customers.",
+    "passage": "Before the rubber eraser, people who made a pencil mistake often reached for a piece of soft bread. It lifted the marks fairly well, but it crumbled and soon grew moldy. In the 1770s, a few people noticed that natural rubber could remove pencil lines, and small cubes of it began to be sold. Early rubber had its own troubles: it turned sticky in summer and hard in winter, and it smelled unpleasant as it aged. A later process of heating rubber with sulfur made it stable. Only then did the little eraser become the dependable companion we find at the end of many pencils today.",
     "options": [
-      "Why Coffee Prices Are Rising Around the World Every Year",
-      "A Brief History of Italian Cafés in Rome, Milan, and Beyond",
-      "How to Make the Perfect Cup of Espresso at Home",
-      "The Dangers of Drinking Too Much Coffee",
-      "Walk to Work, Get a Free Coffee"
+      "Why Bread Was Once Too Expensive to Eat",
+      "The Dangers of Using Sulfur in a Classroom",
+      "How Rubber Trees Are Grown in Warm Countries",
+      "A Complete Guide to Drawing Without Mistakes",
+      "From Bread to Rubber: A Better Way to Erase"
     ],
     "answer": 4,
-    "translation": "이탈리아의 한 작은 마을에서는 걸어서 출근하는 사람에게 무료 커피 한 잔을 준다. 이 아이디어는 시장이 아침 교통 체증이 공기를 더럽히고 거리를 시끄럽게 한다는 것을 알아차리면서 시작되었다. 지역 카페들이 프로젝트에 동참했다. 걷는 사람은 걸음 수를 세는 앱만 보여 주면 된다. 6개월 뒤 마을 중심부의 자동차 이용은 15퍼센트 줄었다. 카페 주인들은 손님이 늘었다고 전했다.",
-    "why": "걸어서 출근하면 무료 커피를 주는 프로젝트를 소개하는 글이므로 ⑤가 제목입니다.",
+    "translation": "고무 지우개가 나오기 전에 연필 실수를 한 사람은 흔히 부드러운 빵 조각을 집었다. 자국을 꽤 잘 떼어 냈지만 부스러지고 곧 곰팡이가 피었다. 1770년대에 몇몇 사람이 천연고무가 연필 선을 지울 수 있음을 알아챘고 작은 고무 덩이가 팔리기 시작했다. 초기 고무는 나름의 문제가 있었다. 여름에 끈적해지고 겨울에 딱딱해졌으며 오래되면 불쾌한 냄새가 났다. 훗날 고무를 황과 함께 가열하는 과정이 안정시켰다. 그제야 작은 지우개는 오늘날 많은 연필 끝에서 보는 믿음직한 친구가 되었다.",
+    "why": "빵에서 고무로 이어지는 지우개의 발전을 다루므로 ⑤가 알맞습니다.",
     "optionNotes": [
-      "커피 가격 상승은 나오지 않습니다.",
-      "카페의 역사는 나오지 않습니다.",
-      "에스프레소 만드는 법은 나오지 않습니다.",
-      "커피의 위험은 나오지 않습니다.",
-      "정답. 걸어서 출근하면 무료 커피를 줍니다."
+      "빵 값 이야기가 아닙니다.",
+      "황의 위험은 다루지 않습니다.",
+      "고무나무 재배는 없습니다.",
+      "그리기 지침이 아닙니다.",
+      "정답. 빵에서 고무로, 더 나은 지우개입니다."
     ],
-    "trap": "'coffee'가 나온다고 ①~④를 고르지 마세요.",
-    "tip": "제목은 글의 핵심 아이디어(walk → free coffee)를 담으세요."
+    "trap": "③은 'natural rubber'만 보고 고른 오답입니다.",
+    "tip": "처음과 마지막의 지우개 재료를 연결하세요."
   },
   {
     "id": "m2-16-25",
     "level": "m2",
     "set": "mock-16",
+    "rev": 2,
     "no": 25,
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
+    "passage": "The graph shows the number of students who joined five after-school classes in 2022 and 2023. ① Soccer had the most students in both years. ② Cooking and chess increased by the same number of students. ③ Robotics was the only class with fewer students in 2023 than in 2022. ④ The number of students in art did not change. ⑤ The number of students in chess rose by fifty percent.",
     "chart": {
-      "title": "Time Spent Online by Teenagers (hours/day)",
-      "unit": "hours",
+      "title": "Students in After-school Classes",
+      "unit": "students",
       "labels": [
-        "Study",
-        "Video",
-        "Games",
-        "SNS",
-        "Shopping"
+        "Soccer",
+        "Robotics",
+        "Cooking",
+        "Art",
+        "Chess"
       ],
       "series": [
         {
-          "name": "Hours",
+          "name": "2022",
           "values": [
-            2,
-            3.5,
-            2.5,
-            3,
-            0.5
+            50,
+            40,
+            30,
+            25,
+            20
+          ]
+        },
+        {
+          "name": "2023",
+          "values": [
+            55,
+            38,
+            45,
+            25,
+            30
           ]
         }
       ]
     },
-    "passage": "The graph shows how many hours teenagers spend online each day. ① Teenagers spend the most time watching videos. ② SNS takes one hour longer than Games. ③ Shopping takes the least time. ④ Study and Games together take 4.5 hours. ⑤ Video takes 1.5 hours longer than Study.",
     "options": [
       "①",
       "②",
@@ -234,100 +252,103 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "그래프는 십 대가 하루에 온라인에서 보내는 시간을 보여 준다. ① 십 대는 영상 시청에 가장 많은 시간을 쓴다. ② SNS는 게임보다 한 시간 더 길다. ③ 쇼핑이 가장 적은 시간을 차지한다. ④ 공부와 게임을 합하면 4.5시간이다. ⑤ 영상은 공부보다 1.5시간 더 길다.",
-    "why": "SNS는 3시간, 게임은 2.5시간이므로 한 시간 더 길다는 ②는 일치하지 않습니다(0.5시간 차이).",
+    "translation": "이 도표는 2022년과 2023년에 다섯 방과 후 수업에 참여한 학생 수를 보여 준다. ① 축구는 두 해 모두 학생이 가장 많았다. ② 요리와 체스는 같은 수만큼 늘었다. ③ 로봇은 2023년이 2022년보다 적은 유일한 수업이었다. ④ 미술 학생 수는 변하지 않았다. ⑤ 체스 학생 수는 50% 늘었다.",
+    "why": "요리는 15명, 체스는 10명 늘었으므로 같은 수만큼 늘었다는 ②는 일치하지 않습니다.",
     "optionNotes": [
-      "영상 3.5시간이 가장 깁니다.",
-      "정답(불일치). SNS는 게임보다 0.5시간 깁니다.",
-      "쇼핑 0.5시간이 가장 짧습니다.",
-      "2 + 2.5 = 4.5시간입니다.",
-      "3.5 - 2 = 1.5시간입니다."
+      "50, 55로 가장 많습니다.",
+      "정답(불일치). 요리 +15, 체스 +10입니다.",
+      "로봇만 40에서 38로 줄었습니다.",
+      "25로 같습니다.",
+      "20에서 30은 50% 증가입니다."
     ],
-    "trap": "소수(2.5, 3)의 차이를 1로 착각하기 쉽습니다.",
-    "tip": "차이를 묻는 보기는 두 값을 직접 빼서 확인하세요."
+    "trap": "증가량과 증가율을 혼동하지 마세요.",
+    "tip": "두 해의 차이를 직접 구해 비교하세요."
   },
   {
     "id": "m2-16-26",
     "level": "m2",
     "set": "mock-16",
+    "rev": 2,
     "no": 26,
     "type": "match",
-    "stem": "Kenji Aoki에 관한 다음 글의 내용과 일치하는 것은?",
-    "passage": "Kenji Aoki is a Japanese chef who runs a small restaurant in Lima, Peru. He first went to Peru as an exchange student at the age of nineteen. Fascinated by local ingredients, he decided to stay and study cooking there. Today his restaurant is known for mixing Japanese techniques with Peruvian flavors. He says that food is a language that can connect people.",
+    "stem": "Grace Mwangi에 관한 다음 글의 내용과 일치하는 것은?",
+    "passage": "Grace Mwangi grew up in a village where electricity reached only a few houses. She did her homework by the light of a smoky lamp, and her eyes often stung. At university she studied electrical engineering, and during a holiday she built a small solar lantern from parts taken from broken devices. Her aunt used it for a whole month and asked for two more. Grace now runs a workshop where she trains young women to assemble and repair the lamps. Each lamp has a plastic body that can be opened with ordinary tools. She sells them at a low price so that families can pay in small amounts over several months.",
     "options": [
-      "열아홉 살에 일본에서 요리 학교를 졸업하고 곧바로 페루로 떠났다.",
-      "교환 학생으로 페루에 간 것을 계기로 그곳에서 요리를 공부했다.",
-      "식당을 일본 도쿄의 번화가에서 운영하며 현지 재료를 활용한다.",
-      "일본의 전통 방식으로만 요리하며 현지 재료는 쓰지 않는다.",
-      "음식은 사람들을 이어 주는 언어가 아니라고 생각한다."
+      "어린 시절 마을의 모든 집에 전기가 들어왔다.",
+      "고장 난 기기의 부품으로 작은 태양광 등을 만들었다.",
+      "이모는 그레이스가 만들어 준 등을 단 하루만 써 보고 바로 돌려주었다.",
+      "등은 특별한 도구로만 열 수 있게 만들었다.",
+      "등값은 한 번에 모두 내야만 한다."
     ],
     "answer": 1,
-    "translation": "아오키 겐지는 페루의 리마에서 작은 식당을 운영하는 일본인 요리사이다. 그는 열아홉 살에 교환 학생으로 처음 페루에 갔다. 현지 재료에 매료된 그는 그곳에 남아 요리를 공부하기로 했다. 오늘날 그의 식당은 일본의 기술과 페루의 맛을 섞는 것으로 알려져 있다. 그는 음식이 사람들을 이어 주는 언어라고 말한다.",
-    "why": "교환 학생으로 페루에 갔다가 남아 요리를 공부했다는 내용과 일치합니다.",
+    "translation": "그레이스 므왕기는 전기가 몇몇 집에만 닿는 마을에서 자랐다. 연기 나는 등불 아래에서 숙제를 해 눈이 자주 따가웠다. 대학에서 전기공학을 공부했고, 방학에 고장 난 기기에서 떼어 낸 부품으로 작은 태양광 손전등을 만들었다. 이모가 한 달 내내 쓰고는 두 개를 더 부탁했다. 그레이스는 지금 젊은 여성에게 등을 조립하고 고치는 법을 가르치는 작업장을 운영한다. 등의 플라스틱 몸체는 흔한 도구로 열 수 있다. 가족이 몇 달에 걸쳐 나눠 낼 수 있게 싼값에 판다.",
+    "why": "'she built a small solar lantern from parts taken from broken devices'에서 ②가 일치합니다.",
     "optionNotes": [
-      "열아홉 살에 교환 학생으로 페루에 갔습니다.",
-      "정답. 교환 학생으로 페루에 가서 요리를 공부했습니다.",
-      "페루 리마에서 운영합니다.",
-      "일본 기술과 페루의 맛을 섞습니다.",
-      "음식이 언어라고 말합니다."
+      "몇몇 집에만 들어왔습니다.",
+      "정답. 고장 난 기기의 부품을 썼습니다.",
+      "한 달 내내 썼습니다.",
+      "흔한 도구로 엽니다.",
+      "몇 달에 나눠 낼 수 있습니다."
     ],
-    "trap": "나이(nineteen)와 계기(exchange student)를 다른 사건과 연결하지 마세요.",
-    "tip": "일치 문제는 장소·나이·계기를 하나씩 대조하세요."
+    "trap": "①은 'only a few houses'를 '모든 집'으로 바꾼 오답입니다.",
+    "tip": "'only', 'all'의 차이를 확인하세요."
   },
   {
     "id": "m2-16-27",
     "level": "m2",
     "set": "mock-16",
+    "rev": 2,
     "no": 27,
     "type": "notice",
-    "stem": "Neighborhood Flea Market에 관한 다음 안내문의 내용과 일치하는 것은?",
-    "passage": "Neighborhood Flea Market\nBring your used items and find great bargains!\nDate: Sunday, September 15\nTime: 10:00 a.m. – 4:00 p.m.\nPlace: Maple Park\nSellers: Register by September 10 (table fee: $5)\nItems: Used clothes, books, toys, and small furniture\nNot allowed: Food and live animals\nNote: Unsold items must be taken home.",
+    "stem": "Friday Board Game Evening에 관한 다음 안내문의 내용과 일치하는 것은?",
+    "passage": "Friday Board Game Evening\nBring a friend or make a new one over a game!\nWhen: Every other Friday, 6:00 p.m. – 8:30 p.m.\nWhere: Town Library, ground floor\nWho: Ages 10 and up\nCost: Free; snacks can be bought for a small fee.\nGames: The library has thirty games. You may also bring your own.\nRules: Please put all pieces back in the box before leaving.\nNote: No registration is needed, but only forty people can enter.",
     "options": [
-      "행사는 토요일에 열린다.",
-      "새 제품만 판매할 수 있다.",
-      "참가 신청은 9월 15일까지이다.",
-      "판매하지 못한 물건은 행사장에 두고 가도 된다.",
-      "살아 있는 동물은 판매할 수 없다."
+      "매주 금요일마다 열린다.",
+      "간식은 무료로 제공된다.",
+      "10세 미만의 어린이도 참가할 수 있다.",
+      "참가자는 도서관에 준비되어 있는 서른 가지 게임만 사용할 수 있다.",
+      "신청 없이 올 수 있지만 마흔 명까지만 들어갈 수 있다."
     ],
     "answer": 4,
-    "translation": "동네 벼룩시장. 중고 물건을 가져와 좋은 물건을 싸게 구하세요! 날짜: 9월 15일 일요일. 시간: 오전 10시~오후 4시. 장소: 메이플 공원. 판매자: 9월 10일까지 등록(탁자 사용료 5달러). 품목: 중고 옷, 책, 장난감, 작은 가구. 금지: 음식과 살아 있는 동물. 유의: 팔리지 않은 물건은 집으로 가져가야 합니다.",
-    "why": "'Not allowed: Food and live animals'와 일치합니다.",
+    "translation": "금요일 보드게임 저녁. 친구를 데려오거나 게임으로 새 친구를 사귀세요! 때: 격주 금요일 오후 6시 – 8시 30분. 장소: 읍 도서관 1층. 대상: 10세 이상. 비용: 무료(간식은 소액에 구입). 게임: 도서관에 30종, 자기 것도 가져올 수 있음. 규칙: 나가기 전에 모든 조각을 상자에 넣어 주세요. 유의 사항: 신청은 필요 없지만 40명까지만 입장.",
+    "why": "'No registration is needed, but only forty people can enter.'에서 ⑤가 일치합니다.",
     "optionNotes": [
-      "일요일에 열립니다.",
-      "중고 물건을 판매합니다.",
-      "판매자 등록은 9월 10일까지입니다.",
-      "팔리지 않은 물건은 가져가야 합니다.",
-      "정답. 살아 있는 동물은 판매할 수 없습니다."
+      "격주입니다.",
+      "간식은 돈을 냅니다.",
+      "10세 이상입니다.",
+      "자기 게임도 가져올 수 있습니다.",
+      "정답. 신청 없이, 40명까지입니다."
     ],
-    "trap": "등록 마감(September 10)과 행사일(September 15)을 혼동하지 마세요.",
-    "tip": "안내문은 항목(Date, Sellers, Items, Not allowed, Note)별로 대조하세요."
+    "trap": "①은 'every other'를 '매주'로 읽은 오답입니다.",
+    "tip": "'every other'는 격주라는 뜻입니다."
   },
   {
     "id": "m2-16-28",
     "level": "m2",
     "set": "mock-16",
+    "rev": 2,
     "no": 28,
     "type": "notice",
-    "stem": "Pottery Class에 관한 다음 안내문의 내용과 일치하는 것은?",
-    "passage": "Pottery Class for Adults\nTerm: Five weeks (every Thursday, 6:30 p.m. – 8:30 p.m.)\nStarts: October 3\nPlace: Hanbit Community Center, Room B\nFee: $75 (clay and tools included)\nLimit: 10 students\nPlease note: Wear clothes that can get dirty. Aprons are available.\nCancel: Full refund until September 26",
+    "stem": "Old Town History Walk에 관한 다음 안내문의 내용과 일치하는 것은?",
+    "passage": "Old Town History Walk\nHear stories hidden in familiar streets.\nDate: Every Sunday in October\nTime: 10:00 a.m. (about two hours)\nMeeting point: The clock tower in the central square\nGuide: A retired history teacher\nFee: 2,000 won; children under 12 join free.\nBooking: Reserve by phone at least two days before.\nWhat to bring: Comfortable shoes and a bottle of water\nNote: The walk is canceled if there is heavy rain.",
     "options": [
-      "수업은 주말 아침에 열린다.",
-      "재료비는 별도로 내야 한다.",
-      "수강 인원은 10명으로 제한된다.",
-      "앞치마는 직접 가져와야 한다.",
-      "9월 30일에 취소해도 전액 환불받을 수 있다."
+      "10월의 매주 토요일에 진행된다.",
+      "산책에 참여하는 사람들은 중앙 광장이 아닌 시청 정문 앞에서 모인다.",
+      "12세 미만 어린이는 무료로 참가한다.",
+      "당일 현장에서 접수한다.",
+      "비가 조금만 와도 취소된다."
     ],
     "answer": 2,
-    "translation": "성인 도예 수업. 기간: 5주(매주 목요일 오후 6시 30분~8시 30분). 시작: 10월 3일. 장소: 한빛 주민센터 B실. 수강료: 75달러(점토와 도구 포함). 인원: 10명 제한. 유의: 더러워져도 되는 옷을 입으세요. 앞치마는 대여할 수 있습니다. 취소: 9월 26일까지 전액 환불.",
-    "why": "'Limit: 10 students'와 일치합니다.",
+    "translation": "옛 시가지 역사 산책. 낯익은 거리에 숨은 이야기를 들어 보세요. 날짜: 10월의 매주 일요일. 시간: 오전 10시(약 2시간). 모임: 중앙 광장의 시계탑. 해설: 퇴직한 역사 교사. 참가비: 2,000원, 12세 미만 무료. 예약: 적어도 이틀 전 전화. 준비물: 편한 신발과 물 한 병. 유의 사항: 큰비가 오면 취소.",
+    "why": "'children under 12 join free'에서 ③이 일치합니다.",
     "optionNotes": [
-      "목요일 저녁에 열립니다.",
-      "점토와 도구가 포함됩니다.",
-      "정답. 인원은 10명으로 제한됩니다.",
-      "앞치마는 준비되어 있습니다.",
-      "9월 26일까지만 전액 환불됩니다."
+      "일요일입니다.",
+      "중앙 광장의 시계탑입니다.",
+      "정답. 12세 미만은 무료입니다.",
+      "이틀 전에 전화로 예약합니다.",
+      "큰비일 때만 취소됩니다."
     ],
-    "trap": "환불 기한(September 26)을 놓치면 ⑤를 고르기 쉽습니다.",
-    "tip": "세부 조건(요일, 금액, 인원, 환불 기한)을 하나씩 대조하세요."
+    "trap": "⑤는 'heavy rain'을 놓친 오답입니다.",
+    "tip": "취소 조건의 정도를 확인하세요."
   }
 ]
