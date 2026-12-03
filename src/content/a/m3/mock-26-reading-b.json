@@ -239,7 +239,7 @@
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "A pearl, which looks so smooth and bright in a shop window, begins its life as an oyster's way of dealing with a trouble that it cannot remove.\n(A) The oyster cannot push the intruder out, so the cells surrounding it start to cover it with the same hard material that lines the inside of the shell.\n(B) Now and then a tiny parasite or a fragment of something works its way into the soft body, carrying with it some cells that produce shell.\n(C) Layer after thin layer of this material is added. The work goes on for many months and even years. Light is reflected at many depths in these layers. This gives a fine pearl its soft glow.",
+    "passage": "Inside many limestone caves, long points of stone hang from the ceiling like icicles, while others rise from the floor beneath them.\n(A) When a drop carrying this dissolved rock reaches the ceiling of a cave, the gas escapes into the cave air. The water can then no longer hold all the mineral, and a tiny ring of stone is left behind.\n(B) Their story begins at the surface. Rainwater picks up a little carbon dioxide from the air and soil and becomes a weak acid, which can slowly dissolve limestone as it seeps downward.\n(C) Ring after ring builds a hanging point, while drops that fall to the floor leave more mineral there and form a rising one. Growth is usually so slow that a few centimeters may take centuries.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -248,17 +248,17 @@
       "(C)-(B)-(A)"
     ],
     "answer": 1,
-    "translation": "가게 진열창에서 그토록 매끄럽고 빛나는 진주는 굴이 없앨 수 없는 골칫거리를 다루는 방식에서 시작한다. (A) 굴은 침입자를 밀어낼 수 없어, 둘레 세포가 껍데기 안쪽을 덮는 것과 같은 단단한 물질로 감싸기 시작한다. (B) 때때로 작은 기생충이나 무언가의 조각이 껍데기를 만드는 세포를 데리고 부드러운 몸 안으로 파고든다. (C) 몇 달, 몇 해에 걸쳐 얇은 층이 겹겹이 더해진다. 이 일은 몇 달, 몇 해 이어진다. 층의 여러 깊이에서 빛이 반사되어 좋은 진주에 부드러운 광택을 준다.",
-    "why": "(B) 침입, (A) 감싸기 시작, (C) 층의 누적 순서입니다.",
+    "translation": "많은 석회암 동굴 안에는 긴 돌 끝이 고드름처럼 천장에 매달려 있고, 다른 것들은 그 아래 바닥에서 솟아 있다. (A) 이렇게 녹은 암석을 머금은 물방울이 동굴 천장에 닿으면, 기체가 동굴 공기로 빠져나간다. 그러면 물은 더 이상 광물을 모두 머금지 못하고, 아주 작은 돌 고리를 남긴다. (B) 그 이야기는 지표에서 시작된다. 빗물은 공기와 흙에서 이산화탄소를 조금 흡수해 약한 산이 되고, 아래로 스며들면서 석회암을 천천히 녹일 수 있다. (C) 고리가 쌓이고 쌓여 매달린 뾰족한 돌이 되고, 바닥에 떨어진 물방울은 거기에 광물을 더 남겨 솟아오른 것을 만든다. 성장은 대개 매우 느려 몇 센티미터에 수백 년이 걸릴 수 있다.",
+    "why": "동굴의 돌기둥을 소개하고, 빗물이 석회암을 녹이는 과정, 천장에서 광물이 남는 과정, 고리가 쌓여 돌기가 자라는 결과가 이어집니다. 따라서 (B) → (A) → (C) 순서입니다.",
     "optionNotes": [
-      "(A)의 'the intruder'는 (B) 뒤입니다.",
-      "정답. 침입(B) → 감쌈(A) → 누적(C).",
-      "(B) 다음 (C)는 층이 시작되기 전에 더해집니다.",
-      "(C)가 먼저면 'Layer after layer'의 대상이 없습니다.",
-      "(C)-(B)-(A)도 첫 연결이 안 됩니다."
+      "(A)의 'this dissolved rock'는 (B)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다.",
+      "정답. (B) → (A) → (C) 순서입니다. 동굴의 돌기둥을 소개하고, 빗물이 석회암을 녹이는 과정, 천장에서 광물이 남는 과정, 고리가 쌓여 돌기가 자라는 결과가 이어집니다.",
+      "(C)의 'Ring after ring'는 (A)의 내용을 받으므로 (B) 바로 뒤에 올 수 없습니다. 그 자리에는 (A)가 와야 합니다.",
+      "(C)의 'Ring after ring'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다.",
+      "(C)의 'Ring after ring'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다."
     ],
-    "trap": "(A)의 'the intruder'는 (B)의 기생충·조각입니다.",
-    "tip": "'works its way in → the intruder → Layer after layer'를 따라가세요."
+    "trap": "this dissolved rock은 암석이 녹는 설명 뒤에 와야 합니다.",
+    "tip": "Ring after ring은 '고리'가 먼저 언급되어야 합니다."
   },
   {
     "id": "m3-26-38",

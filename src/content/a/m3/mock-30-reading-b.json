@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Wetlands were long regarded as {1|valuable} ground, too soft to build on and too wet to plow. Across many countries they were drained and filled. Only later did their work become obvious. A marsh beside a river behaves somewhat like a sponge. When heavy rain falls, it takes in water and releases it {2|slowly}, so that the flood reaching the town downstream is lower. Its plants trap soil and some pollutants before they travel further. In dry months the stored water {3|seeps} back into the stream. Where marshes have been paved over, rain runs off at once, and the walls built to hold back floods must be {4|raised} again and again. Some cities are now paying to {5|restore} what they once paid to remove.",
+    "passage": "Farmers in cold regions often welcome a thick cover of snow, which may sound surprising. Snow is certainly cold, but it is also full of trapped air, and air is a very {1|good} carrier of heat. A deep layer therefore acts like a blanket laid over the field. The ground below keeps much of the warmth that it {2|stored} during the summer, even when the air above is bitterly cold. Winter crops and the roots of fruit trees are {3|protected} in this way. Many small animals take advantage of it too, digging tunnels where they can {4|move} about and search for food. A winter with little snow can therefore be more {5|harmful} to them than a snowy one.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "습지는 오랫동안 짓기엔 너무 무르고 갈기엔 너무 젖은 귀한(→쓸모없는) 땅으로 여겨졌다. 많은 나라에서 물을 빼고 메웠다. 그 일이 분명해진 것은 나중이었다. 강가의 늪은 스펀지처럼 행동한다. 큰비가 오면 물을 머금었다가 천천히 내놓아, 하류 마을에 닿는 홍수가 낮아진다. 식물은 흙과 일부 오염 물질을 더 멀리 가기 전에 붙잡는다. 가문 달에는 저장한 물이 개울로 다시 스며든다. 늪을 포장한 곳에서는 비가 곧장 흘러, 홍수를 막는 벽을 거듭 높여야 한다. 일부 도시는 한때 돈 들여 없앤 것을 이제 돈 들여 되살린다.",
-    "why": "짓지도 갈지도 못해 메웠으므로 ① valuable은 worthless 같은 말이어야 합니다.",
+    "translation": "추운 지방의 농부들은 두껍게 쌓인 눈을 흔히 반기는데, 이는 놀랍게 들릴 수 있다. 눈은 분명 차갑지만 갇힌 공기로 가득하기도 하며, 공기는 열을 아주 못 전달한다. 그래서 두꺼운 눈층은 밭 위에 덮은 담요처럼 작용한다. 위의 공기가 매섭게 추워도 아래의 땅은 여름 동안 저장한 온기의 상당 부분을 지킨다. 겨울 작물과 과실나무 뿌리는 이렇게 보호받는다. 많은 작은 동물도 이를 이용해, 돌아다니며 먹이를 찾을 수 있는 굴을 판다. 따라서 눈이 거의 없는 겨울이 눈 많은 겨울보다 그들에게 더 해로울 수 있다.",
+    "why": "담요처럼 작용하려면 공기가 열을 '잘 전달하지 못해야' 하므로 good은 poor가 되어야 합니다.",
     "optionNotes": [
-      "정답(부적절). worthless 같은 말이어야 합니다.",
-      "천천히 내놓는다는 slowly가 적절합니다.",
-      "스며든다는 seeps가 적절합니다.",
-      "벽을 높인다는 raised가 적절합니다.",
-      "되살린다는 restore가 적절합니다."
+      "정답(부적절). 보온 효과가 있으려면 공기는 열의 poor carrier여야 합니다.",
+      "여름에 '저장한' 온기라는 흐름입니다.",
+      "뿌리가 '보호받습니다'.",
+      "굴속에서 '움직이며' 먹이를 찾는다는 설명이 자연스럽습니다.",
+      "눈이 없는 겨울이 더 '해롭습니다'."
     ],
-    "trap": "⑤는 'paid to remove'와 대조되어 맞습니다.",
-    "tip": "'were drained and filled'의 이유를 생각하세요."
+    "trap": "good carrier라는 익숙한 어구에 속기 쉽습니다.",
+    "tip": "acts like a blanket이라는 결론에서 거꾸로 원인을 따져 봅니다."
   },
   {
     "id": "m3-30-31",
