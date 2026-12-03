@@ -7,7 +7,7 @@
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "Many people who live in big cities {1|suffers} from stress, because of noise, crowded streets, and long working hours. A recent study found that spending twenty minutes in a park {2|can lower} stress levels even in people who do not exercise. Researchers asked volunteers {3|to walk} through a park or a busy street, and those who walked in the park {4|reported} feeling much calmer. Their blood pressure was also lower when the walk ended. Some doctors now advise patients to spend time among trees as a kind of medicine. This suggests that cities should {5|provide} more green spaces, such as small parks and tree-lined streets, so that every resident can enjoy them.",
+    "passage": "A community kitchen, where neighbors cook together once a week, {1|offer} more than a cheap meal. The people who gather there bring what they have, and the menu is decided only after the bags are opened. Older members often show younger ones how {2|to use} parts of a vegetable that would otherwise be thrown away. Someone {3|living} alone, who might eat the same simple food every night, leaves with several portions and a few new names to remember. The organizers say that the cooking matters less than the talk {4|that} goes on around the cutting boards. Problems with a landlord or a school form are mentioned there, and often someone knows {5|what} to do.",
     "options": [
       "①",
       "②",
@@ -16,17 +16,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "대도시에 사는 많은 사람은 소음, 붐비는 거리, 긴 근무 시간 때문에 스트레스로 고통받는다. 최근 연구에 따르면 공원에서 20분을 보내는 것은 운동하지 않는 사람에게서도 스트레스 수준을 낮출 수 있다. 연구자들은 자원자들에게 공원이나 번잡한 거리를 걷게 했고, 공원을 걸은 사람들은 훨씬 더 차분해졌다고 보고했다. 걷기가 끝났을 때 그들의 혈압도 더 낮았다. 일부 의사들은 이제 환자에게 일종의 약처럼 나무 사이에서 시간을 보내라고 권한다. 이는 도시가 모든 주민이 즐길 수 있도록 작은 공원이나 가로수길 같은 녹지 공간을 더 많이 제공해야 함을 시사한다.",
-    "why": "주어는 복수인 'Many people'이므로 동사는 suffers가 아니라 suffer여야 합니다. 관계절 who live in big cities가 길어도 주어는 people입니다.",
+    "translation": "이웃들이 일주일에 한 번 함께 요리하는 마을 부엌은 값싼 식사 이상의 것을 준다. 그곳에 모이는 사람들은 가진 것을 가져오고, 메뉴는 봉지를 연 뒤에야 정해진다. 나이 든 회원은 흔히 젊은 회원에게, 그러지 않으면 버려질 채소 부분을 쓰는 법을 보여 준다. 매일 밤 같은 간단한 음식을 먹었을 혼자 사는 사람은 몇 끼 분량과 기억할 새 이름 몇 개를 얻어 간다. 주최자들은 요리보다 도마 주위에서 오가는 이야기가 더 중요하다고 말한다. 집주인과의 문제나 학교 서류 이야기가 거기서 나오고, 흔히 누군가는 어떻게 해야 할지 안다.",
+    "why": "주어는 A community kitchen이고 where절은 삽입이므로 동사는 단수 offers입니다.",
     "optionNotes": [
-      "정답(틀린 것). 주어 Many people(복수)에 맞게 suffer여야 합니다.",
-      "조동사 can 뒤에 동사원형 lower가 맞습니다.",
-      "'ask + 목적어 + to부정사' 구조로 to walk가 맞습니다.",
-      "주어 those(복수)에 맞는 과거형 reported가 맞습니다.",
-      "조동사 should 뒤에 동사원형 provide가 맞습니다."
+      "정답(틀림). 주어가 단수 kitchen이므로 offers가 맞습니다.",
+      "how 뒤의 to부정사는 '~하는 법'으로 올바릅니다.",
+      "Someone을 꾸미는 능동의 현재분사입니다.",
+      "the talk을 선행사로 하는 주격 관계대명사입니다.",
+      "knows의 목적어인 의문사+to부정사입니다."
     ],
-    "trap": "바로 앞의 'big cities'(복수) 대신 'who live in ...'의 단수처럼 보이는 구조에 끌려 suffers로 쓰기 쉽습니다. 주어는 people입니다.",
-    "tip": "주어 뒤에 관계절이 붙은 문장은 관계절을 건너뛰고 문장의 진짜 주어와 동사를 연결하세요."
+    "trap": "바로 앞의 week나 neighbors를 주어로 착각하기 쉽습니다.",
+    "tip": "콤마 사이의 삽입절을 지우고 주어와 동사를 연결합니다."
   },
   {
     "id": "m3-09-30",
@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Social media has changed the way we {1|communicate}. News spreads {2|instantly}, so people can learn about events across the world within seconds. Many users now get most of their news from short posts on their phones. However, information that has not been checked can be {3|reliable}, and false stories sometimes travel faster than true ones. A photo that was edited by a joke account can be shared millions of times before anyone notices that it is fake. For this reason, readers should {4|verify} the source before they share, and they should be {5|cautious} about shocking headlines. Several schools now teach students how to compare different reports and how to search for the original source of a story.",
+    "passage": "Choosing a password feels like a small chore, so many of us pick something {1|familiar}, such as a pet's name or a birthday. The trouble is that such details are often easy to {2|discover}, especially when we post about our lives online. A second common habit is to use one password everywhere. This seems {3|risky}, because there is only one thing to remember, yet if a single website is broken into, every other account is suddenly open. Security experts now suggest a long phrase made of several unrelated words. It is {4|harder} for a machine to guess than a short, complicated string, and often easier for a person to recall. For important accounts they also recommend a second check, such as a code sent to a phone, so that a stolen password alone is not {5|enough}.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "소셜 미디어는 우리가 소통하는 방식을 바꾸었다. 뉴스는 즉시 퍼지므로 사람들은 몇 초 안에 전 세계의 사건을 알 수 있다. 많은 사용자는 이제 휴대전화의 짧은 게시물에서 뉴스 대부분을 얻는다. 그러나 확인되지 않은 정보는 신뢰할 수 없을 수 있고, 가짜 이야기가 진짜 이야기보다 더 빨리 퍼지기도 한다. 장난 계정이 편집한 사진은 누군가 그것이 가짜임을 알아차리기 전에 수백만 번 공유될 수 있다. 이런 이유로 독자는 공유하기 전에 출처를 확인해야 하고 충격적인 제목에 신중해야 한다. 몇몇 학교는 이제 학생들에게 서로 다른 보도를 비교하는 방법과 이야기의 원래 출처를 찾는 방법을 가르친다.",
-    "why": "확인되지 않은 정보는 '믿을 수 없을(unreliable)' 수 있다는 흐름입니다. reliable(믿을 만한)은 뒤의 'false stories'와 맞지 않습니다.",
+    "translation": "비밀번호 정하기는 사소한 잡일처럼 느껴져서, 많은 사람이 반려동물 이름이나 생일처럼 익숙한 것을 고른다. 문제는 그런 정보가 특히 우리가 온라인에 생활을 올릴 때 알아내기 쉽다는 것이다. 두 번째 흔한 습관은 어디서나 같은 비밀번호를 쓰는 것이다. 기억할 것이 하나뿐이라 편리해 보이지만, 웹사이트 한 곳이 뚫리면 다른 모든 계정이 갑자기 열린다. 보안 전문가들은 이제 서로 관련 없는 여러 낱말로 된 긴 구절을 권한다. 짧고 복잡한 문자열보다 기계가 추측하기 더 어렵고, 사람은 흔히 더 쉽게 떠올린다. 중요한 계정에는 전화로 보내는 번호 같은 두 번째 확인도 권하는데, 훔친 비밀번호만으로는 충분하지 않게 하려는 것이다.",
+    "why": "기억할 것이 하나라서 좋아 보인다는 뜻이므로 risky는 convenient가 되어야 합니다.",
     "optionNotes": [
-      "소통하는 방식이 바뀌었다는 의미로 communicate가 적절합니다.",
-      "뉴스가 즉시 퍼진다는 의미로 instantly가 적절합니다.",
-      "정답(부적절). 확인되지 않은 정보는 unreliable(믿을 수 없는)이어야 합니다.",
-      "공유 전에 출처를 확인해야 한다는 의미로 verify가 적절합니다.",
-      "충격적인 제목에 신중해야 한다는 의미로 cautious가 적절합니다."
+      "반려동물 이름과 생일은 '익숙한' 것입니다.",
+      "공개한 정보는 '알아내기' 쉽습니다.",
+      "정답(부적절). 하나만 외우면 되니 '편리해' 보인다는 흐름입니다.",
+      "긴 구절은 기계가 맞히기 '더 어렵습니다'.",
+      "두 번째 확인이 있으면 비밀번호만으로는 '충분하지' 않습니다."
     ],
-    "trap": "reliable은 information을 꾸미는 일반적인 낱말이라 자연스러워 보입니다. 하지만 'However'와 'not been checked'가 부정적 의미를 요구합니다.",
-    "tip": "However가 이끄는 문장에서는 앞 문장의 긍정적 내용과 반대되는 의미의 낱말이 와야 합니다."
+    "trap": "같은 비밀번호가 위험하다는 상식 때문에 risky를 맞다고 보기 쉽습니다.",
+    "tip": "This seems ~ because, yet 구조에서 yet 앞은 겉보기의 장점입니다."
   },
   {
     "id": "m3-09-31",
@@ -326,25 +326,25 @@
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A company allowed half of its employees to decide their own working hours, while the other half kept fixed hours. The managers were worried at first that productivity would fall. After six months, the flexible group reported higher job satisfaction and took fewer sick days, and their productivity did not decrease. Surprisingly, the flexible group also finished their projects a little earlier than the fixed group. Several employees said that they could take their children to school or rest when they felt tired, and then work harder later. The managers concluded that trusting employees to manage their own time improves both well-being and efficiency.\n\n▶ Giving employees (A) over their schedules can improve their (B) without lowering productivity.",
+    "passage": "Researchers spoke with women who cleaned rooms in several hotels. Their work involved lifting, bending, and pushing heavy carts all day, yet most of them reported that they got little or no exercise. The researchers told one group that their daily tasks already met the usual recommendations for an active life, and they gave examples of how much energy each task used. A second group received no such information. Four weeks later, neither group said that they had changed how they worked or what they did after work. Nevertheless, the informed women had lost a little weight on average and their blood pressure had fallen, while the others showed almost no change. The finding is debated, but it raises the question of whether what we believe about an activity can shape its effect on us.\n\n▶ Merely coming to (A) their work as exercise appeared to bring workers some (B) benefits.",
     "options": [
-      "(A) pressure — (B) fear",
-      "(A) money — (B) laziness",
-      "(A) warnings — (B) mistakes",
-      "(A) control — (B) satisfaction and health",
-      "(A) news — (B) stories"
+      "(A) dislike — (B) financial",
+      "(A) reduce — (B) social",
+      "(A) hide — (B) physical",
+      "(A) regard — (B) measurable physical",
+      "(A) regard — (B) financial"
     ],
     "answer": 3,
-    "translation": "한 회사는 직원의 절반이 자신의 근무 시간을 스스로 정하게 하고 나머지 절반은 고정된 시간을 유지하게 했다. 관리자들은 처음에는 생산성이 떨어질까 걱정했다. 6개월 뒤 유연 근무 집단은 더 높은 직무 만족도를 보고했고 병가를 덜 냈으며 생산성은 줄지 않았다. 놀랍게도 유연 근무 집단은 프로젝트도 고정 근무 집단보다 조금 일찍 끝냈다. 일부 직원은 아이를 학교에 데려다주거나 피곤할 때 쉬고 나중에 더 열심히 일할 수 있었다고 말했다. 관리자들은 직원이 자신의 시간을 관리하도록 믿어 주는 것이 행복과 효율을 모두 향상시킨다고 결론지었다. ▶ 직원에게 일정에 대한 통제권을 주면 생산성을 낮추지 않고도 만족도와 건강을 향상시킬 수 있다.",
-    "why": "유연 근무 집단은 자신의 시간을 스스로 통제(control)했고 만족도와 건강(satisfaction and health)이 향상되었습니다.",
+    "translation": "연구자들은 여러 호텔에서 객실을 청소하는 여성들과 이야기를 나누었다. 이들의 일은 온종일 들고 숙이고 무거운 수레를 미는 것이었지만, 대부분은 운동을 거의 또는 전혀 하지 않는다고 답했다. 연구자들은 한 집단에게 일상 업무가 이미 활동적인 생활의 일반 권장량을 충족한다고 알리고, 각 업무가 에너지를 얼마나 쓰는지 예를 들어 주었다. 두 번째 집단은 그런 정보를 받지 않았다. 4주 뒤 두 집단 모두 일하는 방식이나 퇴근 후 활동을 바꾸지 않았다고 말했다. 그런데도 정보를 받은 여성들은 평균적으로 체중이 약간 줄고 혈압이 내려갔지만, 다른 집단은 거의 변화가 없었다. 이 결과는 논란이 있지만, 활동에 대한 믿음이 그 활동의 효과를 좌우할 수 있는지 묻게 한다.",
+    "why": "일을 운동으로 여기게 된 것만으로 체중과 혈압이 변했으므로 regard, measurable physical이 알맞습니다.",
     "optionNotes": [
-      "(A)의 pressure는 글과 맞지 않고 (B)의 fear도 글에 없습니다.",
-      "(A)의 money는 글과 맞지 않고 (B)의 laziness도 글에 없습니다.",
-      "(A)의 warnings와 (B)의 mistakes 모두 글과 맞지 않습니다.",
-      "정답. 일정에 대한 통제권이 만족도와 건강을 높입니다.",
-      "(A)의 news와 (B)의 stories 모두 글과 맞지 않습니다."
+      "싫어하게 된 것도, 금전 이익도 아닙니다.",
+      "일을 줄이지 않았습니다.",
+      "숨긴 것이 아니라 알게 되었습니다.",
+      "정답. 인식의 변화가 신체 수치의 변화로 이어졌습니다.",
+      "(A)는 맞지만 금전 이익은 나오지 않습니다."
     ],
-    "trap": "(B)가 부정적 낱말인 선택지가 많아 정답이 쉽게 보이지만, (A)와 (B)가 모두 본문 내용과 일치하는지 확인하세요.",
-    "tip": "요약문의 빈칸은 글의 핵심 개념(자기 결정 = control, 결과 = satisfaction/health)과 대응시키세요."
+    "trap": "(A)만 맞고 (B)가 틀린 보기에 주의합니다.",
+    "tip": "체중과 혈압은 어떤 종류의 이점인지 생각합니다."
   }
 ]
