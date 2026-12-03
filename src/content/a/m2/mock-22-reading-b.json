@@ -1,0 +1,350 @@
+[
+  {
+    "id": "m2-22-29",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 29,
+    "type": "grammar",
+    "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "Street musicians face a problem that concert performers rarely meet: their audience is free to leave at any moment. A person {1|walking} past has no ticket, no seat, and no reason to be polite. To make someone stop, a player has to offer something interesting within a few seconds. This is {2|why} many of them begin with a familiar tune. Once a small group {3|has gathered}, others tend to join, curious about what they might be missing. The wise performer then saves the most {4|impressive} piece for the end, when the crowd is largest. A hat on the ground does the rest, and it fills faster if a few coins are already {5|lie} in it.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "translation": "거리 음악가는 연주회 연주자가 좀처럼 겪지 않는 문제를 만난다. 청중이 언제든 떠날 수 있는 것이다. 지나가는 사람에게는 표도 좌석도 예의를 차릴 이유도 없다. 누군가를 멈추게 하려면 몇 초 안에 흥미로운 것을 내놓아야 한다. 그래서 많은 이가 익숙한 곡으로 시작한다. 작은 무리가 모이고 나면 놓치는 것이 있을까 궁금해 다른 이들도 모이곤 한다. 현명한 연주자는 가장 인상적인 곡을 사람이 가장 많은 마지막에 남겨 둔다. 바닥의 모자가 나머지를 하는데, 동전 몇 개가 이미 놓여 있으면 더 빨리 찬다.",
+    "why": "are 뒤에서 놓여 있는 상태를 나타내려면 ⑤ lie는 lying이어야 합니다.",
+    "optionNotes": [
+      "A person을 꾸미는 현재분사 walking이 맞습니다.",
+      "'This is why'는 맞는 표현입니다.",
+      "주어 a small group과 맞는 has gathered가 맞습니다.",
+      "명사 piece를 꾸미는 impressive가 맞습니다.",
+      "정답(틀린 것). lying이어야 합니다."
+    ],
+    "trap": "③의 단수 취급을 틀렸다고 보기 쉽습니다.",
+    "tip": "be동사 뒤의 동사 형태를 확인하세요."
+  },
+  {
+    "id": "m2-22-30",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 30,
+    "type": "vocab",
+    "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "When a city road is always crowded, the obvious answer seems to be a wider road. For a while, the {1|extra} lanes do make driving easier. Drivers notice the change, and so do people who had stayed away. Some who used to take the train now drive, and others who once {2|welcomed} that crowded route now choose it. Some even decide to move farther from work, since the trip has become shorter. As more cars {3|arrive}, the new space fills up. After a few years, the road may be as {4|slow} as before, only with more cars on it. This does not mean that roads are useless, but it suggests that supply can {5|create} its own demand.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 1,
+    "translation": "도시의 길이 늘 붐비면 분명한 답은 더 넓은 길인 듯하다. 한동안은 늘어난 차선이 정말 운전을 쉽게 한다. 운전자는 변화를 알아채고, 멀리하던 사람들도 그렇다. 기차를 타던 어떤 이는 이제 차를 몰고, 한때 그 붐비는 길을 반기던(→피하던) 이들도 이제 그 길을 택한다. 이동이 짧아졌으니 직장에서 더 먼 곳으로 이사하기도 한다. 차가 더 많이 오면 새 공간이 찬다. 몇 해 뒤 길은 전처럼 느릴 수 있고 차만 더 많다. 길이 쓸모없다는 뜻은 아니지만, 공급이 스스로 수요를 만들 수 있음을 시사한다.",
+    "why": "예전에 붐벼서 피하던 길을 이제 택한다는 흐름이므로 ② welcomed는 avoided여야 합니다.",
+    "optionNotes": [
+      "늘어난 차선이라는 extra가 적절합니다.",
+      "정답(부적절). avoided여야 합니다.",
+      "차가 온다는 arrive가 적절합니다.",
+      "다시 느려진다는 slow가 적절합니다.",
+      "수요를 만든다는 create가 적절합니다."
+    ],
+    "trap": "④는 넓힌 길과 반대로 느껴져 틀렸다고 보기 쉽습니다.",
+    "tip": "'now choose it'과 대비되는 과거를 떠올리세요."
+  },
+  {
+    "id": "m2-22-31",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 31,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Imagine two noodle shops side by side. They have similar menus and similar prices, but one has a line outside and the other is empty. Most strangers will join the line, even though they know nothing about the food. Each of them assumes that those already waiting must have a good reason. Yet the first people in line may have chosen almost by chance, and everyone after them simply followed. A small difference at the start can then grow into a large one. When we are unsure, we often treat other people's choices as __________.",
+    "options": [
+      "evidence about what is good",
+      "a problem that must be solved before we are able to eat",
+      "something we should never think about",
+      "a reason to cook at home instead",
+      "the cause of rising prices"
+    ],
+    "answer": 0,
+    "translation": "나란히 있는 국숫집 둘을 상상해 보라. 메뉴와 값은 비슷한데 한 곳은 밖에 줄이 있고 다른 곳은 비어 있다. 낯선 이 대부분은 음식을 전혀 모르면서도 줄에 설 것이다. 저마다 이미 기다리는 사람들에게 좋은 이유가 있으리라고 여긴다. 그러나 맨 앞사람들은 거의 우연히 골랐고 뒤의 모두는 그냥 따랐을 수 있다. 처음의 작은 차이가 큰 차이로 커질 수 있다. 확신이 없을 때 우리는 흔히 남의 선택을 무엇이 좋은지에 관한 증거로 여긴다.",
+    "why": "기다리는 사람에게 이유가 있다고 여기므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 좋은 것의 증거로 여깁니다.",
+      "해결할 문제로 보지 않습니다.",
+      "무시하지 않고 따릅니다.",
+      "집에서 요리하기는 상관없습니다.",
+      "가격 이야기가 아닙니다."
+    ],
+    "trap": "⑤는 'prices'가 나와 고르기 쉽습니다.",
+    "tip": "'assumes that ... good reason'을 바꿔 말한 것을 찾으세요."
+  },
+  {
+    "id": "m2-22-32",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 32,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "A cooking teacher once gave her class two tasks. In the first, the students could make any dish they liked with anything in the kitchen. Many of them stood still for a long time and finally made something they had cooked many times before. In the second, they had to use only five ingredients, one of which was a pumpkin. This time they started quickly and produced dishes that none of them had tried before. Total freedom had left them with too many places to begin. A few firm limits did not shut ideas out; instead, they __________.",
+    "options": [
+      "made the students lose interest in cooking",
+      "gave the mind a place to start searching",
+      "forced everyone to prepare exactly the same dish as the others",
+      "reduced the time needed to clean the kitchen",
+      "showed which students had spent the most money"
+    ],
+    "answer": 1,
+    "translation": "한 요리 선생이 학급에 두 과제를 냈다. 첫째는 부엌의 무엇으로든 원하는 요리를 할 수 있었다. 많은 학생이 오래 가만히 서 있다가 결국 여러 번 해 본 것을 만들었다. 둘째는 호박을 포함한 다섯 재료만 써야 했다. 이번에는 빨리 시작해 아무도 해 본 적 없는 요리를 냈다. 완전한 자유는 시작할 곳을 너무 많이 남겼던 것이다. 몇 가지 분명한 제한은 생각을 막지 않고 오히려 마음이 탐색을 시작할 곳을 주었다.",
+    "why": "제한이 있을 때 빨리 시작해 새 요리를 냈으므로 ②가 알맞습니다.",
+    "optionNotes": [
+      "흥미를 잃지 않았습니다.",
+      "정답. 시작점을 주었습니다.",
+      "같은 요리가 아니라 새 요리였습니다.",
+      "청소 시간은 상관없습니다.",
+      "비용 이야기가 없습니다."
+    ],
+    "trap": "③은 '제한 = 똑같음'이라고 짐작한 오답입니다.",
+    "tip": "'too many places to begin'의 반대를 찾으세요."
+  },
+  {
+    "id": "m2-22-33",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 33,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Ask students when they expect to finish a school project, and many will name a date that turns out to be far too early. The strange part is that they have often been late before. When making a new plan, however, they picture each step going smoothly: finding information, writing, and checking, one after another. Sick days, lost files, and other homework do not appear in this picture. A better guess comes from a different question: how long did similar projects actually take? To plan realistically, we should look less at our hopes for this task and more at __________.",
+    "options": [
+      "the opinions of people who have never done any projects",
+      "the date that sounds the most impressive",
+      "the amount of effort we promise to make",
+      "the record of what happened with tasks like it",
+      "the tools that we have only just bought"
+    ],
+    "answer": 3,
+    "translation": "학생들에게 과제를 언제 끝낼지 물으면 많은 이가 결국 너무 이른 것으로 드러날 날짜를 말한다. 이상한 점은 전에도 자주 늦었다는 것이다. 그러나 새 계획을 세울 때는 자료 찾기, 쓰기, 확인이 차례로 순조롭게 되는 모습을 그린다. 아픈 날, 잃어버린 파일, 다른 숙제는 그 그림에 없다. 더 나은 짐작은 다른 질문에서 나온다. 비슷한 과제는 실제로 얼마나 걸렸는가? 현실적으로 계획하려면 이번 일에 대한 희망보다 비슷한 일에서 있었던 기록을 더 보아야 한다.",
+    "why": "'how long did similar projects actually take?'를 바꿔 말한 ④가 알맞습니다.",
+    "optionNotes": [
+      "경험 없는 사람의 의견이 아닙니다.",
+      "인상적인 날짜는 상관없습니다.",
+      "다짐은 희망에 가깝습니다.",
+      "정답. 비슷한 일의 실제 기록입니다.",
+      "도구 이야기가 아닙니다."
+    ],
+    "trap": "③은 글이 덜 보라고 한 '희망'에 가깝습니다.",
+    "tip": "콜론 뒤의 질문이 답의 근거입니다."
+  },
+  {
+    "id": "m2-22-34",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 34,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "A beginner at birdwatching sees \"a small brown bird\" and little else. After a year in the field, the same person may name it at a glance from the way it flicks its tail or from the short notes of its call. Their eyes have not become sharper. What has changed is what they know to look for. Features that once disappeared into a general impression now stand out as separate and meaningful. The same is true of a mechanic listening to an engine or a doctor reading an X-ray. Being an expert, in other words, is partly a matter of __________.",
+    "options": [
+      "having better eyesight and hearing than ordinary people do",
+      "looking at many things as quickly as possible",
+      "learning which differences are worth noticing",
+      "remembering the price of every useful tool",
+      "refusing to trust first impressions at all"
+    ],
+    "answer": 2,
+    "translation": "새 관찰 초보자는 \"작은 갈색 새\"를 볼 뿐이다. 들에서 일 년을 보낸 뒤 같은 사람은 꼬리를 까딱이는 모습이나 짧은 울음으로 한눈에 이름을 댈 수 있다. 눈이 더 밝아진 것은 아니다. 달라진 것은 무엇을 찾아야 하는지 아는 것이다. 한때 전체 인상 속에 묻혔던 특징들이 이제 따로 의미 있게 드러난다. 엔진 소리를 듣는 정비사나 X선을 읽는 의사도 마찬가지다. 다시 말해 전문가가 된다는 것은 일부분 어떤 차이가 알아챌 가치가 있는지 배우는 일이다.",
+    "why": "'what they know to look for'가 달라졌으므로 ③이 알맞습니다.",
+    "optionNotes": [
+      "감각이 좋아진 것은 아니라고 합니다.",
+      "속도가 핵심이 아닙니다.",
+      "정답. 의미 있는 차이를 배웁니다.",
+      "도구 가격은 상관없습니다.",
+      "인상을 거부하라는 말이 아닙니다."
+    ],
+    "trap": "①은 'eyes have not become sharper'와 반대입니다.",
+    "tip": "'What has changed is' 뒤를 보세요."
+  },
+  {
+    "id": "m2-22-35",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 35,
+    "type": "irrelevant",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "On a summer afternoon, a street lined with trees can feel surprisingly different from a bare one. ① The leaves block much of the sunlight before it reaches the pavement, so the ground stays cooler. ② Trees also release water through their leaves, and as that water dries, it takes heat from the air. ③ For this reason, some cities plant trees as a way to protect people during heat waves. ④ Many old stories describe forests as places where strange creatures live. ⑤ The cooling effect is greatest when trees stand close enough for their shade to connect along the sidewalk.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 3,
+    "translation": "여름 오후, 나무가 늘어선 거리는 휑한 거리와 놀랄 만큼 다르게 느껴질 수 있다. ① 잎이 햇빛의 많은 부분을 길바닥에 닿기 전에 막아 땅이 더 시원하다. ② 나무는 잎으로 물을 내보내기도 하는데 그 물이 마르며 공기의 열을 가져간다. ③ 그래서 어떤 도시는 폭염 때 사람들을 지키는 방법으로 나무를 심는다. ④ 많은 옛이야기는 숲을 이상한 생물이 사는 곳으로 그린다. ⑤ 그늘이 보도를 따라 이어질 만큼 나무가 가까이 설 때 냉각 효과가 가장 크다.",
+    "why": "가로수의 냉각 효과 글에서 옛이야기 속 숲인 ④는 무관합니다.",
+    "optionNotes": [
+      "그늘 효과입니다.",
+      "증발 냉각 효과입니다.",
+      "도시의 활용입니다.",
+      "정답(무관). 옛이야기는 상관없습니다.",
+      "효과를 키우는 조건입니다."
+    ],
+    "trap": "④도 '나무, 숲'이라 이어져 보입니다.",
+    "tip": "시원함과 관련 있는 문장인지 확인하세요."
+  },
+  {
+    "id": "m2-22-36",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 36,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "Our school garden had a problem last spring. Something was making holes in the lettuce leaves every night, but we never saw it during the day.\n(A) Once we knew who the visitors were, we put a ring of crushed eggshells around the plants. After that, the damage became much smaller.\n(B) To find out, we first laid a flat board between two rows and left it overnight, since many small animals like damp, dark places.\n(C) When we lifted it the next morning, we found several slugs resting underneath, safe from the sun.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 2,
+    "translation": "지난봄 학교 텃밭에 문제가 있었다. 무언가가 밤마다 상춧잎에 구멍을 냈지만 낮에는 본 적이 없었다. (A) 손님의 정체를 알고 나서 으깬 달걀 껍데기를 식물 둘레에 둘렀다. 그 뒤 피해가 훨씬 줄었다. (B) 알아내려고 먼저 두 줄 사이에 납작한 판자를 놓고 하룻밤 두었다. 작은 동물은 축축하고 어두운 곳을 좋아하기 때문이다. (C) 다음 날 아침 들어 올리자 햇빛을 피해 아래에 쉬고 있는 민달팽이 여러 마리가 있었다.",
+    "why": "(B) 판자 놓기, (C) 발견, (A) 대책 순서입니다.",
+    "optionNotes": [
+      "(A)의 'Once we knew'는 발견 뒤입니다.",
+      "(B)-(A)-(C)는 발견 전에 대책을 세웁니다.",
+      "정답. 덫(B) → 발견(C) → 대책(A).",
+      "(C)의 'lifted it'은 판자를 놓은 뒤입니다.",
+      "(C)의 'it'이 가리킬 대상이 먼저 필요합니다."
+    ],
+    "trap": "(A)의 'the visitors'는 (C)의 민달팽이입니다.",
+    "tip": "'first, lifted it, Once we knew'를 따라가세요."
+  },
+  {
+    "id": "m2-22-37",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 37,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "We often say that a plant \"turns toward the light,\" as if it could move like an animal. It cannot. What actually happens is a difference in growth between the two sides of its stem.\n(A) As a result, the cells on that shaded side stretch more than the cells on the bright side do.\n(B) Since one side is now longer than the other, the stem bends, and its tip ends up pointing toward the window.\n(C) A growth substance made at the tip of a young stem tends to move to the side that is in shadow.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 3,
+    "translation": "우리는 흔히 식물이 동물처럼 움직일 수 있는 듯 \"빛 쪽으로 몸을 돌린다\"고 말한다. 그럴 수는 없다. 실제로 일어나는 것은 줄기 양쪽의 성장 차이다. (A) 그 결과 그늘진 쪽의 세포가 밝은 쪽 세포보다 더 늘어난다. (B) 이제 한쪽이 다른 쪽보다 길어져 줄기가 휘고, 끝이 창을 향하게 된다. (C) 어린 줄기 끝에서 만든 성장 물질은 그늘진 쪽으로 이동하는 경향이 있다.",
+    "why": "(C) 물질 이동, (A) 세포 신장, (B) 휘어짐 순서입니다.",
+    "optionNotes": [
+      "(A)의 'that shaded side'가 먼저 나와야 합니다.",
+      "(B)의 'now longer'는 늘어난 뒤입니다.",
+      "(B)가 (C) 앞에 오면 원인 없이 휩니다.",
+      "정답. 이동(C) → 신장(A) → 휨(B).",
+      "(C)-(B)-(A)는 늘어나기 전에 휩니다."
+    ],
+    "trap": "(A)의 'that shaded side'는 (C)의 그늘 쪽입니다.",
+    "tip": "'As a result, Since ... now'의 인과를 따라가세요."
+  },
+  {
+    "id": "m2-22-38",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 38,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nPhotographs taken at both times, however, show that the moon's width is almost exactly the same.\n\n[글]\nFew sights are as striking as a full moon rising behind distant buildings. ( ① ) It looks enormous, far larger than the small disk that hangs overhead a few hours later. ( ② ) Many people suppose that the moon must be closer to us when it is low. ( ③ ) The change, then, happens not in the sky but in the way we see. ( ④ ) One explanation is that trees and buildings near the horizon give the brain something to compare it with. ( ⑤ ) Seen beside them, the moon is judged to be very far away and therefore very large.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 2,
+    "translation": "[주어진 문장] 그러나 두 때에 찍은 사진은 달의 폭이 거의 똑같음을 보여 준다. [글] 먼 건물 뒤로 떠오르는 보름달만큼 눈길을 끄는 광경은 드물다. 몇 시간 뒤 머리 위의 작은 원반보다 훨씬 커 거대해 보인다. 많은 이는 달이 낮을 때 우리에게 더 가까운 것이라고 여긴다. 그렇다면 변화는 하늘이 아니라 우리가 보는 방식에서 일어난다. 한 설명은 지평선 근처의 나무와 건물이 뇌에 비교 대상을 준다는 것이다. 그 곁에서 보면 달은 아주 멀리 있다고, 따라서 아주 크다고 판단된다.",
+    "why": "'however'로 가까워진다는 추측을 뒤집고, 뒤의 'The change, then'으로 이어지므로 ③입니다.",
+    "optionNotes": [
+      "비교할 두 때가 아직 안 나왔습니다.",
+      "'however'가 뒤집을 추측이 아직 없습니다.",
+      "정답. 추측 뒤, 'then' 앞입니다.",
+      "결론이 사진 근거보다 먼저 나온 뒤입니다.",
+      "설명 중간이라 어색합니다."
+    ],
+    "trap": "②는 'both times' 때문에 가능해 보입니다.",
+    "tip": "'The change, then'의 근거가 되는 문장을 찾으세요."
+  },
+  {
+    "id": "m2-22-39",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 39,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nA short written list can guard against this danger.\n\n[글]\nSkilled people are not protected from simple mistakes. ( ① ) In fact, when a task has been done hundreds of times, the mind moves through it half asleep and can easily skip a step without noticing. ( ② ) It does not teach the worker anything new; it only asks, one item at a time, whether each thing has really been done. ( ③ ) Pilots go through such a list before every flight, however many years they have flown. ( ④ ) Hospitals that adopted similar lists for operations have reported fewer errors. ( ⑤ ) The tool is humble, but that is the point: it assumes that anyone can forget.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 1,
+    "translation": "[주어진 문장] 짧게 적은 목록이 이 위험을 막아 줄 수 있다. [글] 숙련된 사람도 단순한 실수에서 안전하지 않다. 사실 어떤 일을 수백 번 하면 마음은 반쯤 잠든 채 지나가며 알아채지 못하고 쉽게 한 단계를 건너뛴다. 그것은 일하는 이에게 새로운 것을 가르치지 않는다. 항목마다 정말 했는지 물을 뿐이다. 조종사는 몇 년을 날았든 비행 전마다 그런 목록을 점검한다. 수술에 비슷한 목록을 도입한 병원들은 실수가 줄었다고 보고했다. 이 도구는 소박하지만 바로 그것이 핵심이다. 누구나 잊을 수 있다고 전제한다.",
+    "why": "'this danger'는 단계를 건너뛰는 것이고 뒤의 'It'은 목록이므로 ②입니다.",
+    "optionNotes": [
+      "'this danger'가 가리킬 위험이 아직 구체적이지 않습니다.",
+      "정답. 위험 설명 뒤, 'It does not teach' 앞입니다.",
+      "'It'이 가리킬 목록이 이미 필요합니다.",
+      "'such a list' 뒤라 늦습니다.",
+      "결론 앞에 넣기에는 늦습니다."
+    ],
+    "trap": "①은 'mistakes'를 위험으로 볼 수 있지만 'It'의 대상이 끊깁니다.",
+    "tip": "'It does not teach'의 It을 찾으세요."
+  },
+  {
+    "id": "m2-22-40",
+    "level": "m2",
+    "set": "mock-22",
+    "rev": 2,
+    "no": 40,
+    "type": "summary",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Researchers asked one group of volunteers to fold paper into simple animals. Another group only looked at finished ones. Afterward, people were asked how much they would pay to take one home. Those who had folded their own offered far more for their uneven creations than onlookers did. In fact, they offered nearly as much as people were willing to pay for neat animals made by experts. The folders also expected others to admire their work just as much, which did not happen.\n\n▶ Putting one's own __(A)__ into an object can raise its value in the maker's eyes, even when others do not __(B)__ that view.",
+    "options": [
+      "(A) effort — (B) share",
+      "(A) effort — (B) reject",
+      "(A) money — (B) share",
+      "(A) money — (B) hide",
+      "(A) doubt — (B) accept"
+    ],
+    "answer": 0,
+    "translation": "연구자들이 한 집단의 자원자에게 종이로 간단한 동물을 접게 했다. 다른 집단은 완성품을 보기만 했다. 그 뒤 하나를 집에 가져가려면 얼마를 낼지 물었다. 직접 접은 사람은 구경꾼보다 자신의 울퉁불퉁한 작품에 훨씬 많이 냈다. 사실 전문가가 만든 깔끔한 동물에 사람들이 내려는 값에 거의 맞먹게 불렀다. 접은 이들은 남들도 똑같이 감탄할 것이라고 기대했지만 그렇지 않았다. ▶ 자신의 노력을 물건에 들이면, 남이 그 견해를 함께하지 않아도 만든 이의 눈에는 가치가 올라갈 수 있다.",
+    "why": "직접 접는 수고를 들인 사람만 높게 평가했고 남들은 그렇지 않았으므로 effort, share입니다.",
+    "optionNotes": [
+      "정답. 노력과 공유입니다.",
+      "(B)가 반대 의미가 됩니다.",
+      "돈을 들인 실험이 아닙니다.",
+      "두 말 모두 맞지 않습니다.",
+      "의심과 관계없습니다."
+    ],
+    "trap": "'pay'라는 말 때문에 (A)를 money로 고르지 마세요.",
+    "tip": "두 집단의 차이가 (A)입니다."
+  }
+]
