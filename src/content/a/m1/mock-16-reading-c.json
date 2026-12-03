@@ -68,7 +68,7 @@
     "type": "long",
     "group": "m1-16-g43",
     "stem": "[43~45] 주어진 글 (A)에 이어질 내용을 순서에 맞게 배열한 것으로 가장 적절한 것을 고르시오.",
-    "passage": "(A) During the long summer vacation, Hyunsu and his friend Taewoo decided to build a small raft to float on the pond behind their school. Hyunsu had read about it in a library book and had gathered old plastic bottles for weeks. When Hyunsu proudly showed the pile to Taewoo, {1|he} only shrugged and said that bottles could never carry a person.\n(B) On a bright Saturday, they tied the bottles together under a wooden board with thick rope. When Hyunsu stepped onto it, {2|he} felt it sink a little on one side. He quickly jumped back to the shore.\n(C) Taewoo knelt beside the raft. He looked closely at the ropes. He pointed out that the bottles were crowded on the left and offered to help spread them out evenly. Hyunsu was glad when {3|he} heard this.\n(D) An hour later, they tried again. This time Hyunsu stood in the middle, and the board stayed flat on the water. {4|He} raised both arms, and {5|he} grinned at Taewoo, who was clapping on the shore.",
+    "passage": "(A) During the long summer vacation, Hyunsu and his friend Taewoo decided to build a small raft to float on the pond behind their school. Hyunsu had read about it in a library book and had gathered old plastic bottles for weeks. When Hyunsu proudly showed the pile to Taewoo, {1|he} only shrugged and said that bottles could never carry a person.\n(B) On a bright Saturday, they tied the bottles together under a wooden board with thick rope. When Hyunsu stepped onto it, {2|he} felt it sink a little on one side. He quickly jumped back to the shore.\n(C) An hour later, they tried again. This time Hyunsu stood in the middle, and the board stayed flat on the water. {3|He} raised both arms, and {4|he} grinned at Taewoo, who was clapping on the shore.\n(D) Taewoo knelt beside the raft. He looked closely at the ropes. He pointed out that the bottles were crowded on the left and offered to help spread them out evenly. Hyunsu was glad when {5|he} heard this.",
     "options": [
       "(B)-(D)-(C)",
       "(C)-(B)-(D)",
@@ -77,16 +77,16 @@
       "(D)-(C)-(B)"
     ],
     "answer": 0,
-    "translation": "(A) 긴 여름방학 동안 현수와 친구 태우는 학교 뒤 연못에 띄울 뗏목을 만들기로 했다. 현수는 도서관 책에서 읽고 몇 주 동안 낡은 페트병을 모았다. 현수가 자랑스럽게 더미를 보이자 태우는 어깨만 으쓱하며 병으로는 사람을 못 띄운다고 했다. (B) 화창한 토요일 굵은 밧줄로 나무판 밑에 병을 묶었다. 현수가 올라서자 한쪽이 조금 가라앉는 것을 느꼈다. 그는 재빨리 물가로 뛰어내렸다. (C) 태우는 뗏목 옆에 무릎을 꿇었다. 밧줄을 자세히 살폈다. 병이 왼쪽에 몰려 있다고 짚고 고르게 펴는 것을 돕겠다고 했다. 현수는 이 말을 듣고 반가웠다. (D) 한 시간 뒤 다시 해 보았다. 이번에는 현수가 가운데 서자 판이 물 위에 평평했다. 그는 두 팔을 들고 물가에서 손뼉 치는 태우를 보며 씩 웃었다.",
-    "why": "(A) 준비, (B) 첫 시도 실패, (C) 원인 확인, (D) 성공 순서입니다.",
+    "translation": "(A) 긴 여름방학 동안 현수와 친구 태우는 학교 뒤 연못에 띄울 뗏목을 만들기로 했다. 현수는 도서관 책에서 읽고 몇 주 동안 낡은 페트병을 모았다. 현수가 자랑스럽게 더미를 보이자 태우는 어깨만 으쓱하며 병으로는 사람을 못 띄운다고 했다. (B) 화창한 토요일 굵은 밧줄로 나무판 밑에 병을 묶었다. 현수가 올라서자 한쪽이 조금 가라앉는 것을 느꼈다. 그는 재빨리 물가로 뛰어내렸다. (C) 한 시간 뒤 다시 해 보았다. 이번에는 현수가 가운데 서자 판이 물 위에 평평했다. 그는 두 팔을 들고 물가에서 손뼉 치는 태우를 보며 씩 웃었다. (D) 태우는 뗏목 옆에 무릎을 꿇었다. 밧줄을 자세히 살폈다. 병이 왼쪽에 몰려 있다고 짚고 고르게 펴는 것을 돕겠다고 했다. 현수는 이 말을 듣고 반가웠다.",
+    "why": "(A) 준비, (B) 첫 시도 실패, (D) 원인 확인, (C) 성공 순서입니다.",
     "optionNotes": [
-      "정답. 시도(B) → 원인(C) → 성공(D).",
-      "(B)-(D)-(C)는 고치기 전에 성공합니다.",
-      "(C)-(B)-(D)는 띄우기 전에 원인을 봅니다.",
-      "(D)의 'tried again'은 첫 시도 뒤여야 합니다.",
+      "정답. 시도(B) → 원인(D) → 성공(C).",
+      "(C)의 'tried again'은 첫 시도 뒤여야 합니다.",
+      "(C)-(D)-(B)는 첫 시도 전에 다시 성공합니다.",
+      "(D)의 원인 확인은 첫 시도 뒤여야 합니다.",
       "(D)-(C)-(B)는 순서가 거꾸로입니다."
     ],
-    "trap": "(C)를 (A) 바로 뒤에 두면 뗏목이 아직 없습니다.",
+    "trap": "(C)를 (B) 바로 뒤에 두면 원인을 고치기 전에 성공합니다.",
     "tip": "'the raft'와 'tried again'을 따라가세요."
   },
   {
@@ -98,7 +98,7 @@
     "type": "long",
     "group": "m1-16-g43",
     "stem": "[43~45] 밑줄 친 ①~⑤ 중에서 가리키는 대상이 나머지 넷과 다른 것을 고르시오.",
-    "passage": "(A) During the long summer vacation, Hyunsu and his friend Taewoo decided to build a small raft to float on the pond behind their school. Hyunsu had read about it in a library book and had gathered old plastic bottles for weeks. When Hyunsu proudly showed the pile to Taewoo, {1|he} only shrugged and said that bottles could never carry a person.\n(B) On a bright Saturday, they tied the bottles together under a wooden board with thick rope. When Hyunsu stepped onto it, {2|he} felt it sink a little on one side. He quickly jumped back to the shore.\n(C) Taewoo knelt beside the raft. He looked closely at the ropes. He pointed out that the bottles were crowded on the left and offered to help spread them out evenly. Hyunsu was glad when {3|he} heard this.\n(D) An hour later, they tried again. This time Hyunsu stood in the middle, and the board stayed flat on the water. {4|He} raised both arms, and {5|he} grinned at Taewoo, who was clapping on the shore.",
+    "passage": "(A) During the long summer vacation, Hyunsu and his friend Taewoo decided to build a small raft to float on the pond behind their school. Hyunsu had read about it in a library book and had gathered old plastic bottles for weeks. When Hyunsu proudly showed the pile to Taewoo, {1|he} only shrugged and said that bottles could never carry a person.\n(B) On a bright Saturday, they tied the bottles together under a wooden board with thick rope. When Hyunsu stepped onto it, {2|he} felt it sink a little on one side. He quickly jumped back to the shore.\n(C) An hour later, they tried again. This time Hyunsu stood in the middle, and the board stayed flat on the water. {3|He} raised both arms, and {4|he} grinned at Taewoo, who was clapping on the shore.\n(D) Taewoo knelt beside the raft. He looked closely at the ropes. He pointed out that the bottles were crowded on the left and offered to help spread them out evenly. Hyunsu was glad when {5|he} heard this.",
     "options": [
       "①",
       "②",
@@ -107,14 +107,14 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "(A) 긴 여름방학 동안 현수와 친구 태우는 학교 뒤 연못에 띄울 뗏목을 만들기로 했다. 현수는 도서관 책에서 읽고 몇 주 동안 낡은 페트병을 모았다. 현수가 자랑스럽게 더미를 보이자 태우는 어깨만 으쓱하며 병으로는 사람을 못 띄운다고 했다. (B) 화창한 토요일 굵은 밧줄로 나무판 밑에 병을 묶었다. 현수가 올라서자 한쪽이 조금 가라앉는 것을 느꼈다. 그는 재빨리 물가로 뛰어내렸다. (C) 태우는 뗏목 옆에 무릎을 꿇었다. 밧줄을 자세히 살폈다. 병이 왼쪽에 몰려 있다고 짚고 고르게 펴는 것을 돕겠다고 했다. 현수는 이 말을 듣고 반가웠다. (D) 한 시간 뒤 다시 해 보았다. 이번에는 현수가 가운데 서자 판이 물 위에 평평했다. 그는 두 팔을 들고 물가에서 손뼉 치는 태우를 보며 씩 웃었다.",
+    "translation": "(A) 긴 여름방학 동안 현수와 친구 태우는 학교 뒤 연못에 띄울 뗏목을 만들기로 했다. 현수는 도서관 책에서 읽고 몇 주 동안 낡은 페트병을 모았다. 현수가 자랑스럽게 더미를 보이자 태우는 어깨만 으쓱하며 병으로는 사람을 못 띄운다고 했다. (B) 화창한 토요일 굵은 밧줄로 나무판 밑에 병을 묶었다. 현수가 올라서자 한쪽이 조금 가라앉는 것을 느꼈다. 그는 재빨리 물가로 뛰어내렸다. (C) 한 시간 뒤 다시 해 보았다. 이번에는 현수가 가운데 서자 판이 물 위에 평평했다. 그는 두 팔을 들고 물가에서 손뼉 치는 태우를 보며 씩 웃었다. (D) 태우는 뗏목 옆에 무릎을 꿇었다. 밧줄을 자세히 살폈다. 병이 왼쪽에 몰려 있다고 짚고 고르게 펴는 것을 돕겠다고 했다. 현수는 이 말을 듣고 반가웠다.",
     "why": "①은 어깨를 으쓱한 태우이고, 나머지는 현수입니다.",
     "optionNotes": [
       "정답. 어깨를 으쓱한 태우입니다.",
       "가라앉는 것을 느낀 현수입니다.",
-      "말을 듣고 반가웠던 현수입니다.",
       "두 팔을 든 현수입니다.",
-      "씩 웃은 현수입니다."
+      "씩 웃은 현수입니다.",
+      "말을 듣고 반가웠던 현수입니다."
     ],
     "trap": "① 앞에 두 사람의 이름이 함께 나와 현수로 읽기 쉽습니다.",
     "tip": "보여 준 사람과 반응한 사람을 구분하세요."
@@ -128,7 +128,7 @@
     "type": "long",
     "group": "m1-16-g43",
     "stem": "[43~45] 윗글에 관한 내용으로 적절하지 않은 것을 고르시오.",
-    "passage": "(A) During the long summer vacation, Hyunsu and his friend Taewoo decided to build a small raft to float on the pond behind their school. Hyunsu had read about it in a library book and had gathered old plastic bottles for weeks. When Hyunsu proudly showed the pile to Taewoo, {1|he} only shrugged and said that bottles could never carry a person.\n(B) On a bright Saturday, they tied the bottles together under a wooden board with thick rope. When Hyunsu stepped onto it, {2|he} felt it sink a little on one side. He quickly jumped back to the shore.\n(C) Taewoo knelt beside the raft. He looked closely at the ropes. He pointed out that the bottles were crowded on the left and offered to help spread them out evenly. Hyunsu was glad when {3|he} heard this.\n(D) An hour later, they tried again. This time Hyunsu stood in the middle, and the board stayed flat on the water. {4|He} raised both arms, and {5|he} grinned at Taewoo, who was clapping on the shore.",
+    "passage": "(A) During the long summer vacation, Hyunsu and his friend Taewoo decided to build a small raft to float on the pond behind their school. Hyunsu had read about it in a library book and had gathered old plastic bottles for weeks. When Hyunsu proudly showed the pile to Taewoo, {1|he} only shrugged and said that bottles could never carry a person.\n(B) On a bright Saturday, they tied the bottles together under a wooden board with thick rope. When Hyunsu stepped onto it, {2|he} felt it sink a little on one side. He quickly jumped back to the shore.\n(C) An hour later, they tried again. This time Hyunsu stood in the middle, and the board stayed flat on the water. {3|He} raised both arms, and {4|he} grinned at Taewoo, who was clapping on the shore.\n(D) Taewoo knelt beside the raft. He looked closely at the ropes. He pointed out that the bottles were crowded on the left and offered to help spread them out evenly. Hyunsu was glad when {5|he} heard this.",
     "options": [
       "현수는 도서관 책에서 뗏목에 대해 읽었다.",
       "태우는 처음에 낡은 페트병으로는 절대로 사람을 물 위에 띄울 수 없을 것이라고 했다.",
@@ -137,16 +137,16 @@
       "두 번째 시도에서 뗏목은 한쪽으로 크게 기울어 가라앉아 버렸다."
     ],
     "answer": 4,
-    "translation": "(A) 긴 여름방학 동안 현수와 친구 태우는 학교 뒤 연못에 띄울 뗏목을 만들기로 했다. 현수는 도서관 책에서 읽고 몇 주 동안 낡은 페트병을 모았다. 현수가 자랑스럽게 더미를 보이자 태우는 어깨만 으쓱하며 병으로는 사람을 못 띄운다고 했다. (B) 화창한 토요일 굵은 밧줄로 나무판 밑에 병을 묶었다. 현수가 올라서자 한쪽이 조금 가라앉는 것을 느꼈다. 그는 재빨리 물가로 뛰어내렸다. (C) 태우는 뗏목 옆에 무릎을 꿇었다. 밧줄을 자세히 살폈다. 병이 왼쪽에 몰려 있다고 짚고 고르게 펴는 것을 돕겠다고 했다. 현수는 이 말을 듣고 반가웠다. (D) 한 시간 뒤 다시 해 보았다. 이번에는 현수가 가운데 서자 판이 물 위에 평평했다. 그는 두 팔을 들고 물가에서 손뼉 치는 태우를 보며 씩 웃었다.",
-    "why": "(D)에서 판이 평평하게 떠 있었으므로 ⑤는 일치하지 않습니다.",
+    "translation": "(A) 긴 여름방학 동안 현수와 친구 태우는 학교 뒤 연못에 띄울 뗏목을 만들기로 했다. 현수는 도서관 책에서 읽고 몇 주 동안 낡은 페트병을 모았다. 현수가 자랑스럽게 더미를 보이자 태우는 어깨만 으쓱하며 병으로는 사람을 못 띄운다고 했다. (B) 화창한 토요일 굵은 밧줄로 나무판 밑에 병을 묶었다. 현수가 올라서자 한쪽이 조금 가라앉는 것을 느꼈다. 그는 재빨리 물가로 뛰어내렸다. (C) 한 시간 뒤 다시 해 보았다. 이번에는 현수가 가운데 서자 판이 물 위에 평평했다. 그는 두 팔을 들고 물가에서 손뼉 치는 태우를 보며 씩 웃었다. (D) 태우는 뗏목 옆에 무릎을 꿇었다. 밧줄을 자세히 살폈다. 병이 왼쪽에 몰려 있다고 짚고 고르게 펴는 것을 돕겠다고 했다. 현수는 이 말을 듣고 반가웠다.",
+    "why": "(C)에서 판이 평평하게 떠 있었으므로 ⑤는 일치하지 않습니다.",
     "optionNotes": [
       "(A)의 내용과 일치합니다.",
       "(A)의 내용과 일치합니다.",
       "(B)의 내용과 일치합니다.",
-      "(C)의 내용과 일치합니다.",
+      "(D)의 내용과 일치합니다.",
       "정답(불일치). 평평하게 떴습니다."
     ],
-    "trap": "(B)의 결과를 (D)로 착각하기 쉽습니다.",
+    "trap": "(B)의 결과를 (C)로 착각하기 쉽습니다.",
     "tip": "두 번의 시도를 구분하세요."
   }
 ]

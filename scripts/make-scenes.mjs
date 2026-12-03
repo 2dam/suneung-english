@@ -6,6 +6,7 @@ import bm3 from './scenes/b-m3.mjs'
 import am1 from './scenes/a-m1.mjs'
 import am2 from './scenes/a-m2.mjs'
 import am3 from './scenes/a-m3.mjs'
+import aNew from './scenes/a-new.mjs'
 
 const INK = '#222'
 const G1 = '#eeeeee'
@@ -206,7 +207,7 @@ const layout = (items) => () => {
   return drawing + labels
 }
 
-for (const [id, scene] of Object.entries({ ...am1, ...am2, ...am3, ...bm2, ...bm3 })) {
+for (const [id, scene] of Object.entries({ ...am1, ...am2, ...am3, ...aNew, ...bm2, ...bm3 })) {
   const { items, bg } = Array.isArray(scene) ? { items: scene } : scene
   if (items.length !== 5) throw new Error(`${id}: 그림 항목이 5개가 아닙니다`)
   SCENES[id] = id === 'm3b-23-04' ? () => rain() + layout(items)() : bg ? () => bg() + layout(items)() : layout(items)
