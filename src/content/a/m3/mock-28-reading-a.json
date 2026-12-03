@@ -1,0 +1,354 @@
+[
+  {
+    "id": "m3-28-18",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 18,
+    "type": "purpose",
+    "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?",
+    "passage": "Dear Customer Service,\nI bought a desk lamp from your online store on February 3, and I have been very pleased with its design. Last week, however, the light began to flicker, and since yesterday it has not turned on at all. I have tried a new bulb and a different wall socket, but neither made any difference. The card in the box says that the lamp is guaranteed for one year against defects in parts. I have attached a copy of my receipt and two photographs. Could you please let me know where I should send the lamp so that it can be repaired under the guarantee?\nSincerely,\nKang Dahyun",
+    "options": [
+      "전등 디자인에 대한 만족을 전하려고",
+      "배송이 늦어진 이유를 문의하려고",
+      "새 전구를 추가로 주문하려고",
+      "보증 기간이 이미 지나 버린 제품인데도 환불해 줄 수 있는지 묻고 영수증을 보내려고",
+      "보증에 따른 수리를 받을 수 있도록 보낼 곳을 알려 달라고 하려고"
+    ],
+    "answer": 4,
+    "translation": "고객 센터 귀중. 2월 3일 온라인 매장에서 탁상 등을 샀고 디자인에 아주 만족했습니다. 그런데 지난주 불이 깜빡이기 시작했고 어제부터는 아예 켜지지 않습니다. 새 전구와 다른 콘센트도 해 봤지만 소용없었습니다. 상자의 카드에는 부품 결함에 1년 보증이라 되어 있습니다. 영수증 사본과 사진 두 장을 첨부합니다. 보증으로 수리받을 수 있게 어디로 보내면 되는지 알려 주시겠어요?",
+    "why": "마지막의 수리 요청 질문이 목적입니다.",
+    "optionNotes": [
+      "만족은 도입일 뿐입니다.",
+      "배송 문제가 아닙니다.",
+      "전구 주문이 아닙니다.",
+      "보증 기간 안이며 수리 요청입니다.",
+      "정답. 수리를 위한 보낼 곳 문의입니다."
+    ],
+    "trap": "④는 'receipt'만 보고 환불로 읽은 것입니다.",
+    "tip": "마지막 질문을 읽으세요."
+  },
+  {
+    "id": "m3-28-19",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 19,
+    "type": "mood",
+    "stem": "다음 글에 드러난 'I'의 심경 변화로 가장 적절한 것은?",
+    "passage": "The high diving board looked much taller from the top than from the poolside. Seoyun stood at the end of it with her toes over the edge and found that she could not remember how legs worked. Behind her, two smaller children waited on the ladder. Far below, the water rocked. \"You can climb down,\" her friend called. \"Nobody minds.\" Seoyun nodded and actually turned around. Her hand was already on the rail when she thought of the whole winter of lessons, of coming up coughing again and again until she no longer did. She let go of the rail. She walked back to the end, fixed her eyes on the far wall instead of the water, and counted aloud so that everyone could hear: \"One. Two.\"",
+    "options": [
+      "bored → amused",
+      "proud → embarrassed",
+      "hesitant → determined",
+      "comfortable and relaxed → suddenly frightened",
+      "cheerful → lonely"
+    ],
+    "answer": 2,
+    "translation": "높은 다이빙대는 풀가에서보다 꼭대기에서 훨씬 높아 보였다. 서윤은 발가락을 끝에 걸치고 서서 다리가 어떻게 움직이는지 기억나지 않았다. 뒤에서 더 어린 두 아이가 사다리에서 기다렸다. 아득한 아래 물이 흔들렸다. \"내려와도 돼. 아무도 신경 안 써.\" 친구가 외쳤다. 서윤은 끄덕이고 정말 돌아섰다. 손이 이미 난간에 닿았을 때 겨우내의 강습, 거듭 기침하며 올라오다 마침내 안 하게 된 것을 떠올렸다. 난간을 놓았다. 끝으로 돌아가 물 대신 먼 벽에 눈을 두고, 모두 듣게 소리 내어 셌다. \"하나, 둘.\"",
+    "why": "망설이다가 뛰기로 결심합니다.",
+    "optionNotes": [
+      "지루함이 아닙니다.",
+      "창피함으로 끝나지 않습니다.",
+      "정답. 망설임에서 결심입니다.",
+      "처음부터 편안하지 않습니다.",
+      "외로움이 아닙니다."
+    ],
+    "trap": "처음의 두려움만 보고 ④를 고르지 마세요.",
+    "tip": "'let go of the rail' 이후를 보세요."
+  },
+  {
+    "id": "m3-28-20",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 20,
+    "type": "claim",
+    "stem": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
+    "passage": "\"Don't open that door.\" \"Keep the lid on.\" \"Always save the file twice.\" Instructions like these are quick to give, and the person who hears them can usually follow them. The difficulty comes on the day something unexpected happens. Someone who knows only the rule cannot tell whether this is a case it was meant for. If a new worker has been told that the lid stays on because insects get into the grain, they will think to cover a torn sack too, though no one mentioned sacks. A sentence of explanation costs a few seconds and may save many questions. When you give someone an instruction that matters, you should tell them the reason for it as well, so that they can judge cases the instruction never mentioned.",
+    "options": [
+      "지시는 짧고 분명하게 해야 실수가 줄어든다.",
+      "새 직원에게는 모든 규칙을 글로 적어 주어야 한다.",
+      "예상치 못한 일은 책임자에게 바로 보고해야 한다.",
+      "중요한 지시를 할 때는 언급하지 않은 경우도 판단할 수 있도록 그 이유까지 알려 주어야 한다.",
+      "규칙은 상황에 따라 누구나 바꿀 수 있어야 한다."
+    ],
+    "answer": 3,
+    "translation": "\"그 문 열지 마.\" \"뚜껑 닫아 둬.\" \"파일은 꼭 두 번 저장해.\" 이런 지시는 빨리 할 수 있고 듣는 이도 대개 따른다. 어려움은 예상 밖의 일이 생기는 날 온다. 규칙만 아는 이는 이것이 그 규칙의 경우인지 알 수 없다. 곡식에 벌레가 들어서 뚜껑을 닫는다고 들은 새 일꾼은, 자루를 말한 이가 없어도 찢어진 자루를 덮을 생각을 할 것이다. 설명 한 문장은 몇 초가 들고 많은 질문을 아낄 수 있다. 중요한 지시를 할 때는 지시가 말하지 않은 경우를 판단할 수 있게 이유도 알려 주어야 한다.",
+    "why": "마지막 문장이 주장입니다.",
+    "optionNotes": [
+      "짧게 하라는 주장이 아닙니다.",
+      "글로 적기 이야기가 없습니다.",
+      "보고 이야기가 아닙니다.",
+      "정답. 이유까지 알려 줍니다.",
+      "규칙 변경 이야기가 아닙니다."
+    ],
+    "trap": "①은 글의 첫 부분만 본 것입니다.",
+    "tip": "'you should tell them the reason' 문장을 보세요."
+  },
+  {
+    "id": "m3-28-21",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 21,
+    "type": "implied",
+    "stem": "밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?",
+    "passage": "The class had three days to build a model bridge that would hold five kilograms. Each joint was supposed to be glued, left to dry for an hour, and then tied with thread. On the second afternoon, Junho's group was behind. \"Nobody will see inside,\" Junho said. He touched a drop of glue to each joint, skipped the thread, and moved straight on to painting. By evening their bridge was the handsomest on the table, bright red with tiny lamps. On the third day, the teacher hung the weights from each bridge in turn. At two kilograms, a soft crack came from Junho's. At three, the red deck lay in pieces. \"That,\" said the teacher gently, \"is what happens when you {u|cut corners}.\"",
+    "options": [
+      "trim the sharp edges of the materials carefully in order to make a much neater shape",
+      "take a shorter road in order to arrive earlier",
+      "divide the work unfairly among group members",
+      "spend too much money on decorations for the model",
+      "skip necessary steps to save time, at the cost of quality"
+    ],
+    "answer": 4,
+    "translation": "반은 5킬로를 견딜 모형 다리를 사흘 안에 만들어야 했다. 이음마다 접착하고 한 시간 말린 뒤 실로 묶어야 했다. 둘째 날 오후 준호네는 뒤처졌다. \"안은 아무도 안 봐.\" 이음마다 풀 한 방울만 묻히고 실을 건너뛰고 곧장 칠로 넘어갔다. 저녁에 그들의 다리는 작은 등이 달린 밝은 빨강으로 가장 멋졌다. 셋째 날 선생님이 다리마다 추를 달았다. 2킬로에서 준호네 다리에서 약한 금 소리가 났고, 3킬로에서 빨간 상판은 조각났다. \"그게 모서리를 자를 때 일어나는 일이야.\" 선생님이 부드럽게 말했다.",
+    "why": "필요한 과정을 건너뛰어 품질을 희생했다는 뜻입니다.",
+    "optionNotes": [
+      "'corners'를 직역한 오답입니다.",
+      "지름길 이야기가 아닙니다.",
+      "분담 이야기가 아닙니다.",
+      "비용 이야기가 아닙니다.",
+      "정답. 필요한 단계를 건너뜁니다."
+    ],
+    "trap": "②는 'shortcut'의 뜻을 길로 본 것입니다.",
+    "tip": "'skipped the thread'와 연결하세요."
+  },
+  {
+    "id": "m3-28-22",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 22,
+    "type": "gist",
+    "stem": "다음 글의 요지로 가장 적절한 것은?",
+    "passage": "Many people believe that a good friend should always be available. They answer at any hour, agree to every request, and feel guilty at the thought of saying no. For a while this looks like generosity. Over months, however, it often turns into tiredness and a quiet resentment that the other person never intended to cause and cannot see. A friend who says, \"I can't talk tonight, but I can tomorrow,\" gives something valuable in return: the assurance that a yes from them is a real one. Others no longer have to guess whether they are a burden. Clear limits, kindly stated, do not push people away. They are often what allows a friendship to last.",
+    "options": [
+      "친절하게 밝힌 분명한 한계는 우정을 오래가게 해 준다.",
+      "좋은 친구라면 밤늦은 시간이라도 언제든지 연락을 받아 주어야 한다.",
+      "부탁을 거절하면 관계가 멀어지기 쉽다.",
+      "친구 사이의 서운함은 시간이 지나면 저절로 풀린다.",
+      "우정은 자주 만나는 것만으로도 충분히 유지된다."
+    ],
+    "answer": 0,
+    "translation": "많은 사람이 좋은 친구는 늘 곁에 있어야 한다고 믿는다. 어느 시간에나 답하고 모든 부탁에 응하며 거절 생각에 죄책감을 느낀다. 한동안 너그러움처럼 보인다. 그러나 몇 달이 지나면 흔히 피로와, 상대가 일으키려 한 적 없고 보지도 못하는 조용한 원망이 된다. \"오늘은 못 하는데 내일은 돼\" 하는 친구는 대신 귀한 것을 준다. 자기의 \"응\"은 진짜라는 확신이다. 남은 자기가 짐인지 더는 짐작하지 않아도 된다. 친절히 말한 분명한 한계는 사람을 밀어내지 않는다. 흔히 우정이 지속되게 한다.",
+    "why": "마지막 두 문장이 요지입니다.",
+    "optionNotes": [
+      "정답. 한계가 우정을 지속시킵니다.",
+      "글이 반박하는 믿음입니다.",
+      "글과 반대입니다.",
+      "저절로 풀린다는 말이 없습니다.",
+      "만남 빈도 이야기가 아닙니다."
+    ],
+    "trap": "②는 첫 문장의 통념입니다.",
+    "tip": "'Clear limits ... allows a friendship to last'를 보세요."
+  },
+  {
+    "id": "m3-28-23",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 23,
+    "type": "topic",
+    "stem": "다음 글의 주제로 가장 적절한 것은?",
+    "passage": "On a cold morning, the metal leg of a chair feels far colder than its wooden seat. A thermometer pressed to each would show the same reading, since both have been in the same room all night. The difference lies in how quickly each material takes heat from your skin. Your hand is warmer than the chair. Metal carries heat away from the point of contact rapidly, so the surface of your skin cools fast. Wood passes heat along slowly; the thin layer you touch soon warms up and stops drawing much more. What your nerves report, then, is not the temperature of the object but the change in the temperature of your own skin.",
+    "options": [
+      "how to keep wooden furniture from cracking in winter",
+      "why metal feels colder than wood at the same temperature",
+      "the history of the thermometer in the home",
+      "ways to warm a cold room quickly in the morning",
+      "how nerves in the skin repair themselves after an injury"
+    ],
+    "answer": 1,
+    "translation": "추운 아침, 의자의 금속 다리는 나무 좌판보다 훨씬 차게 느껴진다. 둘에 온도계를 대면 밤새 같은 방에 있었으니 같게 나올 것이다. 차이는 각 재료가 피부에서 열을 얼마나 빨리 가져가느냐에 있다. 손은 의자보다 따뜻하다. 금속은 접촉점에서 열을 빠르게 옮겨 피부 표면이 빨리 식는다. 나무는 열을 천천히 전해, 닿은 얇은 층이 곧 데워져 더 많이 끌어가지 않는다. 신경이 알리는 것은 물체의 온도가 아니라 자기 피부 온도의 변화이다.",
+    "why": "같은 온도에서 금속이 더 차게 느껴지는 까닭입니다.",
+    "optionNotes": [
+      "가구 관리가 아닙니다.",
+      "정답. 금속이 차게 느껴지는 이유입니다.",
+      "온도계 역사가 아닙니다.",
+      "난방법이 아닙니다.",
+      "신경 회복 이야기가 아닙니다."
+    ],
+    "trap": "③은 'thermometer'만 본 것입니다.",
+    "tip": "첫 문장의 의문을 푸는 글입니다."
+  },
+  {
+    "id": "m3-28-24",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 24,
+    "type": "title",
+    "stem": "다음 글의 제목으로 가장 적절한 것은?",
+    "passage": "Before 1840, sending a letter across Britain could be surprisingly expensive, and the price was usually paid not by the sender but by the person who received it. Charges depended on distance and on the number of sheets, so clerks had to calculate each one. Poor families sometimes refused letters they could not afford, and some people hid messages in the marks on the outside, to be read without paying. A schoolmaster named Rowland Hill proposed something simpler: a low, uniform price, paid in advance and shown by a small piece of paper stuck to the letter. Officials doubted that it would work. The first adhesive stamp, black and bearing the young queen's head, went into use that May, and the number of letters soon multiplied.",
+    "options": [
+      "Why Queens Appear on Money",
+      "The Small Sticker That Opened the Mail to Ordinary People",
+      "Secret Codes Written Outside Old Envelopes",
+      "How Schoolmasters Taught Letter Writing",
+      "The Long and Slow Decline of the Public Postal Service in Britain"
+    ],
+    "answer": 1,
+    "translation": "1840년 전 영국에서 편지 보내기는 놀랄 만큼 비쌀 수 있었고, 값은 대개 보내는 이가 아니라 받는 이가 냈다. 요금은 거리와 종이 장수에 따라 달라 직원이 하나하나 계산해야 했다. 가난한 가정은 감당 못 할 편지를 거절했고, 어떤 이는 돈 안 내고 읽히도록 겉의 표시에 말을 숨겼다. Rowland Hill이라는 교사가 더 단순한 것을 제안했다. 낮고 균일한 값을 미리 내고 편지에 붙인 작은 종이로 표시하는 것이다. 관리들은 통할지 의심했다. 젊은 여왕의 머리가 담긴 검은 첫 접착 우표가 그해 5월 쓰였고 편지 수가 곧 몇 배가 되었다.",
+    "why": "우표가 보통 사람에게 우편을 연 이야기입니다.",
+    "optionNotes": [
+      "화폐 이야기가 아닙니다.",
+      "정답. 우표가 우편을 열었습니다.",
+      "암호는 일부 일화입니다.",
+      "글쓰기 교육이 아닙니다.",
+      "편지는 늘었습니다."
+    ],
+    "trap": "③은 일화만 본 것입니다.",
+    "tip": "제안과 결과를 담은 제목을 고르세요."
+  },
+  {
+    "id": "m3-28-25",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 25,
+    "type": "chart",
+    "stem": "다음 도표의 내용과 일치하지 않는 것은?",
+    "chart": {
+      "title": "Average Sleep on School Nights (hours)",
+      "unit": "hours",
+      "labels": [
+        "Grade 7",
+        "Grade 8",
+        "Grade 9",
+        "Grade 10",
+        "Grade 11"
+      ],
+      "series": [
+        {
+          "name": "2010",
+          "values": [
+            8.2,
+            7.8,
+            7.4,
+            6.8,
+            6.5
+          ]
+        },
+        {
+          "name": "2022",
+          "values": [
+            7.8,
+            7.3,
+            6.8,
+            6.4,
+            6.2
+          ]
+        }
+      ]
+    },
+    "passage": "The graph shows the average number of hours that students in five grades slept on school nights, according to surveys in one region in 2010 and 2022. ① In both years, the average fell as the grade rose. ② Every grade slept less in 2022 than it had in 2010. ③ Grade 9 showed the largest drop, of more than half an hour. ④ In 2022, only one grade averaged less than seven hours. ⑤ Grade 11 showed the smallest difference between the two years.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 3,
+    "translation": "이 도표는 한 지역의 2010년과 2022년 조사에서 다섯 학년이 학교 가는 날 밤 평균 몇 시간 잤는지 보여 준다. ① 두 해 모두 학년이 오를수록 평균이 줄었다. ② 모든 학년이 2022년에 2010년보다 덜 잤다. ③ 9학년이 30분 넘게 가장 크게 줄었다. ④ 2022년에는 한 학년만 7시간 미만이었다. ⑤ 11학년은 두 해 차이가 가장 작았다.",
+    "why": "2022년에 7시간 미만은 9, 10, 11학년 세 학년이므로 ④는 일치하지 않습니다.",
+    "optionNotes": [
+      "두 해 모두 줄어듭니다.",
+      "모든 학년이 줄었습니다.",
+      "0.6시간(36분)으로 가장 큽니다.",
+      "정답(불일치). 세 학년입니다.",
+      "0.3시간으로 가장 작습니다."
+    ],
+    "trap": "한 해의 막대만 따로 세어야 합니다.",
+    "tip": "'only one'은 개수를 세세요."
+  },
+  {
+    "id": "m3-28-26",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 26,
+    "type": "match",
+    "stem": "Nomvula Dlamini에 관한 다음 글의 내용과 일치하는 것은?",
+    "passage": "Nomvula Dlamini collects the songs that women in her region sing while grinding grain, weaving, and rocking children. She was trained as an accountant and worked in a bank for fourteen years. During her mother's last illness, she realized that she could remember only the first lines of songs she had heard every day as a child, and that no one had written them down. She bought a small recorder and began visiting older singers on weekends. Some refused at first, saying that the songs were not meant to be performed, so she often sat and worked beside them for hours before switching the machine on. She has since recorded more than six hundred songs, and she always leaves a copy with the singer's family.",
+    "options": [
+      "대학에서 음악을 전공했다.",
+      "은행에서 일한 적이 없다.",
+      "녹음기를 켜기 전에 가수 곁에서 몇 시간씩 함께 일하곤 했다.",
+      "찾아간 모든 노인 가수가 처음부터 아무 거리낌 없이 기꺼이 녹음에 응했다.",
+      "녹음 사본은 자신만 보관한다."
+    ],
+    "answer": 2,
+    "translation": "Nomvula Dlamini는 지역 여성들이 곡식을 갈고, 베를 짜고, 아이를 재우며 부르는 노래를 모은다. 회계를 배우고 은행에서 14년 일했다. 어머니의 마지막 병중에 어릴 적 날마다 듣던 노래의 첫 줄만 기억나며 아무도 적어 두지 않았음을 깨달았다. 작은 녹음기를 사 주말마다 나이 든 가수를 찾았다. 일부는 공연용 노래가 아니라며 거절해, 녹음기를 켜기 전에 곁에 앉아 몇 시간씩 함께 일하곤 했다. 지금까지 600곡 넘게 녹음했고 늘 가수의 가족에게 사본을 남긴다.",
+    "why": "'sat and worked beside them for hours before switching the machine on'과 ③이 일치합니다.",
+    "optionNotes": [
+      "회계를 배웠습니다.",
+      "14년 일했습니다.",
+      "정답. 함께 일한 뒤 녹음했습니다.",
+      "일부는 거절했습니다.",
+      "가족에게 사본을 줍니다."
+    ],
+    "trap": "④는 'Some refused at first'를 놓친 것입니다.",
+    "tip": "'before switching ... on'의 순서를 확인하세요."
+  },
+  {
+    "id": "m3-28-27",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 27,
+    "type": "notice",
+    "stem": "Pet First Aid Class에 관한 다음 안내문의 내용과 일치하는 것은?",
+    "passage": "Pet First Aid Class\nKnow what to do before the vet can see your pet.\nDate: Sunday, March 9, 2:00 to 4:00 p.m.\nPlace: Seminar Room, City Animal Welfare Center\nInstructor: A licensed veterinarian\nWho: Pet owners aged 13 and older\n• We practice on stuffed models, not live animals.\n• Please do not bring your pets.\n• Participants under 16 must attend with a guardian.\nFee: 10,000 won (includes a first-aid kit)\nApply online until March 5.",
+    "options": [
+      "살아 있는 동물로 실습한다.",
+      "반려동물을 데려와야 한다.",
+      "13세는 혼자 참석할 수 있다.",
+      "구급 상자는 따로 사야 한다.",
+      "참가비에 구급 상자가 포함된다."
+    ],
+    "answer": 4,
+    "translation": "반려동물 응급 처치 교실. 수의사가 보기 전에 할 일을 알아요. 날짜: 3월 9일 일요일 2~4시. 장소: 시립 동물 복지 센터 세미나실. 강사: 면허 수의사. 대상: 13세 이상 반려인. 살아 있는 동물이 아닌 인형으로 실습. 반려동물 동반 금지. 16세 미만은 보호자 동반. 1만 원(구급 상자 포함). 3월 5일까지 온라인 신청.",
+    "why": "'includes a first-aid kit'와 ⑤가 일치합니다.",
+    "optionNotes": [
+      "인형으로 실습합니다.",
+      "데려오면 안 됩니다.",
+      "16세 미만은 보호자가 필요합니다.",
+      "포함됩니다.",
+      "정답. 포함됩니다."
+    ],
+    "trap": "③은 두 나이 조건을 함께 봐야 합니다.",
+    "tip": "나이 조건이 두 개임을 확인하세요."
+  },
+  {
+    "id": "m3-28-28",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 28,
+    "type": "notice",
+    "stem": "Underpass Mural Project에 관한 다음 안내문의 내용과 일치하는 것은?",
+    "passage": "Underpass Mural Project\nHelp turn a gray wall into a work of art!\nPainting days: May 10 and 11, 10 a.m. to 4 p.m.\nLocation: Station Road underpass\nVolunteers: Anyone aged 12 or older\n• No painting experience is needed; the outline is drawn in advance.\n• Wear clothes that you do not mind staining.\n• Paint and brushes are supplied by the district.\n• Lunch is provided to those who stay a full day.\nIn case of rain, painting moves to the following weekend.\nRegister by April 30 on the district website.",
+    "options": [
+      "그림을 그려 본 경험이 있어야 한다.",
+      "밑그림은 참가자가 직접 그린다.",
+      "물감과 붓을 각자 가져와야 한다.",
+      "하루 종일 참여하면 점심이 제공된다.",
+      "비가 오면 행사가 취소된다."
+    ],
+    "answer": 3,
+    "translation": "지하도 벽화 사업. 회색 벽을 작품으로! 그리는 날: 5월 10, 11일 10~4시. 장소: 역전로 지하도. 봉사자: 12세 이상. 경험 불필요(밑그림은 미리). 더러워져도 되는 옷. 물감과 붓은 구청 제공. 하루 종일 있으면 점심 제공. 비 오면 다음 주말로. 4월 30일까지 구청 누리집 등록.",
+    "why": "'Lunch is provided to those who stay a full day.'와 ④가 일치합니다.",
+    "optionNotes": [
+      "경험이 필요 없습니다.",
+      "미리 그려 둡니다.",
+      "제공됩니다.",
+      "정답. 점심이 제공됩니다.",
+      "다음 주말로 옮깁니다."
+    ],
+    "trap": "⑤는 연기를 취소로 바꿨습니다.",
+    "tip": "제공 조건을 확인하세요."
+  }
+]

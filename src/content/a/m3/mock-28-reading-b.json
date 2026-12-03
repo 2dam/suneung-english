@@ -1,0 +1,350 @@
+[
+  {
+    "id": "m3-28-29",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 29,
+    "type": "grammar",
+    "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "Drivers caught in heavy traffic might envy ants, which move along crowded trails with remarkably little trouble. Researchers watching them {1|has} found several reasons. Ants do not try to overtake one another, a habit {2|that} on a road forces others to brake. When a path grows busy, they close up the gaps and keep moving at a steady pace instead of {3|stopping}. Those heading home with food are often given room by those going out. Unlike drivers, no individual gains by arriving {4|ahead of} the rest, since what each one carries belongs to the colony. This may be the hardest part {5|to copy}: the rules work because the goal is shared.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 0,
+    "translation": "교통 체증에 갇힌 운전자는 붐비는 길을 놀랄 만큼 수월히 가는 개미를 부러워할지 모른다. 지켜본 연구자들은 몇 가지 이유를 발견했다. 개미는 서로 앞지르려 하지 않는데, 도로에서는 이 습관이 남을 제동하게 만든다. 길이 붐비면 틈을 좁히고 멈추는 대신 일정한 속도로 계속 간다. 먹이를 들고 돌아오는 개미에게 나가는 개미가 흔히 자리를 내준다. 운전자와 달리 남보다 먼저 도착해 이득 보는 개체가 없다. 각자가 나르는 것은 군체의 것이기 때문이다. 이것이 베끼기 가장 어려울지 모른다. 공동 목표라서 규칙이 통하는 것이다.",
+    "why": "주어 Researchers watching them은 복수이므로 ①은 have여야 합니다.",
+    "optionNotes": [
+      "정답(틀린 것). have여야 합니다.",
+      "a habit을 받는 관계대명사 that이 맞습니다.",
+      "instead of 뒤의 동명사가 맞습니다.",
+      "전치사구 ahead of가 맞습니다.",
+      "형용사를 꾸미는 to부정사가 맞습니다."
+    ],
+    "trap": "②의 that이 'a habit' 뒤 삽입구 때문에 어색해 보일 수 있습니다.",
+    "tip": "주어의 핵심 명사를 찾으세요."
+  },
+  {
+    "id": "m3-28-30",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 30,
+    "type": "vocab",
+    "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "When antibiotics became widely available, diseases that had often been fatal could suddenly be cured in days. Their very success led to {1|careless} use. They were taken for colds, which are caused by viruses that these drugs cannot touch, and patients often stopped as soon as they felt {2|better}. Each use gives bacteria a chance to adapt. Most are killed, but a few with some natural protection may {3|survive} and multiply, passing that protection on. Over time a drug that once worked well becomes {4|stronger} against them. New medicines are slow and costly to develop. Doctors therefore urge people to use these drugs only when {5|necessary} and to follow instructions about how long to take them.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 3,
+    "translation": "항생제가 널리 쓰이게 되자, 흔히 치명적이던 병을 갑자기 며칠 만에 고칠 수 있었다. 바로 그 성공이 부주의한 사용을 낳았다. 이 약이 건드릴 수 없는 바이러스가 일으키는 감기에도 먹었고, 환자는 흔히 나아지자마자 끊었다. 사용마다 세균에게 적응 기회를 준다. 대부분 죽지만 자연 방어가 있는 소수가 살아남아 증식하며 그 방어를 물려줄 수 있다. 시간이 지나면 한때 잘 듣던 약이 그들에게 더 강해(→약해)진다. 새 약 개발은 느리고 비싸다. 그래서 의사는 필요할 때만 쓰고 복용 기간 지시를 따르라고 권한다.",
+    "why": "세균이 적응하면 약은 덜 듣게 되므로 ④ stronger는 weaker 같은 말이어야 합니다.",
+    "optionNotes": [
+      "부주의한 사용이라는 careless가 적절합니다.",
+      "나아지자마자라는 better가 적절합니다.",
+      "살아남는다는 survive가 적절합니다.",
+      "정답(부적절). weaker 같은 말이어야 합니다.",
+      "필요할 때라는 necessary가 적절합니다."
+    ],
+    "trap": "③은 'Most are killed, but'과 함께 읽으면 맞습니다.",
+    "tip": "'New medicines are slow'가 필요한 까닭을 생각하세요."
+  },
+  {
+    "id": "m3-28-31",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 31,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "A science teacher explains that electricity in a wire is like water in a pipe. The comparison is a good one: a battery pushes as a pump does, and a narrow section resists the flow. Students grasp it at once. Soon, however, one of them asks why electricity does not spill out when the wire is cut. The pipe has led them there. Every comparison borrows the shape of something familiar, and some of that shape does not belong to the new thing. This is no reason to avoid comparisons, without which many ideas could hardly be introduced at all. A wise teacher uses one freely and then takes the further step of showing students __________.",
+    "options": [
+      "how to repeat it word for word on a test",
+      "that comparisons with familiar things are always the most accurate ones",
+      "where it stops being true",
+      "why no comparison should ever be trusted",
+      "how many other teachers use the same one"
+    ],
+    "answer": 2,
+    "translation": "과학 교사가 전선의 전기는 관 속의 물과 같다고 설명한다. 좋은 비유이다. 전지는 펌프처럼 밀고, 좁은 구간은 흐름에 저항한다. 학생은 바로 이해한다. 그러나 곧 한 학생이 전선을 끊으면 왜 전기가 쏟아지지 않느냐고 묻는다. 관이 거기로 이끌었다. 모든 비유는 익숙한 것의 모양을 빌리며, 그 모양 일부는 새것에 속하지 않는다. 비유를 피할 이유는 아니다. 비유 없이는 많은 생각을 소개조차 하기 어렵다. 현명한 교사는 비유를 마음껏 쓰고, 그것이 어디서부터 참이 아닌지 보여 주는 한 걸음을 더 간다.",
+    "why": "비유가 새것과 안 맞는 부분이 있다고 했으므로 ③입니다.",
+    "optionNotes": [
+      "암기 이야기가 아닙니다.",
+      "글과 반대입니다.",
+      "정답. 어디서 참이 아닌지 보여 줍니다.",
+      "'no reason to avoid'와 반대입니다.",
+      "다른 교사 이야기가 없습니다."
+    ],
+    "trap": "④는 극단적인 결론입니다.",
+    "tip": "'some of that shape does not belong'을 보세요."
+  },
+  {
+    "id": "m3-28-32",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 32,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "It is often supposed that curiosity is strongest about things we know nothing of. Yet a person who has never heard of a certain beetle is rarely eager to learn about it. There is nothing for the question to hold on to. Tell the same person that this beetle collects water from fog on its back, and suddenly they want to know how. Now there is a piece of the picture, and its edges show where other pieces are missing. This suggests why lessons that begin with a long list of facts to be memorized, or with no facts at all, may both fail to interest. Curiosity tends to arise when we know enough to __________.",
+    "options": [
+      "feel certain that nothing is left to learn",
+      "recite every detail without looking at notes",
+      "teach the subject to a room full of experts",
+      "decide that the topic is of no use to us",
+      "notice a gap in what we know"
+    ],
+    "answer": 4,
+    "translation": "호기심은 아무것도 모르는 것에 가장 강하다고 흔히 여긴다. 그러나 어떤 딱정벌레를 들어 본 적 없는 사람은 좀처럼 알고 싶어 하지 않는다. 질문이 붙잡을 것이 없다. 같은 사람에게 이 딱정벌레가 등으로 안개에서 물을 모은다고 말하면 갑자기 어떻게 하는지 알고 싶어 한다. 이제 그림 한 조각이 있고 그 가장자리가 다른 조각이 빠진 곳을 보인다. 외울 사실의 긴 목록으로 시작하는 수업이나 사실 없이 시작하는 수업 모두 흥미를 못 끌 수 있는 까닭을 시사한다. 호기심은 아는 것의 틈을 알아챌 만큼 알 때 생기는 경향이 있다.",
+    "why": "조각이 빠진 곳을 보일 때 호기심이 난다는 흐름이므로 ⑤입니다.",
+    "optionNotes": [
+      "배울 것이 없으면 호기심이 없습니다.",
+      "암송 이야기가 아닙니다.",
+      "가르치기 이야기가 아닙니다.",
+      "글과 반대입니다.",
+      "정답. 아는 것의 틈을 알아챕니다."
+    ],
+    "trap": "①은 '많이 알수록'을 과장한 것입니다.",
+    "tip": "'edges show where other pieces are missing'을 보세요."
+  },
+  {
+    "id": "m3-28-33",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 33,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "On Sunday evening it seems perfectly reasonable that you will rise at six the next morning and run. At six it seems much less so. The person who made the plan and the person who must carry it out share a name, but they do not share a situation. The planner feels none of the cold or the heavy eyelids and assigns them, with little sympathy, to someone else. We do the same with a report due next month. One way to be fairer to that later self is to arrange small helps in advance: laying out clothes, or agreeing to meet a friend. Good plans are made by people who remember that __________.",
+    "options": [
+      "whoever carries them out will feel the difficulty",
+      "the morning is always the best time to work",
+      "friends should never be asked to join us in anything that we have planned",
+      "a plan once made must not be changed at all",
+      "next month will be easier than this one"
+    ],
+    "answer": 0,
+    "translation": "일요일 저녁에는 다음 날 6시에 일어나 달리는 것이 전혀 무리 없어 보인다. 6시에는 훨씬 덜 그렇다. 계획한 사람과 해야 하는 사람은 이름은 같지만 처지는 다르다. 계획자는 추위도 무거운 눈꺼풀도 느끼지 않고, 별 동정 없이 남에게 떠맡긴다. 다음 달 마감 보고서도 마찬가지이다. 나중의 나에게 더 공정한 한 방법은 작은 도움을 미리 마련하는 것이다. 옷을 꺼내 두거나 친구와 만나기로 한다. 좋은 계획은 실행하는 이가 그 어려움을 느끼리라는 것을 기억하는 사람이 만든다.",
+    "why": "계획자가 나중의 어려움을 느끼지 못한다는 흐름이므로 ①입니다.",
+    "optionNotes": [
+      "정답. 실행자가 어려움을 느낍니다.",
+      "아침이 최선이라는 말이 아닙니다.",
+      "친구와 만나기를 권합니다.",
+      "변경 이야기가 아닙니다.",
+      "글이 경계하는 낙관입니다."
+    ],
+    "trap": "⑤는 계획자의 착각입니다.",
+    "tip": "'fairer to that later self'를 보세요."
+  },
+  {
+    "id": "m3-28-34",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 34,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "An old farmer in a certain valley can say, from the color of the western sky, whether to bring in the hay. The rule has served for fifty years, and it is not superstition: it summarizes thousands of evenings. Move the same farmer to a coast on the other side of the world and the rule may fail, although nothing about it has changed. Quick rules of this kind are not shortcuts to truth in general. Each was shaped by the place where it was learned and works to the extent that the place stays as it was. This is worth remembering in a time when many surroundings change quickly. A rule of thumb is only as reliable as __________.",
+    "options": [
+      "the number of people in the neighborhood who repeat it aloud every single day",
+      "the match between today’s conditions and those that formed it",
+      "the length of time needed to explain it",
+      "the confidence of the person who uses it",
+      "the beauty of the words in which it is said"
+    ],
+    "answer": 1,
+    "translation": "어느 골짜기의 늙은 농부는 서쪽 하늘 색으로 건초를 들여야 할지 말할 수 있다. 그 규칙은 50년 통했고 미신이 아니다. 수천 저녁의 요약이다. 같은 농부를 지구 반대편 해안으로 옮기면, 규칙은 아무것도 안 변했는데 틀릴 수 있다. 이런 빠른 규칙은 일반적 진리의 지름길이 아니다. 저마다 배운 장소가 빚었고 그 장소가 그대로인 만큼 통한다. 많은 환경이 빨리 변하는 때에 기억할 만하다. 어림 규칙은 오늘의 조건이 그것을 만든 조건과 맞는 만큼만 믿을 만하다.",
+    "why": "장소가 그대로인 만큼 통한다는 흐름이므로 ②입니다.",
+    "optionNotes": [
+      "반복 횟수 이야기가 아닙니다.",
+      "정답. 조건의 일치 정도입니다.",
+      "설명 길이가 아닙니다.",
+      "자신감과 무관합니다.",
+      "표현의 아름다움이 아닙니다."
+    ],
+    "trap": "④는 숙련자의 자신감으로 흐르기 쉽습니다.",
+    "tip": "'works to the extent that the place stays as it was'를 바꿔 말한 것을 고르세요."
+  },
+  {
+    "id": "m3-28-35",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 35,
+    "type": "irrelevant",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "Banknotes carry a surprising number of features whose only purpose is to make copying them difficult. ① Many are printed with a raised ink that a person can easily feel by running a finger slowly across the surface. ② Held up to the light, some also reveal a faint image that was formed by varying the thickness of the paper itself. ③ Collectors sometimes pay high prices for old notes with unusual serial numbers. ④ Tiny lettering that looks like a plain line to the eye turns into blurred dots on most copiers. ⑤ Special inks that seem to change color when the note is tilted add yet another obstacle for anyone hoping to imitate it.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 2,
+    "translation": "지폐에는 베끼기를 어렵게 하려는 목적만을 가진 장치가 놀랄 만큼 많다. ① 많은 지폐는 손가락으로 훑으면 느껴지는 도드라진 잉크로 인쇄된다. ② 빛에 비추면 어떤 것은 종이 두께를 달리해 만든 흐릿한 그림을 드러낸다. ③ 수집가는 특이한 일련번호의 옛 지폐에 높은 값을 치르기도 한다. ④ 눈에는 그냥 선처럼 보이는 작은 글자는 대부분의 복사기에서 흐린 점이 된다. ⑤ 기울이면 색이 변하는 듯한 특수 잉크는 흉내 내려는 이에게 또 하나의 장애물을 더한다.",
+    "why": "위조 방지 장치의 글에서 수집가인 ③은 무관합니다.",
+    "optionNotes": [
+      "촉감 장치입니다.",
+      "숨은 그림 장치입니다.",
+      "정답(무관). 수집 이야기입니다.",
+      "미세 글자 장치입니다.",
+      "변색 잉크 장치입니다."
+    ],
+    "trap": "③도 'notes'가 나와 이어져 보입니다.",
+    "tip": "복사를 어렵게 하는지 보세요."
+  },
+  {
+    "id": "m3-28-36",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 36,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "The white clouds drifting overhead may look like cotton, but each is a vast collection of tiny drops of water or crystals of ice. Their story usually begins far below, at the surface of the earth.\n(A) As the rising air climbs, the pressure around it falls, so it spreads out and cools. Cooler air cannot hold as much water as an invisible gas.\n(B) Sunshine warms the land and the sea, and water evaporates. The warmed air above, lighter than its surroundings, begins to rise, carrying that moisture with it.\n(C) The extra water then gathers on specks of dust or salt, forming droplets so small that gentle upward currents are enough to keep them aloft.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 1,
+    "translation": "머리 위를 떠가는 흰 구름은 솜처럼 보이지만, 저마다 작은 물방울이나 얼음 결정의 거대한 모임이다. 이야기는 대개 저 아래 지표면에서 시작한다. (A) 오르는 공기가 올라갈수록 둘레 압력이 낮아져 퍼지며 식는다. 찬 공기는 보이지 않는 기체로 물을 그만큼 담지 못한다. (B) 햇빛이 땅과 바다를 데우고 물이 증발한다. 위의 데워진 공기는 둘레보다 가벼워 습기를 안고 오르기 시작한다. (C) 그러면 남는 물이 먼지나 소금 알갱이에 모여, 약한 상승 기류만으로 떠 있을 만큼 작은 방울이 된다.",
+    "why": "(B) 증발과 상승, (A) 냉각, (C) 응결 순서입니다.",
+    "optionNotes": [
+      "(A)의 'the rising air'는 (B) 뒤입니다.",
+      "정답. 상승(B) → 냉각(A) → 응결(C).",
+      "(B) 다음 (C)는 냉각이 빠집니다.",
+      "(C)의 'The extra water'는 (A) 뒤입니다.",
+      "(C)-(B)-(A)는 'The extra water'가 없습니다."
+    ],
+    "trap": "(C)의 'The extra water'는 담지 못하게 된 물입니다.",
+    "tip": "'begins to rise → the rising air → The extra water'를 따라가세요."
+  },
+  {
+    "id": "m3-28-37",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 37,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "For centuries, no one could read the picture signs carved on ancient Egyptian monuments. The key turned out to be a broken slab of dark stone.\n(A) Because scholars could read Greek, they knew what the stone said, and they noticed that certain groups of Egyptian signs, enclosed in oval rings, seemed to stand for royal names.\n(B) Names sound much the same in different languages. A young Frenchman, Champollion, used them to work out the sounds of individual signs and then, with his knowledge of a later Egyptian language, to read other words.\n(C) Found in 1799, the slab carried the same decree written three times: in two forms of Egyptian writing and in Greek.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 3,
+    "translation": "수 세기 동안 누구도 고대 이집트 기념물에 새긴 그림 기호를 읽을 수 없었다. 열쇠는 깨진 어두운 돌판으로 드러났다. (A) 학자들은 그리스어를 읽을 수 있어 돌의 내용을 알았고, 타원 고리에 둘러싸인 어떤 이집트 기호 묶음이 왕의 이름을 뜻하는 듯함을 알아챘다. (B) 이름은 언어가 달라도 거의 비슷하게 들린다. 프랑스 청년 Champollion은 이를 이용해 낱 기호의 소리를 알아냈고, 후기 이집트어 지식으로 다른 낱말도 읽었다. (C) 1799년 발견된 돌판에는 같은 포고가 세 번, 두 가지 이집트 문자와 그리스어로 적혀 있었다.",
+    "why": "(C) 돌판의 내용, (A) 이름 발견, (B) 소리 해독 순서입니다.",
+    "optionNotes": [
+      "(A)의 'the stone said'는 (C) 뒤가 자연스럽습니다.",
+      "(B)의 'Names'는 (A)의 royal names를 받습니다.",
+      "(B)가 먼저면 'them'이 가리킬 말이 불분명합니다.",
+      "정답. 발견(C) → 이름(A) → 해독(B).",
+      "(C)-(B)-(A)는 이름을 말하기 전에 'them'을 씁니다."
+    ],
+    "trap": "(B)의 'them'은 (A)의 royal names입니다.",
+    "tip": "'Greek → royal names → Names sound'를 따라가세요."
+  },
+  {
+    "id": "m3-28-38",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 38,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nWhen the sky was clouded over, or the stars were hidden by the dome, the beetles wandered in confused circles.\n\n[글]\nA dung beetle that has shaped a ball of dung must get it away quickly, before others steal it. ( ① ) The best way to do so is to travel in a straight line, which takes the owner away from the crowded pile as fast as possible. ( ② ) During the day the beetles can steer by the sun. ( ③ ) Researchers working in southern Africa wondered how these small insects managed on moonless nights. ( ④ ) Inside a planetarium, they found that the insects could keep their course using only the broad band of light formed by the Milky Way. ( ⑤ )",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "translation": "[주어진 문장] 하늘이 구름에 덮이거나 천장에 별이 가려지면 딱정벌레는 혼란스럽게 원을 그리며 헤맸다. [글] 똥 덩이를 빚은 쇠똥구리는 남이 훔치기 전에 빨리 가져가야 한다. 가장 좋은 방법은 곧은 선으로 가는 것인데, 붐비는 더미에서 가장 빨리 멀어지게 해 준다. 낮에는 해로 방향을 잡는다. 남아프리카의 연구자들은 이 작은 곤충이 달 없는 밤에는 어떻게 하는지 궁금했다. 천문관 안에서 은하수가 이루는 넓은 빛 띠만으로 곤충이 경로를 지킬 수 있음을 발견했다.",
+    "why": "'the stars were hidden by the dome'은 천문관 실험 뒤의 대조이므로 ⑤입니다.",
+    "optionNotes": [
+      "'dome'이 가리킬 천문관이 아직 없습니다.",
+      "낮의 방법이 나오기 전입니다.",
+      "밤의 의문이 나오기 전입니다.",
+      "천문관 소개 전이라 'the dome'이 뜹니다.",
+      "정답. 실험 결과의 대조입니다."
+    ],
+    "trap": "③에 넣으면 의문 전에 결과가 나옵니다.",
+    "tip": "'the dome'은 planetarium의 천장입니다."
+  },
+  {
+    "id": "m3-28-39",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 39,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nThe reformers' answer was to base the new units on nature itself, which belonged to no king and no town.\n\n[글]\nIn France before the 1790s, a \"foot\" or a \"pound\" could mean different things in neighboring villages. ( ① ) Merchants who traveled between towns had to convert constantly, and those who controlled the local measure could use it to cheat. ( ② ) During the revolution, scholars were asked to design something better. ( ③ ) They wanted a system that could not be changed at anyone's convenience. ( ④ ) The meter was defined as a fraction of the distance from the North Pole to the equator. ( ⑤ ) Two surveyors then spent seven difficult and troubled years measuring a long part of that arc.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 3,
+    "translation": "[주어진 문장] 개혁자들의 답은 어느 왕이나 마을의 것도 아닌 자연 자체에 새 단위의 기초를 두는 것이었다. [글] 1790년대 전 프랑스에서 \"피트\"나 \"파운드\"는 이웃 마을마다 뜻이 다를 수 있었다. 마을을 오가는 상인은 계속 환산해야 했고, 지역 도량형을 쥔 이는 그것으로 속일 수 있었다. 혁명 중에 학자들이 더 나은 것을 설계하라는 요청을 받았다. 누구의 편의로 바꿀 수 없는 체계를 원했다. 미터는 북극에서 적도까지 거리의 일부로 정의되었다. 그러고 나서 두 측량사는 그 호의 긴 일부를 재느라 힘들고 어지러운 7년을 보냈다.",
+    "why": "'The reformers' answer'는 ③ 뒤 문장의 요구에 대한 답이고, 미터 정의 앞이므로 ④입니다.",
+    "optionNotes": [
+      "개혁자가 등장하기 전입니다.",
+      "개혁자가 등장하기 전입니다.",
+      "요구가 제시되기 전입니다.",
+      "정답. 요구 뒤, 정의 앞입니다.",
+      "정의 뒤에 원칙이 오게 됩니다."
+    ],
+    "trap": "③에 넣으면 요구보다 답이 먼저 옵니다.",
+    "tip": "문제 → 요구 → 답 → 구체화 순서를 보세요."
+  },
+  {
+    "id": "m3-28-40",
+    "level": "m3",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 40,
+    "type": "summary",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "In one study, people stood at the foot of a hill and were asked to judge how steep it was. Some of them wore a backpack filled with weights equal to about a fifth of their own body weight; others carried nothing. Those with the heavy packs judged the same hill to be steeper. In a related finding, people who stood beside a friend gave lower estimates than people who stood alone. Researchers have argued about how large these effects are and whether they reflect seeing or only reporting. Still, one reading is that we judge the world partly by what it would cost us to act in it.\n\n▶ People who carry a __(A)__ tend to judge a slope as __(B)__, which suggests that estimates depend partly on the effort an action would require.",
+    "options": [
+      "(A) heavy load on their backs — (B) steeper than it appears to others",
+      "(A) friend — (B) steeper",
+      "(A) light bag — (B) longer",
+      "(A) map — (B) flatter",
+      "(A) stick — (B) safer"
+    ],
+    "answer": 0,
+    "translation": "한 연구에서 사람들은 언덕 밑에 서서 얼마나 가파른지 판단했다. 일부는 몸무게의 약 5분의 1 되는 추를 채운 배낭을 멨고, 나머지는 아무것도 없었다. 무거운 배낭을 멘 이는 같은 언덕을 더 가파르다고 판단했다. 관련 발견에서 친구 곁에 선 이는 혼자 선 이보다 낮게 추정했다. 연구자들은 효과가 얼마나 크고 보는 것인지 말하는 것일 뿐인지 논쟁해 왔다. 그래도 한 해석은 우리가 부분적으로 행동에 드는 비용으로 세상을 판단한다는 것이다. ▶ 등에 무거운 짐을 진 사람은 비탈을 남에게 보이는 것보다 더 가파르다고 판단하는 경향이 있어, 추정이 행동에 필요한 노력에 부분적으로 달렸음을 시사한다.",
+    "why": "무거운 배낭을 멘 이가 더 가파르다고 했으므로 ①입니다.",
+    "optionNotes": [
+      "정답. 무거운 짐과 더 가파름입니다.",
+      "친구는 낮게 추정하게 합니다.",
+      "(A)가 맞지 않습니다.",
+      "(A)가 맞지 않습니다.",
+      "(A)가 맞지 않습니다."
+    ],
+    "trap": "②의 friend는 반대 효과입니다.",
+    "tip": "배낭 집단의 결과를 요약에 넣으세요."
+  }
+]
