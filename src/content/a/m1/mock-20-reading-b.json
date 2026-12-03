@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "When we taste a new food for the first time, we often make up our minds at once. A strange smell or an unusual texture may seem {1|enough} to reject it. Yet our sense of taste can {2|change}. Foods that seemed unpleasant at first often become {3|familiar} after several small tries. Children who are gently offered a vegetable many times, without pressure, usually become more {4|afraid} of it. Forcing them, on the other hand, tends to make things {5|worse}.",
+    "passage": "On a cold day, several thin layers of clothes often work better than one {1|thick} one. Air is held {2|between} the layers and helps keep our body heat from escaping. Layers are also easy to {3|change}. When we walk fast and start to feel warm, we can {4|add} one before we sweat too much. Wet clothes make us cold quickly. When we stop to rest, we can {5|put} it on again and stay comfortable.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "새 음식을 처음 맛보면 우리는 흔히 곧바로 결정한다. 낯선 냄새나 특이한 식감은 거부하기에 충분해 보일 수 있다. 그러나 미각은 변할 수 있다. 처음에 불쾌했던 음식도 몇 번 조금씩 먹으면 익숙해지곤 한다. 압박 없이 여러 번 채소를 권받은 아이는 대개 더 두려워하게(→기꺼워하게) 된다. 반면 강요하면 일이 나빠지기 쉽다.",
-    "why": "강요 없이 여러 번 권하면 받아들이게 되므로 ④ afraid는 fond여야 합니다.",
+    "translation": "추운 날에는 두꺼운 옷 한 벌보다 얇은 옷 여러 겹이 더 효과적인 경우가 많다. 겹 사이에 공기가 갇혀 몸의 열이 빠져나가지 않게 돕는다. 겹옷은 조절하기도 쉽다. 빨리 걸어 더워지기 시작하면, 땀을 너무 많이 흘리기 전에 하나를 벗을 수 있다. 젖은 옷은 우리를 금방 춥게 한다. 쉬려고 멈추면 그것을 다시 입어 편안하게 지낼 수 있다.",
+    "why": "더워지면 땀이 나기 전에 한 겹을 '벗어야' 하므로 add는 remove가 되어야 합니다.",
     "optionNotes": [
-      "충분해 보인다는 enough가 적절합니다.",
-      "변할 수 있다는 change가 적절합니다.",
-      "익숙해진다는 familiar가 적절합니다.",
-      "정답(부적절). fond여야 합니다.",
-      "더 나빠진다는 worse가 적절합니다."
+      "여러 겹과 대비되는 '두꺼운' 한 벌이 맞습니다.",
+      "공기는 겹 '사이'에 갇힙니다.",
+      "겹옷은 '바꾸기'(조절하기) 쉽습니다.",
+      "정답(부적절). 더울 때는 벗어야 하므로 remove가 알맞습니다.",
+      "쉴 때는 다시 '입습니다'."
     ],
-    "trap": "첫 문단의 거부감 때문에 afraid가 맞아 보입니다.",
-    "tip": "'on the other hand'의 대조를 이용하세요."
+    "trap": "여러 겹이 좋다는 흐름 때문에 add가 익숙하게 느껴질 수 있습니다.",
+    "tip": "start to feel warm이라는 상황에 맞는 행동을 따집니다."
   },
   {
     "id": "m1-20-31",
@@ -94,26 +94,26 @@
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "One evening, a boy was asked to explain to his little cousin how to make paper stars. He had folded hundreds and felt sure of every step. But when he tried to say them, he stopped in the middle. His fingers knew what to do, but his words did not. He folded one slowly, watched himself, and then explained it clearly. Trying to teach something can __________.",
+    "passage": "Yuri used to think that birds in her town were all the same small brown things. Then her aunt taught her the names of three of them. The next morning, Yuri noticed that one had a black cap and another had a long tail. She wondered what they ate and where they slept, so she borrowed a book. The more she learned, the more questions she had. Often we are not curious first and then learn. Knowing a little can __________.",
     "options": [
-      "make us forget what we used to know",
-      "only waste the time of the learner",
-      "show us the parts we have not fully understood",
-      "prove to everyone around us that we are already perfect at doing it",
-      "stop us from practicing any further"
+      "end our interest very quickly",
+      "make all things look the same",
+      "make us want to know more",
+      "prove that books are useless",
+      "stop us from asking questions"
     ],
     "answer": 2,
-    "translation": "어느 저녁 한 소년이 어린 사촌에게 종이별 접는 법을 설명해 달라는 부탁을 받았다. 수백 개를 접어 단계마다 자신 있었다. 하지만 말하려 하자 중간에 멈췄다. 손가락은 알았지만 말은 몰랐다. 천천히 하나를 접으며 자신을 살핀 뒤 분명히 설명했다. 무언가를 가르치려 하면 온전히 이해하지 못한 부분이 드러날 수 있다.",
-    "why": "설명하려다 막힌 부분을 발견했으므로 ③이 알맞습니다.",
+    "translation": "유리는 동네의 새가 모두 똑같은 작은 갈색 것이라고 생각했다. 그러다 이모가 세 마리의 이름을 가르쳐 주었다. 다음 날 아침 유리는 하나는 검은 모자 무늬가 있고 다른 하나는 꼬리가 길다는 것을 알아챘다. 무엇을 먹고 어디서 자는지 궁금해져 책을 빌렸다. 배울수록 질문이 늘었다. 흔히 우리는 먼저 궁금해하고 나서 배우는 것이 아니다. 조금 아는 것이 더 알고 싶게 만들 수 있다.",
+    "why": "이름을 알고 나서 질문이 늘었으므로 '더 알고 싶게 만든다'가 알맞습니다.",
     "optionNotes": [
-      "잊은 것이 아닙니다.",
-      "낭비가 아니었습니다.",
-      "정답. 덜 이해한 부분을 보여 줍니다.",
-      "완벽하지 않음이 드러났습니다.",
-      "연습을 멈추지 않았습니다."
+      "흥미는 커졌습니다.",
+      "오히려 차이가 보이기 시작했습니다.",
+      "정답. 조금 안 것이 호기심을 키운 흐름입니다.",
+      "책을 빌려 알아보았습니다.",
+      "질문이 늘었습니다."
     ],
-    "trap": "④는 처음의 자신감을 결론으로 본 오답입니다.",
-    "tip": "'he stopped in the middle'의 의미를 보세요."
+    "trap": "처음 생각(모두 똑같다)을 답으로 고르지 않아야 합니다.",
+    "tip": "The more ..., the more ... 문장이 근거입니다."
   },
   {
     "id": "m1-20-33",
@@ -181,7 +181,7 @@
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Planting trees along a school path can make the walk pleasant in many ways. ① In summer, the leaves give shade that keeps the ground cooler. ② Birds may visit and fill the morning with sound. ③ The changing colors help children notice the seasons. ④ The concrete used for building new roads is usually delivered in large heavy trucks. ⑤ Parents waiting at the gate also enjoy resting under the branches.",
+    "passage": "Knowing how to tie a few knots is a useful skill in daily life. ① A firm knot can keep a box of old papers closed while we carry it. ② A different knot lets us hang a wet towel that will not slip down. ③ On a camping trip, the right knot holds a tent steady in the wind. ④ Ropes in a store are often sold in many colors and different lengths. ⑤ Some knots are made so that one pull will open them again quickly.",
     "options": [
       "①",
       "②",
@@ -190,17 +190,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "학교 길을 따라 나무를 심으면 여러 면에서 걷기가 즐거워진다. ① 여름에 잎은 땅을 시원하게 하는 그늘을 준다. ② 새가 찾아와 아침을 소리로 채울 수 있다. ③ 변하는 색은 아이가 계절을 알아채게 돕는다. ④ 새 도로를 놓는 데 쓰는 콘크리트는 대개 크고 무거운 트럭으로 배달된다. ⑤ 정문에서 기다리는 부모도 가지 아래 쉬기를 즐긴다.",
-    "why": "나무 심기의 좋은 점을 말하는 글에서 콘크리트 배달인 ④는 무관합니다.",
+    "translation": "매듭 몇 가지를 맬 줄 아는 것은 일상생활에서 쓸모 있는 기술이다. ① 단단한 매듭은 헌 종이 상자를 옮기는 동안 닫혀 있게 해 준다. ② 다른 매듭은 젖은 수건을 흘러내리지 않게 걸 수 있게 해 준다. ③ 야영에서는 알맞은 매듭이 바람 속에서도 천막을 안정되게 잡아 준다. ④ 가게의 밧줄은 흔히 여러 색과 서로 다른 길이로 팔린다. ⑤ 어떤 매듭은 한 번 당기면 금방 다시 풀리게 만들어진다.",
+    "why": "글은 매듭의 쓸모를 말하므로, 가게에서 파는 밧줄의 색과 길이는 무관합니다.",
     "optionNotes": [
-      "그늘이라는 이점입니다.",
-      "새 소리라는 이점입니다.",
-      "계절 관찰이라는 이점입니다.",
-      "정답(무관). 콘크리트는 상관없습니다.",
-      "부모에게의 이점입니다."
+      "상자를 묶는 쓸모입니다.",
+      "수건을 거는 쓸모입니다.",
+      "야영에서의 쓸모입니다.",
+      "정답(무관). 밧줄의 색과 길이는 매듭의 쓸모와 관계가 없습니다.",
+      "쉽게 풀리는 매듭의 장점입니다."
     ],
-    "trap": "④도 '길'과 이어져 보일 수 있습니다.",
-    "tip": "나무의 좋은 점인지 확인하세요."
+    "trap": "ropes가 knots와 가까워 보입니다.",
+    "tip": "각 문장이 '매듭이 하는 일'을 말하는지 봅니다."
   },
   {
     "id": "m1-20-36",
@@ -239,7 +239,7 @@
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Minseo wanted to surprise her parents with breakfast on their wedding day.\n(A) Once the table was ready, she set the eggs and toast on two plates and poured the juice.\n(B) Her parents came in rubbing their eyes. When they saw the table, they stood quite still for a moment.\n(C) She woke up early and quietly washed the fruit, then laid a clean cloth over the table.",
+    "passage": "Our school bus driver, Mr. Oh, was going to retire at the end of June. Minseo wanted to thank him in a special way.\n(A) With these ideas, she made a plan. Each student would say a short line to her phone camera, and she would join the clips together.\n(B) When the video was ready, she showed it to Mr. Oh on his last day. He watched it twice and quietly wiped his eyes.\n(C) She asked the students who rode the bus to say one thing they remembered about him. Many were shy at first, but soon ideas came out.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -248,17 +248,17 @@
       "(C)-(B)-(A)"
     ],
     "answer": 3,
-    "translation": "민서는 결혼기념일에 부모님을 아침 식사로 놀라게 해 드리고 싶었다. (A) 식탁이 준비되자 두 접시에 달걀과 토스트를 놓고 주스를 따랐다. (B) 부모님이 눈을 비비며 들어왔다. 식탁을 보고 잠시 꼼짝 않고 서 계셨다. (C) 일찍 일어나 조용히 과일을 씻고 식탁에 깨끗한 보를 덮었다.",
-    "why": "(C) 준비 시작, (A) 음식 놓기, (B) 부모 반응 순서입니다.",
+    "translation": "우리 학교 버스 기사 오 선생님은 6월 말에 은퇴할 예정이었다. 민서는 특별한 방식으로 감사하고 싶었다. (A) 이 생각들로 민서는 계획을 세웠다. 학생마다 휴대 전화 카메라에 짧은 한마디를 하면, 영상들을 이어 붙이기로 했다. (B) 영상이 준비되자, 선생님의 마지막 날에 보여 드렸다. 선생님은 두 번 보고는 조용히 눈가를 닦으셨다. (C) 민서는 버스를 타는 학생들에게 선생님에 대해 기억하는 것 하나를 말해 달라고 했다. 처음에는 많이들 수줍어했지만 곧 생각들이 나왔다.",
+    "why": "감사하고 싶어 학생들의 기억을 모으고, 그것으로 영상 계획을 세운 뒤, 완성된 영상을 보여 드립니다. 따라서 (C) → (A) → (B) 순서입니다.",
     "optionNotes": [
-      "(A)의 'Once the table was ready'는 처음에 올 수 없습니다.",
-      "(B)의 부모 반응은 식탁이 차려진 뒤입니다.",
-      "(B)-(C)-(A)는 준비 전에 부모가 놀랍니다.",
-      "정답. 씻기(C) → 차리기(A) → 반응(B).",
-      "(C)-(B)-(A)는 음식 전에 부모가 옵니다."
+      "(A)의 'With these ideas'는 (C)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (C)가 와야 합니다.",
+      "(B)의 'When the video was ready'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (C)가 와야 합니다.",
+      "(B)의 'When the video was ready'는 (A)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (C)가 와야 합니다.",
+      "정답. (C) → (A) → (B) 순서입니다. 감사하고 싶어 학생들의 기억을 모으고, 그것으로 영상 계획을 세운 뒤, 완성된 영상을 보여 드립니다.",
+      "(B)의 'When the video was ready'는 (A)의 내용을 받으므로 (C) 바로 뒤에 올 수 없습니다. 그 자리에는 (A)가 와야 합니다."
     ],
-    "trap": "(A)의 'ready'는 (C)의 준비를 받습니다.",
-    "tip": "'Once ... ready'를 (C)와 연결하세요."
+    "trap": "With these ideas는 생각을 모으는 단계 뒤에 와야 합니다.",
+    "tip": "these ideas, the video가 앞에서 언급되었는지 확인합니다."
   },
   {
     "id": "m1-20-38",

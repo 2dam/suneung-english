@@ -181,7 +181,7 @@
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Keeping a window open for a few minutes can make a classroom a better place to learn. ① When many people breathe in a closed room, the air slowly becomes stale. ② Students in such a room may feel sleepy or get headaches. ③ Opening windows on two sides lets fresh air pass through quickly. ④ Even on cold days, a short opening between classes can help a lot. ⑤ Large windows are usually more expensive to clean than small ones.",
+    "passage": "Reading in good light can make studying much more comfortable. ① When the room is too dark, our eyes must work harder to see each letter. ② A lamp placed to one side can light the page without shining into our eyes. ③ It also helps to keep the shadow of our own hand away from the words. ④ With these small changes, we can read longer without feeling tired. ⑤ Many lamps are sold in bright colors, and some are shaped like cute animals.",
     "options": [
       "①",
       "②",
@@ -190,17 +190,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "몇 분간 창문을 열어 두면 교실이 배우기 더 좋은 곳이 될 수 있다. ① 닫힌 방에서 많은 사람이 숨 쉬면 공기가 서서히 탁해진다. ② 그런 방의 학생은 졸리거나 두통이 올 수 있다. ③ 양쪽 창문을 열면 맑은 공기가 빨리 지나간다. ④ 추운 날에도 쉬는 시간의 짧은 환기는 큰 도움이 된다. ⑤ 큰 창은 대개 작은 창보다 청소 비용이 더 든다.",
-    "why": "환기의 효과를 말하는 글에서 창 청소 비용인 ⑤는 무관합니다.",
+    "translation": "좋은 조명에서 읽으면 공부가 훨씬 편해질 수 있다. ① 방이 너무 어두우면 글자 하나하나를 보기 위해 눈이 더 애써야 한다. ② 옆에 둔 전등은 눈에 비치지 않으면서 책장을 밝힐 수 있다. ③ 자기 손의 그림자가 글자에 드리우지 않게 하는 것도 도움이 된다. ④ 이런 작은 변화로 우리는 피곤함 없이 더 오래 읽을 수 있다. ⑤ 많은 전등이 밝은 색으로 팔리고, 어떤 것은 귀여운 동물 모양이다.",
+    "why": "글은 읽기에 좋은 조명을 말하므로, 전등의 색과 모양은 무관합니다.",
     "optionNotes": [
-      "탁해지는 이유입니다.",
-      "탁한 공기의 영향입니다.",
-      "환기 방법입니다.",
-      "추운 날의 환기입니다.",
-      "정답(무관). 청소 비용은 상관없습니다."
+      "어두울 때의 문제를 설명합니다.",
+      "전등의 위치를 조언합니다.",
+      "그림자를 피하는 방법을 덧붙입니다.",
+      "좋은 점을 정리합니다.",
+      "정답(무관). 전등의 색과 모양은 편하게 읽는 법과 관계가 없습니다."
     ],
-    "trap": "⑤도 'windows'가 나와 이어져 보입니다.",
-    "tip": "환기와 배움에 관한 내용인지 확인하세요."
+    "trap": "lamp라는 낱말이 이어져 관련 있어 보입니다.",
+    "tip": "'편하게 읽는 방법'에 답이 되는지 확인합니다."
   },
   {
     "id": "m1-18-36",
@@ -210,7 +210,7 @@
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Our science teacher gave us a question. Does ice melt faster in salty water or in plain water?\n(A) Finally, we compared the times on our sheet. The cube in plain water had disappeared first, which surprised everyone.\n(B) Next, we dropped one ice cube into each cup at the same moment and started the timer.\n(C) First, we filled two cups with the same amount of water and stirred salt into only one.",
+    "passage": "Our science teacher put a spoon into a glass of water and asked what we saw. The spoon looked broken at the surface.\n(A) Because of this bending, light from the lower part reaches us from a new direction. Our brain follows it back in a straight line and sees the spoon in the wrong place.\n(B) She explained that light is fast in air. It is slower in water. When light passes from one to the other at an angle, it bends.\n(C) Nobody had broken it, of course. When she took it out, it was perfectly straight, so the change had to be in what our eyes received.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -219,17 +219,17 @@
       "(C)-(B)-(A)"
     ],
     "answer": 4,
-    "translation": "과학 선생님이 얼음이 소금물과 맹물 중 어디서 더 빨리 녹는지 알아보라고 했다. (A) 마지막으로 기록지의 시간을 비교했다. 맹물의 얼음이 먼저 사라져 모두 놀랐다. (B) 다음으로 동시에 컵마다 얼음 하나씩을 넣고 타이머를 켰다. (C) 먼저 두 컵에 같은 양의 물을 채우고 한쪽에만 소금을 저어 넣었다.",
-    "why": "(C) 물 준비, (B) 얼음 넣기, (A) 비교 순서입니다.",
+    "translation": "과학 선생님이 물컵에 숟가락을 넣고 무엇이 보이는지 물었다. 숟가락은 수면에서 부러진 것처럼 보였다. (A) 이 꺾임 때문에 숟가락 아랫부분에서 오는 빛은 다른 방향에서 우리에게 닿는다. 뇌는 그것을 직선으로 거슬러 따라가 숟가락을 엉뚱한 곳에 있는 것으로 본다. (B) 선생님은 빛이 공기에서는 어떤 속도로, 물에서는 더 느린 속도로 이동한다고 설명했다. 빛이 비스듬히 한쪽에서 다른 쪽으로 지나가면 꺾인다. (C) 물론 아무도 부러뜨리지 않았다. 선생님이 꺼내자 완전히 곧았으므로, 변화는 우리 눈이 받아들이는 것에 있어야 했다.",
+    "why": "부러져 보이는 현상 뒤에, 실제로는 곧다는 확인, 빛이 꺾인다는 설명, 그 꺾임 때문에 생기는 착시가 이어집니다. 따라서 (C) → (B) → (A) 순서입니다.",
     "optionNotes": [
-      "(A)의 'Finally'는 처음에 올 수 없습니다.",
-      "(B)의 컵은 (C)에서 준비합니다.",
-      "(B)의 컵은 (C)에서 준비합니다.",
-      "(C) 뒤에 바로 (A)를 두면 잴 시간이 없습니다.",
-      "정답. 준비(C) → 투입(B) → 비교(A)."
+      "(A)의 'Because of this bending'는 (B)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (C)가 와야 합니다.",
+      "(B)의 'She explained'는 (C)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (C)가 와야 합니다.",
+      "(B)의 'She explained'는 (C)의 내용을 받으므로 주어진 글 바로 뒤에 올 수 없습니다. 그 자리에는 (C)가 와야 합니다.",
+      "(A)의 'Because of this bending'는 (B)의 내용을 받으므로 (C) 바로 뒤에 올 수 없습니다. 그 자리에는 (B)가 와야 합니다.",
+      "정답. (C) → (B) → (A) 순서입니다. 부러져 보이는 현상 뒤에, 실제로는 곧다는 확인, 빛이 꺾인다는 설명, 그 꺾임 때문에 생기는 착시가 이어집니다."
     ],
-    "trap": "④는 얼음을 넣기 전에 시간을 비교합니다.",
-    "tip": "'First, Next, Finally'를 따라가세요."
+    "trap": "this bending은 빛이 꺾인다는 설명 뒤에 와야 합니다.",
+    "tip": "it, She, this bending이 가리키는 말을 확인합니다."
   },
   {
     "id": "m1-18-37",
@@ -297,7 +297,7 @@
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThe reason was a notice that had been put up beside the door.\n\n[글]\nFor years, the lights in our school hallway stayed on all through lunch. ( ① ) It simply said, \"Is anyone here? If not, please let me rest.\" ( ② ) Under the words was a drawing of a tired light bulb with its eyes half closed. ( ③ ) Students laughed when they saw it. ( ④ ) Then they began to switch the lights off as they left. ( ⑤ ) A month later, the habit had spread to the music room and the library.",
+    "passage": "[주어진 문장]\nThen one student noticed that the old man at the school gate stood in the cold every morning.\n\n[글]\nOur class had some money left after the spring market, and everyone wanted something different. ( ① ) She suggested that we use the money to buy him warm gloves and a hat. ( ② ) Everyone became quiet for a moment, and then hands went up one by one. ( ③ ) That Friday, two of us went to a shop and chose dark blue gloves and a soft hat. ( ④ ) The next week, the guard greeted us with a big smile and warm hands. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -306,17 +306,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 그 이유는 문 옆에 붙은 안내문이었다. [글] 여러 해 동안 학교 복도의 불은 점심시간 내내 켜져 있었다. ( ① ) 그저 \"누구 있나요? 없다면 저 좀 쉬게 해 주세요.\"라고 적혀 있었다. ( ② ) 글 아래에는 눈이 반쯤 감긴 지친 전구 그림이 있었다. ( ③ ) 학생들은 보고 웃었다. ( ④ ) 그러고는 나가면서 불을 끄기 시작했다. ( ⑤ ) 한 달 뒤 그 습관은 음악실과 도서관으로 번졌다.",
-    "why": "① 뒤의 'It'은 안내문(notice)을 가리키므로 ①에 들어가야 합니다.",
+    "translation": "[주어진 문장] 그러다 한 학생이 학교 정문의 할아버지가 매일 아침 추위 속에 서 계신다는 것을 알아차렸다. [글] 우리 반은 봄 장터를 마치고 돈이 조금 남았는데, 모두 원하는 것이 달랐다. 그 학생은 그 돈으로 할아버지께 따뜻한 장갑과 모자를 사 드리자고 제안했다. 모두 잠시 조용해졌다가, 하나둘 손이 올라갔다. 그 주 금요일에 우리 둘이 가게에 가서 짙은 파란색 장갑과 부드러운 모자를 골랐다. 다음 주에 경비 할아버지는 환한 웃음과 따뜻한 손으로 우리를 맞아 주셨다.",
+    "why": "둘째 문장의 She와 him은 주어진 문장의 학생과 할아버지를 가리키므로 그 문장 바로 앞에 와야 합니다.",
     "optionNotes": [
-      "정답. 뒤의 'It simply said'가 notice를 받습니다.",
-      "'It'의 대상이 먼저 나와야 합니다.",
-      "그림 설명 뒤라 늦습니다.",
-      "반응이 이미 나온 뒤입니다.",
-      "변화가 일어난 뒤라 늦습니다."
+      "정답. 둘째 문장의 She와 him은 주어진 문장의 학생과 할아버지를 가리키므로 그 문장 바로 앞에 와야 합니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'She suggested'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'She suggested'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'She suggested'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
+      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'She suggested'가 놓인 앞쪽 흐름을 전제로 이어집니다."
     ],
-    "trap": "첫 문장의 'stayed on'만 보면 흐름이 끊긴 것을 놓칩니다.",
-    "tip": "'It simply said'의 It을 찾으세요."
+    "trap": "뒤쪽에 넣으면 제안이 대상보다 먼저 나옵니다.",
+    "tip": "She, him이 가리키는 사람이 처음 나오는 곳을 찾습니다."
   },
   {
     "id": "m1-18-40",
