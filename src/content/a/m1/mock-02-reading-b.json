@@ -3,10 +3,11 @@
     "id": "m1-02-29",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 29,
     "type": "grammar",
     "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
-    "passage": "My brother {1|have} a new bike. He {2|rides} it to school every day. Yesterday, he {3|met} his friend on the way. They {4|went} to the park together and {5|played} soccer.",
+    "passage": "There {1|is} many kinds of beans in my grandmother's kitchen. She {2|keeps} them in glass jars on a long shelf. When I was little, I liked {3|counting} the jars from left to right. Now I help her cook. She tells me to put the beans in water the night before, so that they become soft {4|enough} to cook quickly. Her bean soup tastes {5|wonderful}, especially on a cold day.",
     "options": [
       "①",
       "②",
@@ -15,26 +16,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "내 남동생은 새 자전거를 갖고 있다. 그는 매일 그것을 타고 학교에 간다. 어제 그는 가는 길에 친구를 만났다. 그들은 함께 공원에 가서 축구를 했다.",
-    "why": "주어 My brother는 3인칭 단수이므로 have가 아니라 has여야 합니다.",
+    "translation": "할머니 부엌에는 여러 종류의 콩이 있다. 할머니는 긴 선반의 유리병에 보관한다. 어릴 때 나는 왼쪽부터 오른쪽까지 병 세기를 좋아했다. 지금은 요리를 돕는다. 할머니는 빨리 익을 만큼 부드러워지도록 전날 밤 콩을 물에 담그라고 하신다. 콩 수프는 특히 추운 날 맛이 훌륭하다.",
+    "why": "주어 'many kinds of beans'가 복수이므로 ① is는 are여야 합니다.",
     "optionNotes": [
-      "정답(틀린 것). 3인칭 단수 주어 뒤에는 has가 와야 합니다.",
-      "He에 맞는 3인칭 단수 현재 rides입니다.",
-      "Yesterday가 있으므로 과거 met이 맞습니다.",
-      "과거 시제 went가 맞습니다.",
-      "과거 시제 played가 맞습니다."
+      "정답(틀린 것). are여야 합니다.",
+      "주어 She는 3인칭 단수이므로 keeps가 맞습니다.",
+      "'like + -ing'이므로 counting이 맞습니다.",
+      "'형용사 + enough'이므로 enough가 맞습니다.",
+      "'taste + 형용사'이므로 wonderful이 맞습니다."
     ],
-    "trap": "문장 앞부분이라 가볍게 지나치기 쉽습니다. 주어의 인칭과 수를 먼저 확인하세요.",
-    "tip": "어법 문제는 각 문장의 주어와 시제 표시어(every day, Yesterday)를 확인하세요."
+    "trap": "'There is/are'는 뒤의 명사에 수를 맞춥니다.",
+    "tip": "There 뒤에 오는 명사를 먼저 보세요."
   },
   {
     "id": "m1-02-30",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Spring is my favorite season. The weather is {1|warm}, and many flowers {2|bloom} in the garden. Birds {3|sing} happily in the trees. I like to go for a {4|walk} in the park after dinner. But the evening air is still cool, so I always wear a {5|swimsuit}.",
+    "passage": "A new student may feel lonely on the first day. Small acts can {1|help} a lot. You can say hello and show the way to the {2|cafeteria}. At lunch, you can {3|invite} the student to sit with you. You can also ask simple questions and {4|listen} carefully to the answers. These things take only a few minutes, yet they can make a strange place feel {5|colder}.",
     "options": [
       "①",
       "②",
@@ -43,138 +45,143 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "봄은 내가 가장 좋아하는 계절이다. 날씨는 따뜻하고 정원에 많은 꽃이 핀다. 새들은 나무에서 즐겁게 노래한다. 나는 저녁을 먹은 뒤 공원에서 산책하는 것을 좋아한다. 하지만 저녁 공기는 아직 서늘해서 나는 항상 수영복을 입는다.",
-    "why": "저녁 공기가 서늘해서 입는 것은 수영복이 아니라 재킷 같은 따뜻한 옷이어야 합니다.",
+    "translation": "새 학생은 첫날 외로울 수 있다. 작은 행동이 큰 도움이 될 수 있다. 인사하고 급식실 가는 길을 보여 줄 수 있다. 점심때 함께 앉자고 청할 수 있다. 간단한 질문을 하고 대답을 귀담아들을 수도 있다. 몇 분이면 되지만 낯선 곳을 더 차갑게(→따뜻하게) 느끼게 할 수 있다.",
+    "why": "친절한 행동은 낯선 곳을 '더 차갑게'가 아니라 '더 따뜻하게(warmer)' 느끼게 하므로 ⑤가 부적절합니다.",
     "optionNotes": [
-      "봄이므로 warm이 알맞습니다.",
-      "꽃이 피므로 bloom이 알맞습니다.",
-      "새가 노래하므로 sing이 알맞습니다.",
-      "저녁 후에 하는 활동으로 walk가 알맞습니다.",
-      "정답(부적절). 서늘한 공기에는 jacket이 알맞습니다."
+      "도움이 된다는 help가 적절합니다.",
+      "점심 장소인 cafeteria가 적절합니다.",
+      "초대한다는 invite가 적절합니다.",
+      "대답을 듣는다는 listen이 적절합니다.",
+      "정답(부적절). warmer 같은 말이어야 합니다."
     ],
-    "trap": "'wear a ~'의 형태가 자연스러워 단어의 의미를 놓치기 쉽습니다.",
-    "tip": "어휘 문제는 마지막 문장의 원인(air is cool)과 결과(wear ~)가 어울리는지 확인하세요."
+    "trap": "마지막 낱말까지 읽지 않으면 놓칩니다.",
+    "tip": "'yet' 뒤는 작은 노력과 큰 효과의 대비입니다."
   },
   {
     "id": "m1-02-31",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 31,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Some students are afraid to speak English in class. They think they will make mistakes. But mistakes are not bad. When you make a mistake, your teacher can help you, and you can learn from it. The more you speak, the better you will be. So, if you want to improve your English, you should __________.",
+    "passage": "Mina wanted to be a better swimmer, so she swam only the style she already did well. Weeks went by, and her times stayed the same. Her coach then asked her to practice her weakest style for ten minutes each day. At first it was not fun at all. She swallowed water and came last. After two months, however, all her times improved. We often grow the most when we __________.",
     "options": [
-      "wait until you are perfect",
-      "avoid speaking with friends",
-      "study only by yourself",
-      "watch the clock carefully",
-      "speak up without being afraid of mistakes"
+      "stay with what already feels easy",
+      "swim faster than all our friends",
+      "rest whenever something is hard",
+      "copy the style of a famous swimmer",
+      "spend time on the things we are not yet good at"
     ],
     "answer": 4,
-    "translation": "어떤 학생들은 수업 시간에 영어로 말하는 것을 두려워한다. 그들은 실수를 할 것이라고 생각한다. 하지만 실수는 나쁜 것이 아니다. 실수를 하면 선생님이 도와줄 수 있고, 그것으로부터 배울 수 있다. 더 많이 말할수록 더 잘하게 될 것이다. 그러니 영어 실력을 늘리고 싶다면 실수를 두려워하지 않고 말해야 한다.",
-    "why": "실수는 나쁘지 않고 많이 말할수록 잘하게 된다고 했으므로 '실수를 두려워하지 않고 말하기'가 알맞습니다.",
+    "translation": "미나는 수영을 더 잘하고 싶어 이미 잘하는 영법만 헤엄쳤다. 몇 주가 지나도 기록은 그대로였다. 코치는 가장 약한 영법을 하루 10분 연습하라고 했다. 처음에는 전혀 재미없었다. 물을 먹고 꼴찌를 했다. 그러나 두 달 뒤 모든 기록이 좋아졌다. 우리는 아직 잘 못하는 것에 시간을 쓸 때 가장 많이 자라곤 한다.",
+    "why": "약한 영법 연습 뒤 모든 기록이 좋아졌으므로 ⑤가 알맞습니다.",
     "optionNotes": [
-      "완벽해질 때까지 기다리는 것은 글과 반대입니다.",
-      "친구와 말하지 않는 것은 글과 반대입니다.",
-      "혼자서만 공부하는 것은 글과 반대입니다.",
-      "시계를 보는 것은 글과 상관이 없습니다.",
-      "정답. 많이 말하는 것이 실력을 늘린다는 내용입니다."
+      "쉬운 것만 하자 늘지 않았습니다.",
+      "남보다 빨리 하는 것이 아닙니다.",
+      "쉬라는 말은 없습니다.",
+      "따라 하기가 아닙니다.",
+      "정답. 못하는 것에 시간을 씁니다."
     ],
-    "trap": "①은 완벽주의에서 나오는 흔한 생각이지만 글이 부정하는 방향입니다.",
-    "tip": "빈칸 앞의 'The more you speak, the better you will be'가 정답의 근거입니다."
+    "trap": "①은 미나의 처음 방식입니다.",
+    "tip": "'however' 뒤의 결과를 만든 행동을 찾으세요."
   },
   {
     "id": "m1-02-32",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 32,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "People in cold countries often eat hot soup in winter. The warm soup makes their bodies warm. In hot countries, people sometimes eat hot and spicy food, too. Spicy food makes people sweat, and sweat makes their bodies feel cooler. So, people choose food that __________.",
+    "passage": "When you lose your keys, you may look everywhere in a hurry. You open the same drawer three times and check the same pocket again. It is much better to stop for a moment. Close your eyes and think about what you did after you came home. Did you carry groceries to the kitchen? Many lost things are found when we __________ instead of just searching more.",
     "options": [
-      "is very expensive to buy",
-      "looks very colorful on a plate",
-      "helps them feel comfortable",
-      "takes a long time to cook",
-      "their friends bring to them"
+      "ask a stranger to look for them",
+      "buy a new set of keys right away",
+      "go back over our own steps in our mind",
+      "search the very same drawer much faster",
+      "wait until someone else brings them to us"
     ],
     "answer": 2,
-    "translation": "추운 나라의 사람들은 겨울에 뜨거운 수프를 자주 먹는다. 따뜻한 수프는 몸을 따뜻하게 해 준다. 더운 나라의 사람들도 때때로 뜨겁고 매운 음식을 먹는다. 매운 음식은 땀이 나게 하고, 땀은 몸을 더 시원하게 느끼게 한다. 그래서 사람들은 자신이 편안하게 느끼도록 도와주는 음식을 고른다.",
-    "why": "추운 곳에서는 몸을 따뜻하게, 더운 곳에서는 시원하게 느끼게 하는 음식을 먹으므로 '편안하게 느끼게 하는 음식'이 알맞습니다.",
+    "translation": "열쇠를 잃으면 서둘러 사방을 볼 수 있다. 같은 서랍을 세 번 열고 같은 주머니를 또 확인한다. 잠깐 멈추는 편이 낫다. 눈을 감고 집에 와서 무엇을 했는지 생각해 보라. 장 본 것을 부엌으로 옮겼는가? 많은 분실물은 더 뒤지기만 하는 대신 머릿속에서 자기 행동을 되짚을 때 발견된다.",
+    "why": "집에 와서 한 일을 떠올리라고 했으므로 ③이 알맞습니다.",
     "optionNotes": [
-      "가격은 언급되지 않았습니다.",
-      "색깔은 언급되지 않았습니다.",
-      "정답. 두 예의 공통점은 몸이 편안해지는 것입니다.",
-      "조리 시간은 언급되지 않았습니다.",
-      "친구가 가져오는 음식은 언급되지 않았습니다."
+      "남에게 맡기라는 말이 아닙니다.",
+      "새로 사라는 말은 없습니다.",
+      "정답. 머릿속에서 행동을 되짚습니다.",
+      "같은 곳을 반복하는 것이 문제였습니다.",
+      "기다리라는 말이 아닙니다."
     ],
-    "trap": "'hot'이 반복되어 ④(오래 끓임)를 고르기 쉽지만 의미가 다릅니다.",
-    "tip": "빈칸에는 앞의 두 예시(수프, 매운 음식)의 공통된 효과가 들어갑니다."
+    "trap": "④는 글에서 문제 삼은 행동입니다.",
+    "tip": "'think about what you did'를 바꿔 말한 보기를 고르세요."
   },
   {
     "id": "m1-02-33",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 33,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "A friend is someone who helps you when you are in trouble. But a good friend does more than that. A good friend is happy when you succeed. A good friend also listens to you when you are sad. In short, a true friend is a person who __________.",
+    "passage": "Two friends planted sunflower seeds on the very same day in April. Jun looked at his pot every hour and pulled the little shoot up to see if it had roots. Bora watered hers in the morning and then left it alone. Jun's plant soon died, while Bora's grew taller than the window. Of course, a plant needs care. But some good things also need __________.",
     "options": [
-      "always agrees with you",
-      "shares both good and bad times",
-      "lives in the house next to yours",
-      "has the same hobby as you",
-      "gives you many presents"
+      "a larger pot every single morning",
+      "time to grow without being disturbed",
+      "to be checked once in every hour",
+      "two friends to look after them together",
+      "to be pulled up so that they grow faster"
     ],
     "answer": 1,
-    "translation": "친구는 곤경에 처했을 때 도와주는 사람이다. 하지만 좋은 친구는 그 이상을 한다. 좋은 친구는 네가 성공하면 기뻐한다. 또 네가 슬플 때 이야기를 들어준다. 요컨대 진정한 친구는 좋은 때와 나쁜 때를 함께 나누는 사람이다.",
-    "why": "성공을 기뻐하고 슬플 때 들어 준다는 내용을 정리하면 좋은 때와 나쁜 때를 함께 나누는 사람입니다.",
+    "translation": "두 친구가 4월 같은 날 해바라기 씨를 심었다. 준은 한 시간마다 화분을 보고 뿌리가 났는지 보려 작은 싹을 잡아당겼다. 보라는 아침에 물을 주고는 그냥 두었다. 준의 식물은 곧 죽었고 보라의 것은 창보다 크게 자랐다. 물론 식물에는 돌봄이 필요하다. 그러나 어떤 좋은 것에는 방해받지 않고 자랄 시간도 필요하다.",
+    "why": "간섭하지 않은 식물이 잘 자랐으므로 ②가 알맞습니다.",
     "optionNotes": [
-      "항상 동의한다는 내용은 없습니다.",
-      "정답. 기쁜 일과 슬픈 일을 함께 나눕니다.",
-      "가까이 산다는 내용은 없습니다.",
-      "같은 취미는 언급되지 않았습니다.",
-      "선물은 언급되지 않았습니다."
+      "화분 교체는 언급이 없습니다.",
+      "정답. 방해 없이 자랄 시간입니다.",
+      "자주 확인한 것이 문제였습니다.",
+      "두 사람의 돌봄이 아닙니다.",
+      "잡아당기면 죽었습니다."
     ],
-    "trap": "'helps you'만 보고 도움을 주는 것(선물 등)을 고르지 마세요. 글은 감정을 함께 나누는 것을 말합니다.",
-    "tip": "빈칸 앞의 두 문장(happy when you succeed, listens when sad)을 하나로 묶어 보세요."
+    "trap": "③은 준의 행동을 좋게 본 오답입니다.",
+    "tip": "두 친구의 차이를 비교하세요."
   },
   {
     "id": "m1-02-34",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 34,
     "type": "blank",
     "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "The moon looks bright at night, but it does not make its own light. It only reflects the light of the sun. In the same way, a mirror does not make light. It just shows the light that comes from another place. So, we can say that the moon is like __________.",
+    "passage": "A long list of rules was on the wall of a classroom, but few students read it. One day the teacher asked the class to make three rules together. They talked for a whole period. The new list was much shorter than the old one. Surprisingly, students followed it better, and some even reminded one another. People tend to keep a rule more willingly when they __________.",
     "options": [
-      "a big mirror in the sky",
-      "a lamp that never turns off",
-      "a stone that cannot move",
-      "a star that is far away",
-      "a cloud that shines at night"
+      "have helped to make it themselves",
+      "see it written in very large letters",
+      "are punished each time they break it",
+      "have to read a long list every morning",
+      "are told that other schools use it"
     ],
     "answer": 0,
-    "translation": "달은 밤에 밝게 보이지만 스스로 빛을 내지는 않는다. 그것은 태양의 빛을 반사할 뿐이다. 같은 방식으로 거울도 빛을 만들지 않는다. 거울은 다른 곳에서 오는 빛을 보여 줄 뿐이다. 그래서 달은 하늘에 있는 커다란 거울과 같다고 말할 수 있다.",
-    "why": "달도 거울처럼 스스로 빛을 내지 않고 태양의 빛을 반사하므로 '하늘의 커다란 거울'과 같습니다.",
+    "translation": "교실 벽에 긴 규칙 목록이 있었지만 읽는 학생은 거의 없었다. 어느 날 선생님은 학급에 함께 규칙 세 개를 만들라고 했다. 한 시간 내내 이야기했다. 새 목록은 옛것보다 훨씬 짧았다. 놀랍게도 학생들은 더 잘 지켰고 서로 일깨워 주기까지 했다. 사람은 스스로 만드는 데 참여한 규칙을 더 기꺼이 지키는 경향이 있다.",
+    "why": "직접 만든 규칙을 잘 지켰으므로 ①이 알맞습니다.",
     "optionNotes": [
-      "정답. 빛을 반사한다는 점이 거울과 같습니다.",
-      "램프는 스스로 빛을 내므로 반대입니다.",
-      "움직이지 못한다는 내용은 없습니다.",
-      "별은 스스로 빛을 냅니다.",
-      "구름은 언급되지 않았습니다."
+      "정답. 직접 만드는 데 참여했을 때입니다.",
+      "글자 크기 이야기가 아닙니다.",
+      "벌은 나오지 않습니다.",
+      "긴 목록은 안 읽혔습니다.",
+      "다른 학교 이야기는 없습니다."
     ],
-    "trap": "'bright'만 보고 램프(②)나 별(④)을 고르기 쉽습니다. 달은 스스로 빛을 내지 않습니다.",
-    "tip": "비유 빈칸은 글의 설명(반사한다)과 같은 특성을 가진 대상을 고르세요."
+    "trap": "④는 처음의 실패한 방식입니다.",
+    "tip": "'together'가 핵심 단서입니다."
   },
   {
     "id": "m1-02-35",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 35,
     "type": "irrelevant",
     "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Walking is a good exercise for everyone. ① My school is only five minutes away from my house. ② It makes your heart stronger. ③ It also helps you sleep better at night. ④ You don't need special shoes or equipment. ⑤ So, try to walk for thirty minutes every day.",
+    "passage": "Drinking water during the school day is good for you. ① Some bottles are sold with pictures of popular cartoon characters. ② Water helps your body stay cool, especially after gym class. ③ It can also help you pay attention when you feel tired. ④ Keep a bottle on your desk so that you remember to take small sips. ⑤ Waiting until you are very thirsty is not the best idea.",
     "options": [
       "①",
       "②",
@@ -183,26 +190,27 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "걷기는 모든 사람에게 좋은 운동이다. ① 우리 학교는 집에서 5분 거리밖에 안 된다. ② 걷기는 심장을 더 튼튼하게 한다. ③ 또 밤에 잠을 더 잘 자도록 도와준다. ④ 특별한 신발이나 장비가 필요 없다. ⑤ 그러니 매일 30분씩 걸어 보자.",
-    "why": "글은 걷기의 좋은 점을 설명하는데 ①은 학교와 집의 거리를 말해 흐름과 관계가 없습니다.",
+    "translation": "학교에서 물을 마시는 것은 몸에 좋다. ① 어떤 물병은 인기 만화 캐릭터 그림과 함께 팔린다. ② 물은 특히 체육 수업 뒤에 몸을 식히게 돕는다. ③ 피곤할 때 집중하게 돕기도 한다. ④ 조금씩 마시는 것을 기억하도록 책상에 병을 두라. ⑤ 몹시 목마를 때까지 기다리는 것은 좋은 생각이 아니다.",
+    "why": "물 마시기의 좋은 점 글에서 병의 그림인 ①은 관계가 없습니다.",
     "optionNotes": [
-      "정답(무관). 걷기의 장점과 상관이 없습니다.",
-      "걷기의 장점입니다.",
-      "걷기의 장점입니다.",
-      "걷기의 장점입니다.",
-      "걷기를 권하는 결론입니다."
+      "정답(무관). 병 그림은 상관없습니다.",
+      "장점입니다.",
+      "또 다른 장점입니다.",
+      "실천 방법입니다.",
+      "주의점입니다."
     ],
-    "trap": "'walk'와 관련 있는 거리 이야기라 자연스러워 보이지만 걷기의 '효과'가 아닙니다.",
-    "tip": "무관한 문장은 글의 중심 화제(걷기의 좋은 점)를 설명하는지 확인하세요."
+    "trap": "①의 'bottles' 때문에 이어지는 것처럼 보입니다.",
+    "tip": "첫 문장과 맞지 않는 문장을 고르세요."
   },
   {
     "id": "m1-02-36",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 36,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "Mina wanted to make a birthday card for her mother.\n(A) Finally, she put the card on the table, and her mother smiled at it.\n(B) First, she drew a big red heart on a piece of paper.\n(C) Next, she wrote \"I love you, Mom\" inside the heart.",
+    "passage": "Our class wanted to help the stray cats near the school in winter, so we made a simple house for them.\n(A) Finally, we put the box under the stairs. It was safe from the wind there. The next morning, we saw small footprints.\n(B) First, we got a large foam box from a fish shop. We washed it well. The smell soon went away.\n(C) Then we cut a round door in one side. We put dry straw inside. This would keep the cats warm.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -211,26 +219,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 2,
-    "translation": "미나는 엄마를 위한 생일 카드를 만들고 싶었다. (B) 먼저 그녀는 종이에 커다란 빨간 하트를 그렸다. (C) 그다음 하트 안에 \"엄마 사랑해요\"라고 썼다. (A) 마지막으로 그녀는 카드를 식탁 위에 놓았고, 엄마가 그것을 보고 미소 지었다.",
-    "why": "First(처음) → Next(다음) → Finally(마지막으로) 순서이므로 (B)-(C)-(A)입니다.",
+    "translation": "우리 반은 겨울에 학교 근처 길고양이를 돕고 싶어 간단한 집을 만들었다. (A) 마지막으로 계단 아래에 상자를 두었다. 거기는 바람이 닿지 않았다. 다음 날 아침 작은 발자국이 보였다. (B) 먼저 생선 가게에서 큰 스티로폼 상자를 얻었다. 꼼꼼히 씻었더니 냄새가 곧 사라졌다. (C) 그런 다음 한쪽에 둥근 문을 뚫었다. 안에 마른 짚을 넣었다. 고양이를 따뜻하게 해 줄 것이었다.",
+    "why": "(B)에서 상자를 구해 씻고, (C)에서 문을 내고, (A)에서 놓습니다.",
     "optionNotes": [
-      "(A)의 Finally는 마지막에 와야 합니다.",
-      "(A)가 가운데에 오면 Next가 Finally 뒤에 옵니다.",
-      "정답. First → Next → Finally.",
-      "(C)의 Next는 First 뒤에 와야 합니다.",
-      "(A)가 마지막에 오지만 (C)가 (B)보다 앞섭니다."
+      "(A)의 'Finally'는 처음에 올 수 없습니다.",
+      "(A)의 'the box'가 아직 없습니다.",
+      "정답. 구하기(B) → 만들기(C) → 놓기(A).",
+      "(C)의 'Then'이 맨 앞에 올 수 없습니다.",
+      "(C), (A), (B)는 놓은 뒤에 상자를 구합니다."
     ],
-    "trap": "(A)에도 내용이 있어 중간처럼 보이지만 'Finally'가 마지막을 알려 줍니다.",
-    "tip": "First, Next, Finally 같은 순서 표시어는 가장 확실한 단서입니다."
+    "trap": "(B) 뒤에 (A)를 두면 문을 만드는 과정이 빠집니다.",
+    "tip": "'First, Then, Finally'를 따라가세요."
   },
   {
     "id": "m1-02-37",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 37,
     "type": "order",
     "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
-    "passage": "A boy named Ben was walking in the park.\n(A) Ben carefully picked it up and took it home.\n(B) After a few days, the bird got better, and Ben let it fly away.\n(C) He saw a little bird on the ground. It had a hurt wing.",
+    "passage": "Hyunwoo wanted to give his father a special present, so he decided to make a photo book.\n(A) Next, he put them in order of time. The first was a baby picture. The last showed a summer trip.\n(B) At last, he tied the pages with a red string. He left the book beside his father's cup.\n(C) First, he asked his mother for old photos. He chose twenty of them. All showed happy moments.",
     "options": [
       "(A)-(C)-(B)",
       "(B)-(A)-(C)",
@@ -239,26 +248,27 @@
       "(C)-(B)-(A)"
     ],
     "answer": 3,
-    "translation": "Ben이라는 소년이 공원을 걷고 있었다. (C) 그는 땅에 있는 작은 새를 보았다. 새는 날개를 다쳤다. (A) Ben은 조심스럽게 그것을 집어 집으로 데려갔다. (B) 며칠 뒤 새는 나아졌고 Ben은 그것을 날려 보냈다.",
-    "why": "(C)에서 새를 발견하고, (A)의 'it'이 그 새를 받으며, (B)의 'After a few days'가 그 뒤의 결과입니다.",
+    "translation": "현우는 아버지께 특별한 선물을 드리고 싶어 사진첩을 만들기로 했다. (A) 다음으로 사진을 시간 순서로 놓았다. 첫 장은 아기 때 사진이었다. 마지막 장은 여름 여행이었다. (B) 마지막으로 빨간 끈으로 쪽을 묶었다. 아버지 컵 옆에 책을 두었다. (C) 먼저 어머니께 옛 사진을 부탁했다. 그중 스무 장을 골랐다. 모두 행복한 순간이었다.",
+    "why": "(C)에서 사진을 고르고, (A)의 'them'이 이를 받으며, (B)에서 묶습니다.",
     "optionNotes": [
-      "(A)의 'it'이 가리킬 대상이 앞에 없습니다.",
-      "(B)의 결과가 가장 먼저 올 수 없습니다.",
-      "(B)의 결과가 가장 먼저 올 수 없습니다.",
-      "정답. 발견 → 집으로 데려감 → 며칠 뒤 회복.",
-      "(B)가 (A)보다 앞서면 새를 데려가기 전에 회복하게 됩니다."
+      "(A)의 'them'이 가리킬 사진이 없습니다.",
+      "(B)의 'At last'는 처음에 올 수 없습니다.",
+      "(B)의 'the pages'가 아직 없습니다.",
+      "정답. 고르기(C) → 배열(A) → 묶기(B).",
+      "(C), (B), (A)는 묶은 뒤에 순서를 정합니다."
     ],
-    "trap": "(A)의 'it'이 무엇인지 알려 주는 (C)가 먼저 와야 합니다.",
-    "tip": "대명사 it, 시간 표현 After a few days로 순서를 확인하세요."
+    "trap": "(A)의 'them'이 무엇인지 먼저 확인하세요.",
+    "tip": "'First, Next, At last'가 순서 표지입니다."
   },
   {
     "id": "m1-02-38",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThe reason is her habit before sleeping.\n\n[글]\nMia always feels sleepy in the morning class. ( ① ) She goes to bed at ten o'clock, which is not late. So why is she so tired? ( ② ) She often plays games on her phone in bed. ( ③ ) The light from the screen makes it hard to sleep deeply. ( ④ ) So, she should put her phone away before going to bed. ( ⑤ )",
+    "passage": "[주어진 문장]\nBut none of them knew how to use it.\n\n[글]\nA village school received a new telescope as a gift last year. ( ① ) The teachers were glad and put the long box in the science room. ( ② ) So the box stayed closed for several months. ( ③ ) Then a student's uncle, who loved the stars, offered to help. ( ④ ) He showed them how to set it up and where to point it. ( ⑤ ) Now the school holds a star night on the first Friday of every month.",
     "options": [
       "①",
       "②",
@@ -267,26 +277,27 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 그 이유는 잠자기 전의 습관 때문이다. [글] Mia는 아침 수업 시간에 항상 졸린다. 그녀는 10시에 잠자리에 드는데, 그건 늦은 시간이 아니다. 그렇다면 왜 그렇게 피곤할까? 그녀는 침대에서 자주 휴대전화로 게임을 한다. 화면의 빛은 깊이 자는 것을 어렵게 만든다. 그러므로 그녀는 잠자기 전에 휴대전화를 치워야 한다.",
-    "why": "주어진 문장의 'The reason'은 앞의 질문 'So why is she so tired?'에 대한 답이므로 그 바로 뒤인 ②에 들어갑니다.",
+    "translation": "[주어진 문장] 그러나 아무도 사용법을 몰랐다. [글] 한 시골 학교는 작년에 새 망원경을 선물받았다. ( ① ) 선생님들은 기뻐하며 긴 상자를 과학실에 두었다. ( ② ) 그래서 상자는 몇 달 동안 닫혀 있었다. ( ③ ) 그때 별을 좋아하는 한 학생의 삼촌이 돕겠다고 했다. ( ④ ) 그는 설치하는 법과 어디를 향할지 보여 주었다. ( ⑤ ) 이제 학교는 매달 첫 금요일에 별 보는 밤을 연다.",
+    "why": "'So the box stayed closed'의 원인이 사용법을 모름이므로 ②입니다.",
     "optionNotes": [
-      "질문이 나오기 전이므로 'The reason'이 가리킬 것이 없습니다.",
-      "정답. 질문 바로 뒤에서 이유를 제시합니다.",
-      "이미 이유(게임)를 설명한 뒤라서 'The reason is'가 어색합니다.",
-      "설명이 끝난 뒤라서 순서가 맞지 않습니다.",
-      "결론 뒤에 이유가 오면 순서가 맞지 않습니다."
+      "'them'이 가리킬 선생님이 아직 없습니다.",
+      "정답. 모름(원인) 뒤 'So'가 이어집니다.",
+      "닫혀 있었다는 말 뒤에는 늦습니다.",
+      "삼촌이 온 뒤입니다.",
+      "설치를 배운 뒤라 맞지 않습니다."
     ],
-    "trap": "'phone'이 나오는 ③ 근처를 고르기 쉽습니다. 'The reason'은 질문에 대한 답 표현입니다.",
-    "tip": "'The reason is ~'는 앞에 why 질문이 있어야 합니다. 질문 바로 뒤를 찾으세요."
+    "trap": "①은 'them'이 받을 대상이 없습니다.",
+    "tip": "'So'의 앞은 원인이어야 합니다."
   },
   {
     "id": "m1-02-39",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThen, he poured the mixture into a small box.\n\n[글]\nMin made ice cream at home yesterday. ( ① ) First, he put milk, sugar, and strawberries into a bowl. ( ② ) He stirred them well for five minutes. ( ③ ) After that, he put it in the freezer for three hours. ( ④ ) Finally, he took it out and enjoyed the cold, sweet ice cream. ( ⑤ )",
+    "passage": "[주어진 문장]\nSoon, other neighbors began to copy her.\n\n[글]\nThe narrow path behind our apartment used to be full of cigarette ends and cups. ( ① ) One spring an old woman planted marigolds along the side of it. ( ② ) Every morning she watered them and picked up the trash nearby. ( ③ ) Each added a few flowers in front of his or her own door. ( ④ ) People now seem to think twice before dropping anything there. ( ⑤ ) The path has become a place where children stop to look for bees.",
     "options": [
       "①",
       "②",
@@ -295,44 +306,45 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "[주어진 문장] 그다음 그는 섞은 것을 작은 상자에 부었다. [글] Min은 어제 집에서 아이스크림을 만들었다. 먼저 그는 우유, 설탕, 딸기를 그릇에 넣었다. 그는 5분 동안 그것들을 잘 저었다. 그 후 그는 그것을 냉동실에 세 시간 동안 넣어 두었다. 마지막으로 그는 그것을 꺼내 차갑고 달콤한 아이스크림을 즐겼다.",
-    "why": "재료를 넣고(First) 저은 다음, 섞은 것을 상자에 붓고(Then), 냉동실에 넣는(After that) 순서이므로 ③에 들어갑니다.",
+    "translation": "[주어진 문장] 곧 다른 이웃들이 그녀를 따라 하기 시작했다. [글] 우리 아파트 뒤 좁은 길은 담배꽁초와 컵으로 가득했었다. ( ① ) 어느 봄 한 할머니가 길가에 금잔화를 심었다. ( ② ) 아침마다 물을 주고 근처 쓰레기를 주웠다. ( ③ ) 각자 자기 문 앞에 꽃 몇 송이를 더했다. ( ④ ) 이제 사람들은 거기에 무엇을 버리기 전에 두 번 생각하는 듯하다. ( ⑤ ) 길은 아이들이 벌을 찾으러 멈추는 곳이 되었다.",
+    "why": "'Each added a few flowers'의 Each는 따라 하는 이웃을 가리키므로 ③입니다.",
     "optionNotes": [
-      "재료를 넣기 전이라 섞은 것(mixture)이 없습니다.",
-      "재료를 넣었지만 아직 젓지 않았습니다.",
-      "정답. 젓기 → 상자에 붓기 → 냉동실.",
-      "냉동실에 넣은 뒤에 붓는 것은 순서에 맞지 않습니다.",
-      "마지막(Finally) 뒤에 단계를 추가할 수 없습니다."
+      "'her'가 가리킬 할머니가 아직 없습니다.",
+      "할머니의 행동이 아직 이어지는 중입니다.",
+      "정답. 이웃이 따라 한 뒤 'Each'가 이어집니다.",
+      "'Each'가 앞에 이미 나온 뒤입니다.",
+      "결과를 말한 뒤라 늦습니다."
     ],
-    "trap": "'mixture'는 재료를 섞은 뒤에만 존재합니다. 젓는 문장 뒤여야 합니다.",
-    "tip": "순서 표시어(First → Then → After that → Finally)로 빠진 단계의 위치를 찾으세요."
+    "trap": "②는 할머니의 행동 설명 중간입니다.",
+    "tip": "'Each'가 누구인지 앞 문장에서 찾으세요."
   },
   {
     "id": "m1-02-40",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 40,
     "type": "summary",
     "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
-    "passage": "Two groups of students tried a new way to learn words. Group A copied each new word ten times. Group B made a short story with each new word. After one week, they took a test. Group B got higher scores. The teacher said that making a story helps students remember words because it gives each word a meaning.\n\n▶ Students remember new words better when they (A) them in a (B) way.",
+    "passage": "A group of children was asked to eat a plate of vegetables. Half of them were simply told to eat it. The other half could choose which two vegetables to put on the plate. The children who chose ate much more of their food. They did not like vegetables more than the others at the start. It seems that having a say in a matter, even a small one, changes how we feel about it.\n\n▶ Children ate more vegetables when they were allowed to (A) them, which suggests that a small choice can make people more (B).",
     "options": [
-      "(A) copy — (B) boring",
-      "(A) use — (B) meaningful",
-      "(A) forget — (B) simple",
-      "(A) use — (B) boring",
-      "(A) copy — (B) meaningful"
+      "(A) cook — (B) tired",
+      "(A) choose — (B) willing",
+      "(A) choose — (B) worried",
+      "(A) grow — (B) hungry",
+      "(A) hide — (B) quiet"
     ],
     "answer": 1,
-    "translation": "두 그룹의 학생들이 단어를 배우는 새로운 방법을 시도했다. A 그룹은 새 단어를 각각 열 번씩 베껴 썼다. B 그룹은 새 단어마다 짧은 이야기를 만들었다. 일주일 뒤 그들은 시험을 보았다. B 그룹이 더 높은 점수를 받았다. 선생님은 이야기를 만들면 각 단어에 의미가 생겨 단어를 기억하는 데 도움이 된다고 말했다. ▶ 학생들은 새 단어를 의미 있는 방식으로 사용할 때 더 잘 기억한다.",
-    "why": "이야기를 만들어 단어를 사용한 B 그룹의 점수가 높았으므로 (A)는 use, (B)는 meaningful입니다.",
+    "translation": "아이들 한 무리에게 채소 한 접시를 먹으라고 했다. 절반은 그냥 먹으라고 했다. 나머지 절반은 접시에 놓을 채소 두 가지를 고를 수 있었다. 고른 아이들은 훨씬 많이 먹었다. 처음에 채소를 더 좋아했던 것은 아니었다. 작은 일이라도 의견을 낼 수 있으면 느낌이 달라지는 듯하다. ▶ 아이들은 채소를 고를 수 있을 때 더 먹었고, 이는 작은 선택이 사람을 더 기꺼이 하게 만들 수 있음을 시사한다.",
+    "why": "고르게 하자 기꺼이 먹었으므로 choose, willing이 알맞습니다.",
     "optionNotes": [
-      "베껴 쓰기와 지루함은 글에 나오지 않습니다.",
-      "정답. 의미 있는 방식으로 단어를 사용한 B 그룹입니다.",
-      "forget은 결과와 반대입니다.",
-      "boring은 글의 내용과 반대입니다.",
-      "베껴 쓴 A 그룹은 점수가 낮았습니다."
+      "요리는 나오지 않습니다.",
+      "정답. 고르면 기꺼워집니다.",
+      "(B)가 맞지 않습니다.",
+      "기르기가 아닙니다.",
+      "숨기기가 아닙니다."
     ],
-    "trap": "A 그룹의 'copied'가 먼저 나와서 ⑤를 고르기 쉽지만, 점수가 높은 쪽은 B 그룹입니다.",
-    "tip": "요약문은 실험의 두 그룹 중 결과가 좋은 그룹의 방법을 옮긴 문장입니다."
+    "trap": "③은 (A)만 맞습니다.",
+    "tip": "실험에서 바꾼 조건을 (A)에 넣으세요."
   }
 ]

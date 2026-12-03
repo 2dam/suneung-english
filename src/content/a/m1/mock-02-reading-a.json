@@ -3,229 +3,237 @@
     "id": "m1-02-18",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 18,
     "type": "purpose",
     "stem": "다음 글을 쓴 목적으로 가장 적절한 것은?",
-    "passage": "Dear parents,\nOur school will hold an open class day on Wednesday, November 6. You can visit your child's classroom and watch the lessons from 9:00 a.m. to 12:00 p.m. After the lessons, there will be a short talk with the teachers in the school hall. Please use the visitor's card at the front gate. We hope to see you there.\nHanbit Middle School",
+    "passage": "Hello, Students.\nThis is your music teacher. Our spring concert was planned for May 10 in the school hall. However, the hall floor will be repaired that week. So the concert will now be held on May 17 at the same time. Please keep practicing, and tell your families about the new date. I am sorry for the sudden change.\nMs. Kim",
     "options": [
-      "학부모 상담 신청을 받으려고",
-      "새 학년 반 배정을 알리려고",
-      "학교 급식 메뉴를 소개하려고",
-      "공개 수업 참관을 안내하려고",
-      "방학 중 학교 시설 이용을 안내하려고"
+      "음악 동아리의 새 단원을 모집하려고",
+      "학교 강당의 사용 규칙을 설명하려고",
+      "연주회에 와 준 가족에게 감사하려고",
+      "봄 연주회 날짜가 바뀐 것을 알리려고",
+      "연주 연습 시간을 늘려 달라고 방과 후 담당 선생님에게 부탁하려고"
     ],
     "answer": 3,
-    "translation": "학부모님께. 우리 학교는 11월 6일 수요일에 공개 수업의 날을 엽니다. 오전 9시부터 낮 12시까지 자녀의 교실을 방문해 수업을 참관하실 수 있습니다. 수업이 끝난 뒤 학교 강당에서 선생님들과 짧은 이야기 시간이 있습니다. 정문에서 방문증을 이용해 주세요. 뵙기를 바랍니다. 한빛 중학교.",
-    "why": "공개 수업의 날짜, 시간, 참관 방법을 안내하는 글이므로 공개 수업 참관 안내가 목적입니다.",
+    "translation": "학생 여러분, 음악 선생님입니다. 봄 연주회는 5월 10일 학교 강당에서 열릴 예정이었습니다. 그러나 그 주에 강당 바닥을 수리합니다. 그래서 연주회는 5월 17일 같은 시간에 열립니다. 계속 연습하고 가족에게 새 날짜를 알려 주세요. 갑작스러운 변경이라 미안합니다. 김 선생님.",
+    "why": "'the concert will now be held on May 17'에서 날짜 변경을 알립니다.",
     "optionNotes": [
-      "상담 신청을 받는 내용이 아닙니다.",
-      "반 배정은 언급되지 않았습니다.",
-      "급식 메뉴는 언급되지 않았습니다.",
-      "정답. open class day, watch the lessons가 단서입니다.",
-      "방학 중 시설 이용은 언급되지 않았습니다."
+      "단원 모집이 아닙니다.",
+      "강당 규칙 설명이 아닙니다.",
+      "감사 인사가 아닙니다.",
+      "정답. 연주회 날짜 변경을 알립니다.",
+      "연습 시간 부탁이 아닙니다."
     ],
-    "trap": "'a short talk with the teachers'를 보고 상담 신청(①)을 고르기 쉽습니다. 이는 수업 후의 부가 행사입니다.",
-    "tip": "안내문의 목적은 행사 이름(open class day)과 참여 방법(visit, watch)에서 찾으세요."
+    "trap": "②는 'hall floor'만 보고 고른 오답입니다.",
+    "tip": "'However' 뒤의 바뀐 내용이 목적입니다."
   },
   {
     "id": "m1-02-19",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 19,
     "type": "mood",
     "stem": "다음 글에 드러난 'I'의 심경 변화로 가장 적절한 것은?",
-    "passage": "On Monday, I was walking to school alone. My best friend moved to another city last week, and I felt very empty. In class, I looked at the empty seat next to me and sighed. At lunch time, a new girl, Sara, came and asked, \"Can I sit with you?\" We talked about our favorite books and laughed a lot. When I walked home that day, I was humming a song.",
+    "passage": "I waited all week for the camping trip with Dad. I packed my flashlight three times and drew a map of the campsite. On Saturday morning, I jumped out of bed and looked out of the window. The sky was black, and rain was hitting the glass hard. Dad checked the news and shook his head. \"The road to the mountain is closed,\" he said. I put my backpack on the floor and sat beside it. I did not even want breakfast.",
     "options": [
-      "proud → ashamed",
-      "angry → calm",
-      "bored → very sleepy",
-      "happy → lonely",
-      "lonely → cheerful"
+      "bored → excited",
+      "angry → thankful",
+      "shy and quiet → brave and confident",
+      "worried → relaxed",
+      "excited → disappointed"
     ],
     "answer": 4,
-    "translation": "월요일에 나는 혼자 학교에 걸어가고 있었다. 가장 친한 친구가 지난주에 다른 도시로 이사해서 마음이 매우 허전했다. 수업 시간에 나는 옆의 빈자리를 보고 한숨을 쉬었다. 점심시간에 새로 온 여학생 Sara가 와서 \"같이 앉아도 될까?\"라고 물었다. 우리는 좋아하는 책에 대해 이야기하며 많이 웃었다. 그날 집에 걸어갈 때 나는 노래를 흥얼거리고 있었다.",
-    "why": "친구가 이사해 허전하고 외로웠다가(lonely), 새 친구와 웃고 노래를 흥얼거리며 즐거워졌습니다(cheerful).",
+    "translation": "나는 아빠와의 캠핑을 일주일 내내 기다렸다. 손전등을 세 번 챙기고 야영장 지도도 그렸다. 토요일 아침 침대에서 벌떡 일어나 창밖을 보았다. 하늘은 캄캄했고 비가 유리를 세게 때렸다. 아빠는 뉴스를 확인하고 고개를 저었다. \"산길이 막혔대.\" 나는 배낭을 바닥에 내려놓고 옆에 앉았다. 아침밥도 먹기 싫었다.",
+    "why": "기대하다가 캠핑이 취소되어 실망합니다.",
     "optionNotes": [
-      "자랑스러움이나 부끄러움은 나오지 않습니다.",
-      "화가 났다는 표현이 없습니다.",
-      "지루함이나 졸림은 나오지 않습니다.",
-      "방향이 반대입니다. 외로움에서 즐거움으로 바뀝니다.",
-      "정답. 외로움 → 즐거움."
+      "지루함에서 시작하지 않습니다.",
+      "고마움으로 끝나지 않습니다.",
+      "용기를 얻는 이야기가 아닙니다.",
+      "편안해지지 않습니다.",
+      "정답. 들뜸에서 실망으로 바뀝니다."
     ],
-    "trap": "④는 순서를 반대로 한 보기입니다. 감정이 어떻게 '바뀌는지' 방향을 확인하세요.",
-    "tip": "심경 변화는 앞(empty, sighed)과 뒤(laughed, humming)를 비교하세요."
+    "trap": "①은 감정의 방향이 반대입니다.",
+    "tip": "마지막 행동에서 마음을 읽으세요."
   },
   {
     "id": "m1-02-20",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 20,
     "type": "claim",
     "stem": "다음 글에서 필자가 주장하는 바로 가장 적절한 것은?",
-    "passage": "Many students drink soda every day. Soda tastes sweet, but it has a lot of sugar. Too much sugar can make your teeth weak and make you gain weight. Water is the best drink for your body. It has no sugar, and it helps you stay focused. So, you should drink water instead of soda.",
+    "passage": "Many of us say \"I will do it later\" about small jobs. We leave one cup on the desk and one sock under the bed. Each thing is tiny, so it does not seem to matter. But after a week, the room is full, and cleaning it takes a whole afternoon. If you can finish a job in one minute, do it right away. Then small things will never grow into a big problem.",
     "options": [
-      "청량음료 대신 물을 마셔야 한다.",
-      "치과에 정기적으로 가야 한다.",
-      "하루 세 끼를 규칙적으로 먹어야 한다.",
-      "운동 후에는 스포츠 음료를 마셔야 한다.",
-      "음료수의 가격을 낮춰야 한다."
+      "1분이면 끝나는 일은 바로 해야 한다.",
+      "방 청소는 일주일에 한 번 오후에 해야 한다.",
+      "책상 위에는 컵을 올려놓지 않아야 한다.",
+      "큰일은 가족과 함께 나누어서 해야 한다.",
+      "해야 할 일은 모두 공책에 적어 두고 순서대로 하나씩 해야 한다."
     ],
     "answer": 0,
-    "translation": "많은 학생들이 매일 탄산음료를 마신다. 탄산음료는 달콤하지만 설탕이 많다. 너무 많은 설탕은 치아를 약하게 하고 살이 찌게 할 수 있다. 물은 몸에 가장 좋은 음료이다. 설탕이 없고 집중하는 데 도움이 된다. 그러니 탄산음료 대신 물을 마셔야 한다.",
-    "why": "마지막 문장 'you should drink water instead of soda'가 필자의 주장입니다.",
+    "translation": "많은 이가 작은 일에 \"나중에 할게\"라고 말한다. 컵 하나를 책상에, 양말 한 짝을 침대 밑에 둔다. 하나하나는 아주 작아 상관없어 보인다. 그러나 일주일 뒤 방은 가득 차고 치우는 데 오후 내내 걸린다. 1분 안에 끝낼 수 있는 일은 바로 하라. 그러면 작은 것이 큰 문제로 자라지 않는다.",
+    "why": "'If you can finish a job in one minute, do it right away.'가 주장입니다.",
     "optionNotes": [
-      "정답. 탄산음료 대신 물을 마시라는 주장입니다.",
-      "치아 이야기는 나오지만 치과 방문은 주장이 아닙니다.",
-      "식사 횟수는 언급되지 않았습니다.",
-      "스포츠 음료는 언급되지 않았습니다.",
-      "가격은 언급되지 않았습니다."
+      "정답. 1분짜리 일은 바로 합니다.",
+      "주 1회 청소를 말하지 않습니다.",
+      "컵은 예시일 뿐입니다.",
+      "가족과 나누는 말은 없습니다.",
+      "공책에 적으라는 말은 없습니다."
     ],
-    "trap": "②는 'teeth'라는 단어가 나오지만 글의 주장과 관련이 없습니다.",
-    "tip": "주장 문제는 마지막 문장의 'So, you should ~'를 확인하세요."
+    "trap": "③은 예시를 주장으로 읽은 오답입니다.",
+    "tip": "명령문이 주장인 경우가 많습니다."
   },
   {
     "id": "m1-02-21",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 21,
     "type": "implied",
     "stem": "밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?",
-    "passage": "It was a windy morning, but Jiho still went out to play soccer. Suddenly, the sky became dark, and heavy rain began to fall. When Jiho got home, he was completely wet. \"Wow! It was {u|raining cats and dogs},\" he told his mom.",
+    "passage": "Dana was giving a talk about frogs. She had practiced it well at home. But when she saw thirty faces looking at her, her mind went white. She stood there with her mouth open. Her teacher said kindly, \"Take a breath.\" Dana took one, looked at her first picture, and began again. Later she told her mom, \"For a moment, I completely {u|drew a blank}.\"",
     "options": [
-      "snowing a little",
-      "making a loud noise",
-      "raining very hard",
-      "getting warmer",
-      "shining brightly"
+      "painted a white picture on the board",
+      "left some pages of the talk empty",
+      "could not remember anything to say",
+      "chose a topic that nobody liked",
+      "finished the talk too quickly"
     ],
     "answer": 2,
-    "translation": "바람이 부는 아침이었지만 지호는 축구를 하러 나갔다. 갑자기 하늘이 어두워지고 폭우가 쏟아지기 시작했다. 지호가 집에 왔을 때 그는 완전히 젖어 있었다. \"와! 비가 억수같이 쏟아졌어요.\"라고 그는 엄마에게 말했다.",
-    "why": "하늘이 어두워지고 폭우가 쏟아져 흠뻑 젖었다는 내용이므로 'raining cats and dogs'는 비가 매우 세게 온다는 뜻입니다.",
+    "translation": "다나는 개구리에 관한 발표를 하고 있었다. 집에서 잘 연습했다. 그러나 서른 명의 얼굴이 자기를 보는 것을 보자 머리가 하얘졌다. 입을 벌린 채 서 있었다. 선생님이 다정하게 \"숨 쉬어 봐.\" 했다. 다나는 숨을 쉬고 첫 그림을 보고 다시 시작했다. 나중에 엄마에게 말했다. \"잠깐 완전히 아무 생각도 안 났어.\"",
+    "why": "머리가 하얘져 말을 못 했으므로 draw a blank는 아무것도 생각나지 않는 것입니다.",
     "optionNotes": [
-      "눈이 온다는 내용은 없습니다.",
-      "소리가 크다는 뜻이 아닙니다.",
-      "정답. 비가 아주 세게 온다는 관용 표현입니다.",
-      "날씨가 따뜻해졌다는 단서가 없습니다.",
-      "햇빛이 밝게 비춘다는 단서가 없습니다."
+      "그림을 그린 것이 아닙니다.",
+      "빈 쪽이 있었던 것이 아닙니다.",
+      "정답. 할 말이 하나도 생각나지 않았습니다.",
+      "주제 선택의 문제가 아닙니다.",
+      "빨리 끝낸 것이 아닙니다."
     ],
-    "trap": "cats and dogs를 문자 그대로 동물로 해석하면 안 됩니다. 앞뒤 상황(heavy rain, wet)으로 판단하세요.",
-    "tip": "관용 표현은 앞뒤 문장의 상황(폭우, 젖음)을 연결해 뜻을 추론하세요."
+    "trap": "①은 직역한 오답입니다.",
+    "tip": "'her mind went white'가 같은 뜻의 단서입니다."
   },
   {
     "id": "m1-02-22",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 22,
     "type": "gist",
     "stem": "다음 글의 요지로 가장 적절한 것은?",
-    "passage": "Reading aloud is a good habit. When you read aloud, you use your eyes, your mouth, and your ears at the same time. This helps you remember the words better. It also helps you learn how to say new words correctly. Try to read aloud for ten minutes every day, and you will see a big change.",
+    "passage": "When something goes wrong, we often keep it to ourselves. We do not want others to worry, or we think they cannot help. But a worry that stays inside can grow bigger each night. When we put it into words and tell someone, it often looks smaller. The listener may not solve the problem at all. Still, just saying it aloud can make our heart feel lighter.",
     "options": [
-      "매일 꾸준히 운동을 하는 것이 몸에 좋다.",
-      "새 단어는 반드시 사전으로 찾아서 외워야 한다.",
-      "책은 소리 내지 않고 조용히 읽는 것이 좋다.",
-      "소리 내어 읽으면 기억과 발음에 도움이 된다.",
-      "긴 책을 읽을수록 실력이 빨리 늘어난다."
+      "친구의 고민은 비밀로 지켜 주어야 한다.",
+      "문제는 남의 도움 없이 스스로 풀어야 성장한다.",
+      "밤에 걱정이 많을 때는 일찍 자는 것이 좋다.",
+      "걱정은 누군가에게 말하는 것만으로도 가벼워질 수 있다.",
+      "남의 이야기를 들을 때는 해결책을 꼭 알려 주어야 한다."
     ],
     "answer": 3,
-    "translation": "소리 내어 읽기는 좋은 습관이다. 책을 소리 내어 읽을 때 우리는 눈, 입, 귀를 동시에 사용한다. 이는 단어를 더 잘 기억하도록 도와준다. 또한 새 단어를 올바르게 발음하는 방법을 배우는 데도 도움이 된다. 매일 10분씩 소리 내어 읽어 보면 큰 변화를 보게 될 것이다.",
-    "why": "소리 내어 읽으면 단어를 더 잘 기억하고 발음하는 데 도움이 된다는 내용이 글의 핵심입니다.",
+    "translation": "일이 잘못되면 우리는 흔히 혼자 간직한다. 남이 걱정하기를 원치 않거나 도울 수 없다고 생각한다. 그러나 안에 둔 걱정은 밤마다 커질 수 있다. 말로 옮겨 누군가에게 하면 흔히 더 작아 보인다. 듣는 이가 문제를 전혀 못 풀 수도 있다. 그래도 소리 내어 말하는 것만으로 마음이 가벼워질 수 있다.",
+    "why": "마지막 문장이 말하는 것만으로 가벼워진다고 합니다.",
     "optionNotes": [
-      "운동 이야기는 나오지 않습니다.",
-      "사전 사용은 언급되지 않았습니다.",
-      "글의 내용과 반대입니다.",
-      "정답. 소리 내어 읽기의 효과입니다.",
-      "책의 길이는 언급되지 않았습니다."
+      "비밀 지키기가 아닙니다.",
+      "혼자 풀라는 말의 반대입니다.",
+      "일찍 자라는 말은 없습니다.",
+      "정답. 말하는 것만으로 가벼워집니다.",
+      "해결책이 없어도 된다고 했습니다."
     ],
-    "trap": "③은 글에서 권하는 것과 정반대입니다. 'aloud'를 놓치지 마세요.",
-    "tip": "요지는 글의 반복되는 핵심어(read aloud)와 효과(remember, learn)를 묶어 보세요."
+    "trap": "⑤는 글에서 '풀지 못할 수 있다'고 한 점을 놓친 오답입니다.",
+    "tip": "'Still, ~' 문장을 보세요."
   },
   {
     "id": "m1-02-23",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 23,
     "type": "topic",
     "stem": "다음 글의 주제로 가장 적절한 것은?",
-    "passage": "Birds build nests in many ways. Some birds, such as swallows, use mud and grass. Eagles build large nests with sticks on high trees. Penguins do not use any materials; they keep their eggs on their feet. The hornbill makes a hole in a tree and closes it with mud, so the nest stays safe.",
+    "passage": "Penguins live in some of the coldest places on Earth. How do they stay warm? First, their feathers lie close together and keep water away from the skin. Under the skin is a thick layer of fat. Some penguins also stand in a large group when the wind is strong. The ones on the outside slowly move toward the middle, so everyone gets a turn in the warm center.",
     "options": [
-      "the foods birds eat in winter",
-      "how birds learn to fly",
-      "why birds sing in the morning",
-      "different ways birds make nests",
-      "places where birds sleep at night"
+      "what penguins eat in the ocean",
+      "how penguins find their babies",
+      "why penguins cannot fly in the sky like other birds",
+      "how penguins keep warm in the cold",
+      "places where penguins are kept in zoos"
     ],
     "answer": 3,
-    "translation": "새들은 여러 가지 방식으로 둥지를 짓는다. 제비 같은 일부 새는 진흙과 풀을 사용한다. 독수리는 높은 나무 위에 나뭇가지로 커다란 둥지를 짓는다. 펭귄은 아무 재료도 쓰지 않고 알을 발 위에 둔다. 코뿔새는 나무에 구멍을 내고 진흙으로 막아서 둥지를 안전하게 유지한다.",
-    "why": "제비, 독수리, 펭귄, 코뿔새가 둥지를 만드는 서로 다른 방식을 소개합니다.",
+    "translation": "펭귄은 지구에서 가장 추운 곳 일부에 산다. 어떻게 따뜻함을 지킬까? 먼저 깃털이 촘촘히 겹쳐 물이 살에 닿지 않게 한다. 살갗 아래에는 두꺼운 지방층이 있다. 어떤 펭귄은 바람이 셀 때 큰 무리로 서 있기도 한다. 바깥의 펭귄이 천천히 가운데로 움직여 모두 따뜻한 중심에 설 차례를 얻는다.",
+    "why": "추위 속에서 몸을 따뜻하게 지키는 방법을 설명합니다.",
     "optionNotes": [
-      "겨울 먹이는 나오지 않습니다.",
-      "나는 법을 배우는 것은 나오지 않습니다.",
-      "아침에 노래하는 이유는 나오지 않습니다.",
-      "정답. 둥지를 만드는 다양한 방식입니다.",
-      "잠자는 장소는 둥지의 한 부분일 뿐 중심 주제가 아닙니다."
+      "먹이 이야기가 아닙니다.",
+      "새끼 찾기가 아닙니다.",
+      "날지 못하는 이유는 다루지 않습니다.",
+      "정답. 추위를 견디는 방법입니다.",
+      "동물원 이야기가 아닙니다."
     ],
-    "trap": "⑤는 둥지(nest)와 가까운 개념이지만 글은 '짓는 방식'을 다룹니다.",
-    "tip": "주제는 반복되는 동사(build, make)와 대상(nests)을 묶어 보세요."
+    "trap": "③은 펭귄의 다른 특징을 떠올린 오답입니다.",
+    "tip": "'How do they stay warm?'이 주제입니다."
   },
   {
     "id": "m1-02-24",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 24,
     "type": "title",
     "stem": "다음 글의 제목으로 가장 적절한 것은?",
-    "passage": "On some streets, you can find a small wooden box that looks like a house. It is a Little Free Library. Anyone can take a book from the box, and anyone can put a book in it. You don't need a card or money. Many neighbors use it, and it makes the street a friendly place.",
+    "passage": "Long ago, people wrote with a bird's feather dipped in ink. The ink often dropped and left black spots. Later, pens that held ink inside were made, but they sometimes leaked into pockets. Then a man noticed how a ball can roll paint onto a surface. His idea was to put a tiny ball at the tip of a pen. As the ball turned, it carried just enough ink to the paper. Today we use this pen almost every day.",
     "options": [
-      "How to Build a Wooden House",
-      "Books That Everyone Should Read",
-      "A New Bookstore in Our Town",
-      "The History of Free Libraries",
-      "A Small Box That Shares Books with Neighbors"
+      "How to Wash Ink Out of Your Pocket",
+      "Birds That Lose Their Feathers",
+      "Why People Stopped Writing Letters",
+      "The Art of Painting with a Ball",
+      "The Little Ball That Made Writing Easier"
     ],
     "answer": 4,
-    "translation": "어떤 거리에서는 집처럼 생긴 작은 나무 상자를 볼 수 있다. 그것은 작은 무료 도서관이다. 누구나 상자에서 책을 가져갈 수 있고, 누구나 책을 넣을 수 있다. 카드나 돈이 필요 없다. 많은 이웃이 이용하며 그것은 거리를 다정한 곳으로 만든다.",
-    "why": "누구나 책을 가져가고 넣을 수 있는 작은 상자가 이웃과 책을 나눈다는 내용입니다.",
+    "translation": "옛날 사람들은 잉크에 적신 새의 깃털로 썼다. 잉크가 자주 떨어져 검은 얼룩을 남겼다. 나중에 안에 잉크를 담는 펜이 만들어졌지만 때로 주머니에 샜다. 그때 한 사람이 공이 표면에 페인트를 굴려 바를 수 있음에 주목했다. 펜 끝에 아주 작은 공을 넣자는 생각이었다. 공이 돌며 딱 알맞은 잉크를 종이에 옮겼다. 오늘날 우리는 이 펜을 거의 날마다 쓴다.",
+    "why": "작은 공 덕분에 쓰기가 편해졌다는 글이므로 ⑤가 알맞습니다.",
     "optionNotes": [
-      "집을 짓는 방법이 아닙니다.",
-      "읽어야 할 책 목록이 아닙니다.",
-      "서점이 아닙니다. 무료로 나누는 상자입니다.",
-      "역사에 대한 글이 아닙니다.",
-      "정답. 책을 이웃과 나누는 작은 상자입니다."
+      "얼룩 빼기가 아닙니다.",
+      "새의 깃털 빠짐이 아닙니다.",
+      "편지 이야기가 아닙니다.",
+      "그림 기법이 아닙니다.",
+      "정답. 작은 공이 쓰기를 쉽게 했습니다."
     ],
-    "trap": "①은 'wooden box that looks like a house'에서 가져온 보기입니다. 핵심은 책을 나누는 것입니다.",
-    "tip": "제목은 대상(small box)과 기능(shares books)을 함께 담은 표현입니다."
+    "trap": "④는 공과 페인트의 비유만 읽은 오답입니다.",
+    "tip": "처음과 끝의 쓰기 도구를 연결하세요."
   },
   {
     "id": "m1-02-25",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 25,
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
+    "passage": "The graph shows how the students in one class get to school. ① The percentage of students who walk is three times that of those who ride bicycles. ② The bus is the second most common way. ③ The percentage of bicycle riders is half that of bus riders. ④ Students who come by car are twice as many as those who take the subway. ⑤ The subway is the least common way.",
     "chart": {
-      "title": "Pets of Students in Class 1-2",
-      "unit": "students",
+      "title": "How Students in One Class Get to School",
+      "unit": "%",
       "labels": [
-        "Dog",
-        "Cat",
-        "Fish",
-        "Bird",
-        "Hamster"
+        "Walk",
+        "Bus",
+        "Bicycle",
+        "Car",
+        "Subway"
       ],
       "series": [
         {
           "name": "Students",
           "values": [
+            40,
+            30,
+            15,
             10,
-            8,
-            6,
-            3,
-            2
+            5
           ]
         }
       ]
     },
-    "passage": "The graph shows the pets of students in Class 1-2. ① More students have cats than dogs. ② Fish are the third most common pet. ③ Only two students have hamsters. ④ Dogs are the most popular pet. ⑤ Fewer students have birds than fish.",
     "options": [
       "①",
       "②",
@@ -234,100 +242,103 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "그래프는 1학년 2반 학생들의 반려동물을 보여 준다. ① 고양이를 키우는 학생이 개를 키우는 학생보다 많다. ② 물고기는 세 번째로 흔한 반려동물이다. ③ 햄스터를 키우는 학생은 두 명뿐이다. ④ 개는 가장 인기 있는 반려동물이다. ⑤ 새를 키우는 학생이 물고기를 키우는 학생보다 적다.",
-    "why": "개는 10명, 고양이는 8명이므로 고양이를 키우는 학생이 더 많다는 ①은 도표와 일치하지 않습니다.",
+    "translation": "이 도표는 한 학급 학생이 학교에 가는 방법을 보여 준다. ① 걷는 학생의 비율은 자전거 타는 학생의 세 배이다. ② 버스가 두 번째로 흔하다. ③ 자전거 타는 비율은 버스의 절반이다. ④ 차로 오는 학생은 지하철의 두 배이다. ⑤ 지하철이 가장 드물다.",
+    "why": "걷기 40%는 자전거 15%의 세 배(45%)가 아니므로 ①은 일치하지 않습니다.",
     "optionNotes": [
-      "정답(불일치). 개 10명, 고양이 8명입니다.",
-      "물고기 6명은 개, 고양이 다음으로 세 번째입니다.",
-      "햄스터는 2명입니다.",
-      "개가 10명으로 가장 많습니다.",
-      "새 3명은 물고기 6명보다 적습니다."
+      "정답(불일치). 15의 세 배는 45입니다.",
+      "30%로 두 번째입니다.",
+      "15는 30의 절반입니다.",
+      "10은 5의 두 배입니다.",
+      "5%로 가장 적습니다."
     ],
-    "trap": "dog와 cat의 순서를 바꿔 읽으면 맞아 보입니다. 막대의 이름과 숫자를 정확히 확인하세요.",
-    "tip": "도표 문제는 비교 대상 두 막대의 숫자를 직접 읽어 대소를 확인하세요."
+    "trap": "비슷해 보여도 곱해서 확인해야 합니다.",
+    "tip": "'three times'는 계산해 보세요."
   },
   {
     "id": "m1-02-26",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 26,
     "type": "match",
-    "stem": "Tom에 관한 다음 글의 내용과 일치하는 것은?",
-    "passage": "Tom is a 13-year-old boy who loves cooking. He learned to cook from his grandfather when he was nine. Every Sunday, he makes dinner for his family. His favorite dish is spaghetti with tomato sauce. He wants to open a small restaurant someday.",
+    "stem": "Daniel에 관한 다음 글의 내용과 일치하는 것은?",
+    "passage": "Daniel is a fifteen-year-old boy who loves old radios. His grandfather gave him a broken one two years ago. Daniel could not fix it at first, so he borrowed books from the library. After six months, music finally came out of it. Now he has seven radios on his shelf. He does not sell them. On Fridays, he teaches two younger children how to open a radio safely.",
     "options": [
-      "아홉 살에 할아버지에게서 요리를 배웠다.",
-      "매주 토요일에 가족을 위해 아침 식사를 만든다.",
-      "가장 좋아하는 음식은 피자이다.",
-      "요리사 학교에 다니고 있다.",
-      "이미 작은 식당을 열었다."
+      "할아버지에게서 고장 난 라디오를 받았다.",
+      "처음부터 라디오를 쉽게 고쳤다.",
+      "지금 라디오 두 대를 가지고 있다.",
+      "고친 라디오를 팔아 용돈을 번다.",
+      "일요일마다 어른들에게 라디오 수리를 가르친다."
     ],
     "answer": 0,
-    "translation": "Tom은 요리를 매우 좋아하는 열세 살 소년이다. 그는 아홉 살 때 할아버지에게서 요리를 배웠다. 매주 일요일에 그는 가족을 위해 저녁을 만든다. 그가 가장 좋아하는 음식은 토마토소스 스파게티이다. 그는 언젠가 작은 식당을 열고 싶어 한다.",
-    "why": "'He learned to cook from his grandfather when he was nine.'과 일치합니다.",
+    "translation": "다니엘은 오래된 라디오를 좋아하는 열다섯 살 소년이다. 2년 전 할아버지가 고장 난 라디오를 주었다. 처음에는 고칠 수 없어 도서관에서 책을 빌렸다. 6개월 뒤 마침내 음악이 나왔다. 지금 선반에 라디오 일곱 대가 있다. 팔지 않는다. 금요일마다 더 어린 아이 두 명에게 안전하게 라디오 여는 법을 가르친다.",
+    "why": "'His grandfather gave him a broken one'에서 ①이 일치합니다.",
     "optionNotes": [
-      "정답. 아홉 살 때 할아버지에게서 배웠습니다.",
-      "일요일에 저녁을 만듭니다.",
-      "가장 좋아하는 음식은 스파게티입니다.",
-      "요리사 학교에 다닌다는 내용은 없습니다.",
-      "식당은 언젠가 열고 싶어 하는 꿈입니다."
+      "정답. 할아버지가 주었습니다.",
+      "처음에는 못 고쳤습니다.",
+      "일곱 대입니다.",
+      "팔지 않습니다.",
+      "금요일에 어린아이를 가르칩니다."
     ],
-    "trap": "⑤는 'wants to'를 이미 이루어진 것으로 바꾼 보기입니다.",
-    "tip": "일치 문제는 요일·음식·시기 같은 세부 정보를 하나씩 확인하세요."
+    "trap": "③은 'two'를 라디오 수로 읽은 오답입니다.",
+    "tip": "숫자가 무엇을 세는지 확인하세요."
   },
   {
     "id": "m1-02-27",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 27,
     "type": "notice",
-    "stem": "Class T-shirt Design Contest에 관한 다음 안내문의 내용과 일치하는 것은?",
-    "passage": "Class T-shirt Design Contest\nMake a great design for our class T-shirt!\nWho: All students in grade 1\nHow: Draw your design on A4 paper\nDeadline: Friday, September 20, by 4 p.m.\nSubmit to: Class president\nPrize: The winning design will be printed on all T-shirts, and the winner gets a $10 gift card.\nNote: Use no more than three colors.",
+    "stem": "Library Treasure Hunt에 관한 다음 안내문의 내용과 일치하는 것은?",
+    "passage": "Library Treasure Hunt\nFind the hidden clues among the books!\nDate: Saturday, April 12\nTime: 2:00 p.m. – 3:30 p.m.\nPlace: City Library, children's floor\nWho: Students aged 12 to 15\nTeams: Three people each\nPrize: Every team that finishes gets a bookmark set.\nSign up at the front desk by April 5.",
     "options": [
-      "모든 학년이 참가할 수 있다.",
-      "컴퓨터 프로그램으로 디자인해야 한다.",
-      "마감일은 9월 30일이다.",
-      "우승 디자인은 반 티셔츠에 인쇄된다.",
-      "색은 다섯 가지까지 쓸 수 있다."
+      "일요일 오전 어린이층에서 열리며 한 시간 동안만 진행된다.",
+      "나이에 상관없이 누구나 참여할 수 있다.",
+      "혼자서 참여해야 한다.",
+      "끝까지 마친 모든 팀이 책갈피 세트를 받는다.",
+      "당일 현장에서 신청한다."
     ],
     "answer": 3,
-    "translation": "반 티셔츠 디자인 대회. 우리 반 티셔츠를 위한 멋진 디자인을 만들어 보세요! 대상: 1학년 모든 학생. 방법: A4 용지에 디자인을 그리세요. 마감: 9월 20일 금요일 오후 4시까지. 제출: 반장에게. 상품: 우승 디자인은 모든 티셔츠에 인쇄되며, 우승자는 10달러 상품권을 받습니다. 유의: 색은 세 가지 이하로 쓰세요.",
-    "why": "'The winning design will be printed on all T-shirts'와 일치합니다.",
+    "translation": "도서관 보물찾기. 책 사이에 숨은 단서를 찾아요! 날짜: 4월 12일 토요일. 시간: 오후 2시 – 3시 30분. 장소: 시립 도서관 어린이층. 대상: 12~15세 학생. 팀: 세 명씩. 상: 끝까지 마친 팀은 모두 책갈피 세트. 4월 5일까지 안내 데스크 신청.",
+    "why": "'Every team that finishes gets a bookmark set.'에서 ④가 일치합니다.",
     "optionNotes": [
-      "1학년 학생만 참가할 수 있습니다.",
-      "A4 용지에 그려야 합니다.",
-      "마감은 9월 20일입니다.",
-      "정답. 우승 디자인이 모든 티셔츠에 인쇄됩니다.",
-      "색은 세 가지 이하입니다."
+      "토요일 오후입니다.",
+      "12~15세입니다.",
+      "세 명이 한 팀입니다.",
+      "정답. 마친 팀 모두 받습니다.",
+      "4월 5일까지 미리 신청합니다."
     ],
-    "trap": "숫자(20→30, three→five)가 바뀐 보기에 주의하세요.",
-    "tip": "안내문 문제는 항목(Who, How, Deadline, Prize, Note)별로 보기를 확인하세요."
+    "trap": "⑤는 'by April 5'를 놓친 오답입니다.",
+    "tip": "신청 마감을 확인하세요."
   },
   {
     "id": "m1-02-28",
     "level": "m1",
     "set": "mock-02",
+    "rev": 2,
     "no": 28,
     "type": "notice",
-    "stem": "Swimming Pool Rules에 관한 다음 안내문의 내용과 일치하지 않는 것은?",
-    "passage": "Swimming Pool Rules\nThe school pool is open from June 3 to August 30.\nOpen: Monday – Friday, 3:00 p.m. – 6:00 p.m.\nRules:\n- Take a shower before you enter the pool.\n- Wear a swimming cap.\n- Do not run around the pool.\n- Children under 13 must come with a parent.\nFee: Free for students",
+    "stem": "Family Cooking Day에 관한 다음 안내문의 내용과 일치하지 않는 것은?",
+    "passage": "Family Cooking Day\nCook a healthy lunch together!\nWhen: Sunday, June 15, 11:00 a.m. – 1:00 p.m.\nWhere: School cooking room\nWho: One student and one parent per team\nMenu: Vegetable rice rolls and fruit salad\nCost: 8,000 won per team\nBring: Aprons and a lunch box for leftovers\nKnives: Only parents may use them.\nSign up on the school website by June 7.",
     "options": [
-      "월~금에 문을 연다.",
-      "수영 모자를 써야 한다.",
-      "수영장 주변에서 뛰면 안 된다.",
-      "입장 전에 샤워를 해야 한다.",
-      "13세 미만 어린이는 부모 없이도 혼자 수영장을 이용할 수 있다."
+      "학생 한 명과 부모 한 명이 한 팀이다.",
+      "메뉴는 채소 김밥과 과일 샐러드이다.",
+      "남은 음식을 담을 통을 가져와야 한다.",
+      "칼은 부모만 사용할 수 있다.",
+      "참가비는 학생과 부모가 각각 8,000원씩 따로 내야 하며 남은 음식은 가져갈 수 없다."
     ],
     "answer": 4,
-    "translation": "수영장 이용 규칙. 학교 수영장은 6월 3일부터 8월 30일까지 문을 엽니다. 운영: 월~금 오후 3시~6시. 규칙: 수영장에 들어가기 전에 샤워를 하세요. 수영 모자를 쓰세요. 수영장 주변에서 뛰지 마세요. 13세 미만 어린이는 부모와 함께 와야 합니다. 요금: 학생은 무료.",
-    "why": "13세 미만 어린이는 부모와 함께 와야 하므로 혼자 이용할 수 있다는 ⑤는 일치하지 않습니다.",
+    "translation": "가족 요리의 날. 함께 건강한 점심을! 일시: 6월 15일 일요일 오전 11시 – 오후 1시. 장소: 학교 조리실. 대상: 학생 1명과 부모 1명이 한 팀. 메뉴: 채소 김밥과 과일 샐러드. 비용: 팀당 8,000원. 준비물: 앞치마와 남은 음식 통. 칼: 부모만 사용. 6월 7일까지 학교 누리집 신청.",
+    "why": "참가비는 '8,000 won per team'(팀당)이므로 ⑤는 일치하지 않습니다.",
     "optionNotes": [
-      "Monday – Friday와 일치합니다.",
-      "Wear a swimming cap과 일치합니다.",
-      "Do not run around the pool과 일치합니다.",
-      "Take a shower before you enter와 일치합니다.",
-      "정답(불일치). 부모와 함께 와야 합니다(must come with a parent)."
+      "학생과 부모가 한 팀입니다.",
+      "메뉴가 맞습니다.",
+      "남은 음식 통을 가져옵니다.",
+      "칼은 부모만 씁니다.",
+      "정답(불일치). 팀당 8,000원입니다."
     ],
-    "trap": "'must come with a parent'를 놓치면 일치한다고 착각하기 쉽습니다.",
-    "tip": "must, do not 같은 의무·금지 표현이 바뀐 보기가 불일치의 단서입니다."
+    "trap": "'per team'과 'per person'을 혼동하기 쉽습니다.",
+    "tip": "'per' 뒤의 단위를 확인하세요."
   }
 ]
