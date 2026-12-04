@@ -115,7 +115,7 @@
       "교사 – 숙제를 내는 학생",
       "작가 – 책 사인회에 온 독자",
       "기자 – 도서관을 취재하는 사람",
-      "도서관 사서 – 책 대출 기간을 연장하려는 이용자"
+      "사서 – 대출을 연장하려는 이용자"
     ],
     "answer": 4,
     "translation": "여: 실례합니다. 이 책이 내일 반납일인데 아직 다 못 읽었어요. / 남: 기록을 확인해 볼게요. 아, 한 번 더 일주일 연장할 수 있어요. / 여: 좋아요. 지금 해 주실 수 있나요? / 남: 물론이죠. 됐어요. 새 반납일은 다음 주 목요일이에요. / 여: 감사합니다. 다른 책도 예약할 수 있나요? / 남: 그럼요. 이 양식을 작성해 주세요.",
@@ -399,15 +399,15 @@
       }
     ],
     "options": [
-      "공연 날짜",
+      "공연이 열리는 날짜",
       "공연 장소",
-      "표 가격",
-      "출연한 학생들이 연습한 기간",
+      "입장권의 가격",
+      "출연진 연습 기간",
       "공연 시각"
     ],
     "answer": 3,
     "translation": "남: 학교 뮤지컬에 올 거야? / 여: 응! 언제야? / 남: 11월 28일 금요일 오후 6시야. / 여: 어디서 열려? / 남: 학교 강당에서. 표는 한 장에 4달러야. / 여: 싸다. 두 장 살게.",
-    "why": "날짜, 장소, 표 가격, 시각은 나왔지만 출연한 학생들이 연습한 기간은 언급되지 않았습니다.",
+    "why": "날짜, 장소, 표 가격, 시각은 나왔지만 출연진 연습 기간은 언급되지 않았습니다.",
     "optionNotes": [
       "November 28로 언급되었습니다.",
       "school auditorium으로 언급되었습니다.",
@@ -433,7 +433,7 @@
     ],
     "options": [
       "강연은 오전에 열린다.",
-      "질문이 있는 사람은 미리 질문 카드를 작성해 입구에서 제출할 수 있다.",
+      "질문 카드를 입구에 낼 수 있다.",
       "참가비는 5달러이다.",
       "자리는 제한 없이 마련되어 있다.",
       "좌석 예약은 행사 당일에 받는다."
@@ -570,11 +570,11 @@
       }
     ],
     "options": [
-      "Kindergartens are schools for young children.",
-      "I went to a big kindergarten.",
-      "You should keep her at home every day.",
-      "Sisters can be very close friends.",
-      "Make a goodbye routine, like a hug and a special wave, and tell her what fun things are waiting for her."
+      "Kindergartens are schools for children who are still very young.",
+      "I went to a really big kindergarten when I was a little child.",
+      "You should keep her at home every day until she stops crying.",
+      "Sisters can become very close friends as they get older.",
+      "Try a short goodbye routine, like a hug and a special wave."
     ],
     "answer": 4,
     "translation": "여: 오늘 아침 피곤해 보여. / 남: 여동생이 매일 아침 유치원에 가기 전에 울어. 내가 뭘 할 수 있을까?",
