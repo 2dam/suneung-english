@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nSound, on the other hand, travels through air far more slowly, covering only about a third of a kilometer each second.\n\n[글]\nDuring a storm, we often see a flash of lightning first and hear the thunder several seconds later. ( ① ) In fact the two are produced at the same moment, since thunder is simply the noise of the air expanding suddenly around the hot path of the lightning. ( ② ) The light from the flash travels so fast that it reaches our eyes almost instantly, even from many kilometers away. ( ③ ) The farther off the storm is, the longer the gap between what we see and what we hear. ( ④ ) By counting the seconds between the two and dividing by three, we can therefore make a rough estimate of the distance in kilometers. ( ⑤ )",
+    "passage": "[주어진 문장]\nThe light from the flash travels so fast that it reaches our eyes almost instantly, even from many kilometers away.\n\n[글]\nDuring a storm, we often see a flash of lightning first and hear the thunder several seconds later. ( ① ) In fact the two are produced at the same moment, since thunder is simply the noise of the air expanding suddenly around the hot path of the lightning. ( ② ) Sound, on the other hand, travels through air far more slowly, covering only about a third of a kilometer each second. ( ③ ) The farther off the storm is, the longer the gap between what we see and what we hear. ( ④ ) By counting the seconds between the two and dividing by three, we can therefore make a rough estimate of the distance in kilometers. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -277,17 +277,17 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 반면 소리는 공기 속을 훨씬 느리게 이동해, 1초에 약 3분의 1킬로미터밖에 가지 못한다. [글] 폭풍이 칠 때 우리는 흔히 번개가 번쩍이는 것을 먼저 보고, 몇 초 뒤에 천둥소리를 듣는다. 사실 둘은 같은 순간에 생기는데, 천둥은 번개가 지나간 뜨거운 길 주위의 공기가 갑자기 팽창하며 나는 소리일 뿐이기 때문이다. 번쩍이는 빛은 매우 빨리 이동해서, 몇 킬로미터 떨어진 곳에서도 거의 즉시 우리 눈에 닿는다. 폭풍이 멀수록 우리가 보는 것과 듣는 것 사이의 간격은 길어진다. 따라서 둘 사이의 초를 세어 3으로 나누면 거리를 킬로미터 단위로 대략 추정할 수 있다.",
-    "why": "빛이 거의 즉시 도달한다는 문장 뒤에 '반면 소리는 느리다'가 와야 그 뒤의 간격 설명이 이어집니다.",
+    "translation": "[주어진 문장] 번쩍이는 빛은 매우 빨리 이동해서, 몇 킬로미터 떨어진 곳에서도 거의 즉시 우리 눈에 닿는다. [글] 폭풍이 칠 때 우리는 흔히 번개가 번쩍이는 것을 먼저 보고, 몇 초 뒤에 천둥소리를 듣는다. 사실 둘은 같은 순간에 생기는데, 천둥은 번개가 지나간 뜨거운 길 주위의 공기가 갑자기 팽창하며 나는 소리일 뿐이기 때문이다. 반면 소리는 공기 속을 훨씬 느리게 이동해, 1초에 약 3분의 1킬로미터밖에 가지 못한다. 폭풍이 멀수록 우리가 보는 것과 듣는 것 사이의 간격은 길어진다. 따라서 둘 사이의 초를 세어 3으로 나누면 거리를 킬로미터 단위로 대략 추정할 수 있다.",
+    "why": "빛이 빠르다는 문장이 먼저 있어야 뒤의 'Sound, on the other hand'가 대비를 이루므로 ②입니다.",
     "optionNotes": [
-      "'on the other hand'가 받을 내용이 아직 다 나오지 않았습니다.",
-      "정답. 빛이 거의 즉시 도달한다는 문장 뒤에 '반면 소리는 느리다'가 와야 그 뒤의 간격 설명이 이어집니다.",
-      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'on the other hand'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
-      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'on the other hand'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
-      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'on the other hand'가 놓인 앞쪽 흐름을 전제로 이어집니다."
+      "둘이 같은 순간에 생긴다는 설명보다 앞서면 흐름이 끊깁니다.",
+      "정답. 빛이 빠르다는 문장이 먼저 있어야 뒤의 'Sound, on the other hand'가 대비를 이루므로 ②입니다.",
+      "'on the other hand'로 소리를 대비한 뒤라 빛 이야기가 늦습니다.",
+      "빛과 소리의 속도 비교가 이미 끝난 자리입니다.",
+      "거리를 추정하는 결론 뒤라 늦습니다."
     ],
-    "trap": "둘이 같은 순간에 생긴다는 문장 뒤에 넣으면 on the other hand가 대비할 빛의 속도가 아직 없습니다.",
-    "tip": "on the other hand는 바로 앞에 대조 대상(빛의 속도)이 있어야 합니다."
+    "trap": "③은 속도 이야기 근처라 그럴듯하지만 on the other hand의 대비 대상이 사라집니다.",
+    "tip": "on the other hand 앞에는 대조 대상이 있어야 합니다."
   },
   {
     "id": "m3-19-39",

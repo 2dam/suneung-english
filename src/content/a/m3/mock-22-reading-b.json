@@ -297,7 +297,7 @@
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nA pressure cooker solves this problem by trapping the steam that would otherwise escape.\n\n[글]\nHigh in the mountains, cooks discover that beans and potatoes take much longer to become soft than they do at sea level. ( ① ) The reason is that the air pressure is lower there, so water boils at a lower temperature and never gets as hot as usual. ( ② ) As the steam collects under the tightly closed lid, the pressure inside the pot rises well above that of the surrounding air. ( ③ ) The water can then reach a temperature of around 120 degrees before it boils. ( ④ ) Food therefore cooks in a fraction of the usual time, which saves fuel as well, a benefit valued even by cooks who live near the sea. ( ⑤ )",
+    "passage": "[주어진 문장]\nThe reason is that the air pressure is lower there, so water boils at a lower temperature and never gets as hot as usual.\n\n[글]\nHigh in the mountains, cooks discover that beans and potatoes take much longer to become soft than they do at sea level. ( ① ) A pressure cooker solves this problem by trapping the steam that would otherwise escape. ( ② ) As the steam collects under the tightly closed lid, the pressure inside the pot rises well above that of the surrounding air. ( ③ ) The water can then reach a temperature of around 120 degrees before it boils. ( ④ ) Food therefore cooks in a fraction of the usual time, which saves fuel as well, a benefit valued even by cooks who live near the sea. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -306,17 +306,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 압력솥은 그냥 두면 빠져나갈 수증기를 가두어 이 문제를 해결한다. [글] 높은 산에서 요리하는 사람들은 콩과 감자가 해수면 높이에서보다 부드러워지는 데 훨씬 오래 걸린다는 것을 알게 된다. 그 이유는 그곳의 기압이 낮아 물이 더 낮은 온도에서 끓고, 평소만큼 뜨거워지지 않기 때문이다. 단단히 닫힌 뚜껑 아래에 수증기가 모이면서, 솥 안의 압력은 주변 공기의 압력보다 훨씬 높아진다. 그러면 물은 끓기 전에 섭씨 약 120도까지 이를 수 있다. 따라서 음식은 평소의 일부 시간 만에 익어 연료도 아끼는데, 이는 바다 가까이 사는 요리사들도 귀하게 여기는 장점이다.",
-    "why": "주어진 문장의 this problem은 첫째·둘째 문장의 낮은 끓는점 문제를 받아야 하고, 뒤의 the steam은 주어진 문장의 가둔 수증기를 이어받습니다.",
+    "translation": "[주어진 문장] 그 이유는 그곳의 기압이 낮아 물이 더 낮은 온도에서 끓고, 평소만큼 뜨거워지지 않기 때문이다. [글] 높은 산에서 요리하는 사람들은 콩과 감자가 해수면 높이에서보다 부드러워지는 데 훨씬 오래 걸린다는 것을 알게 된다. 압력솥은 그냥 두면 빠져나갈 수증기를 가두어 이 문제를 해결한다. 단단히 닫힌 뚜껑 아래에 수증기가 모이면서, 솥 안의 압력은 주변 공기의 압력보다 훨씬 높아진다. 그러면 물은 끓기 전에 섭씨 약 120도까지 이를 수 있다. 따라서 음식은 평소의 일부 시간 만에 익어 연료도 아끼는데, 이는 바다 가까이 사는 요리사들도 귀하게 여기는 장점이다.",
+    "why": "'there'는 첫 문장의 높은 산을 가리키고, 원인 설명이 끝나야 압력솥이 'this problem'을 해결한다는 말이 이어지므로 ①입니다.",
     "optionNotes": [
-      "정답. 주어진 문장의 this problem은 첫째·둘째 문장의 낮은 끓는점 문제를 받아야 하고, 뒤의 the steam은 주어진 문장의 가둔 수증기를 이어받습니다.",
-      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'As the steam collects'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
-      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'As the steam collects'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
-      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'As the steam collects'가 놓인 앞쪽 흐름을 전제로 이어집니다.",
-      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'As the steam collects'가 놓인 앞쪽 흐름을 전제로 이어집니다."
+      "정답. 'there'는 첫 문장의 높은 산을 가리키고, 원인 설명이 끝나야 압력솥이 'this problem'을 해결한다는 말이 이어지므로 ①입니다.",
+      "해결책을 말한 뒤라 원인 설명이 끼면 수증기 이야기가 끊깁니다.",
+      "압력솥 안의 과정을 설명하는 중이라 산의 원인이 들어갈 수 없습니다.",
+      "끓는점이 오른다는 설명 뒤에 낮다는 말이 오면 어긋납니다.",
+      "결론 뒤라 늦습니다."
     ],
-    "trap": "답이 ②이려면 이유 설명까지 끝난 뒤여야 해결책이 나옵니다.",
-    "tip": "this problem과 the steam이 앞뒤로 어떻게 이어지는지 봅니다."
+    "trap": "②는 문제를 언급한 뒤라 그럴듯하지만 the steam의 흐름이 끊깁니다.",
+    "tip": "The reason is ~는 바로 앞에서 말한 현상의 원인을 밝힙니다."
   },
   {
     "id": "m3-22-40",

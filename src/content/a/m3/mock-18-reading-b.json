@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nWhile empty, however, a ship floats too high to travel safely, so its tanks are filled with sea water from the harbor.\n\n[글]\nLarge cargo ships are designed to sail with a heavy load, which keeps them low and steady in the water. ( ① ) After delivering their goods, they often have to cross an ocean again with little or nothing on board. ( ② ) This water, called ballast, may contain eggs, young fish, and countless tiny organisms. ( ③ ) When it is pumped out at a port thousands of kilometers away, these travelers are released into a sea where they may have no natural enemies. ( ④ ) Some have multiplied so quickly that they pushed out local species, and for this reason many countries now require ships to treat the water before emptying it. ( ⑤ )",
+    "passage": "[주어진 문장]\nWhen it is pumped out at a port thousands of kilometers away, these travelers are released into a sea where they may have no natural enemies.\n\n[글]\nLarge cargo ships are designed to sail with a heavy load, which keeps them low and steady in the water. ( ① ) After delivering their goods, they often have to cross an ocean again with little or nothing on board. ( ② ) While empty, however, a ship floats too high to travel safely, so its tanks are filled with sea water from the harbor. ( ③ ) This water, called ballast, may contain eggs, young fish, and countless tiny organisms. ( ④ ) Some have multiplied so quickly that they pushed out local species, and for this reason many countries now require ships to treat the water before emptying it. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -277,17 +277,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 그러나 비어 있는 동안 배는 너무 높이 떠서 안전하게 항해할 수 없으므로, 탱크를 항구의 바닷물로 채운다. [글] 대형 화물선은 무거운 짐을 싣고 항해하도록 설계되어 있으며, 짐은 배가 물에 낮고 안정되게 잠기게 한다. 물건을 내려 준 뒤에는 거의 또는 아무것도 싣지 않은 채 다시 대양을 건너야 하는 경우가 많다. 평형수라고 불리는 이 물에는 알, 어린 물고기, 수많은 아주 작은 생물이 들어 있을 수 있다. 수천 킬로미터 떨어진 항구에서 이 물을 퍼내면, 이 여행자들은 천적이 없을지도 모르는 바다에 풀려난다. 일부는 너무 빨리 불어나 토착종을 밀어냈고, 이런 이유로 많은 나라가 지금은 배에게 물을 비우기 전에 처리할 것을 요구한다.",
-    "why": "셋째 문장의 This water는 탱크에 채운 항구의 바닷물을 가리키므로 주어진 문장은 그 앞에 와야 합니다.",
+    "translation": "[주어진 문장] 수천 킬로미터 떨어진 항구에서 이 물을 퍼내면, 이 여행자들은 천적이 없을지도 모르는 바다에 풀려난다. [글] 대형 화물선은 무거운 짐을 싣고 항해하도록 설계되어 있으며, 짐은 배가 물에 낮고 안정되게 잠기게 한다. 물건을 내려 준 뒤에는 거의 또는 아무것도 싣지 않은 채 다시 대양을 건너야 하는 경우가 많다. 그러나 비어 있는 동안 배는 너무 높이 떠서 안전하게 항해할 수 없으므로, 탱크를 항구의 바닷물로 채운다. 평형수라고 불리는 이 물에는 알, 어린 물고기, 수많은 아주 작은 생물이 들어 있을 수 있다. 일부는 너무 빨리 불어나 토착종을 밀어냈고, 이런 이유로 많은 나라가 지금은 배에게 물을 비우기 전에 처리할 것을 요구한다.",
+    "why": "'these travelers'는 평형수에 든 알과 작은 생물을 가리키고, 뒤의 'Some'은 풀려난 그 생물들을 받으므로 ④입니다.",
     "optionNotes": [
-      "'This water'가 받을 내용이 아직 다 나오지 않았습니다.",
-      "'This water'가 받을 내용이 아직 다 나오지 않았습니다.",
-      "'This water'가 받을 내용이 아직 다 나오지 않았습니다.",
-      "정답. 셋째 문장의 This water는 탱크에 채운 항구의 바닷물을 가리키므로 주어진 문장은 그 앞에 와야 합니다.",
-      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'This water'가 놓인 앞쪽 흐름을 전제로 이어집니다."
+      "'it'과 'these travelers'가 가리킬 물과 생물이 아직 나오지 않았습니다.",
+      "배가 비어 있다는 설명만 있고 퍼낼 물이 아직 없습니다.",
+      "탱크를 채운 물은 나왔지만 그 안의 생물이 아직 나오지 않았습니다.",
+      "정답. 'these travelers'는 평형수에 든 알과 작은 생물을 가리키고, 뒤의 'Some'은 풀려난 그 생물들을 받으므로 ④입니다.",
+      "생물이 풀려났다는 말 없이 늘어났다는 결과가 먼저 나와 버립니다."
     ],
-    "trap": "첫 문장 뒤에 넣으면 While empty의 상황이 아직 설명되지 않았습니다.",
-    "tip": "This water처럼 지시어 + 명사가 가리키는 대상을 찾습니다."
+    "trap": "③은 물이 나온 직후라 그럴듯하지만 these travelers가 가리킬 생물이 아직 없습니다.",
+    "tip": "these + 명사가 가리키는 대상을 앞 문장에서 찾습니다."
   },
   {
     "id": "m3-18-39",

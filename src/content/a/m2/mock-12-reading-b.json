@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThis is why the same road can feel very different on two trips.\n\n[글]\nTravel time is not only a matter of minutes on a clock. ( ① ) When we are on an unfamiliar road, our minds collect many new details. ( ② ) We watch signs, wonder how far we still have to go, and notice every unusual building. ( ③ ) Going home the same way, we already know what is coming, so we pay less attention. ( ④ ) With fewer new details to store, the return journey may seem shorter than the outward one. ( ⑤ ) Researchers still debate the exact causes, but many people recognize the experience.",
+    "passage": "[주어진 문장]\nThings change, however, once we turn around and head back.\n\n[글]\nTravel time is not only a matter of minutes on a clock. ( ① ) When we are on an unfamiliar road, our minds collect many new details. ( ② ) We watch signs, wonder how far we still have to go, and notice every unusual building. ( ③ ) Going home the same way, we already know what is coming, so we pay less attention. ( ④ ) With fewer new details to store, the return journey may seem shorter than the outward one. ( ⑤ ) Researchers still debate the exact causes, but many people recognize the experience.",
     "options": [
       "①",
       "②",
@@ -277,17 +277,17 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "[주어진 문장] 그래서 같은 길이 두 번의 여정에서 아주 다르게 느껴질 수 있다. [글] 이동 시간은 시계의 분 문제만은 아니다. ( ① ) 낯선 길에서는 마음이 많은 새 정보를 모은다. ( ② ) 표지판을 살피고, 얼마나 더 가야 하는지 궁금해하고, 특이한 건물을 일일이 알아챈다. ( ③ ) 같은 길로 돌아갈 때는 무엇이 나올지 이미 알아서 주의를 덜 기울인다. ( ④ ) 저장할 새 정보가 적어 돌아오는 길이 갈 때보다 짧게 보일 수 있다. ( ⑤ ) 연구자들은 정확한 원인을 아직 논의하지만 많은 사람이 그 경험을 안다.",
-    "why": "낯선 길의 설명 뒤 'This is why ~'로 정리하고, 귀갓길 이야기로 이어지므로 ③입니다.",
+    "translation": "[주어진 문장] 그러나 돌아서서 되돌아가기 시작하면 사정이 달라진다. [글] 이동 시간은 시계의 분 문제만은 아니다. ( ① ) 낯선 길에서는 마음이 많은 새 정보를 모은다. ( ② ) 표지판을 살피고, 얼마나 더 가야 하는지 궁금해하고, 특이한 건물을 일일이 알아챈다. ( ③ ) 같은 길로 돌아갈 때는 무엇이 나올지 이미 알아서 주의를 덜 기울인다. ( ④ ) 저장할 새 정보가 적어 돌아오는 길이 갈 때보다 짧게 보일 수 있다. ( ⑤ ) 연구자들은 정확한 원인을 아직 논의하지만 많은 사람이 그 경험을 안다.",
+    "why": "낯선 길의 설명 뒤에 'however'로 귀갓길을 열고, 다음 문장 'Going home'이 이어지므로 ③입니다.",
     "optionNotes": [
-      "'This'가 가리킬 설명이 아직 없습니다.",
+      "돌아가는 길과 대비할 설명이 아직 없습니다.",
       "낯선 길의 설명이 아직 끝나지 않았습니다.",
-      "정답. 낯선 길의 설명을 받아 두 여정의 차이를 말합니다.",
-      "귀갓길 설명 도중에 끼면 흐름이 끊깁니다.",
-      "결론 앞에서 반복이 됩니다."
+      "정답. 낯선 길의 설명 뒤에 'however'로 귀갓길을 열고, 다음 문장 'Going home'이 이어지므로 ③입니다.",
+      "귀갓길 설명이 이미 시작된 뒤입니다.",
+      "귀갓길의 결과까지 말한 뒤라 늦습니다."
     ],
-    "trap": "④나 ⑤는 결과를 말한 뒤라 그럴듯하지만, 'This is why ~ two trips'는 귀갓길 이야기를 여는 문장입니다.",
-    "tip": "'This is why'가 받는 내용과 뒤이을 내용을 함께 확인하세요."
+    "trap": "②도 낯선 길 이야기 중이라 헷갈리지만 'We watch signs'까지가 가는 길입니다.",
+    "tip": "once we turn around 다음에는 돌아가는 길의 설명이 옵니다."
   },
   {
     "id": "m2-12-39",

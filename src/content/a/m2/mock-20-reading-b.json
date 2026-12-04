@@ -297,7 +297,7 @@
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThat small change was enough to send the whole class back to the problem with fresh energy.\n\n[글]\nA mathematics teacher noticed that many students stopped trying after their first wrong answer. ( ① ) Red crosses on their papers seemed to say that the matter was closed. ( ② ) She thought about this for some weeks. ( ③ ) Then she began writing two words, \"not yet,\" beside mistakes instead of a cross. ( ④ ) Some students laughed at first, but they also read the comment that came after it. ( ⑤ ) The scores did not jump overnight, yet fewer papers came back with blank spaces.",
+    "passage": "[주어진 문장]\nIn time, even those students began going back to their problems instead of giving up.\n\n[글]\nA mathematics teacher noticed that many students stopped trying after their first wrong answer. ( ① ) Red crosses on their papers seemed to say that the matter was closed. ( ② ) She thought about this for some weeks. ( ③ ) Then she began writing two words, \"not yet,\" beside mistakes instead of a cross. ( ④ ) Some students laughed at first, but they also read the comment that came after it. ( ⑤ ) The scores did not jump overnight, yet fewer papers came back with blank spaces.",
     "options": [
       "①",
       "②",
@@ -306,17 +306,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "[주어진 문장] 그 작은 변화만으로도 반 전체가 새 힘을 내어 문제로 돌아왔다. [글] 한 수학 교사는 많은 학생이 첫 오답 뒤 시도를 멈추는 것을 알아챘다. ( ① ) 답안의 붉은 가위표는 일이 끝났다고 말하는 듯했다. ( ② ) 교사는 몇 주 동안 이를 생각했다. ( ③ ) 그러고는 가위표 대신 실수 옆에 \"아직\"이라는 두 낱말을 쓰기 시작했다. ( ④ ) 처음에 어떤 학생은 웃었지만 그 뒤에 적힌 설명도 읽었다. ( ⑤ ) 점수가 하룻밤에 뛰지는 않았지만 빈칸으로 돌아오는 답안은 줄었다.",
-    "why": "'That small change'의 결과로 학생들이 돌아온 것이고, 'not yet'과 읽기 반응이 먼저 나와야 하므로 ⑤입니다.",
+    "translation": "[주어진 문장] 시간이 지나자 그 학생들조차 포기하지 않고 문제를 다시 붙들기 시작했다. [글] 한 수학 교사는 많은 학생이 첫 오답 뒤 시도를 멈추는 것을 알아챘다. ( ① ) 답안의 붉은 가위표는 일이 끝났다고 말하는 듯했다. ( ② ) 교사는 몇 주 동안 이를 생각했다. ( ③ ) 그러고는 가위표 대신 실수 옆에 \"아직\"이라는 두 낱말을 쓰기 시작했다. ( ④ ) 처음에 어떤 학생은 웃었지만 그 뒤에 적힌 설명도 읽었다. ( ⑤ ) 점수가 하룻밤에 뛰지는 않았지만 빈칸으로 돌아오는 답안은 줄었다.",
+    "why": "'even those students'는 처음에 웃었던 학생들을 가리키므로 그 문장 뒤인 ⑤입니다.",
     "optionNotes": [
-      "'That small change'가 가리킬 것이 없습니다.",
-      "아직 변화를 하지 않았습니다.",
-      "교사가 생각 중일 뿐입니다.",
-      "학생들의 첫 반응 앞입니다.",
-      "정답. 반응을 말한 뒤 전체의 변화를 정리합니다."
+      "'those students'가 특정할 학생이 아직 없습니다.",
+      "교사가 방법을 바꾸기 전입니다.",
+      "교사가 생각만 하고 있는 단계입니다.",
+      "처음에 웃었던 학생들이 아직 나오지 않았습니다.",
+      "정답. 'even those students'는 처음에 웃었던 학생들을 가리키므로 그 문장 뒤인 ⑤입니다."
     ],
-    "trap": "④는 'not yet' 직후라 그럴듯하지만 처음의 웃음 앞에 오면 흐름이 어색합니다.",
-    "tip": "결과를 말하는 문장의 위치를 생각하세요."
+    "trap": "④는 'not yet' 직후라 그럴듯하지만 even those가 가리킬 학생이 아직 없습니다.",
+    "tip": "even those + 명사가 가리키는 사람을 앞에서 찾습니다."
   },
   {
     "id": "m2-20-40",

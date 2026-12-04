@@ -297,7 +297,7 @@
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nOne day, according to the usual story, Goodyear accidentally let some of his mixture touch a hot stove.\n\n[글]\nIn the early nineteenth century, natural rubber was a disappointing material, because it became sticky in summer and cracked in winter. ( ① ) An American named Charles Goodyear was determined to fix this and spent years mixing rubber with one substance after another, often at great cost to his family. ( ② ) Most attempts failed completely, and many people around him thought that he should give up. ( ③ ) Instead of melting into a useless mess, it became firm yet stretchy, like leather that could spring back. ( ④ ) He then worked patiently to find the right amount of heat and sulfur, and the process he developed made rubber suitable for tires, boots, and countless other goods. ( ⑤ )",
+    "passage": "[주어진 문장]\nInstead of melting into a useless mess, it became firm yet stretchy, like leather that could spring back.\n\n[글]\nIn the early nineteenth century, natural rubber was a disappointing material, because it became sticky in summer and cracked in winter. ( ① ) An American named Charles Goodyear was determined to fix this and spent years mixing rubber with one substance after another, often at great cost to his family. ( ② ) Most attempts failed completely, and many people around him thought that he should give up. ( ③ ) One day, according to the usual story, Goodyear accidentally let some of his mixture touch a hot stove. ( ④ ) He then worked patiently to find the right amount of heat and sulfur, and the process he developed made rubber suitable for tires, boots, and countless other goods. ( ⑤ )",
     "options": [
       "①",
       "②",
@@ -306,17 +306,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "[주어진 문장] 흔히 전해지는 이야기에 따르면, 어느 날 굿이어는 실수로 자신의 혼합물 일부가 뜨거운 난로에 닿게 했다. [글] 19세기 초에 천연 고무는 여름에는 끈적거리고 겨울에는 갈라져서 실망스러운 재료였다. 찰스 굿이어라는 미국인은 이를 고치겠다고 결심하고, 가족에게 큰 부담을 주면서도 몇 년 동안 고무를 이런저런 물질과 섞었다. 대부분의 시도는 완전히 실패했고, 주변의 많은 사람은 그가 포기해야 한다고 생각했다. 그것은 녹아서 쓸모없는 덩어리가 되는 대신, 되튀는 가죽처럼 단단하면서도 잘 늘어나게 되었다. 그 후 그는 끈기 있게 알맞은 열과 황의 양을 찾아냈고, 그가 개발한 공정 덕분에 고무는 타이어, 장화, 그 밖의 수많은 물건에 알맞게 되었다.",
-    "why": "넷째 문장의 it은 난로에 닿은 혼합물을 가리키므로, 주어진 문장은 그 문장 바로 앞에 와야 합니다.",
+    "translation": "[주어진 문장] 그것은 녹아서 쓸모없는 덩어리가 되는 대신, 되튀는 가죽처럼 단단하면서도 잘 늘어나게 되었다. [글] 19세기 초에 천연 고무는 여름에는 끈적거리고 겨울에는 갈라져서 실망스러운 재료였다. 찰스 굿이어라는 미국인은 이를 고치겠다고 결심하고, 가족에게 큰 부담을 주면서도 몇 년 동안 고무를 이런저런 물질과 섞었다. 대부분의 시도는 완전히 실패했고, 주변의 많은 사람은 그가 포기해야 한다고 생각했다. 흔히 전해지는 이야기에 따르면, 어느 날 굿이어는 실수로 자신의 혼합물 일부가 뜨거운 난로에 닿게 했다. 그 후 그는 끈기 있게 알맞은 열과 황의 양을 찾아냈고, 그가 개발한 공정 덕분에 고무는 타이어, 장화, 그 밖의 수많은 물건에 알맞게 되었다.",
+    "why": "'it'은 난로에 닿은 혼합물을 가리키고, 'Instead of melting'은 뜨거운 난로가 나온 뒤에야 성립하므로 ④입니다.",
     "optionNotes": [
-      "'it became firm'가 받을 내용이 아직 다 나오지 않았습니다.",
-      "'it became firm'가 받을 내용이 아직 다 나오지 않았습니다.",
-      "'it became firm'가 받을 내용이 아직 다 나오지 않았습니다.",
-      "정답. 넷째 문장의 it은 난로에 닿은 혼합물을 가리키므로, 주어진 문장은 그 문장 바로 앞에 와야 합니다.",
-      "주어진 문장이 들어갈 흐름이 이미 지난 자리입니다. 뒤 문장은 'it became firm'가 놓인 앞쪽 흐름을 전제로 이어집니다."
+      "'it'이 가리킬 혼합물이 난로에 닿기 전입니다.",
+      "굿이어가 섞기를 시작했을 뿐 열이 아직 없습니다.",
+      "실패 이야기만 있고 난로가 아직 나오지 않았습니다.",
+      "정답. 'it'은 난로에 닿은 혼합물을 가리키고, 'Instead of melting'은 뜨거운 난로가 나온 뒤에야 성립하므로 ④입니다.",
+      "열과 황의 양을 찾았다는 후속 노력 뒤라 늦습니다."
     ],
-    "trap": "첫 두 문장 뒤에도 Goodyear가 나오지만, 실패가 이어졌다는 문장 뒤의 전환점이어야 합니다.",
-    "tip": "Instead of melting이 말하는 '녹을 만한 상황'이 앞에 있어야 합니다."
+    "trap": "③은 실패 뒤의 반전처럼 보이지만 녹을 만한 상황(난로)이 아직 없습니다.",
+    "tip": "Instead of melting이 말하는 열이 어디에서 처음 나오는지 찾습니다."
   },
   {
     "id": "m3-25-40",
