@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nStanding in the shade, however, the same people judged the two cups to be equally hot.\n\n[글]\nOur sense of temperature is less like a thermometer than we suppose. ( ① ) In a simple demonstration, volunteers held cups of tea after standing in bright sunshine and reported that one blue cup felt cooler than one red cup. ( ② ) The tea in both had been poured from the same pot. ( ③ ) What the skin reports is mixed with what the eyes expect and with what the body felt a moment before. ( ④ ) A swimming pool that seems icy at first soon feels pleasant, though the water has not warmed. ( ⑤ ) We feel differences far better than we measure amounts.",
+    "passage": "[주어진 문장]\nIn fact, the two drinks could not really have differed in warmth, as one simple detail shows.\n\n[글]\nOur sense of temperature is less like a thermometer than we suppose. ( ① ) In a simple demonstration, volunteers held cups of tea after standing in bright sunshine and reported that one blue cup felt cooler than one red cup. ( ② ) The tea in both had been poured from the same pot. ( ③ ) What the skin reports is mixed with what the eyes expect and with what the body felt a moment before. ( ④ ) A swimming pool that seems icy at first soon feels pleasant, though the water has not warmed. ( ⑤ ) We feel differences far better than we measure amounts.",
     "options": [
       "①",
       "②",
@@ -277,17 +277,17 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 그러나 그늘에 서서 같은 사람들은 두 컵이 똑같이 뜨겁다고 판단했다. [글] 우리의 온도 감각은 생각보다 온도계와 거리가 있다. 간단한 시연에서 자원자들은 밝은 햇볕에 서 있다가 차 컵을 들고 파란 컵이 빨간 컵보다 시원하게 느껴진다고 말했다. 둘의 차는 같은 주전자에서 따른 것이었다. 피부가 알리는 것은 눈이 기대하는 것, 몸이 직전에 느낀 것과 섞인다. 처음 얼음 같던 수영장이 물이 데워지지 않았는데도 곧 기분 좋게 느껴진다. 우리는 양을 재는 것보다 차이를 훨씬 잘 느낀다.",
-    "why": "'however'와 'the same people'이 첫 시연 결과를 받으므로 ②입니다.",
+    "translation": "[주어진 문장] 사실 두 음료의 따뜻함은 실제로 다를 수가 없었는데, 간단한 사실 하나가 이를 보여 준다. [글] 우리의 온도 감각은 생각보다 온도계와 거리가 있다. 간단한 시연에서 자원자들은 밝은 햇볕에 서 있다가 차 컵을 들고 파란 컵이 빨간 컵보다 시원하게 느껴진다고 말했다. 둘의 차는 같은 주전자에서 따른 것이었다. 피부가 알리는 것은 눈이 기대하는 것, 몸이 직전에 느낀 것과 섞인다. 처음 얼음 같던 수영장이 물이 데워지지 않았는데도 곧 기분 좋게 느껴진다. 우리는 양을 재는 것보다 차이를 훨씬 잘 느낀다.",
+    "why": "'the two drinks'는 앞의 파란 컵과 빨간 컵을 받고, 'one simple detail'이 다음 문장의 같은 주전자이므로 ②입니다.",
     "optionNotes": [
-      "시연이 소개되기 전입니다.",
-      "정답. 첫 결과와 대비됩니다.",
-      "같은 주전자 설명 뒤라 흐름이 끊깁니다.",
-      "일반 설명 뒤라 늦습니다.",
-      "다른 예가 끝난 뒤라 늦습니다."
+      "'the two drinks'가 가리킬 컵이 아직 없습니다.",
+      "정답. 'the two drinks'는 앞의 파란 컵과 빨간 컵을 받고, 'one simple detail'이 다음 문장의 같은 주전자이므로 ②입니다.",
+      "근거가 되는 사실(같은 주전자)이 이미 지나간 뒤입니다.",
+      "일반적인 설명으로 넘어간 뒤라 늦습니다.",
+      "수영장 예까지 끝난 뒤라 늦습니다."
     ],
-    "trap": "③에 넣으면 'the same people'이 멀어집니다.",
-    "tip": "'however'가 대비하는 문장을 찾으세요."
+    "trap": "③은 같은 주전자 설명 뒤라 그럴듯하지만 as one simple detail shows 뒤에는 그 사실이 이어져야 합니다.",
+    "tip": "one simple detail 같은 말 바로 뒤에는 그 내용이 이어집니다."
   },
   {
     "id": "m3-27-39",

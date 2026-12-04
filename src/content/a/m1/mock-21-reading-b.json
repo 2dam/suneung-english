@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nHowever, he soon found that nobody had told the others about the plan.\n\n[글]\nSangwoo had arranged for his class to clean the park on Sunday morning. ( ① ) He arrived at nine with a bag of gloves and stood alone by the gate. ( ② ) He waited for half an hour, looking down the road. ( ③ ) Then he realized he had written the notice but never posted it. ( ④ ) He felt his face grow hot as he laughed at himself. ( ⑤ ) That evening, he posted it for the following Sunday.",
+    "passage": "[주어진 문장]\nHowever, when Sunday morning came, something seemed to be wrong.\n\n[글]\nSangwoo had arranged for his class to clean the park on Sunday morning. ( ① ) He arrived at nine with a bag of gloves and stood alone by the gate. ( ② ) He waited for half an hour, looking down the road. ( ③ ) Then he realized he had written the notice but never posted it. ( ④ ) He felt his face grow hot as he laughed at himself. ( ⑤ ) That evening, he posted it for the following Sunday.",
     "options": [
       "①",
       "②",
@@ -277,17 +277,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 그러나 아무도 다른 이에게 계획을 알리지 않았음을 곧 알게 되었다. [글] 상우는 일요일 아침 반이 공원을 청소하도록 정했다. ( ① ) 9시에 장갑 봉지를 들고 와 정문 옆에 혼자 섰다. ( ② ) 30분 동안 길을 내려다보며 기다렸다. ( ③ ) 그러다 안내문을 쓰고도 붙이지 않았음을 깨달았다. ( ④ ) 스스로를 비웃으며 얼굴이 뜨거워졌다. ( ⑤ ) 그날 저녁 다음 일요일용으로 붙였다.",
-    "why": "'However'가 계획과 대비되며 ① 뒤의 혼자 서 있는 장면의 이유가 됩니다.",
+    "translation": "[주어진 문장] 그러나 일요일 아침이 되자 뭔가 잘못된 것 같았다. [글] 상우는 일요일 아침 반이 공원을 청소하도록 정했다. ( ① ) 9시에 장갑 봉지를 들고 와 정문 옆에 혼자 섰다. ( ② ) 30분 동안 길을 내려다보며 기다렸다. ( ③ ) 그러다 안내문을 쓰고도 붙이지 않았음을 깨달았다. ( ④ ) 스스로를 비웃으며 얼굴이 뜨거워졌다. ( ⑤ ) 그날 저녁 다음 일요일용으로 붙였다.",
+    "why": "계획을 말한 뒤 'However'로 일요일 아침의 이상한 상황을 열고, 혼자 서 있는 장면이 이어지므로 ①입니다.",
     "optionNotes": [
-      "정답. 계획 뒤 'However'로 문제를 알립니다.",
-      "혼자 선 장면 뒤라 이유를 이미 말해야 합니다.",
-      "기다림 뒤에는 흐름이 겹칩니다.",
-      "깨달은 뒤라 반복입니다.",
-      "마무리 앞이라 어색합니다."
+      "정답. 계획을 말한 뒤 'However'로 일요일 아침의 이상한 상황을 열고, 혼자 서 있는 장면이 이어지므로 ①입니다.",
+      "이미 도착해 혼자 선 뒤라 아침이 되었다는 말이 늦습니다.",
+      "30분을 기다린 뒤라 아침이 되었다는 말이 늦습니다.",
+      "이유를 깨달은 뒤라 뭔가 이상하다는 말이 늦습니다.",
+      "일이 모두 정리되는 자리라 늦습니다."
     ],
-    "trap": "③에 넣으면 'Then he realized'와 같은 말이 겹칩니다.",
-    "tip": "'However'가 대비할 앞 문장을 찾으세요."
+    "trap": "②는 혼자 선 장면 뒤라 그럴듯하지만, 'when Sunday morning came'은 도착하기 전에 와야 합니다.",
+    "tip": "시간을 알리는 말이 이야기 순서의 어디에 맞는지 봅니다."
   },
   {
     "id": "m1-21-39",
