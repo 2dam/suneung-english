@@ -1,9 +1,16 @@
 [
   {
-    "id": "m1-01-01", "level": "m1", "set": "mock-01", "no": 1, "type": "l-purpose",
+    "id": "m1-01-01",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 1,
+    "type": "l-purpose",
     "stem": "다음을 듣고, 여자가 하는 말의 목적으로 가장 적절한 것을 고르시오.",
     "script": [
-      { "speaker": "W", "text": "Hello, students. This is Ms. Park, your music teacher. Our school choir is looking for new members. We practice every Tuesday and Thursday after school. You do not need to sing well. You just need to enjoy music. If you are interested, please come to the music room this Friday." }
+      {
+        "speaker": "W",
+        "text": "Hello, students. This is Ms. Park, your music teacher. Our school choir is looking for new members. We practice every Tuesday and Thursday after school. You do not need to sing well. You just need to enjoy music. If you are interested, please come to the music room this Friday."
+      }
     ],
     "options": [
       "합창부 연습 시간을 바꾸려고",
@@ -26,15 +33,37 @@
     "tip": "목적 문제는 첫 부분의 'looking for ~, I want to ~'와 마지막의 'please ~'를 확인하세요."
   },
   {
-    "id": "m1-01-02", "level": "m1", "set": "mock-01", "no": 2, "type": "l-opinion",
+    "id": "m1-01-02",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 2,
+    "type": "l-opinion",
     "stem": "대화를 듣고, 여자의 의견으로 가장 적절한 것을 고르시오.",
     "script": [
-      { "speaker": "M", "text": "I'm so tired in class, Mom. I can't focus." },
-      { "speaker": "W", "text": "Did you eat breakfast this morning?" },
-      { "speaker": "M", "text": "No. I didn't have time." },
-      { "speaker": "W", "text": "That's the problem, Jun. Your body needs energy in the morning." },
-      { "speaker": "M", "text": "But I don't feel hungry." },
-      { "speaker": "W", "text": "Try a banana or a sandwich. Breakfast helps you study better." }
+      {
+        "speaker": "M",
+        "text": "I'm so tired in class, Mom. I can't focus."
+      },
+      {
+        "speaker": "W",
+        "text": "Did you eat breakfast this morning?"
+      },
+      {
+        "speaker": "M",
+        "text": "No. I didn't have time."
+      },
+      {
+        "speaker": "W",
+        "text": "That's the problem, Jun. Your body needs energy in the morning."
+      },
+      {
+        "speaker": "M",
+        "text": "But I don't feel hungry."
+      },
+      {
+        "speaker": "W",
+        "text": "Try a banana or a sandwich. Breakfast helps you study better."
+      }
     ],
     "options": [
       "매일 운동을 해야 한다.",
@@ -57,15 +86,37 @@
     "tip": "의견 문제는 'That's the problem', 'Try ~', '~ helps you ...' 같은 충고 표현을 찾으세요."
   },
   {
-    "id": "m1-01-03", "level": "m1", "set": "mock-01", "no": 3, "type": "l-relation",
+    "id": "m1-01-03",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 3,
+    "type": "l-relation",
     "stem": "대화를 듣고, 두 사람의 관계를 가장 잘 나타낸 것을 고르시오.",
     "script": [
-      { "speaker": "W", "text": "Hello, Tom. What's the problem?" },
-      { "speaker": "M", "text": "My throat hurts, and I have a cough." },
-      { "speaker": "W", "text": "Open your mouth, please. Hmm, it's a little red." },
-      { "speaker": "M", "text": "Do I need medicine?" },
-      { "speaker": "W", "text": "Yes. Take this medicine three times a day. And drink warm water." },
-      { "speaker": "M", "text": "Okay. Thank you." }
+      {
+        "speaker": "W",
+        "text": "Hello, Tom. What's the problem?"
+      },
+      {
+        "speaker": "M",
+        "text": "My throat hurts, and I have a cough."
+      },
+      {
+        "speaker": "W",
+        "text": "Open your mouth, please. Hmm, it's a little red."
+      },
+      {
+        "speaker": "M",
+        "text": "Do I need medicine?"
+      },
+      {
+        "speaker": "W",
+        "text": "Yes. Take this medicine three times a day. And drink warm water."
+      },
+      {
+        "speaker": "M",
+        "text": "Okay. Thank you."
+      }
     ],
     "options": [
       "의사 – 환자",
@@ -88,29 +139,80 @@
     "tip": "관계 문제는 대화에 반복되는 직업 관련 어휘(medicine, cough)를 모으세요."
   },
   {
-    "id": "m1-01-04", "level": "m1", "set": "mock-01", "no": 4, "type": "l-picture",
+    "id": "m1-01-04",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 4,
+    "type": "l-picture",
     "stem": "대화를 듣고, 그림에서 대화의 내용과 일치하지 않는 것을 고르시오.",
     "picture": {
       "image": "scenes/m1-01-04.svg",
       "title": "Her new room",
       "items": [
-        { "no": 1, "emoji": "🕒", "label": "a round clock on the wall" },
-        { "no": 2, "emoji": "🪴", "label": "a small plant on the desk" },
-        { "no": 3, "emoji": "📚", "label": "three books on the desk" },
-        { "no": 4, "emoji": "🧸", "label": "a teddy bear on the bed" },
-        { "no": 5, "emoji": "🎒", "label": "a blue bag under the chair" }
+        {
+          "no": 1,
+          "emoji": "🕒",
+          "label": "a round clock on the wall"
+        },
+        {
+          "no": 2,
+          "emoji": "🪴",
+          "label": "a small plant on the desk"
+        },
+        {
+          "no": 3,
+          "emoji": "📚",
+          "label": "three books on the desk"
+        },
+        {
+          "no": 4,
+          "emoji": "🧸",
+          "label": "a teddy bear on the bed"
+        },
+        {
+          "no": 5,
+          "emoji": "🎒",
+          "label": "a blue bag under the chair"
+        }
       ]
     },
     "script": [
-      { "speaker": "W", "text": "Dad, look at my new room!" },
-      { "speaker": "M", "text": "It looks nice. I like the round clock on the wall." },
-      { "speaker": "W", "text": "Thanks. And I put a small plant on the desk." },
-      { "speaker": "M", "text": "Great. Are those three books on the desk?" },
-      { "speaker": "W", "text": "Yes. Oh, and my teddy bear is on the bed." },
-      { "speaker": "M", "text": "I see. Is your bag under the chair?" },
-      { "speaker": "W", "text": "No, it's on the chair." }
+      {
+        "speaker": "W",
+        "text": "Dad, look at my new room!"
+      },
+      {
+        "speaker": "M",
+        "text": "It looks nice. I like the round clock on the wall."
+      },
+      {
+        "speaker": "W",
+        "text": "Thanks. And I put a small plant on the desk."
+      },
+      {
+        "speaker": "M",
+        "text": "Great. Are those three books on the desk?"
+      },
+      {
+        "speaker": "W",
+        "text": "Yes. Oh, and my teddy bear is on the bed."
+      },
+      {
+        "speaker": "M",
+        "text": "I see. Is your bag under the chair?"
+      },
+      {
+        "speaker": "W",
+        "text": "No, it's on the chair."
+      }
     ],
-    "options": ["①", "②", "③", "④", "⑤"],
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
     "answer": 4,
     "translation": "여: 아빠, 제 새 방 좀 보세요! / 남: 멋지구나. 벽에 있는 둥근 시계가 마음에 들어. / 여: 고마워요. 그리고 책상 위에 작은 화분을 놨어요. / 남: 좋네. 저건 책상 위의 책 세 권이니? / 여: 네. 아, 그리고 곰 인형은 침대 위에 있어요. / 남: 그렇구나. 가방은 의자 아래에 있니? / 여: 아니요, 의자 위에 있어요.",
     "why": "그림의 ⑤는 의자 아래에 있는 파란 가방이지만, 대화에서는 가방이 의자 위에 있다고 말합니다.",
@@ -125,16 +227,41 @@
     "tip": "그림 문제는 수, 위치, 모양 같은 세부 정보를 하나씩 확인하세요. 마지막에 틀린 것이 나오는 경우가 많습니다."
   },
   {
-    "id": "m1-01-05", "level": "m1", "set": "mock-01", "no": 5, "type": "l-todo",
+    "id": "m1-01-05",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 5,
+    "type": "l-todo",
     "stem": "대화를 듣고, 여자가 할 일로 가장 적절한 것을 고르시오.",
     "script": [
-      { "speaker": "M", "text": "Amy, our class party is tomorrow. Are you ready?" },
-      { "speaker": "W", "text": "Almost. I made the invitation cards." },
-      { "speaker": "M", "text": "Great! Did you bring the music speaker?" },
-      { "speaker": "W", "text": "Yes, I did. It's in my bag." },
-      { "speaker": "M", "text": "Good. Then we only need snacks." },
-      { "speaker": "W", "text": "Don't worry. I'll buy some on my way home." },
-      { "speaker": "M", "text": "Thank you, Amy." }
+      {
+        "speaker": "M",
+        "text": "Amy, our class party is tomorrow. Are you ready?"
+      },
+      {
+        "speaker": "W",
+        "text": "Almost. I made the invitation cards."
+      },
+      {
+        "speaker": "M",
+        "text": "Great! Did you bring the music speaker?"
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, I did. It's in my bag."
+      },
+      {
+        "speaker": "M",
+        "text": "Good. Then we only need snacks."
+      },
+      {
+        "speaker": "W",
+        "text": "Don't worry. I'll buy some on my way home."
+      },
+      {
+        "speaker": "M",
+        "text": "Thank you, Amy."
+      }
     ],
     "options": [
       "초대장을 만든다",
@@ -157,16 +284,41 @@
     "tip": "할 일 문제는 'I'll ~' 표현이 들어간 마지막 부분을 가장 주의 깊게 들으세요."
   },
   {
-    "id": "m1-01-06", "level": "m1", "set": "mock-01", "no": 6, "type": "l-price",
+    "id": "m1-01-06",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 6,
+    "type": "l-price",
     "stem": "대화를 듣고, 여자가 지불할 금액을 고르시오.",
     "script": [
-      { "speaker": "W", "text": "Hello. I want to buy a notebook and three pens." },
-      { "speaker": "M", "text": "The notebook is two dollars. Each pen is one dollar." },
-      { "speaker": "W", "text": "Okay. Do you have any discount?" },
-      { "speaker": "M", "text": "Yes. If you spend more than four dollars, you get two dollars off." },
-      { "speaker": "W", "text": "Then I'll take them." }
+      {
+        "speaker": "W",
+        "text": "Hello. I want to buy a notebook and three pens."
+      },
+      {
+        "speaker": "M",
+        "text": "The notebook is two dollars. Each pen is one dollar."
+      },
+      {
+        "speaker": "W",
+        "text": "Okay. Do you have any discount?"
+      },
+      {
+        "speaker": "M",
+        "text": "Yes. If you spend more than four dollars, you get two dollars off."
+      },
+      {
+        "speaker": "W",
+        "text": "Then I'll take them."
+      }
     ],
-    "options": ["$3", "$4", "$5", "$6", "$7"],
+    "options": [
+      "$3",
+      "$4",
+      "$5",
+      "$6",
+      "$7"
+    ],
     "answer": 0,
     "translation": "여: 안녕하세요. 공책 한 권과 펜 세 자루를 사고 싶어요. / 남: 공책은 2달러이고, 펜은 한 자루에 1달러예요. / 여: 네. 할인이 있나요? / 남: 네. 4달러보다 많이 쓰면 2달러를 깎아 드려요. / 여: 그럼 그것들을 살게요.",
     "why": "공책 2달러 + 펜 3자루 3달러 = 5달러입니다. 4달러보다 많이 썼으므로 2달러를 할인받아 3달러를 냅니다.",
@@ -181,15 +333,37 @@
     "tip": "금액 문제는 '합계를 먼저 구하고 → 할인 조건을 적용'하는 순서로 계산하세요."
   },
   {
-    "id": "m1-01-07", "level": "m1", "set": "mock-01", "no": 7, "type": "l-reason",
+    "id": "m1-01-07",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 7,
+    "type": "l-reason",
     "stem": "대화를 듣고, 남자가 축구를 할 수 없는 이유를 고르시오.",
     "script": [
-      { "speaker": "W", "text": "Jun, let's play soccer after school today." },
-      { "speaker": "M", "text": "I'm sorry, Mina. I can't." },
-      { "speaker": "W", "text": "Why? Is it because of your homework?" },
-      { "speaker": "M", "text": "No, I finished it already." },
-      { "speaker": "W", "text": "Then are you sick?" },
-      { "speaker": "M", "text": "No, I'm fine. I have to take care of my little sister. My mom is working today." }
+      {
+        "speaker": "W",
+        "text": "Jun, let's play soccer after school today."
+      },
+      {
+        "speaker": "M",
+        "text": "I'm sorry, Mina. I can't."
+      },
+      {
+        "speaker": "W",
+        "text": "Why? Is it because of your homework?"
+      },
+      {
+        "speaker": "M",
+        "text": "No, I finished it already."
+      },
+      {
+        "speaker": "W",
+        "text": "Then are you sick?"
+      },
+      {
+        "speaker": "M",
+        "text": "No, I'm fine. I have to take care of my little sister. My mom is working today."
+      }
     ],
     "options": [
       "숙제를 끝내지 못해서",
@@ -212,17 +386,45 @@
     "tip": "이유 문제는 'No' 다음에 나오는 'I have to ~ / because ~' 문장이 정답입니다."
   },
   {
-    "id": "m1-01-08", "level": "m1", "set": "mock-01", "no": 8, "type": "l-notmentioned",
+    "id": "m1-01-08",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 8,
+    "type": "l-notmentioned",
     "stem": "대화를 듣고, 현장 체험학습에 관해 언급되지 않은 것을 고르시오.",
     "script": [
-      { "speaker": "W", "text": "Tom, our field trip is next week." },
-      { "speaker": "M", "text": "Yes! We are going to the science museum." },
-      { "speaker": "W", "text": "Right. We'll leave school at 8:30 in the morning." },
-      { "speaker": "M", "text": "Do we go by bus?" },
-      { "speaker": "W", "text": "Yes, we go by bus. And please bring your lunch and a water bottle." },
-      { "speaker": "M", "text": "Okay. I can't wait!" }
+      {
+        "speaker": "W",
+        "text": "Tom, our field trip is next week."
+      },
+      {
+        "speaker": "M",
+        "text": "Yes! We are going to the science museum."
+      },
+      {
+        "speaker": "W",
+        "text": "Right. We'll leave school at 8:30 in the morning."
+      },
+      {
+        "speaker": "M",
+        "text": "Do we go by bus?"
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, we go by bus. And please bring your lunch and a water bottle."
+      },
+      {
+        "speaker": "M",
+        "text": "Okay. I can't wait!"
+      }
     ],
-    "options": ["장소", "비용", "출발 시각", "교통수단", "준비물"],
+    "options": [
+      "장소",
+      "비용",
+      "출발 시각",
+      "교통수단",
+      "준비물"
+    ],
     "answer": 1,
     "translation": "여: Tom, 우리 현장 체험학습이 다음 주야. / 남: 응! 과학관에 가잖아. / 여: 맞아. 아침 8시 30분에 학교를 출발할 거야. / 남: 버스로 가니? / 여: 응, 버스로 가. 그리고 도시락과 물병을 가져와. / 남: 알겠어. 정말 기대돼!",
     "why": "장소(과학관), 출발 시각(8:30), 교통수단(버스), 준비물(도시락, 물병)은 나왔지만 비용은 나오지 않았습니다.",
@@ -237,10 +439,17 @@
     "tip": "언급되지 않은 것 문제는 보기를 하나씩 듣고 지워 가며 남는 것을 고르세요."
   },
   {
-    "id": "m1-01-09", "level": "m1", "set": "mock-01", "no": 9, "type": "l-match",
+    "id": "m1-01-09",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 9,
+    "type": "l-match",
     "stem": "다음을 듣고, Reading Week에 관한 내용과 일치하지 않는 것을 고르시오.",
     "script": [
-      { "speaker": "M", "text": "Hello, everyone. This is the Reading Week announcement. Reading Week starts on Monday, May 6, and lasts for five days. Students can borrow up to three books each day. If you read five books, you will get a small gift. Also, there will be a book quiz on Friday in the library. Please join us and enjoy reading!" }
+      {
+        "speaker": "M",
+        "text": "Hello, everyone. This is the Reading Week announcement. Reading Week starts on Monday, May 6, and lasts for five days. Students can borrow up to three books each day. If you read five books, you will get a small gift. Also, there will be a book quiz on Friday in the library. Please join us and enjoy reading!"
+      }
     ],
     "options": [
       "5월 6일 월요일에 시작한다.",
@@ -263,23 +472,68 @@
     "tip": "일치 문제는 숫자가 두 번 이상 나오면 각 숫자가 무엇에 대한 것인지 구분하며 들으세요."
   },
   {
-    "id": "m1-01-10", "level": "m1", "set": "mock-01", "no": 10, "type": "l-chart",
+    "id": "m1-01-10",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 10,
+    "type": "l-chart",
     "stem": "다음 도표를 보면서 대화를 듣고, 여자가 가입할 동아리를 고르시오.",
     "chart": {
       "title": "Number of Members in School Clubs",
       "unit": "students",
-      "labels": ["Soccer", "Dance", "Music", "Art", "Cooking"],
-      "series": [{ "name": "Members", "values": [18, 9, 8, 12, 14] }]
+      "labels": [
+        "Soccer",
+        "Dance",
+        "Music",
+        "Art",
+        "Cooking"
+      ],
+      "series": [
+        {
+          "name": "Members",
+          "values": [
+            18,
+            9,
+            8,
+            12,
+            14
+          ]
+        }
+      ]
     },
     "script": [
-      { "speaker": "M", "text": "Amy, which club will you join?" },
-      { "speaker": "W", "text": "I want a club that is not a sports club." },
-      { "speaker": "M", "text": "Look at the chart. Art and Cooking have many members." },
-      { "speaker": "W", "text": "I don't want a very big club. I want one with fewer than ten members." },
-      { "speaker": "M", "text": "Then Music or Dance." },
-      { "speaker": "W", "text": "I like singing, so I'll join that one." }
+      {
+        "speaker": "M",
+        "text": "Amy, which club will you join?"
+      },
+      {
+        "speaker": "W",
+        "text": "I want a club that is not a sports club."
+      },
+      {
+        "speaker": "M",
+        "text": "Look at the chart. Art and Cooking have many members."
+      },
+      {
+        "speaker": "W",
+        "text": "I don't want a very big club. I want one with fewer than ten members."
+      },
+      {
+        "speaker": "M",
+        "text": "Then Music or Dance."
+      },
+      {
+        "speaker": "W",
+        "text": "I like singing, so I'll join that one."
+      }
     ],
-    "options": ["Soccer", "Dance", "Music", "Art", "Cooking"],
+    "options": [
+      "Soccer",
+      "Dance",
+      "Music",
+      "Art",
+      "Cooking"
+    ],
     "answer": 2,
     "translation": "남: Amy, 어느 동아리에 들어갈 거니? / 여: 운동 동아리가 아닌 곳에 들고 싶어. / 남: 도표를 봐. 미술과 요리는 회원이 많아. / 여: 아주 큰 동아리는 싫어. 회원이 열 명보다 적은 곳을 원해. / 남: 그럼 음악이나 댄스네. / 여: 나는 노래를 좋아하니까 그걸로 할래.",
     "why": "회원이 열 명보다 적은 곳은 Dance(9), Music(8)이고, 여자는 노래를 좋아한다고 했으므로 Music을 고릅니다.",
@@ -294,11 +548,21 @@
     "tip": "도표 문제는 대화의 조건(운동 아님, 10명 미만)을 하나씩 적용해 후보를 줄이세요."
   },
   {
-    "id": "m1-01-11", "level": "m1", "set": "mock-01", "no": 11, "type": "l-response",
+    "id": "m1-01-11",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 11,
+    "type": "l-response",
     "stem": "대화를 듣고, 남자의 마지막 말에 대한 여자의 응답으로 가장 적절한 것을 고르시오.",
     "script": [
-      { "speaker": "W", "text": "Hi, Tom. You look sad. What's wrong?" },
-      { "speaker": "M", "text": "I lost my favorite pencil case at the park." }
+      {
+        "speaker": "W",
+        "text": "Hi, Tom. You look sad. What's wrong?"
+      },
+      {
+        "speaker": "M",
+        "text": "I lost my favorite pencil case at the park."
+      }
     ],
     "options": [
       "That's a good idea.",
@@ -321,15 +585,28 @@
     "tip": "응답 문제는 마지막 말의 감정·문제 상황에 알맞은 위로·도움·제안을 고르세요."
   },
   {
-    "id": "m1-01-12", "level": "m1", "set": "mock-01", "no": 12, "type": "l-response",
+    "id": "m1-01-12",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 12,
+    "type": "l-response",
     "stem": "대화를 듣고, 남자의 마지막 말에 대한 여자의 응답으로 가장 적절한 것을 고르시오.",
     "script": [
-      { "speaker": "M", "text": "Excuse me. Can you tell me the way to the post office?" },
-      { "speaker": "W", "text": "Sure. Go straight for two blocks and turn left." },
-      { "speaker": "M", "text": "Is it far from here?" }
+      {
+        "speaker": "M",
+        "text": "Excuse me. Can you tell me the way to the post office?"
+      },
+      {
+        "speaker": "W",
+        "text": "Sure. Go straight for two blocks and turn left."
+      },
+      {
+        "speaker": "M",
+        "text": "Is it far from here?"
+      }
     ],
     "options": [
-      "No, it takes only five minutes on foot.",
+      "No, only five minutes on foot.",
       "I bought it yesterday.",
       "Yes, I'd like to send a letter.",
       "It opens at nine o'clock.",
@@ -349,13 +626,29 @@
     "tip": "의문문(Is it far ~?)에는 그 질문이 묻는 내용(거리·시간)을 직접 대답하는 말이 정답입니다."
   },
   {
-    "id": "m1-01-13", "level": "m1", "set": "mock-01", "no": 13, "type": "l-response",
+    "id": "m1-01-13",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 13,
+    "type": "l-response",
     "stem": "대화를 듣고, 남자의 마지막 말에 대한 여자의 응답으로 가장 적절한 것을 고르시오.",
     "script": [
-      { "speaker": "W", "text": "Dad, can I have a pet dog?" },
-      { "speaker": "M", "text": "A dog? Who will take care of it?" },
-      { "speaker": "W", "text": "I will! I'll feed it and take it for a walk every day." },
-      { "speaker": "M", "text": "Hmm. It's a big responsibility. Can you really do it every day?" }
+      {
+        "speaker": "W",
+        "text": "Dad, can I have a pet dog?"
+      },
+      {
+        "speaker": "M",
+        "text": "A dog? Who will take care of it?"
+      },
+      {
+        "speaker": "W",
+        "text": "I will! I'll feed it and take it for a walk every day."
+      },
+      {
+        "speaker": "M",
+        "text": "Hmm. It's a big responsibility. Can you really do it every day?"
+      }
     ],
     "options": [
       "I don't like cats.",
@@ -378,17 +671,33 @@
     "tip": "Can you ~? 질문에는 Yes/No와 이유·다짐이 이어지는 응답이 자연스럽습니다."
   },
   {
-    "id": "m1-01-14", "level": "m1", "set": "mock-01", "no": 14, "type": "l-response",
+    "id": "m1-01-14",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 14,
+    "type": "l-response",
     "stem": "대화를 듣고, 여자의 마지막 말에 대한 남자의 응답으로 가장 적절한 것을 고르시오.",
     "script": [
-      { "speaker": "M", "text": "Hi, I'd like to return this shirt." },
-      { "speaker": "W", "text": "Is there a problem with it?" },
-      { "speaker": "M", "text": "It's too small for me. I bought it yesterday." },
-      { "speaker": "W", "text": "I see. Do you have the receipt with you?" }
+      {
+        "speaker": "M",
+        "text": "Hi, I'd like to return this shirt."
+      },
+      {
+        "speaker": "W",
+        "text": "Is there a problem with it?"
+      },
+      {
+        "speaker": "M",
+        "text": "It's too small for me. I bought it yesterday."
+      },
+      {
+        "speaker": "W",
+        "text": "I see. Do you have the receipt with you?"
+      }
     ],
     "options": [
       "I'll wear it to the party.",
-      "Yes, here it is.",
+      "Yes, here is the receipt.",
       "It was on sale last week.",
       "No, I don't like the color.",
       "It's a gift from my uncle."
@@ -407,10 +716,17 @@
     "tip": "Do you have ~?로 끝나는 마지막 말에는 Yes/No로 대답하는 응답을 찾으세요."
   },
   {
-    "id": "m1-01-15", "level": "m1", "set": "mock-01", "no": 15, "type": "l-situation",
+    "id": "m1-01-15",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 15,
+    "type": "l-situation",
     "stem": "다음 상황 설명을 듣고, Sam이 Ben에게 할 말로 가장 적절한 것을 고르시오.",
     "script": [
-      { "speaker": "N", "text": "Sam and Ben are classmates. Today, Sam sees Ben alone in the hallway. Ben looks sad because he got a low score on the math test. Sam also did badly on the test last month, so he understands Ben's feelings. Sam wants to cheer Ben up. In this situation, what would Sam most likely say to Ben?" }
+      {
+        "speaker": "N",
+        "text": "Sam and Ben are classmates. Today, Sam sees Ben alone in the hallway. Ben looks sad because he got a low score on the math test. Sam also did badly on the test last month, so he understands Ben's feelings. Sam wants to cheer Ben up. In this situation, what would Sam most likely say to Ben?"
+      }
     ],
     "options": [
       "Let's play soccer after school.",
@@ -433,10 +749,18 @@
     "tip": "상황 문제는 마지막 문장의 'wants to ~(의도)'를 그대로 말로 바꾼 보기를 고르세요."
   },
   {
-    "id": "m1-01-16", "level": "m1", "set": "mock-01", "no": 16, "type": "l-set", "group": "m1-01-l16",
+    "id": "m1-01-16",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 16,
+    "type": "l-set",
+    "group": "m1-01-l16",
     "stem": "[16~17] 다음을 듣고, 남자가 하는 말의 주제로 가장 적절한 것을 고르시오.",
     "script": [
-      { "speaker": "M", "text": "Hello, students. Today, I will talk about sleep. Many students stay up late at night. But sleep is very important for our body and mind. First, when we sleep well, we can focus better in class. Second, sleep helps our body grow. Third, good sleep makes us feel happy. Students should sleep for about eight to ten hours every night. So, please turn off your phone early and go to bed on time." }
+      {
+        "speaker": "M",
+        "text": "Hello, students. Today, I will talk about sleep. Many students stay up late at night. But sleep is very important for our body and mind. First, when we sleep well, we can focus better in class. Second, sleep helps our body grow. Third, good sleep makes us feel happy. Students should sleep for about eight to ten hours every night. So, please turn off your phone early and go to bed on time."
+      }
     ],
     "options": [
       "충분한 수면의 중요성",
@@ -459,10 +783,18 @@
     "tip": "주제는 처음의 'I will talk about ~'와 열거되는 이유(First, Second, Third)의 공통점입니다."
   },
   {
-    "id": "m1-01-17", "level": "m1", "set": "mock-01", "no": 17, "type": "l-set", "group": "m1-01-l16",
+    "id": "m1-01-17",
+    "level": "m1",
+    "set": "mock-01",
+    "no": 17,
+    "type": "l-set",
+    "group": "m1-01-l16",
     "stem": "[16~17] 언급되지 않은 것을 고르시오.",
     "script": [
-      { "speaker": "M", "text": "Hello, students. Today, I will talk about sleep. Many students stay up late at night. But sleep is very important for our body and mind. First, when we sleep well, we can focus better in class. Second, sleep helps our body grow. Third, good sleep makes us feel happy. Students should sleep for about eight to ten hours every night. So, please turn off your phone early and go to bed on time." }
+      {
+        "speaker": "M",
+        "text": "Hello, students. Today, I will talk about sleep. Many students stay up late at night. But sleep is very important for our body and mind. First, when we sleep well, we can focus better in class. Second, sleep helps our body grow. Third, good sleep makes us feel happy. Students should sleep for about eight to ten hours every night. So, please turn off your phone early and go to bed on time."
+      }
     ],
     "options": [
       "수업 시간의 집중력",

@@ -15,7 +15,7 @@
     ],
     "options": [
       "수영 강습 신청 마감일을 알리려고",
-      "다음 달부터 앞당겨지는 새벽 수영 시간과 이용 사항을 안내하려고",
+      "새벽 수영 시간 변경을 안내하려고",
       "어린이 수영장 보수 공사를 알리려고",
       "회원 카드를 새로 발급받으라고 하려고",
       "사물함 분실물을 찾아가라고 하려고"
@@ -590,7 +590,7 @@
       }
     ],
     "options": [
-      "Not yet. Would you like to come with me tonight?",
+      "Not yet. Would you like to come?",
       "My sister is very tall.",
       "The concert hall is old.",
       "I bought a ticket for the bus.",
@@ -632,11 +632,11 @@
       }
     ],
     "options": [
-      "I answered the phone.",
-      "The word is long.",
-      "An hour is sixty minutes.",
-      "You told me a story.",
-      "No, please do not. Just give me a small hint, and I want to solve it myself."
+      "I answered the phone just now.",
+      "The word is really very long.",
+      "An hour is sixty minutes long.",
+      "You told me a funny story.",
+      "No, just give me a small hint."
     ],
     "answer": 4,
     "translation": "남: 한 시간째 그 십자말풀이를 하네. / 여: 한 낱말만 남았는데 안 풀려. / 남: 답을 알려 줄까?",
@@ -780,13 +780,13 @@
     "options": [
       "skiing",
       "archery",
-      "synchronized swimming",
+      "surfing",
       "rowing",
       "log rolling"
     ],
     "answer": 2,
     "translation": "(16번과 같은 담화입니다.)",
-    "why": "스키, 양궁, 조정, 통나무 굴리기는 나왔지만 수중 발레는 나오지 않았습니다.",
+    "why": "스키, 양궁, 조정, 통나무 굴리기는 나왔지만 서핑은 나오지 않았습니다.",
     "optionNotes": [
       "판자를 묶은 것에서 언급되었습니다.",
       "사냥에서 비롯한다고 언급되었습니다.",
@@ -794,7 +794,7 @@
       "뱃사공에게서 언급되었습니다.",
       "목재 일꾼에게서 언급되었습니다."
     ],
-    "trap": "'river', 'balance'만 듣고 수영도 있었다고 착각하지 마세요.",
+    "trap": "'river', 'balance'만 듣고 서핑도 있었다고 착각하지 마세요.",
     "tip": "들리는 종목만 표시하세요."
   }
 ]

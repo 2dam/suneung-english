@@ -107,11 +107,11 @@
       }
     ],
     "options": [
-      "서점 직원 – 손님",
-      "도서관 사서 – 이용자",
-      "출판사 편집자 – 작가",
-      "라디오 방송 진행자 – 초대 손님",
-      "신문 기자 – 독자"
+      "대형 서점 직원 – 손님",
+      "도서관 사서 – 책 이용자",
+      "출판사 편집자 – 신인 작가",
+      "라디오 진행자 – 초대 손님",
+      "신문 기자 – 구독 중인 독자"
     ],
     "answer": 3,
     "translation": "남: 모닝 보이시스에 다시 오신 것을 환영합니다. 오늘의 초대 손님은 작가 한 선생님입니다. 함께해 주셔서 감사합니다. / 여: 초대해 주셔서 감사합니다. 이곳에 오게 되어 기쁩니다. / 남: 새 소설이 열 주 동안 베스트셀러 목록에 올라 있습니다. 기분이 어떠세요? / 여: 놀랍습니다. 아주 힘든 시기에 썼기 때문에 많은 독자가 공감해 주셔서 기쁩니다. / 남: 다음 노래 전에 청취자들에게 이 이야기가 어디서 영감을 받았는지 말씀해 주시겠어요?",
@@ -237,7 +237,7 @@
     ],
     "options": [
       "남편 대신 회의에 참석한다",
-      "집에서 일하면서 배관공을 맞이하고 새는 파이프를 보여 준 뒤 수리 비용을 물어본다",
+      "배관공을 맞이하고 수리비를 묻는다",
       "배관 수리 업체에 전화해 방문 시간을 바꾼다",
       "파이프 수리에 필요한 부품을 사러 간다",
       "남편의 회사에 수리 비용을 송금한다"
@@ -379,7 +379,7 @@
       "강좌 시작 날짜",
       "강좌의 수강료",
       "수업 요일",
-      "수강 신청의 마감일과 신청 방법"
+      "수강 신청 마감일"
     ],
     "answer": 4,
     "translation": "여: 아빠, 이번 학기에 스페인어 강좌를 듣고 싶어요. / 남: 어디서 열리고 언제 시작하니? / 여: 주민센터에서 하고 3월 4일에 시작해요. 수업은 매주 화요일 저녁이에요. / 남: 수강료는 어떠니? / 여: 두 달에 80달러이고 교재가 포함되어 있어요.",
@@ -565,7 +565,7 @@
       "I think you should study less so that you can sleep more.",
       "Studying many subjects is boring for everyone.",
       "I don't think you should talk to your teacher.",
-      "Why don't you set a small goal for each subject and think about how it connects to your future? It might make studying feel more meaningful.",
+      "Set a small goal and link each subject to your future.",
       "I'm not interested in school subjects either."
     ],
     "answer": 3,
@@ -644,7 +644,7 @@
       }
     ],
     "options": [
-      "Yes, both need at least six hours of direct sunlight a day.",
+      "Yes, both of them need at least six hours of direct sunlight every day.",
       "Gardens are very beautiful in the spring, and many people take photos of the flowers there.",
       "I don't live in an apartment, so I have a large yard where I grow many different plants.",
       "I bought a new balcony chair last week, and it is very comfortable for reading in the afternoon.",
