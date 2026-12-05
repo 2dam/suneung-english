@@ -2,7 +2,7 @@
 //
 // 코스
 //   a  A코스: 기본. 수능 형식에 익숙해지는 것이 목표. (현재 제작 중)
-//   b  B코스: 심화. 같은 형식에서 지문·어휘·추론 난도를 한 단계 높인다. (중2·중3 30회씩 공개, 중1은 제작 전)
+//   b  B코스: 심화. 같은 형식에서 지문·어휘·추론 난도를 한 단계 높인다. (중2·중3 30회씩 공개, 중1은 제작 중)
 export const COURSES = [
   { id: 'a', name: 'A코스', desc: '기본 · 수능 형식에 익숙해지기', ready: true },
   { id: 'b', name: 'B코스', desc: '심화 · 더 긴 지문과 어려운 추론', ready: true },
@@ -31,6 +31,8 @@ export const LEVELS = [
       // a2: A코스 난이도 개정판(문항에 rev: 2). B코스(b2)보다 한 단계 아래이되 지문 길이·오답 정교함을 높여 변별력을 키운다.
       a2: { readingWords: [65, 115], minByType: { purpose: 55, mood: 65, claim: 60 }, longWords: { g41: [130, 180], g43: [170, 240] }, scriptWords: 75, avgSentence: 14, maxSentence: 24 },
       b: { readingWords: [60, 130], scriptWords: 100, avgSentence: 15, maxSentence: 22 },
+      // b2: B코스 중1 읽기(문항에 rev: 2). A코스 중1(a2)보다 한 단계 위, B코스 중2(b2)보다 아래. 듣기는 b 기준을 쓴다.
+      b2: { readingWords: [110, 170], minByType: { purpose: 90, mood: 100, claim: 95 }, longWords: { g41: [190, 250], g43: [260, 330] }, scriptWords: 100, avgSentence: 17, maxSentence: 28 },
     },
   },
   {
