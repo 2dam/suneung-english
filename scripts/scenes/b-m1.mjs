@@ -8,7 +8,22 @@ const { person: P, at, flip, path, rect, circle, ellipse, line, text, tube, dot,
 const domeTent = () =>
   path('M-72 0 C-72 -104 72 -104 72 0 Z', G1) + path('M-24 0 C-24 -52 24 -52 24 0 Z', G3) + path('M-72 0 C-30 -104 30 -104 72 0') + path('M0 -78 L0 -92') + path('M-72 0 L-86 5 M72 0 L86 5')
 
+const lifeguardChair = () =>
+  path('M-34 0 L-20 -86 M34 0 L20 -86 M-30 -24 L30 -24 M-25 -54 L25 -54', 'none', { 'stroke-width': 4 }) +
+  rect(-30, -92, 60, 8, G2) +
+  at(0, -64, P('man', { pose: 'sit', wear: ['cap', 'whistle'], l: [-16, -62], r: [16, -62] }), 0.82)
+
+const duckRing = () =>
+  ellipse(0, -60, 36, 13, G1) + ellipse(0, -63, 15, 5, '#fff') + circle(30, -80, 11, G1) + path('M39 -82 l12 3 l-11 5 Z', G3) + dot(32, -83, 2)
+
 export default {
+  'm1b-02-04': [
+    ['A', k.pool(160, 54) + k.poolHead('boy', { goggles: true, arm: true }), [0, -34]],
+    ['B', lifeguardChair(), [12, -122]],
+    ['C', at(0, -100, k.parasol(72)) + k.bench(104), [46, -112]],
+    ['D', P('girl', { l: [-30, -62], r: [30, -62] }) + duckRing(), [30, -78]],
+    ['E', k.pole(112) + at(0, -134, k.clock(30)), [20, -140]],
+  ],
   'm1b-01-04': [
     ['A', at(34, 0, k.tree(168)) + at(-14, 0, domeTent()), [-44, -50]],
     ['B', at(-18, 0, k.campfire()) + at(34, 0, k.pot()), [34, -34]],
