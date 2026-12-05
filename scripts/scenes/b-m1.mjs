@@ -16,7 +16,27 @@ const lifeguardChair = () =>
 const duckRing = () =>
   ellipse(0, -60, 36, 13, G1) + ellipse(0, -63, 15, 5, '#fff') + circle(30, -80, 11, G1) + path('M39 -82 l12 3 l-11 5 Z', G3) + dot(32, -83, 2)
 
+const lyingCow = () =>
+  ellipse(16, -30, 58, 28, '#fff') +
+  path('M-4 -56 q20 2 12 20 q-18 12 -24 -6 Z M44 -46 q20 4 12 24 q-18 4 -22 -10 Z', G3) +
+  path('M72 -34 q18 12 4 30') +
+  path('M-22 -8 q-18 2 -26 8 l30 0 q16 -2 30 -8 Z', '#fff') + rect(-50, -7, 10, 7, G3) +
+  path('M30 -8 q10 10 34 8 l0 -8 Z', '#fff') + rect(60, -8, 10, 8, G3) +
+  circle(-46, -56, 22) +
+  path('M-62 -68 q-18 -4 -14 8 q8 6 16 0 Z M-30 -68 q18 -4 14 8 q-8 6 -16 0 Z', G2) +
+  path('M-56 -76 q-6 -12 2 -14 M-36 -76 q6 -12 -2 -14') +
+  dot(-53, -61, 2.5) + dot(-39, -61, 2.5) +
+  ellipse(-46, -44, 15, 10, G1) + dot(-51, -44, 2) + dot(-41, -44, 2) +
+  line(-84, 0, 92, 0)
+
 export default {
+  'm1b-06-04': [
+    ['A', k.scarecrow(), [24, -110]],
+    ['B', lyingCow(), [20, -34]],
+    ['C', k.tractor(), [10, -70]],
+    ['D', k.chicken(-30, -4) + k.chicken(34, -4), [34, -30]],
+    ['E', P('boy', { r: [28, -62] }) + at(30, -52, k.bucket()), [32, -40]],
+  ],
   'm1b-05-04': [
     ['A', c.cook(), [-30, -120]],
     ['B', at(0, -70, k.windowFrame(104, 86, true)), [20, -130]],
