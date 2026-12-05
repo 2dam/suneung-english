@@ -17,6 +17,13 @@ const duckRing = () =>
   ellipse(0, -60, 36, 13, G1) + ellipse(0, -63, 15, 5, '#fff') + circle(30, -80, 11, G1) + path('M39 -82 l12 3 l-11 5 Z', G3) + dot(32, -83, 2)
 
 export default {
+  'm1b-03-04': [
+    ['A', c.wallClock(), [-30, -140]],
+    ['B', c.paintEasel(k.landscape()), [-46, -110]],
+    ['C', k.stool() + at(0, -34, k.statue(), 0.8), [14, -100]],
+    ['D', k.table(120, 56) + at(0, -114, k.vase('tulip')), [-14, -150]],
+    ['E', at(0, 0, k.sleepingCat(), 1.3), [20, -26]],
+  ],
   'm1b-02-04': [
     ['A', k.pool(160, 54) + k.poolHead('boy', { goggles: true, arm: true }), [0, -34]],
     ['B', lifeguardChair(), [12, -122]],
