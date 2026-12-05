@@ -1,0 +1,350 @@
+[
+  {
+    "id": "m1b-04-29",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 29,
+    "type": "grammar",
+    "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "Ice cream seems so common today that it is hard to imagine it as a rare treat. Yet for a long time, only the wealthy {1|could} enjoy anything like it. Keeping ice through the summer was expensive, and making a frozen dessert required much patient work. People had to stir the mixture again and again to keep large crystals from {2|form}. In the nineteenth century, a hand-cranked freezer made the job far easier. A can holding the mixture sat inside a bucket {3|filled} with ice and salt. Turning the handle kept the mixture moving while it slowly froze. Later, factories with machines that produced cold {4|made} it possible to sell ice cream at low prices. What was once served at royal tables is now eaten on street corners, {5|where} children choose from dozens of flavors.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 1,
+    "translation": "아이스크림은 오늘날 너무 흔해서 귀한 별미였다고 상상하기 어렵다. 하지만 오랫동안 부유한 사람만 그 비슷한 것을 즐길 수 있었다. 여름 내내 얼음을 보관하는 것은 비쌌고, 얼린 후식을 만드는 데는 끈기 있는 일이 많이 필요했다. 큰 결정이 생기지 않게 하려면 혼합물을 거듭 저어야 했다. 19세기에 손잡이를 돌리는 냉동기가 일을 훨씬 쉽게 만들었다. 혼합물을 담은 통이 얼음과 소금으로 채운 양동이 안에 놓였다. 손잡이를 돌리면 혼합물이 천천히 어는 동안 계속 움직였다. 나중에 냉기를 만드는 기계를 갖춘 공장이 아이스크림을 싼값에 팔 수 있게 했다. 한때 왕의 식탁에 오르던 것을 이제는 길모퉁이에서 먹으며, 그곳에서 아이들은 수십 가지 맛 중에 고른다.",
+    "why": "전치사 from 뒤에는 동명사가 와야 하므로 ②의 form은 forming이 되어야 합니다.",
+    "optionNotes": [
+      "능력을 나타내는 조동사 과거형 could가 알맞습니다.",
+      "정답. 'keep ~ from + 동명사'이므로 form은 forming이 되어야 합니다.",
+      "양동이는 채워지는 대상이므로 과거분사 filled가 알맞습니다.",
+      "주어 factories에 이어지는 동사 자리이므로 made가 알맞습니다.",
+      "장소(street corners)를 받는 관계부사 where가 알맞습니다."
+    ],
+    "trap": "③의 filled를 filling으로 고쳐야 한다고 착각하지 마세요.",
+    "tip": "keep/stop/prevent A from -ing 구조를 기억하세요."
+  },
+  {
+    "id": "m1b-04-30",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 30,
+    "type": "vocab",
+    "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "A lighthouse sends its warning with light, but light is of little use in thick fog. Sailors near a rocky coast might see nothing even a short distance ahead. For this reason, many stations were once equipped with fog signals. Sound can reach a ship when sight {1|fails}. Early keepers rang bells or fired guns at regular intervals. Later, powerful horns driven by compressed air produced a deep call that carried across the water. A low pitch was often chosen because it tends to travel {2|farther} than a high one. Each station gave its signal in its own {3|pattern}, such as two blasts every thirty seconds. By timing the sounds, a captain could tell which point of the coast was near. Sound in fog can be {4|tricky}, however, and may seem to come from the wrong direction. Today satellites show a ship its position, so most of these horns have been {5|installed}. Some people still miss their lonely voice.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "translation": "등대는 빛으로 경고를 보내지만 짙은 안개 속에서는 빛이 거의 쓸모없다. 바위 해안 근처의 선원은 조금 앞도 보지 못할 수 있다. 이런 까닭에 많은 기지에는 한때 안개 신호가 갖춰져 있었다. 시각이 소용없을 때 소리는 배에 닿을 수 있다. 초기의 등대지기는 일정한 간격으로 종을 치거나 총을 쏘았다. 나중에는 압축 공기로 작동하는 강력한 나팔이 물 위로 퍼지는 낮은 소리를 냈다. 낮은 음은 높은 음보다 멀리 가는 경향이 있어 자주 선택되었다. 기지마다 30초마다 두 번처럼 고유한 방식으로 신호를 냈다. 소리의 간격을 재면 선장은 어느 해안 지점이 가까운지 알 수 있었다. 하지만 안개 속의 소리는 까다로워 엉뚱한 방향에서 오는 듯 들릴 수 있다. 오늘날 위성이 배의 위치를 알려 주어 이 나팔 대부분은 설치되었다(→ 철거되었다). 어떤 사람들은 아직도 그 외로운 목소리를 그리워한다.",
+    "why": "위성이 위치를 알려 주어 필요 없어졌으므로 ⑤의 installed는 removed 등이 되어야 합니다.",
+    "optionNotes": [
+      "시각이 통하지 않을 때라는 뜻으로 fails가 알맞습니다.",
+      "낮은 음이 더 멀리 간다는 말로 farther가 알맞습니다.",
+      "기지마다 다른 신호 방식을 뜻하므로 pattern이 알맞습니다.",
+      "방향이 헷갈릴 수 있으므로 tricky가 알맞습니다.",
+      "정답. 위성이 대신하게 되었으므로 installed는 removed 등이 되어야 합니다."
+    ],
+    "trap": "마지막 문장의 그리워한다는 말과 연결해 보지 않으면 놓칩니다.",
+    "tip": "'so' 뒤의 결과가 앞의 원인과 맞는지 확인하세요."
+  },
+  {
+    "id": "m1b-04-31",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 31,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Around the world, the light that tells drivers to stop is red. The choice is partly a matter of habit: early railway signals used red for danger, and road signals borrowed the idea. There is also a physical reason why red serves well. Sunlight and lamps contain many colors, and as light passes through air, mist, or dust, some colors are scattered aside more than others. Blue light, with its short waves, is easily thrown off its path. This is one reason the clear sky looks blue. Red light has longer waves and is scattered much less. More of it continues straight from the lamp to the eye. On a hazy evening, a distant red signal can therefore ______________ when other colors have already grown faint. A warning is only useful if it reaches the person early enough to act.",
+    "options": [
+      "remain visible",
+      "turn into blue light",
+      "spread in all directions",
+      "lose its meaning to drivers",
+      "become warmer than before"
+    ],
+    "answer": 0,
+    "translation": "세계 곳곳에서 운전자에게 멈추라고 알리는 불빛은 빨간색이다. 그 선택은 부분적으로 관습의 문제다. 초기 철도 신호가 위험에 빨간색을 썼고 도로 신호가 그 생각을 빌렸다. 빨간색이 잘 맞는 물리적 이유도 있다. 햇빛과 등불에는 여러 색이 있고, 빛이 공기, 안개, 먼지를 지날 때 어떤 색은 다른 색보다 더 옆으로 흩어진다. 파장이 짧은 파란빛은 쉽게 길에서 벗어난다. 맑은 하늘이 파랗게 보이는 한 가지 이유다. 빨간빛은 파장이 길어 훨씬 덜 흩어진다. 더 많은 빛이 등에서 눈까지 곧게 온다. 그래서 흐릿한 저녁에 먼 빨간 신호는 다른 색이 이미 희미해졌을 때도 여전히 보일 수 있다. 경고는 사람이 행동할 만큼 일찍 닿아야 쓸모 있다.",
+    "why": "빨간빛은 덜 흩어져 눈까지 곧게 오므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 빨간빛은 덜 흩어져 멀리서도 보입니다.",
+      "색이 바뀌는 것이 아닙니다.",
+      "덜 흩어진다고 했습니다.",
+      "의미를 잃는 내용이 아닙니다.",
+      "온도는 다루지 않습니다."
+    ],
+    "trap": "파란빛이 흩어지는 설명을 빨간빛에 적용하지 마세요.",
+    "tip": "'scattered much less'의 결과를 고르세요."
+  },
+  {
+    "id": "m1b-04-32",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 32,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "After reading a chapter about how the heart works, a student closes the book feeling satisfied. Every sentence made sense. Then a younger sister asks, \"So where does the blood go first?\" and the answer will not come. Reading along is easy because the book is doing the organizing for us. Each idea arrives in the right order, with the right words already attached. A good way to test ourselves is to shut the book, take a blank sheet, and draw or write the whole process from memory. The first attempt is usually humbling. An arrow points nowhere, or a step is missing. These holes are not a sign of failure. Open the book again, and your eyes will go straight to them. The blank sheet has done what rereading could not: it has shown you ______________.",
+    "options": [
+      "how quickly you can read a chapter",
+      "that the book was written badly",
+      "why drawing is better than any exam",
+      "exactly where you are still unsure",
+      "what your sister already knows"
+    ],
+    "answer": 3,
+    "translation": "심장의 작동 원리에 관한 장을 읽고 학생은 만족하며 책을 덮는다. 모든 문장이 이해되었다. 그때 여동생이 \"그래서 피가 먼저 어디로 가?\"라고 묻는데 답이 나오지 않는다. 따라 읽기는 책이 우리 대신 정리해 주기 때문에 쉽다. 각 생각이 알맞은 낱말을 붙인 채 올바른 순서로 도착한다. 스스로를 시험하는 좋은 방법은 책을 덮고 빈 종이에 전체 과정을 기억으로 그리거나 쓰는 것이다. 첫 시도는 보통 겸손하게 만든다. 화살표가 갈 곳이 없거나 한 단계가 빠진다. 이 구멍들은 실패의 표시가 아니다. 책을 다시 펴면 눈이 곧바로 거기로 간다. 빈 종이는 다시 읽기가 못 하던 일을 했다. 아직 모르는 것이 정확히 어디인지 보여 준 것이다.",
+    "why": "빈 종이의 구멍이 모르는 부분을 드러내므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "읽는 속도는 다루지 않습니다.",
+      "책의 문제가 아닙니다.",
+      "시험과 비교하지 않습니다.",
+      "정답. 구멍, 즉 아직 모르는 부분을 알려 줍니다.",
+      "동생의 지식이 아닙니다."
+    ],
+    "trap": "그림 그리기 자체를 칭찬하는 선택지에 속지 마세요.",
+    "tip": "'These holes ... eyes will go straight to them'을 요약하세요."
+  },
+  {
+    "id": "m1b-04-33",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 33,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "A writer finishes an essay late in the evening and reads it through. It seems clear and even rather good. The next morning, the same pages look different. One sentence goes on far too long, and an example that felt obvious now needs explaining. Nothing on the paper has changed. What changed is the reader. Right after writing, we remember what we meant, so our minds quietly fill every gap. We see the thought in our head instead of the words on the page. A night's sleep lets some of that memory fade. We then meet the text a little more as another person would. This is why experienced writers often put a draft away before revising it. If there is no time for that, reading it aloud or printing it in a different style can help. Each trick lets us look at our own work with ______________.",
+    "options": [
+      "the pride we felt the night before",
+      "a complete memory of our plan",
+      "less care than we showed at first",
+      "the speed of a very tired reader",
+      "something like a stranger's eyes"
+    ],
+    "answer": 4,
+    "translation": "글쓴이가 저녁 늦게 글을 마치고 끝까지 읽는다. 분명하고 꽤 좋아 보이기까지 한다. 다음 날 아침 같은 글은 다르게 보인다. 한 문장은 지나치게 길고, 뻔해 보이던 예시에 설명이 필요하다. 종이 위의 것은 아무것도 바뀌지 않았다. 바뀐 것은 읽는 사람이다. 쓰고 난 직후에는 뜻한 바를 기억하므로 마음이 모든 빈틈을 조용히 메운다. 우리는 지면의 낱말 대신 머릿속 생각을 본다. 하룻밤 잠은 그 기억을 어느 정도 흐리게 한다. 그러면 남이 보듯 조금 더 글을 만난다. 그래서 숙련된 작가는 흔히 고치기 전에 초고를 치워 둔다. 그럴 시간이 없으면 소리 내어 읽거나 다른 모양으로 인쇄하는 것이 도움이 된다. 각 방법은 우리 글을 남의 눈으로 보게 한다.",
+    "why": "기억이 흐려지면 남의 시선으로 읽게 되므로 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "전날의 만족은 문제였습니다.",
+      "기억이 흐려져야 도움이 됩니다.",
+      "덜 주의하라는 말이 아닙니다.",
+      "속도는 다루지 않습니다.",
+      "정답. 남이 보듯 글을 본다는 뜻입니다."
+    ],
+    "trap": "전날의 만족감을 되찾는다는 선택지는 반대입니다.",
+    "tip": "'as another person would'를 바꿔 말한 표현을 고르세요."
+  },
+  {
+    "id": "m1b-04-34",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 34,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "A school that wants better readers may start counting the books each student finishes. A poster goes up, and the numbers climb. Soon, however, some children choose only thin books, and others skip pages to reach the end. The count rises while the thing it was meant to show, careful and eager reading, may not. Numbers are useful because they are clear and easy to compare. For the same reason, they pull our attention toward whatever they measure. A conversation about a difficult story, or an afternoon spent rereading a favorite chapter, adds nothing to the chart. This does not mean that we should stop counting. It means that we should ask from time to time ______________. Otherwise, we may become very good at raising a number and forget why we wanted it.",
+    "options": [
+      "how to make the chart grow faster",
+      "what the numbers are leaving out",
+      "which student has finished the most",
+      "whether thin books should be banned",
+      "why posters are placed in the hall"
+    ],
+    "answer": 1,
+    "translation": "더 나은 독서가를 원하는 학교가 학생마다 다 읽은 책을 세기 시작할 수 있다. 포스터가 붙고 숫자가 오른다. 하지만 곧 어떤 아이는 얇은 책만 고르고 어떤 아이는 끝에 닿으려고 쪽을 건너뛴다. 숫자는 오르지만 그것이 보여 주려던 것, 곧 꼼꼼하고 열심인 독서는 그렇지 않을 수 있다. 숫자는 분명하고 비교하기 쉬워 쓸모 있다. 같은 이유로 숫자는 재는 것 쪽으로 우리의 주의를 끌어당긴다. 어려운 이야기에 관한 대화나 좋아하는 장을 다시 읽으며 보낸 오후는 도표에 아무것도 더하지 않는다. 이는 세기를 멈춰야 한다는 뜻이 아니다. 숫자가 무엇을 빠뜨리는지 이따금 물어야 한다는 뜻이다. 그렇지 않으면 숫자를 올리는 데 아주 능숙해지고 왜 원했는지 잊을 수 있다.",
+    "why": "숫자가 놓치는 것을 이따금 살펴야 하므로 ②이 알맞습니다.",
+    "optionNotes": [
+      "숫자 올리기만 좇으면 안 됩니다.",
+      "정답. 숫자에 안 잡히는 것을 살펴야 합니다.",
+      "비교 순위는 해결책이 아닙니다.",
+      "책 금지 이야기는 없습니다.",
+      "포스터는 사례의 일부입니다."
+    ],
+    "trap": "숫자를 더 올리는 방법을 묻는 선택지를 고르지 마세요.",
+    "tip": "'adds nothing to the chart'와 이어지는 말을 찾으세요."
+  },
+  {
+    "id": "m1b-04-35",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 35,
+    "type": "irrelevant",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "The first Ferris wheel was built for a great fair held in Chicago in 1893. ① The organizers wanted something amazing. A few years earlier, the tall iron tower in Paris had drawn huge crowds. ② Chicago is located beside Lake Michigan, and many ships once carried grain and wood to and from its harbor. ③ An engineer named George Ferris proposed a huge turning wheel that could carry more than two thousand people at once. ④ Many people doubted that such a thin structure could stand, but the wheel turned safely all summer. ⑤ Its success inspired smaller wheels at parks and fairs in many other countries. Today, giant observation wheels in large cities continue to offer riders a slow and wide view.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 1,
+    "translation": "최초의 대관람차는 1893년 시카고에서 열린 큰 박람회를 위해 만들어졌다. ① 주최 측은 놀라운 무언가를 원했다. 몇 해 전 파리의 높은 철탑이 엄청난 인파를 끌어모았던 것이다. ② 시카고는 미시간호 옆에 있으며, 한때 많은 배가 항구를 오가며 곡물과 목재를 날랐다. ③ George Ferris라는 기술자가 한 번에 2천 명 넘게 태울 수 있는 거대한 회전 바퀴를 제안했다. ④ 많은 사람이 그렇게 가느다란 구조물이 서 있을 수 있을지 의심했지만, 바퀴는 여름 내내 안전하게 돌았다. ⑤ 그 성공은 여러 나라의 공원과 축제에 더 작은 관람차를 낳았다. 오늘날 대도시의 거대한 전망 관람차는 탑승객에게 느리고 넓은 경치를 계속 선사한다.",
+    "why": "대관람차의 역사 속에 시카고의 항구를 말하는 ②은 흐름에서 벗어납니다.",
+    "optionNotes": [
+      "관람차를 만든 배경을 설명합니다.",
+      "정답. 시카고의 위치와 해운은 관람차 이야기와 관계가 없습니다.",
+      "제안한 사람과 구상을 말합니다.",
+      "완성 뒤의 반응을 말합니다.",
+      "성공의 영향을 말합니다."
+    ],
+    "trap": "Chicago가 들어 있다고 관련 있는 문장으로 보지 마세요.",
+    "tip": "각 문장이 바퀴 이야기인지 확인하세요."
+  },
+  {
+    "id": "m1b-04-36",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 36,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "A large bronze bell may ring for centuries, but making one requires great care from the very beginning.\n(A) After the metal has cooled for days, the molds are broken away. The bell is cleaned, and small amounts of metal are shaved from inside until its note is right. This tuning can take many careful days.\n(B) First, workers build a core of brick and clay that has the shape of the inside of the bell. Around it they form an outer mold that matches the outside.\n(C) The two molds are fitted together, leaving a narrow space between them. Melted bronze, a mix of copper and tin, is then poured into this space.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 2,
+    "translation": "커다란 청동 종은 수백 년 동안 울릴 수 있지만, 만들 때는 처음부터 큰 정성이 필요하다. (B) 먼저 일꾼들은 종의 안쪽 모양을 한 벽돌과 점토의 속틀을 쌓는다. 그 둘레에는 바깥 모양에 맞는 겉틀을 만든다. (C) 두 틀을 맞추면 그 사이에 좁은 공간이 남는다. 그런 다음 구리와 주석을 섞은 녹은 청동을 이 공간에 붓는다. (A) 금속이 여러 날 식으면 틀을 깨어 낸다. 종을 닦고, 음이 맞을 때까지 안쪽에서 금속을 조금씩 깎아 낸다. 이 조율에는 여러 날의 정성이 들 수 있다.",
+    "why": "속틀과 겉틀을 만들고, 그 두 틀(The two molds)을 맞춰 청동을 부은 뒤, 식혀서 틀을 깹니다. 따라서 (B) → (C) → (A) 순서입니다.",
+    "optionNotes": [
+      "(A)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "뒤 두 단락의 앞뒤가 바뀌면 흐름이 끊깁니다.",
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "'The two molds'는 두 틀을 만든 설명 뒤에 와야 합니다.",
+    "tip": "First, The two molds, After 같은 말로 순서를 잡으세요."
+  },
+  {
+    "id": "m1b-04-37",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 37,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "A notebook sewn by hand can lie flat on a desk and last far longer than one held together with glue.\n(A) To make one, begin by folding several sheets of paper in half and placing one inside another. A small stack like this is called a section. Smooth the fold firmly with your thumbnail.\n(B) Pass a strong thread in and out through these holes, linking each section to the one before it. Finally, glue a stiff cover around the sewn pages. Let it dry under a weight so that it stays flat.\n(C) Prepare three or four such sections and press them under heavy books overnight. Then mark and punch small holes along each fold, in exactly the same places.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 0,
+    "translation": "손으로 꿰맨 공책은 책상에 평평하게 펼쳐지고 풀로 붙인 것보다 훨씬 오래간다. (A) 만들려면 먼저 종이 몇 장을 반으로 접어 서로 겹쳐 끼운다. 이런 작은 묶음을 한 대라고 부른다. 접은 선은 엄지손톱으로 꾹 눌러 매끈하게 한다. (C) 이런 묶음을 서너 개 준비해 무거운 책 밑에 하룻밤 눌러 둔다. 그런 다음 접힌 선을 따라 똑같은 위치에 작은 구멍을 표시하고 뚫는다. (B) 이 구멍들로 튼튼한 실을 드나들게 해 각 묶음을 앞의 것과 잇는다. 마지막으로 꿰맨 종이에 빳빳한 표지를 붙인다. 평평하게 유지되도록 무거운 것 밑에서 말린다.",
+    "why": "종이를 접어 한 묶음을 만들고, 그런 묶음(such sections)을 여럿 준비해 구멍을 뚫은 뒤, 그 구멍(these holes)으로 실을 꿰어 잇습니다. 따라서 (A) → (C) → (B) 순서입니다.",
+    "optionNotes": [
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "(B)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(B)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "'such sections'는 section이 무엇인지 설명한 뒤에 와야 합니다.",
+    "tip": "such, these가 가리키는 대상을 앞에서 찾으세요."
+  },
+  {
+    "id": "m1b-04-38",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 38,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nYet engineers who studied busy stations found that this polite habit can slow the crowd.\n\n[글]\nIn many cities, riders on an escalator stand on one side and leave the other side free. ( ① ) The empty side is for people in a hurry, who walk up past those standing still. ( ② ) The custom feels fair, since everyone can choose how fast to go. ( ③ ) When a station is quiet, it works very well. ( ④ ) Most riders prefer to stand, especially on long escalators, so they line up in one file while the walking side stays half empty. ( ⑤ ) If people stand on both sides during rush hour, more of them can get to the top in the same time.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 3,
+    "translation": "[주어진 문장] 하지만 붐비는 역을 연구한 공학자들은 이 예의 바른 습관이 인파를 느리게 할 수 있음을 알아냈다. [글] 많은 도시에서 에스컬레이터를 탄 사람은 한쪽에 서고 다른 쪽을 비워 둔다. 빈쪽은 바쁜 사람을 위한 것으로, 그들은 서 있는 사람을 지나 걸어 올라간다. 모두가 속도를 고를 수 있으니 공평하게 느껴진다. 역이 한산할 때는 아주 잘 작동한다. 하지만 붐비는 역을 연구한 공학자들은 이 예의 바른 습관이 인파를 느리게 할 수 있음을 알아냈다. 특히 긴 에스컬레이터에서는 대부분 서 있기를 좋아해, 걷는 쪽은 반쯤 비어 있는데 사람들은 한 줄로 늘어선다. 출퇴근 시간에 양쪽에 서면 같은 시간에 더 많은 사람이 위에 닿을 수 있다.",
+    "why": "장점 설명이 끝나고 붐비는 역의 문제로 넘어가는 자리이므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "습관을 소개하는 중이라 yet으로 뒤집기 이릅니다.",
+      "빈쪽의 용도를 설명한 직후에는 장점 설명이 이어져야 합니다.",
+      "장점을 말하는 중간에 넣으면 흐름이 끊깁니다.",
+      "정답. 한산할 때 잘 된다는 말 뒤, 붐빌 때의 문제 앞이 알맞습니다.",
+      "문제의 이유를 말한 뒤에는 늦습니다."
+    ],
+    "trap": "'The custom feels fair' 앞에 넣으면 뒤의 칭찬과 충돌합니다.",
+    "tip": "Yet 앞에는 긍정적인 평가, 뒤에는 문제가 와야 합니다."
+  },
+  {
+    "id": "m1b-04-39",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 39,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nBuilders along many rivers and coasts found an answer by lifting the whole house off the ground.\n\n[글]\nLiving beside a river that rises every rainy season brings a clear difficulty. ( ① ) Water that is useful for fishing and farming can pour into homes within a single night. ( ② ) Walls of mud or wood soon rot, and food stored on the floor is spoiled. ( ③ ) Such a house stands on long posts called stilts, with its floor well above the usual flood level. ( ④ ) During the wet months, boats may be tied right beside the steps. ( ⑤ ) In the dry months, the shaded space underneath is used for work, storage, or keeping animals. The raised floor also lets cooling air pass below.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 2,
+    "translation": "[주어진 문장] 여러 강가와 해안의 건축가들은 집 전체를 땅에서 들어 올려 답을 찾았다. [글] 우기마다 불어나는 강가에 사는 데는 분명한 어려움이 따른다. 고기잡이와 농사에 쓸모 있는 물이 하룻밤 사이에 집 안으로 밀려들 수 있다. 흙이나 나무로 된 벽은 곧 썩고 바닥에 둔 식량은 상한다. 여러 강가와 해안의 건축가들은 집 전체를 땅에서 들어 올려 답을 찾았다. 그런 집은 말뚝이라 불리는 긴 기둥 위에 서며, 바닥이 보통의 홍수 높이보다 훨씬 위에 있다. 비가 많은 달에는 배를 계단 바로 옆에 매어 두기도 한다. 건조한 달에는 아래의 그늘진 공간을 작업, 보관, 가축 기르기에 쓴다. 높은 바닥은 아래로 시원한 바람도 지나가게 한다.",
+    "why": "다음 문장의 Such a house는 주어진 문장의 땅에서 들어 올린 집을 가리키므로 ③이 알맞습니다.",
+    "optionNotes": [
+      "어려움을 구체적으로 말하기 전이라 해결책이 이릅니다.",
+      "피해를 모두 말하기 전에는 아직 해결책이 나올 자리가 아닙니다.",
+      "정답. 피해 설명이 끝나고, Such a house 앞이 알맞습니다.",
+      "말뚝 집을 설명한 뒤에 넣으면 Such a house가 가리킬 것이 없습니다.",
+      "계절별 쓰임을 말하는 중간에는 어울리지 않습니다."
+    ],
+    "trap": "'Such a house'를 앞의 썩는 집으로 읽지 않도록 하세요.",
+    "tip": "Such가 있는 문장 바로 앞에는 그 대상이 있어야 합니다."
+  },
+  {
+    "id": "m1b-04-40",
+    "level": "m1",
+    "set": "mock-04",
+    "rev": 2,
+    "no": 40,
+    "type": "summary",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "People often move their hands while they explain something, even on the telephone, where no one can see them. Do these movements only decorate speech? A study with eight- and nine-year-olds suggests that they may do more. The children were learning how to solve a kind of math problem. All of them repeated a short sentence describing the idea. Some were also taught to make a sweeping movement with their hands under each side of the equation as they spoke. Others used words alone. Right after the lesson, the groups performed about equally well. Four weeks later, however, the children who had used their hands remembered far more of what they had learned. One possible reason is that moving the body gives the memory a second way to hold an idea. When words begin to fade, the movement may still be there to bring them back.\n\n▶ Children who added hand (A) to their words did not do better at first, but they (B) the lesson better weeks later.",
+    "options": [
+      "movements …… disliked",
+      "drawings …… retained",
+      "movements …… retained",
+      "signals …… explained",
+      "songs …… forgot"
+    ],
+    "answer": 2,
+    "translation": "사람들은 무언가를 설명할 때 아무도 볼 수 없는 전화 통화 중에도 흔히 손을 움직인다. 이 동작은 말을 꾸미기만 할까? 8~9세 아이를 대상으로 한 연구는 그 이상일 수 있음을 시사한다. 아이들은 한 종류의 수학 문제 푸는 법을 배우고 있었다. 모두가 그 개념을 설명하는 짧은 문장을 따라 말했다. 일부는 말하면서 등식의 양쪽 아래에서 손을 쓸 듯이 움직이는 것도 배웠다. 다른 아이들은 말만 썼다. 수업 직후에는 집단의 성적이 비슷했다. 그러나 4주 뒤 손을 쓴 아이들이 배운 것을 훨씬 많이 기억했다. 한 가지 가능한 이유는 몸을 움직이면 기억이 생각을 붙잡는 두 번째 길을 얻는다는 것이다. 말이 흐려지기 시작할 때 동작은 여전히 남아 그것을 다시 불러올 수 있다.",
+    "why": "손동작을 더한 집단이 4주 뒤 더 많이 기억했으므로 ③이 알맞습니다.",
+    "optionNotes": [
+      "싫어했다는 내용은 없습니다.",
+      "그림이 아니라 손동작입니다.",
+      "정답. 손동작을 더한 아이들이 몇 주 뒤 더 잘 기억했습니다.",
+      "남에게 설명한 것을 비교하지 않았습니다.",
+      "노래는 없고 결과도 반대입니다."
+    ],
+    "trap": "수업 직후의 비슷한 성적만 보고 효과가 없다고 판단하지 마세요.",
+    "tip": "'remembered far more'를 (B)의 낱말로 바꾸세요."
+  }
+]
