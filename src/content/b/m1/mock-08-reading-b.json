@@ -1,0 +1,350 @@
+[
+  {
+    "id": "m1b-08-29",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 29,
+    "type": "grammar",
+    "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "A maple seed has a thin wing, and when it falls from the tree, it does not drop straight down. Instead, it {1|spins} like the blade of a helicopter. This spinning slows the fall, so even a light wind can carry the seed away from its parent. The farther a seed travels, the more space it has {2|to} grow. Engineers have found that the wing makes a small whirl of air above it, {3|that} lifts the seed and keeps it in the air longer. Some designers have copied this idea to build small flying machines {4|inspired} by nature. Such machines can carry cameras into places {5|where} people cannot easily go.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 2,
+    "translation": "단풍나무 씨앗에는 얇은 날개가 있어서, 나무에서 떨어질 때 곧장 아래로 떨어지지 않는다. 대신 헬리콥터의 날개처럼 빙글빙글 돈다. 이 회전이 낙하를 늦추어 약한 바람도 씨앗을 어미 나무에서 멀리 실어 갈 수 있다. 씨앗이 멀리 갈수록 자랄 공간이 더 많아진다. 기술자들은 날개가 그 위에 작은 공기 소용돌이를 만들고, 이것이 씨앗을 들어 올려 더 오래 공중에 머물게 한다는 것을 알아냈다. 일부 설계자들은 이 생각을 본떠 자연에서 영감을 얻은 작은 비행 기계를 만들었다. 그런 기계는 사람이 쉽게 갈 수 없는 곳으로 카메라를 나를 수 있다.",
+    "why": "쉼표 뒤의 계속적 용법에는 관계대명사 that을 쓸 수 없으므로 ③의 that은 which가 되어야 합니다.",
+    "optionNotes": [
+      "주어 it에 맞는 현재형 spins입니다.",
+      "space를 꾸미는 to부정사로 to grow가 알맞습니다.",
+      "정답. 쉼표 뒤에서 앞 내용 전체를 받는 계속적 용법에는 that을 쓸 수 없고 which가 되어야 합니다.",
+      "기계가 자연에서 영감을 받았다는 수동의 의미로 과거분사 inspired가 알맞습니다.",
+      "선행사 places를 꾸미는 관계부사 where입니다."
+    ],
+    "trap": "앞의 'a small whirl of air'를 꾸미는 관계절로 보고 that을 그대로 두지 마세요.",
+    "tip": "쉼표(,) 뒤에서는 which를 쓰고 that은 쓰지 않습니다."
+  },
+  {
+    "id": "m1b-08-30",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 30,
+    "type": "vocab",
+    "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "An hourglass measures time with nothing but sand and a narrow neck. {1|Strangely}, the sand falls at a steady speed from the first grain to the last. Water behaves {2|similarly}. A full bottle pours fast at first, then slows as it empties, because the weight of the water above pushes harder. In a pile of sand, however, the grains rest against one another and against the glass walls. Much of the weight is {3|carried} by the sides. Therefore, the pressure at the neck stays nearly {4|constant}, no matter how much sand is left above it. This steady flow makes the glass {5|reliable}. Sailors have used it at sea for hundreds of years.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 1,
+    "translation": "모래시계는 모래와 좁은 목만으로 시간을 잰다. 이상하게도 모래는 첫 알갱이부터 마지막 알갱이까지 일정한 속도로 떨어진다. 물은 이와 비슷하게(→ 다르게) 행동한다. 가득 찬 병은 처음에는 빨리 쏟아지다 비어 갈수록 느려지는데, 위에 있는 물의 무게가 더 세게 누르기 때문이다. 하지만 모래 더미에서는 알갱이들이 서로와 유리벽에 기대어 있다. 무게의 많은 부분을 옆면이 떠받친다. 그래서 목에서의 압력은 위에 모래가 얼마나 남아 있든 거의 일정하다. 이 일정한 흐름이 모래시계를 믿을 만하게 한다. 선원들은 수백 년 동안 바다에서 이것을 썼다.",
+    "why": "앞 문장은 모래가 일정하게 떨어진다고 하고 물은 점점 느려진다고 하므로 ②의 similarly는 differently가 되어야 합니다.",
+    "optionNotes": [
+      "모래가 일정하게 떨어진다는 놀라움을 나타내므로 Strangely가 알맞습니다.",
+      "정답. 이어지는 문장이 물은 점점 느려진다고 하므로 모래와 다르게 행동한다는 뜻이어야 합니다. similarly는 differently가 되어야 합니다.",
+      "무게의 많은 부분을 옆면이 떠받친다는 뜻으로 carried가 알맞습니다.",
+      "압력이 거의 일정하다는 뜻으로 constant가 알맞습니다.",
+      "믿을 만하다는 뜻으로 reliable이 알맞습니다."
+    ],
+    "trap": "모래와 물을 같은 종류로 보고 similarly를 그대로 두지 마세요.",
+    "tip": "colon(:) 뒤의 설명이 앞 문장과 같은지 다른지 확인하세요."
+  },
+  {
+    "id": "m1b-08-31",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 31,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Imagine two students who must learn twenty new words in a week. One studies for two hours on Sunday evening and then stops. The other studies for twenty minutes a day over six days. A week later, the Sunday student remembers only a few words, while the other remembers most of them. The total time was almost the same, yet the results were very different. A memory is like a path through tall grass. One long walk flattens the grass for a short while, but it soon grows back. Walking the same path on different days keeps it open. Each return to a word comes just as it begins to fade. Short daily practice works better because it lets the brain ______.",
+    "options": [
+      "finish studying all the words more quickly",
+      "forget the old words before new ones come",
+      "decide that the word is worth keeping",
+      "rest completely on the days without practice",
+      "learn the meaning without any extra effort"
+    ],
+    "answer": 2,
+    "translation": "일주일 동안 새 단어 스무 개를 외워야 하는 두 학생을 상상해 보자. 한 명은 일요일 저녁에 두 시간 공부하고 멈춘다. 다른 한 명은 엿새 동안 하루 20분씩 공부한다. 일주일 뒤 일요일 학생은 몇 단어만 기억하고, 다른 학생은 대부분을 기억한다. 전체 시간은 거의 같았지만 결과는 크게 달랐다. 기억은 키 큰 풀밭을 지나는 길과 같다. 한 번 길게 걸으면 풀이 잠시 눕지만 곧 다시 자란다. 다른 날에 같은 길을 걸으면 길이 열려 있다. 단어로 돌아오는 때마다 그것이 흐려지기 시작할 무렵이다. 짧은 매일의 연습은 뇌가 그 단어를 간직할 가치가 있다고 판단하게 해 주기 때문에 더 효과적이다.",
+    "why": "흐려질 무렵 다시 만나면 뇌가 그 단어를 간직할 가치가 있다고 판단하므로 ③이 알맞습니다.",
+    "optionNotes": [
+      "빨리 끝내는 것이 이유가 아닙니다.",
+      "잊는 것이 목적이 아닙니다.",
+      "정답. 흐려질 때 다시 만나면 뇌가 간직할 가치가 있다고 봅니다.",
+      "쉬는 것이 이유가 아닙니다.",
+      "노력이 필요 없다는 말은 없습니다."
+    ],
+    "trap": "공부 시간이 같다는 말만 보고 시간이 중요하다고 고르지 마세요.",
+    "tip": "'just as it begins to fade'가 가리키는 효과를 보세요."
+  },
+  {
+    "id": "m1b-08-32",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 32,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Many parents worry when a child says, \"I'm bored.\" They quickly offer a screen or a new toy. Yet in that empty hour, something interesting often happens. After a few grumbles, the child picks up a cardboard box and turns it into a spaceship, or starts drawing a map of an imaginary island. When nothing is provided, the mind has to provide something on its own. Researchers who study creativity have noticed that people who often get bored tend to come up with new ideas afterward. Boredom feels unpleasant, but it is like a quiet field where seeds can start to grow. A little boredom can be useful because it forces the mind to ______.",
+    "options": [
+      "create its own fun and bring out many new ideas",
+      "wait quietly until somebody gives it a task",
+      "forget the old games that it used to enjoy",
+      "spend more time watching screens and toys",
+      "stop thinking about the problems of the day"
+    ],
+    "answer": 0,
+    "translation": "많은 부모는 아이가 \"심심해\"라고 하면 걱정한다. 그들은 서둘러 화면이나 새 장난감을 내놓는다. 하지만 그 빈 시간에 흥미로운 일이 종종 일어난다. 몇 번 투덜거린 뒤 아이는 종이 상자를 집어 우주선으로 만들거나 상상의 섬 지도를 그리기 시작한다. 아무것도 주어지지 않으면 마음이 스스로 무언가를 내놓아야 한다. 창의성을 연구하는 학자들은 자주 지루해하는 사람들이 나중에 새로운 아이디어를 떠올리는 경향이 있음을 알아챘다. 지루함은 불쾌하지만 씨앗이 자라기 시작할 수 있는 조용한 들판과 같다. 약간의 지루함은 마음이 스스로 즐길 거리를 만들도록 만들기 때문에 유용할 수 있다.",
+    "why": "아무것도 주어지지 않으면 마음이 스스로 놀이와 아이디어를 만들어 내므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 스스로 즐길 거리와 새 아이디어를 만들어 냅니다.",
+      "기다리기만 하는 것은 글과 반대입니다.",
+      "옛 놀이를 잊는다는 말은 없습니다.",
+      "화면은 부모가 내놓는 해결책입니다.",
+      "문제를 잊는 것이 아닙니다."
+    ],
+    "trap": "지루함이 불쾌하다는 말만 보고 부정적인 효과를 고르지 마세요.",
+    "tip": "'the mind has to provide something on its own'이 단서입니다."
+  },
+  {
+    "id": "m1b-08-33",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 33,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Look closely at a long steel bridge, and you will find small gaps across the road, covered by metal plates that fit together like teeth. They look like a flaw, but they are not. Steel grows longer in the heat of summer and shrinks in the cold of winter. If the road were one solid piece, it would push against its own ends and crack. The gaps give the bridge room to move, so it can survive changes that a perfectly rigid road could not. Many things that last a long time are built in this way. They do not win by being stiff and unbending. Sometimes real strength comes from ______.",
+    "options": [
+      "building everything as stiff as possible",
+      "avoiding every kind of hot and cold weather",
+      "using larger plates than other bridges use",
+      "leaving a little space for change",
+      "hiding small flaws from the people nearby"
+    ],
+    "answer": 3,
+    "translation": "긴 강철 다리를 자세히 보면 도로를 가로지르는 작은 틈이 보이는데, 금속판이 이빨처럼 맞물려 덮고 있다. 그것은 결함처럼 보이지만 그렇지 않다. 강철은 여름의 열에서는 길어지고 겨울의 추위에서는 줄어든다. 도로가 하나의 단단한 덩어리라면 제 양 끝을 밀어 갈라질 것이다. 틈은 다리에 움직일 여유를 주어 완전히 뻣뻣한 도로가 견딜 수 없는 변화를 견디게 한다. 오래가는 많은 것이 이렇게 지어진다. 그것들은 뻣뻣하고 구부러지지 않아서 이기는 것이 아니다. 때로는 진짜 강함이 변화를 위해 약간의 여유를 남겨 두는 데서 나온다.",
+    "why": "틈이 다리에 움직일 여유를 주어 변화를 견디게 하므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "글이 반대하는 방식입니다.",
+      "날씨를 피한다는 말은 없습니다.",
+      "판의 크기는 다루지 않습니다.",
+      "정답. 변화를 위한 여유를 남겨 두는 데서 강함이 나옵니다.",
+      "결함이 아니라고 하므로 맞지 않습니다."
+    ],
+    "trap": "'flaw'라는 말에 끌려 결함을 숨기라는 보기를 고르지 마세요.",
+    "tip": "'give the bridge room to move'를 일반화한 문장입니다."
+  },
+  {
+    "id": "m1b-08-34",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 34,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Many people believe that an ostrich buries its head in the sand when it is frightened. Yet the story is not true. Ostriches dig shallow holes in the ground for their eggs, and several times a day they put their heads down to turn the eggs. From far away, the head seems to vanish into the earth. When real danger comes, an ostrich either lies flat on the ground or runs at about seventy kilometers an hour. No other bird on land is faster. The myth probably began when someone watched the bird from a distance and trusted what it seemed to be. The story shows that a quick look from far away can ______.",
+    "options": [
+      "give a wrong idea about what is really happening",
+      "show how fast an animal can run on the ground",
+      "help us find birds that dig holes for eggs",
+      "teach us to stay calm when danger is near us",
+      "prove that large birds are much braver than small ones"
+    ],
+    "answer": 0,
+    "translation": "많은 사람은 타조가 겁이 나면 머리를 모래에 묻는다고 믿는다. 하지만 그 이야기는 사실이 아니다. 타조는 알을 위해 땅에 얕은 구멍을 파고, 하루에도 여러 번 머리를 숙여 알을 돌린다. 멀리서 보면 머리가 땅속으로 사라지는 것처럼 보인다. 진짜 위험이 오면 타조는 땅에 납작 엎드리거나 시속 약 70킬로미터로 달린다. 땅 위의 어떤 새도 더 빠르지 않다. 그 신화는 아마 누군가 멀리서 그 새를 보고 보이는 대로 믿으면서 시작되었을 것이다. 이 이야기는 멀리서 잠깐 보는 것이 실제로 일어나는 일에 대한 잘못된 생각을 줄 수 있음을 보여 준다.",
+    "why": "멀리서 보고 믿은 데서 신화가 시작되었으므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 멀리서 잠깐 보면 실제와 다른 생각을 하게 됩니다.",
+      "속도를 보여 주는 이야기가 아닙니다.",
+      "새를 찾는 이야기가 아닙니다.",
+      "침착함은 다루지 않습니다.",
+      "용기 비교는 다루지 않습니다."
+    ],
+    "trap": "타조가 빠르다는 사실만 보고 속도 이야기로 고르지 마세요.",
+    "tip": "'trusted what it seemed to be'가 결론의 단서입니다."
+  },
+  {
+    "id": "m1b-08-35",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 35,
+    "type": "irrelevant",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "Many medieval castles have spiral staircases that turn clockwise as they go up, and the reason was a matter of defense. ① Most soldiers were right-handed, so a defender coming down had plenty of room to swing a sword. ② An attacker climbing up, by contrast, found the center column blocking his sword arm. ③ The narrow steps also forced enemies to climb one at a time, which made them easier to stop. ④ In this way, the shape of the stairs gave the defenders a small but useful advantage. ⑤ Visitors to such castles usually buy postcards at the gift shop near the main gate. That is why old castles are full of these turning steps.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "translation": "많은 중세 성에는 올라갈수록 시계 방향으로 도는 나선 계단이 있는데, 그 이유는 방어와 관련이 있었다. ① 대부분의 병사는 오른손잡이였기 때문에, 내려오는 방어자는 칼을 휘두를 공간이 충분했다. ② 반면 올라오는 공격자는 중심 기둥이 칼 쥔 팔을 막는다는 것을 알았다. ③ 좁은 계단은 적이 한 번에 한 명씩 올라오게 해 막기도 쉬웠다. ④ 이렇게 계단의 모양은 방어자에게 작지만 쓸모 있는 이점을 주었다. ⑤ 이런 성을 찾는 방문객은 보통 정문 근처 기념품 가게에서 엽서를 산다. 그래서 오래된 성에는 이런 도는 계단이 가득하다.",
+    "why": "성의 나선 계단이 방어에 유리했다는 글에서 ⑤의 기념품 가게 이야기는 벗어납니다.",
+    "optionNotes": [
+      "오른손잡이 방어자가 유리하다는 이유입니다.",
+      "공격자가 불리했다는 대비되는 설명입니다.",
+      "좁은 계단의 또 다른 방어 효과입니다.",
+      "계단 모양의 이점을 정리합니다.",
+      "정답. 기념품 가게는 계단의 방어 기능과 관계가 없습니다."
+    ],
+    "trap": "castle이 나온다는 이유만으로 관련 있다고 보지 마세요.",
+    "tip": "중심 소재(나선 계단의 방어 효과)와 이어지는지 문장마다 확인하세요."
+  },
+  {
+    "id": "m1b-08-36",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 36,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "A magnetized needle can show you which way is north. You can make a simple compass at home with a few small things.\n(A) Wait until the needle stops moving. One end of it will point north, and you can check this with a map or a phone. Turn the bowl slowly, and the needle keeps pointing the same way. This is how sailors once found their way at sea.\n(B) First, rub a sewing needle along a magnet about thirty times, always in the same direction. The needle becomes a weak magnet.\n(C) Next, push the needle through a small piece of cork and place the cork on the water in a bowl. The needle should lie flat on top of it, and the cork lets it turn freely.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 2,
+    "translation": "자석이 된 바늘은 어느 쪽이 북쪽인지 알려 줄 수 있다. 작은 물건 몇 가지로 집에서 간단한 나침반을 만들 수 있다. (B) 먼저 바느질 바늘을 자석에 대고 늘 같은 방향으로 서른 번쯤 문지른다. 바늘이 약한 자석이 된다. (C) 다음으로 바늘을 작은 코르크 조각에 꽂아 그릇의 물 위에 띄운다. 바늘은 코르크 위에 평평하게 놓여야 하며, 코르크 덕에 자유롭게 돈다. (A) 바늘이 움직임을 멈출 때까지 기다린다. 한쪽 끝이 북쪽을 가리키며, 지도나 전화기로 확인할 수 있다. 그릇을 천천히 돌려도 바늘은 같은 쪽을 계속 가리킨다. 옛 선원들이 바다에서 길을 찾은 방법이다.",
+    "why": "바늘을 자석으로 만든 뒤, 코르크에 꽂아 물에 띄우고, 바늘이 멈춘 뒤 방향을 확인하는 흐름입니다. 따라서 (B) → (C) → (A) 순서입니다.",
+    "optionNotes": [
+      "(A)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "뒤 두 단락의 앞뒤가 바뀌면 흐름이 끊깁니다.",
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "'the needle stops moving'은 물에 띄운 뒤에 나올 수 있는 일입니다.",
+    "tip": "First, Next, Wait until을 따라 작업 순서를 잡으세요."
+  },
+  {
+    "id": "m1b-08-37",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 37,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "Bean sprouts are easy to grow in a kitchen. All you need is a glass jar, some dried beans, and water.\n(A) After four or five days, small white sprouts will appear. When they are about five centimeters long, they are ready to eat. Keep them away from sunlight, or the sprouts will turn green and taste bitter.\n(B) Cover the mouth of the jar with a piece of cloth held by a rubber band, and put the jar in a dark corner. Rinse the beans twice a day.\n(C) Use beans such as mung beans or soybeans, which sprout well. Soak a handful of dried beans in water overnight until they swell to twice their size. In the morning, pour out the water.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 4,
+    "translation": "콩나물은 부엌에서 키우기 쉽다. 유리병, 마른 콩, 물만 있으면 된다. (C) 녹두나 대두처럼 싹이 잘 트는 콩을 쓴다. 마른 콩 한 줌을 물에 밤새 담가 두 배로 부풀 때까지 둔다. 아침에 물을 따라 버린다. (B) 병 입구를 고무줄로 고정한 천으로 덮고 병을 어두운 구석에 둔다. 콩을 하루에 두 번 헹군다. (A) 나흘이나 닷새 뒤 작은 흰 싹이 나온다. 길이가 5센티미터쯤 되면 먹을 수 있다. 햇빛은 피해야 하는데, 그렇지 않으면 싹이 초록색이 되어 쓴맛이 난다.",
+    "why": "콩을 불린 뒤, 병을 천으로 덮어 어두운 곳에 두고 헹구고, 며칠 뒤 싹이 나는 흐름입니다. 따라서 (C) → (B) → (A) 순서입니다.",
+    "optionNotes": [
+      "(A)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(B)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(B)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "뒤 두 단락의 앞뒤가 바뀌면 흐름이 끊깁니다.",
+      "정답. 지시어와 사건의 흐름이 이어집니다."
+    ],
+    "trap": "'the jar'를 덮는 단계는 콩을 불린 뒤에 나와야 합니다.",
+    "tip": "Soak, Cover, After four or five days로 시간 순서를 잡으세요."
+  },
+  {
+    "id": "m1b-08-38",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 38,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nEach mirror copies the bits, and the other mirrors then copy the copies again and again.\n\n[글]\nA kaleidoscope is a short tube that turns a handful of colored glass into a flower. ( ① ) Inside, two or three long mirrors form a narrow triangle, and at the far end a small chamber holds the bits of glass. ( ② ) This is why the picture is a ring of repeated shapes that looks the same on every side. ( ③ ) Turning the tube shifts the bits, so no two views are ever exactly the same. ( ④ ) The word comes from Greek words that mean \"beautiful form\" and \"to look.\" ( ⑤ ) Children still enjoy this old toy more than two hundred years after it was invented.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 1,
+    "translation": "[주어진 문장] 각각의 거울은 조각들을 베끼고, 다른 거울들이 그 복사본을 다시 거듭 베낀다. [글] 만화경은 한 줌의 색유리를 꽃으로 바꾸어 주는 짧은 통이다. 안에는 긴 거울 두세 장이 좁은 삼각형을 이루고, 먼 쪽 끝의 작은 칸에 유리 조각들이 담겨 있다. 각각의 거울은 조각들을 베끼고, 다른 거울들이 그 복사본을 다시 거듭 베낀다. 그래서 그림은 사방이 똑같아 보이는, 되풀이되는 모양의 고리가 된다. 통을 돌리면 조각들이 옮겨 가므로 똑같은 모습은 두 번 나오지 않는다. 그 이름은 \"아름다운 모양\"과 \"보다\"를 뜻하는 그리스어에서 왔다. 아이들은 만들어진 지 200년이 넘은 이 오래된 장난감을 지금도 즐긴다.",
+    "why": "주어진 문장은 거울이 조각을 거듭 베낀다는 원인이고 다음 문장의 This is why가 그 결과이므로 ②이 알맞습니다.",
+    "optionNotes": [
+      "거울이 소개되기 전이라 Each mirror가 가리킬 대상이 없습니다.",
+      "정답. 거울과 조각이 모두 소개된 뒤이자 This is why 앞이 알맞습니다.",
+      "This is why가 가리키는 원인이 앞에 나와야 하므로 어울리지 않습니다.",
+      "그림의 모양을 설명한 뒤라 원리 설명이 늦습니다.",
+      "이름의 유래 뒤에는 거울의 원리가 이어지지 않습니다."
+    ],
+    "trap": "거울이 소개되기 전에 Each mirror가 나오는 문장을 넣지 마세요.",
+    "tip": "This is why 앞에는 원인이 되는 문장이 와야 합니다."
+  },
+  {
+    "id": "m1b-08-39",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 39,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nThe thicker the liquid, the more slowly the flakes fall, and the longer the little snowstorm lasts.\n\n[글]\nA snow globe is a small glass ball filled with water, a tiny house, and white flakes. ( ① ) When you shake it, the flakes swirl up and then drift slowly down like real snow. ( ② ) If the ball held only air, the flakes would drop to the floor almost at once. ( ③ ) Water holds each flake back, because the flake must push the water aside as it sinks. ( ④ ) Makers often add a little glycerin, which makes the water thicker. ( ⑤ ) That is why a good snow globe keeps snowing for nearly a minute before the last flake settles.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "translation": "[주어진 문장] 액체가 걸쭉할수록 눈송이는 더 느리게 떨어지고 작은 눈보라는 더 오래 지속된다. [글] 스노볼은 물과 작은 집, 하얀 조각들이 든 작은 유리공이다. 흔들면 조각들이 빙글 솟았다가 진짜 눈처럼 천천히 내려앉는다. 공에 공기만 들어 있다면 조각들은 거의 곧바로 바닥에 떨어질 것이다. 물은 각 조각을 붙든다. 조각이 가라앉으려면 물을 옆으로 밀어야 하기 때문이다. 제작자들은 흔히 글리세린을 조금 넣어 물을 더 걸쭉하게 만든다. 액체가 걸쭉할수록 눈송이는 더 느리게 떨어지고 작은 눈보라는 더 오래 지속된다. 그래서 좋은 스노볼은 마지막 조각이 가라앉기 전까지 거의 1분 동안 눈이 내린다.",
+    "why": "주어진 문장의 The thicker the liquid는 앞 문장의 글리세린이 물을 걸쭉하게 한다는 내용을 잇고 다음 문장 That is why의 원인이 되므로 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "스노볼을 소개하기 전이라 flakes가 무엇인지 알 수 없습니다.",
+      "눈송이가 천천히 내린다고 말한 직후라 걸쭉한 액체 이야기가 이릅니다.",
+      "공기만 있을 때의 설명 중간이라 어울리지 않습니다.",
+      "글리세린이 나오기 전이라 thicker가 가리킬 대상이 없습니다.",
+      "정답. 글리세린이 물을 걸쭉하게 한다는 말 뒤이자 That is why 앞이 알맞습니다."
+    ],
+    "trap": "걸쭉한 액체가 나오기 전에 비교 문장을 넣지 마세요.",
+    "tip": "'The thicker ~, the more ~' 앞에는 thick이 나온 문장이 있어야 합니다."
+  },
+  {
+    "id": "m1b-08-40",
+    "level": "m1",
+    "set": "mock-08",
+    "rev": 2,
+    "no": 40,
+    "type": "summary",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Researchers asked two groups of students to learn thirty pairs of words in the evening. One group went to bed after the lesson. The other group stayed awake for the same number of hours. The next morning, both groups took the same test. The students who had slept remembered many more pairs than those who had not. Sleep does not simply give the brain a rest. During the night, the brain plays back what it has learned and stores it in a more lasting place. Scientists believe that this quiet work is why a good night's rest before a test is as important as one more hour of study.\n\n▶ People who (A) after learning something new tend to (B) more of it later.",
+    "options": [
+      "exercise …… forget",
+      "eat …… worry",
+      "talk …… argue",
+      "read …… doubt",
+      "sleep …… remember"
+    ],
+    "answer": 4,
+    "translation": "연구자들은 두 집단의 학생에게 저녁에 낱말 쌍 서른 개를 외우게 했다. 한 집단은 수업 뒤 잠자리에 들었다. 다른 집단은 같은 시간 동안 깨어 있었다. 다음 날 아침 두 집단은 같은 시험을 보았다. 잠을 잔 학생들은 그렇지 않은 학생들보다 훨씬 많은 쌍을 기억했다. 잠은 단순히 뇌를 쉬게 하는 것이 아니다. 밤 동안 뇌는 배운 것을 재생해 더 오래가는 곳에 저장한다. 과학자들은 이 조용한 작업 때문에 시험 전의 숙면이 한 시간 더 공부하는 것만큼 중요하다고 생각한다. ▶ 새로운 것을 배운 뒤 (A)하는 사람은 나중에 그것을 더 많이 (B)하는 경향이 있다.",
+    "why": "잠을 잔 학생들이 더 많은 쌍을 기억했으므로 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "운동이나 망각은 나오지 않습니다.",
+      "먹기나 걱정은 나오지 않습니다.",
+      "대화나 다툼은 나오지 않습니다.",
+      "독서나 의심은 나오지 않습니다.",
+      "정답. 잠을 자면 더 많이 기억합니다."
+    ],
+    "trap": "(A)만 보고 고르지 말고 (B)의 결과까지 확인하세요.",
+    "tip": "두 집단의 행동과 결과를 (A)와 (B)에 대응하세요."
+  }
+]

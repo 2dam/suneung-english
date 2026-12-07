@@ -30,6 +30,13 @@ const lyingCow = () =>
   line(-84, 0, 92, 0)
 
 export default {
+  'm1b-08-04': [
+    ['A', k.fountain(), [0, -62]],
+    ['B', k.swing(P('girl', { pose: 'sit', l: [-24, -80], r: [24, -80] })), [12, -128]],
+    ['C', at(8, 0, k.runningDog()), [22, -44]],
+    ['D', P('boy', { r: [30, -88] }) + k.balloon(52, -150, 44), [52, -162]],
+    ['E', c.benchSit('woman', at(0, -66, k.openBook(46)), { w: 140, l: [-26, -62], r: [26, -62] }), [20, -64]],
+  ],
   'm1b-07-04': [
     ['A', at(0, 0, k.sandcastle()), [10, -50]],
     ['B', at(0, -58, k.surfboard(), 1, -84) + path('M-34 0 q34 -16 68 0 Z', G1), [-4, -80]],
