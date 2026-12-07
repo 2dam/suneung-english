@@ -1,0 +1,350 @@
+[
+  {
+    "id": "m1b-12-29",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 29,
+    "type": "grammar",
+    "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "An airbag is a bag that fills with gas in a crash and protects the people in a car. Sensors inside the car {1|measure} how fast the car is slowing down. When the car hits something hard, a small computer {2|decides} whether the crash is serious. If it is, an electric signal starts a chemical reaction, and the reaction makes a large amount of gas in a fraction of a second. The gas fills the bag, which bursts out of the steering wheel or the dashboard. The bag {3|catches} the person's head and chest before they hit the hard parts of the car. Then it begins to let the gas out {4|slowly}, so that the person does not bounce back. An airbag works best when passengers also {5|wearing} seat belts. The belt keeps the body in the right place.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "translation": "에어백은 충돌할 때 기체로 부풀어 차 안의 사람들을 보호하는 주머니이다. 차 안의 센서는 차가 얼마나 빨리 느려지는지 측정한다. 차가 단단한 것에 부딪히면 작은 컴퓨터가 충돌이 심각한지 판단한다. 심각하면 전기 신호가 화학 반응을 일으키고, 그 반응은 눈 깜짝할 사이에 많은 양의 기체를 만든다. 기체는 주머니를 채우고, 주머니는 핸들이나 계기판에서 튀어나온다. 주머니는 사람의 머리와 가슴이 차의 딱딱한 부분에 부딪히기 전에 받아 준다. 그런 다음 기체를 천천히 빼기 시작해서 사람이 튕겨 나오지 않게 한다. 에어백은 승객이 안전벨트도 착용할 때 가장 잘 작동하는데, 벨트가 몸을 알맞은 자리에 붙들어 주기 때문이다.",
+    "why": "'when passengers also ~' 절에는 동사가 있어야 하므로 ⑤의 wearing은 wear가 되어야 합니다.",
+    "optionNotes": [
+      "주어 sensors에 맞는 복수 동사 measure입니다.",
+      "주어 a small computer에 맞는 단수 동사 decides입니다.",
+      "주어 the bag에 맞는 단수 동사 catches입니다.",
+      "동사 let ... out을 꾸미는 부사 slowly입니다.",
+      "정답. 주어 passengers가 복수이고 시제가 현재이므로 wearing이 아니라 wear여야 합니다."
+    ],
+    "trap": "-ing 형태가 동사처럼 보인다고 그대로 두지 마세요.",
+    "tip": "절(when ~)에 주어와 동사가 모두 있는지 확인하세요."
+  },
+  {
+    "id": "m1b-12-30",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 30,
+    "type": "vocab",
+    "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "A periscope lets a person look over a wall, or above the water, without being seen. It is a simple tool, because it is only a tube with two mirrors. The mirrors are placed at an angle of forty-five degrees at the top and the bottom of the tube. Light from a faraway object {1|hits} the top mirror and is turned downward. The light then travels down the tube and {2|reaches} the bottom mirror, which turns it toward the viewer's eye. Because the two mirrors are parallel, the image {3|appears} in the correct direction and not upside down. A crew member in a submarine can stay deep underwater and {4|to see} the ships on the surface. Some students build a simple periscope with two small mirrors and a milk carton. It is a fun way to {5|learn} about light.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 3,
+    "translation": "잠망경은 사람이 들키지 않고 담 너머나 물 위를 볼 수 있게 해 준다. 그것은 거울 두 개가 든 관일 뿐이어서 단순한 도구이다. 거울은 관의 위쪽과 아래쪽에 45도 각도로 놓인다. 멀리 있는 물체에서 온 빛은 위쪽 거울에 닿아 아래로 꺾인다. 그다음 빛은 관을 따라 내려가 아래쪽 거울에 닿고, 그 거울이 빛을 보는 사람의 눈 쪽으로 꺾는다. 두 거울이 평행하기 때문에 상은 거꾸로가 아니라 올바른 방향으로 나타난다. 잠수함의 승무원은 깊은 물속에 머물면서 수면 위의 배를 볼 수 있다. 일부 학생들은 작은 거울 두 개와 우유갑으로 간단한 잠망경을 만드는데, 빛을 배우는 재미있는 방법이다.",
+    "why": "조동사 can 뒤에 and로 이어진 병렬 구조이므로 ④의 to see는 see가 되어야 합니다.",
+    "optionNotes": [
+      "주어 light에 맞는 단수 동사 hits입니다.",
+      "and로 이어진 travels와 병렬인 reaches입니다.",
+      "주어 the image에 맞는 단수 동사 appears입니다.",
+      "정답. can stay와 and로 이어진 병렬이므로 to see가 아니라 see여야 합니다.",
+      "a fun way to 뒤의 동사원형 learn입니다."
+    ],
+    "trap": "'a way to ~' 형태에 끌려 to를 그대로 두지 마세요.",
+    "tip": "and 앞뒤의 형태가 같은지 확인하세요."
+  },
+  {
+    "id": "m1b-12-31",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 31,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "A map shows a large place on a small sheet of paper, so it must shrink everything by the same amount. The map scale tells you how much. A scale of one to fifty thousand means that one centimeter on the map is five hundred meters on the ground. Many maps draw the scale as a short bar with numbers beside it. Without it, a map can show you which road leads to a lake, but it cannot tell you how long the walk will take. A hiker with a ruler can lay it along the path on the map and read the length from the scale bar. Then the hiker can plan the day with care. Therefore, if you know the scale, you can ______.",
+    "options": [
+      "find the oldest road in the area on your own",
+      "change the size of the lake on the paper at will",
+      "draw a new map of the area without visiting it",
+      "guess the temperature of the mountain at night",
+      "measure real distance with a ruler"
+    ],
+    "answer": 4,
+    "translation": "지도는 넓은 곳을 작은 종이에 보여 주므로 모든 것을 같은 비율로 줄여야 한다. 축척은 그 비율을 알려 준다. 5만분의 1 축척은 지도의 1센티미터가 실제로는 500미터라는 뜻이다. 많은 지도는 축척을 숫자가 붙은 짧은 막대로 그린다. 그것이 없으면 지도는 어느 길이 호수로 이어지는지는 보여 주지만 걷는 데 얼마나 걸릴지는 알려 주지 못한다. 자를 가진 등산객은 지도의 길을 따라 자를 대고 축척 막대에서 길이를 읽을 수 있다. 그러면 그는 하루를 신중하게 계획할 수 있다. 그러므로 축척을 알면 자로 두 장소 사이의 실제 거리를 잴 수 있다.",
+    "why": "축척을 알면 자로 지도 위 거리를 재어 실제 거리를 알 수 있으므로 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "오래된 길은 다루지 않습니다.",
+      "호수 크기를 바꾼다는 말은 없습니다.",
+      "새 지도를 그린다는 말은 없습니다.",
+      "기온은 다루지 않습니다.",
+      "정답. 축척을 알면 자로 실제 거리를 잴 수 있습니다."
+    ],
+    "trap": "'show you which road leads to a lake'만 보고 길 찾기가 결론이라고 읽지 마세요.",
+    "tip": "'read the length from the scale bar'가 결론의 단서입니다."
+  },
+  {
+    "id": "m1b-12-32",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 32,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "In space, there is almost no gravity, so an astronaut does not have to carry the weight of the body. Floating looks like fun, but it causes a serious problem. Muscles and bones work less, and then they begin to shrink. Without exercise, an astronaut may lose a small part of bone strength every month. To prevent this, astronauts on the space station exercise for about two hours every day. They run on a machine with straps that hold them down, and they pull on strong bands to train their arms and legs. When they return to Earth, they are still weak for a while, but exercise helps them recover quickly. Daily exercise is essential for astronauts because, without it, their bodies ______.",
+    "options": [
+      "grow taller than the people on Earth do",
+      "become weak because they carry no weight",
+      "become too heavy to float in the air",
+      "lose their sense of taste and smell at once",
+      "change color because the sun shines more"
+    ],
+    "answer": 1,
+    "translation": "우주에는 중력이 거의 없어서 우주 비행사는 몸무게를 지탱하지 않아도 된다. 떠다니는 것은 재미있어 보이지만 심각한 문제를 일으킨다. 근육과 뼈가 덜 일하고 그러다 줄어들기 시작한다. 운동하지 않으면 우주 비행사는 매달 뼈의 힘을 조금씩 잃을 수 있다. 이를 막으려고 우주 정거장의 우주 비행사들은 매일 약 두 시간씩 운동한다. 그들은 몸을 붙들어 주는 끈이 달린 기계 위에서 달리고, 강한 밴드를 당겨 팔과 다리를 단련한다. 지구로 돌아오면 한동안 약하지만 운동이 빠른 회복을 도와준다. 운동은 우주 비행사에게 필수인데, 하지 않으면 몸이 무게를 지탱하지 않아 약해지기 때문이다.",
+    "why": "중력이 없어 근육과 뼈가 일을 덜 하고 약해지므로 ②이 알맞습니다.",
+    "optionNotes": [
+      "키가 큰다는 말은 없습니다.",
+      "정답. 무게를 지탱하지 않아 근육과 뼈가 약해집니다.",
+      "더 무거워진다는 말은 없습니다.",
+      "미각과 후각은 다루지 않습니다.",
+      "피부색은 다루지 않습니다."
+    ],
+    "trap": "'Floating looks like fun'만 보고 운동이 필요 없다고 읽지 마세요.",
+    "tip": "'Muscles and bones work less, and then they begin to shrink'가 단서입니다."
+  },
+  {
+    "id": "m1b-12-33",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 33,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "In the Dead Sea, between Israel and Jordan, swimmers can lie on their backs and read a newspaper without sinking. The sea is not magic. Its water has about ten times more salt than ordinary seawater. Salty water is heavier than fresh water, because the salt adds weight to every spoonful. A heavier liquid pushes up harder on anything that is in it. The human body is lighter than the very salty water of the Dead Sea. Because of the strong upward push, people ______. Visitors enjoy this feeling, but they must be careful. The water stings the eyes, and swallowing it can make a person sick. For this reason, signs on the beach tell visitors to keep their heads above the surface.",
+    "options": [
+      "float easily on the surface",
+      "sink to the bottom quickly",
+      "swim faster than in other seas",
+      "feel much colder than they expect",
+      "find many fish near the beach"
+    ],
+    "answer": 0,
+    "translation": "이스라엘과 요르단 사이의 사해에서는 수영하는 사람이 등을 대고 누워 가라앉지 않은 채 신문을 읽을 수 있다. 그 바다는 마법이 아니다. 그곳의 물에는 보통 바닷물보다 소금이 약 열 배 많이 들어 있다. 짠물은 소금이 한 숟가락마다 무게를 더하기 때문에 민물보다 무겁다. 더 무거운 액체는 그 안에 있는 것을 더 세게 밀어 올린다. 사람의 몸은 사해의 아주 짠 물보다 가볍다. 강하게 밀어 올리는 힘 때문에 사람들은 수면 위에 쉽게 뜬다. 방문객들은 이 느낌을 즐기지만 조심해야 한다. 물은 눈을 따갑게 하고 삼키면 아플 수 있다. 이 때문에 해변의 표지판은 방문객에게 머리를 수면 위에 두라고 알려 준다.",
+    "why": "짠물이 사람을 더 세게 밀어 올려 쉽게 뜨므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 짠물이 더 세게 밀어 올려 쉽게 뜹니다.",
+      "가라앉지 않는다고 했습니다.",
+      "수영 속도는 다루지 않습니다.",
+      "온도는 다루지 않습니다.",
+      "물고기는 나오지 않습니다."
+    ],
+    "trap": "'must be careful' 뒤의 주의 사항을 결론으로 삼지 마세요.",
+    "tip": "'Because of the strong upward push'가 결론의 단서입니다."
+  },
+  {
+    "id": "m1b-12-34",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 34,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Many people start a new habit with great energy, such as stretching every morning or reading for ten minutes. A few weeks later, they forget it. The problem is not a weak will. The new habit has no fixed place in the day, so nothing reminds the person to do it. Researchers suggest a simple fix. Choose something that you already do without thinking, such as brushing your teeth, and tie the new habit to it. After brushing, you stretch for one minute. The old habit becomes a signal for the new one, and soon the two feel like one routine. In this way, a new habit is easier to keep when you ______.",
+    "options": [
+      "start it with great energy on the first day",
+      "do it only when you really feel like doing so",
+      "keep it a secret from your friends and family",
+      "connect it to a habit that you already keep daily",
+      "make it as long and hard as you possibly can"
+    ],
+    "answer": 3,
+    "translation": "많은 사람이 매일 아침 스트레칭하기나 10분 책 읽기 같은 새로운 습관을 큰 의욕으로 시작한다. 몇 주 뒤에는 그것을 잊어버린다. 문제는 약한 의지가 아니다. 새 습관은 하루 중 정해진 자리가 없어서 아무것도 그 사람에게 하라고 일깨워 주지 않는다. 연구자들은 간단한 해결책을 제안한다. 이를 닦는 것처럼 생각 없이 이미 하는 일을 고르고 새 습관을 거기에 묶어라. 양치한 뒤에 1분 동안 스트레칭을 하는 것이다. 오래된 습관이 새 습관의 신호가 되고 곧 둘은 하나의 일과처럼 느껴진다. 이렇게 새 습관은 이미 가진 습관에 연결할 때 더 지키기 쉽다.",
+    "why": "이미 하는 일에 새 습관을 묶으면 잊지 않고 지키기 쉬우므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "의욕은 문제가 아니라고 했습니다.",
+      "내키는 때에만 하라는 말은 없습니다.",
+      "비밀로 하라는 말은 없습니다.",
+      "정답. 이미 가진 습관에 새 습관을 묶으면 지키기 쉽습니다.",
+      "길고 어렵게 하라는 말은 없습니다."
+    ],
+    "trap": "'great energy'로 시작하는 것이 해결책이라고 읽지 마세요.",
+    "tip": "'tie the new habit to it'이 결론의 단서입니다."
+  },
+  {
+    "id": "m1b-12-35",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 35,
+    "type": "irrelevant",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "Lightning is a giant spark of electricity in the sky. It begins inside a storm cloud. ① Inside the cloud, pieces of ice rub against each other and build up electric charge. ② The top of the cloud gets a positive charge, and the bottom gets a negative charge. ③ Some people keep an umbrella in their cars for sudden rain on the way to work. ④ When the difference becomes too large, a spark jumps between the cloud and the ground. ⑤ The spark heats the air around it, and the hot air makes the loud sound called thunder. In short, lightning is the sudden release of electric charge that has built up in a cloud.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 2,
+    "translation": "번개는 하늘에서 일어나는 거대한 전기 불꽃이다. 번개는 폭풍 구름 안에서 시작된다. ① 구름 안에서 얼음 조각들이 서로 부딪히며 전하를 쌓는다. ② 구름의 위쪽은 양전하를, 아래쪽은 음전하를 띤다. ③ 어떤 사람들은 출근길의 갑작스러운 비에 대비해 차에 우산을 둔다. ④ 그 차이가 너무 커지면 구름과 땅 사이에서 불꽃이 튄다. ⑤ 불꽃이 주변 공기를 데우고, 뜨거워진 공기가 천둥이라는 큰 소리를 낸다. 요컨대 번개는 구름에 쌓인 전하가 갑자기 방출되는 것이다.",
+    "why": "번개가 생기는 과정을 설명하는 글에서 ③의 우산 이야기는 벗어납니다.",
+    "optionNotes": [
+      "얼음 조각이 부딪혀 전하를 쌓는 첫 단계입니다.",
+      "구름의 위쪽과 아래쪽 전하가 달라지는 설명입니다.",
+      "정답. 차에 우산을 두는 이야기는 번개가 생기는 과정과 관계가 없습니다.",
+      "전하의 차이가 커져 불꽃이 튀는 단계입니다.",
+      "번개가 천둥을 만드는 결과입니다."
+    ],
+    "trap": "비라는 말이 나온다는 이유만으로 관련 있다고 보지 마세요.",
+    "tip": "중심 소재(번개가 생기는 과정)와 이어지는지 문장마다 확인하세요."
+  },
+  {
+    "id": "m1b-12-36",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 36,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "Tie-dye lets you turn a plain white T-shirt into a colorful piece of art.\n(A) Finally, leave the shirt in a plastic bag for six hours. Then rinse it in cold water until the water runs clear, remove the rubber bands, and let the shirt dry.\n(B) First, wet a cotton T-shirt, because cotton takes dye best, and squeeze out the extra water. Twist the cloth into a spiral shape, and tie it tightly with rubber bands in three or four places.\n(C) Next, put on gloves, and pour a different color of dye onto each section of the cloth. Press the dye in gently so that it soaks all the way through.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 2,
+    "translation": "타이다이를 하면 평범한 흰 티셔츠를 다채로운 예술 작품으로 바꿀 수 있다. (B) 먼저 면 티셔츠를 적시고(면이 염료를 가장 잘 흡수한다) 여분의 물을 짠다. 천을 소용돌이 모양으로 비틀고 서너 군데를 고무줄로 단단히 묶는다. (C) 다음으로 장갑을 끼고 천의 각 부분에 서로 다른 색의 염료를 붓는다. 염료가 속까지 스며들도록 가만히 눌러 준다. (A) 마지막으로 셔츠를 비닐봉지에 담아 여섯 시간 둔다. 그런 다음 물이 맑아질 때까지 찬물로 헹구고 고무줄을 풀어 셔츠를 말린다.",
+    "why": "천을 적셔 묶은 뒤, 염료를 붓고, 마지막으로 기다렸다가 헹구고 말리는 순서입니다. 따라서 (B) → (C) → (A) 순서입니다.",
+    "optionNotes": [
+      "(A)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "뒤 두 단락의 앞뒤가 바뀌면 흐름이 끊깁니다.",
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "'Finally'의 헹구기는 염료를 스며들게 한 뒤의 마무리 단계입니다.",
+    "tip": "First, Next, Finally를 따라 작업 순서를 잡으세요."
+  },
+  {
+    "id": "m1b-12-37",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 37,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "A wind chime is easy to make, and it fills the air with a soft, pleasant sound.\n(A) Finally, tie a longer string to the center of the stick, and hang the chime outside near a window. When the wind blows, the shells touch one another and make a gentle sound.\n(B) Cut five or six pieces of string in different lengths. Tie one end of each string to a shell. Then tie the other end to a stick so that the shells hang at different heights.\n(C) Collect five or six shells or small metal tubes of different sizes. Make a small hole near the top of each one with a nail, or ask an adult to do it for you.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 4,
+    "translation": "풍경은 만들기 쉽고 부드럽고 기분 좋은 소리로 공기를 채운다. (C) 크기가 다른 조개껍데기나 작은 금속 관을 다섯 개나 여섯 개 모은다. 각각의 위쪽 근처에 못으로 작은 구멍을 내거나 어른에게 부탁한다. (B) 서로 다른 길이로 끈을 다섯 개나 여섯 개 자른다. 각 끈의 한쪽 끝을 조개껍데기에 묶고 다른 쪽 끝을 막대에 묶어서 조개껍데기가 서로 다른 높이로 매달리게 한다. (A) 마지막으로 막대 가운데에 더 긴 끈을 묶고 창문 근처 바깥에 풍경을 건다. 바람이 불면 조개껍데기가 서로 부딪혀 은은한 소리를 낸다.",
+    "why": "재료를 모아 구멍을 내고, 끈으로 막대에 매달고, 마지막으로 걸어 두는 순서입니다. 따라서 (C) → (B) → (A) 순서입니다.",
+    "optionNotes": [
+      "(A)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(B)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(B)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "뒤 두 단락의 앞뒤가 바뀌면 흐름이 끊깁니다.",
+      "정답. 지시어와 사건의 흐름이 이어집니다."
+    ],
+    "trap": "'Finally'의 걸기는 모든 조개를 막대에 단 뒤의 마지막 단계입니다.",
+    "tip": "Collect, Cut and tie, Finally를 따라 순서를 잡으세요."
+  },
+  {
+    "id": "m1b-12-38",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 38,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nIts secret is a tiny umbrella of white hairs that grows on top of each seed.\n\n[글]\nA dandelion can spread its seeds over a very wide area without any help from animals. ( ① ) When the wind blows, these umbrellas lift the seeds off the flower and carry them away. ( ② ) A light breeze can carry a seed several meters, and a strong wind can carry it for kilometers. ( ③ ) When the seed finally lands, the umbrella closes, and the seed falls into the soil. ( ④ ) The next spring, a new plant begins to grow in that spot. ( ⑤ ) This is why one dandelion in a garden can soon become a whole field of yellow flowers.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 0,
+    "translation": "[주어진 문장] 그 비결은 각 씨앗 위에 자라는 흰 털로 된 작은 우산이다. [글] 민들레는 동물의 도움 없이도 아주 넓은 지역에 씨앗을 퍼뜨릴 수 있다. 그 비결은 각 씨앗 위에 자라는 흰 털로 된 작은 우산이다. 바람이 불면 이 우산들이 씨앗을 꽃에서 들어 올려 멀리 실어 간다. 약한 바람은 씨앗을 몇 미터, 강한 바람은 수 킬로미터까지 실어 갈 수 있다. 씨앗이 마침내 내려앉으면 우산이 접히고 씨앗은 흙 속으로 떨어진다. 다음 봄에 그 자리에서 새 식물이 자라기 시작한다. 이래서 정원의 민들레 한 송이가 곧 노란 꽃이 가득한 들판이 될 수 있다.",
+    "why": "주어진 문장이 씨앗 위의 우산을 소개하고 다음 문장의 these umbrellas가 그것을 받으므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 민들레가 씨앗을 퍼뜨린다는 문장 뒤이자 these umbrellas가 가리킬 우산을 소개하는 자리입니다.",
+      "이미 these umbrellas라고 말한 뒤라 우산을 처음 소개하는 문장이 어울리지 않습니다.",
+      "바람이 씨앗을 실어 가는 정도를 말하는 중간이라 어울리지 않습니다.",
+      "씨앗이 내려앉는 설명 뒤라 우산을 처음 소개하기에는 늦습니다.",
+      "새 식물이 자라는 이야기 뒤라 어울리지 않습니다."
+    ],
+    "trap": "these umbrellas가 나온 뒤에 우산을 처음 소개하면 순서가 맞지 않습니다.",
+    "tip": "these처럼 앞에 나온 대상을 가리키는 말을 찾으세요."
+  },
+  {
+    "id": "m1b-12-39",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 39,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nUnder this great weight, the ice at the bottom bends like thick honey and slides slowly down the slope.\n\n[글]\nA glacier looks like a frozen river that does not move, but it actually flows very slowly. ( ① ) It begins high in the mountains, where more snow falls in winter than melts in summer. ( ② ) Year after year, the snow piles up and becomes thicker. ( ③ ) The upper layers press the lower snow into hard, heavy ice. ( ④ ) When the ice becomes thick enough, its own weight makes it start to move. ( ⑤ ) In this way, a glacier can move a few centimeters or even a few meters every day. Over thousands of years, this slow river of ice can carve out deep valleys.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "translation": "[주어진 문장] 이 엄청난 무게 아래에서 바닥의 얼음은 걸쭉한 꿀처럼 휘어 비탈을 따라 천천히 미끄러진다. [글] 빙하는 움직이지 않는 얼어붙은 강처럼 보이지만 실제로는 아주 천천히 흐른다. 빙하는 겨울에 내리는 눈이 여름에 녹는 눈보다 많은 높은 산에서 시작된다. 해마다 눈이 쌓여 점점 두꺼워진다. 위층이 아래의 눈을 눌러 단단하고 무거운 얼음으로 만든다. 얼음이 충분히 두꺼워지면 스스로의 무게 때문에 움직이기 시작한다. 이 엄청난 무게 아래에서 바닥의 얼음은 걸쭉한 꿀처럼 휘어 비탈을 따라 천천히 미끄러진다. 이렇게 해서 빙하는 하루에 몇 센티미터, 심지어 몇 미터를 움직일 수 있다. 수천 년에 걸쳐 이 느린 얼음의 강은 깊은 계곡을 깎아 낼 수 있다.",
+    "why": "주어진 문장의 this great weight는 앞 문장의 its own weight를 가리키고 다음 문장의 In this way가 그 움직임을 받으므로 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "빙하를 소개한 직후라 무게와 미끄러짐을 말하기에는 이릅니다.",
+      "눈이 내리는 산을 소개한 직후라 얼음의 무게가 아직 나오지 않았습니다.",
+      "눈이 쌓이는 설명 중간이라 어울리지 않습니다.",
+      "얼음이 만들어지는 설명 중간이라 this great weight가 가리킬 것이 아직 없습니다.",
+      "정답. 스스로의 무게로 움직이기 시작한다는 문장 뒤이자 In this way 앞이 알맞습니다."
+    ],
+    "trap": "무게가 처음 나오기 전에 this great weight를 넣지 마세요.",
+    "tip": "this great weight처럼 앞의 내용을 받는 말을 찾으세요."
+  },
+  {
+    "id": "m1b-12-40",
+    "level": "m1",
+    "set": "mock-12",
+    "rev": 2,
+    "no": 40,
+    "type": "summary",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "In one school, teachers changed the schedule for two classes of eleven-year-olds. One class took a twenty-minute break outdoors in the morning, and the other class stayed inside to continue with seatwork. After a month, the teachers tested how well both classes could keep their attention during a long lesson. The children who spent their break outdoors made far fewer mistakes and were less restless. The teachers explained that moving and breathing fresh air gives the brain a rest, so that it can focus again. The class that stayed inside tended to feel tired and bored by the afternoon. The teachers suggested that schools should not shorten breaks to make time for more lessons.\n\n▶ A short break (A) helps students (B) better in later lessons.",
+    "options": [
+      "indoors …… concentrate",
+      "outdoors …… argue",
+      "indoors …… feel relaxed",
+      "outdoors …… forget",
+      "outdoors …… concentrate"
+    ],
+    "answer": 4,
+    "translation": "어느 학교에서 교사들이 열한 살 학생 두 학급의 일정을 바꾸었다. 한 학급은 아침에 야외에서 20분 동안 쉬었고, 다른 학급은 교실에 남아 자습을 계속했다. 한 달 뒤 교사들은 두 학급이 긴 수업 동안 주의를 얼마나 잘 유지하는지 시험했다. 쉬는 시간을 야외에서 보낸 아이들은 실수가 훨씬 적었고 덜 들떠 있었다. 교사들은 몸을 움직이고 신선한 공기를 마시는 것이 뇌에 휴식을 주어 다시 집중할 수 있게 한다고 설명했다. 교실에 남은 학급은 오후가 되면 피곤하고 지루해하는 경향이 있었다. 교사들은 학교가 더 많은 수업 시간을 마련하려고 쉬는 시간을 줄여서는 안 된다고 제안했다. ▶ 짧은 (A) 휴식은 학생들이 이후 수업에서 더 잘 (B) 도록 돕는다.",
+    "why": "야외에서 쉰 학급이 이후 수업에 더 잘 집중했으므로 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "교실에 남은 학급은 지루해했습니다.",
+      "다투는 이야기는 나오지 않습니다.",
+      "교실에 남은 학급은 피곤해했습니다.",
+      "잊는 이야기는 나오지 않습니다.",
+      "정답. 야외에서 쉬면 이후 수업에 더 잘 집중합니다."
+    ],
+    "trap": "(A)만 보고 고르지 말고 (B)의 결과까지 확인하세요.",
+    "tip": "'outdoors'를 (A)와, 'keep their attention'을 (B)와 대응하세요."
+  }
+]
