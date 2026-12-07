@@ -2,6 +2,7 @@
 // 정답 항목은 대본이 아니라 그림 설명(picture.items[].label)대로 그린다.
 import * as k from './kit.mjs'
 import * as c from './common.mjs'
+import * as a from './kit-a.mjs'
 
 const { person: P, at, flip, path, rect, circle, ellipse, line, text, tube, dot, G1, G2, G3, INK } = k
 
@@ -30,6 +31,13 @@ const lyingCow = () =>
   line(-84, 0, 92, 0)
 
 export default {
+  'm1b-10-04': [
+    ['A', rect(-74, -150, 38, 150, G2) + line(-6, 0, -34, -124, { 'stroke-width': 4 }) + line(20, 0, -8, -124, { 'stroke-width': 4 }) + [0.18, 0.38, 0.58, 0.78, 0.96].map((t) => line(-6 - 28 * t, -124 * t, 20 - 28 * t, -124 * t, { 'stroke-width': 3 })).join(''), [-10, -90]],
+    ['B', k.windowFrame(70, 92) + at(-6, 0, path('M0 -50 L-16 0 M0 -50 L16 0 M0 -50 L0 0', 'none', { 'stroke-width': 3 }) + at(0, -54, rect(-10, -9, 62, 17, G2, 4) + rect(48, -11, 8, 21, G3, 2) + rect(-18, -7, 8, 13, G3, 2), 1, -28)), [-16, -70]],
+    ['C', rect(-46, -34, 92, 50, G1) + path('M-58 -34 L0 -86 L58 -34 Z', G2) + rect(-12, -22, 24, 38, '#fff') + k.flag(0, -86), [28, -100]],
+    ['D', rect(-64, 0, 128, 10, G2) + at(0, -22, a.teddy(), 1.1), [24, -52]],
+    ['E', rect(-52, -176, 104, 12, G3) + line(0, -164, 0, -118, { 'stroke-width': 2 }) + at(0, -76, a.lantern(), 1.7), [16, -92]],
+  ],
   'm1b-09-04': [
     ['A', k.table(100, 52) + at(0, -59, k.microscope(), 1.15), [12, -100]],
     ['B', P('girl', { wear: ['labCoat'] }), [20, -128]],
