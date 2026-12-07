@@ -30,6 +30,13 @@ const lyingCow = () =>
   line(-84, 0, 92, 0)
 
 export default {
+  'm1b-09-04': [
+    ['A', k.table(100, 52) + at(0, -59, k.microscope(), 1.15), [12, -100]],
+    ['B', P('girl', { wear: ['labCoat'] }), [20, -128]],
+    ['C', at(0, 0, k.robot()), [0, -92]],
+    ['D', k.table(110, 58) + at(0, -58, k.globe(), 1.2), [16, -112]],
+    ['E', k.table(120, 52) + rect(-48, -62, 96, 9, G2) + k.testTube(-28, -78) + k.testTube(0, -78) + k.testTube(28, -78) + rect(-48, -88, 96, 7, G1), [28, -94]],
+  ],
   'm1b-08-04': [
     ['A', k.fountain(), [0, -62]],
     ['B', k.swing(P('girl', { pose: 'sit', l: [-24, -80], r: [24, -80] })), [12, -128]],
