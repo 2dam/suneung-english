@@ -31,6 +31,13 @@ const lyingCow = () =>
   line(-84, 0, 92, 0)
 
 export default {
+  'm1b-11-04': [
+    ['A', k.windowFrame(74, 96) + at(0, -50, ellipse(0, 0, 26, 6.5, '#fff') + path('M-6 0 L-20 -17 L-10 -17 L8 0 Z', G2) + path('M-24 -3 L-31 -14 L-25 -14 L-17 -3 Z', G2) + path('M22 -2 l8 2 l-8 3 Z', G3) + [-12, -4, 4, 12].map((x) => dot(x, -1, 1.3)).join('')), [-16, -78]],
+    ['B', at(-30, 0, k.bench(110)) + at(50, 0, k.suitcase()), [50, -44]],
+    ['C', P('boy', { r: [32, -98] }) + at(36, -106, a.ticketStub(), 1.15, -18), [38, -116]],
+    ['D', k.door(70, 118) + at(0, -148, k.clock(26)), [22, -154]],
+    ['E', k.cart(at(-16, -66, k.suitcase(), 0.8) + at(20, -66, k.backpack(), 0.9) + at(2, -100, k.suitcase(G1), 0.55)), [22, -96]],
+  ],
   'm1b-10-04': [
     ['A', rect(-74, -150, 38, 150, G2) + line(-6, 0, -34, -124, { 'stroke-width': 4 }) + line(20, 0, -8, -124, { 'stroke-width': 4 }) + [0.18, 0.38, 0.58, 0.78, 0.96].map((t) => line(-6 - 28 * t, -124 * t, 20 - 28 * t, -124 * t, { 'stroke-width': 3 })).join(''), [-10, -90]],
     ['B', k.windowFrame(70, 92) + at(-6, 0, path('M0 -50 L-16 0 M0 -50 L16 0 M0 -50 L0 0', 'none', { 'stroke-width': 3 }) + at(0, -54, rect(-10, -9, 62, 17, G2, 4) + rect(48, -11, 8, 21, G3, 2) + rect(-18, -7, 8, 13, G3, 2), 1, -28)), [-16, -70]],
