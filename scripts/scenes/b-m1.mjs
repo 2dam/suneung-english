@@ -31,6 +31,13 @@ const lyingCow = () =>
   line(-84, 0, 92, 0)
 
 export default {
+  'm1b-22-04': [
+    ['A', at(-24, 0, P('man', { l: [-18, -62], r: [28, -76] })) + path('M-70 -2 C-44 14 -12 -30 4 -76', 'none', { 'stroke-width': 4 }) + line(2, -76, 18, -76, { 'stroke-width': 7 }) + path('M22 -78 q18 0 28 30 M22 -74 q10 8 16 32 M22 -76 q26 -2 40 24', 'none', { 'stroke-width': 1.8, 'stroke-dasharray': '4 4' }) + [34, 52, 68].map((x) => line(x, 0, x, -26, { 'stroke-width': 2 }) + circle(x, -32, 8, G2) + circle(x, -32, 3, '#fff')).join(''), [18, -80]],
+    ['B', P('girl', { l: [-26, -60], r: [28, -58], wear: ['strawHat'] }) + path('M28 -58 l-4 -16 M28 -58 l4 -18 M28 -58 l12 -13 M28 -58 l1 14', 'none', { 'stroke-width': 2 }), [30, -138]],
+    ['C', path('M-46 -62 Q-30 -92 -10 -78 Q8 -98 28 -78 Q44 -86 50 -62 Z', G3) + path('M-52 -62 L56 -62 L38 -26 L-30 -26 Z', G1) + line(-30, -26, -66, -56, { 'stroke-width': 5 }) + line(-26, -26, -32, -2, { 'stroke-width': 5 }) + circle(36, -14, 15, '#fff') + circle(36, -14, 4, G3) + dot(-20, -74, 2) + dot(4, -80, 2) + dot(26, -70, 2), [44, -50]],
+    ['D', rect(-64, -52, 128, 9, G1) + rect(-64, -24, 128, 9, G1) + [-54, -28, -2, 24, 50].map((x) => path(`M${x} 0 L${x} -66 L${x + 7} -76 L${x + 14} -66 L${x + 14} 0 Z`, '#fff')).join('') + ellipse(5, -92, 19, 14, G2) + circle(20, -106, 10, G2) + path('M29 -108 l13 3 l-13 5 Z', G3) + dot(23, -108, 2) + path('M-10 -94 l-24 -10 l8 16 Z', G2) + path('M-4 -92 q12 -8 20 4 q-10 8 -20 -4 Z', G3) + line(0, -79, 0, -75, { 'stroke-width': 2 }) + line(10, -79, 10, -75, { 'stroke-width': 2 }), [22, -108]],
+    ['E', ellipse(0, -16, 68, 26, G1) + path('M0 -18 L44 -24 C36 -42 -40 -40 -42 -18 C-40 2 40 2 44 -10 Z', G2) + ellipse(0, -30, 20, 14, '#fff') + circle(-10, -46, 7, '#fff') + circle(10, -46, 7, '#fff') + dot(-10, -46, 2.5) + dot(10, -46, 2.5) + path('M-10 -30 q10 8 20 0') + path('M-18 -26 q-16 4 -8 12 l12 0 M18 -26 q16 4 8 12 l-12 0', 'none', { 'stroke-width': 2.5 }) + path('M-62 -14 q8 4 16 0 M42 2 q8 4 16 0', 'none', { 'stroke-width': 1.6 }), [18, -36]],
+  ],
   'm1b-21-04': [
     ['A', at(0, -14, P('boy', { l: [-34, -66], r: [34, -66] })) + path('M-34 -80 C-92 -190 92 -190 34 -80', 'none', { 'stroke-width': 3 }) + line(-34, -86, -34, -74, { 'stroke-width': 6 }) + line(34, -86, 34, -74, { 'stroke-width': 6 }) + path('M-24 -2 l-10 4 M24 -2 l10 4 M-6 0 l12 0', 'none', { 'stroke-width': 2 }), [44, -110]],
     ['B', P('woman', { l: [-24, -62], r: [16, -112] }) + rect(2, -118, 18, 9, G3, 3) + circle(22, -112, 6, G2) + path('M30 -120 l10 -6 M32 -112 l12 0 M30 -104 l10 6', 'none', { 'stroke-width': 2 }), [28, -112]],
