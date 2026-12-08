@@ -31,6 +31,13 @@ const lyingCow = () =>
   line(-84, 0, 92, 0)
 
 export default {
+  'm1b-18-04': [
+    ['A', path('M-22 0 L-30 -62 L30 -62 L22 0 Z', G1) + rect(-32, -68, 64, 8, G2, 3) + [[-22, -112, -8], [0, -128, 0], [22, -112, 8]].map(([x, y, b]) => path(`M${b} -68 Q${x * 0.7} -92 ${x} ${y + 14}`, 'none', { 'stroke-width': 3 }) + path(`M${x - 11} ${y - 6} L${x - 5} ${y + 2} L${x} ${y - 8} L${x + 5} ${y + 2} L${x + 11} ${y - 6} L${x + 9} ${y + 10} Q${x} ${y + 20} ${x - 9} ${y + 10} Z`, G2)).join(''), [26, -104]],
+    ['B', P('woman', { wear: ['apron'], l: [-28, -62], r: [28, -62] }), [18, -66]],
+    ['C', rect(-34, -48, 68, 9, G2) + line(-26, -39, -32, 0, { 'stroke-width': 4 }) + line(26, -39, 32, 0, { 'stroke-width': 4 }) + path('M-22 -48 L-20 -90 L18 -90 L20 -48 Z', G1) + path('M-12 -90 q10 -24 24 0', 'none', { 'stroke-width': 4 }) + path('M18 -64 L46 -96', 'none', { 'stroke-width': 7 }) + path('M40 -104 L56 -90 L50 -86 L36 -100 Z', G2), [30, -84]],
+    ['D', rect(-70, -100, 140, 10, G2) + line(-62, -90, -62, 0, { 'stroke-width': 5 }) + line(62, -90, 62, 0, { 'stroke-width': 5 }) + ellipse(2, -20, 38, 20, G1) + circle(-30, -24, 17, G1) + path('M-44 -34 L-42 -52 L-32 -40 Z M-26 -41 L-16 -52 L-16 -32 Z', G2) + path('M-37 -25 q4 3 8 0 M-25 -25 q4 3 8 0', 'none', { 'stroke-width': 1.8 }) + path('M38 -14 q22 8 -4 18 q-20 4 -36 0', 'none', { 'stroke-width': 7, stroke: G3 }) + text(30, -56, 'z z', 15), [26, -30]],
+    ['E', line(0, 0, 0, -50, { 'stroke-width': 5 }) + circle(0, -94, 44, '#fff') + circle(0, -94, 37, 'none') + [0, 72, 144, 216, 288].map((a) => at(0, -94, ellipse(0, -17, 9, 13, G1), 1, a)).join('') + circle(0, -94, 8, G3), [34, -112]],
+  ],
   'm1b-17-04': [
     ['A', path('M0 -128 L15 -92 L54 -88 L24 -62 L34 -22 L0 -44 L-34 -22 L-24 -62 L-54 -88 L-15 -92 Z', G1) + circle(0, -70, 4, G3) + path('M-12 -78 l8 6 M12 -78 l-8 6 M0 -52 l0 -10', 'none', { 'stroke-width': 1.5 }), [30, -80]],
     ['B', ellipse(0, -4, 28, 7, G3) + line(0, -6, 0, -118, { 'stroke-width': 4 }) + path('M-26 -112 L-14 -144 L14 -144 L26 -112 Z', G1) + line(8, -112, 8, -92, { 'stroke-width': 1.5 }) + circle(8, -89, 3, G3), [22, -124]],

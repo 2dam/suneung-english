@@ -1,0 +1,803 @@
+[
+  {
+    "id": "m1b-18-01",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 1,
+    "type": "l-purpose",
+    "stem": "다음을 듣고, 남자가 하는 말의 목적으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Good afternoon, students. This is Mr. Gu from the school office. Some of you have been leaving your bikes on the ramp beside the front entrance. I understand that it is close to the door, but one of our students uses a wheelchair. When bikes block the ramp, she cannot get into the building without asking for help. From today, please park only in the racks behind the gym. It takes just one more minute, and it makes a big difference. Thank you."
+      }
+    ],
+    "options": [
+      "정문 옆 경사로 공사를 한다고 알려 주려고",
+      "새로 만든 자전거 거치대의 사용료를 안내하려고",
+      "자전거를 탈 때 안전모를 쓰라고 권하려고",
+      "경사로에 자전거를 세우지 말라고 당부하려고",
+      "휠체어를 밀어 줄 도우미를 모집하려고"
+    ],
+    "answer": 3,
+    "translation": "학생 여러분, 안녕하세요. 행정실 구 선생님입니다. 일부 학생이 정문 옆 경사로에 자전거를 세워 두고 있습니다. 문에서 가깝다는 것은 알지만, 우리 학생 가운데 한 명은 휠체어를 씁니다. 자전거가 경사로를 막으면 그 학생은 도움을 청하지 않고는 건물에 들어올 수 없습니다. 오늘부터는 체육관 뒤 거치대에만 세워 주세요. 1분만 더 들이면 큰 차이를 만듭니다. 감사합니다.",
+    "why": "경사로를 막지 말고 체육관 뒤 거치대에 세우라고 하므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "공사 이야기는 없습니다.",
+      "사용료는 없습니다.",
+      "안전모는 다루지 않습니다.",
+      "정답. 자전거가 휠체어 경사로를 막지 않게 해 달라고 합니다.",
+      "도우미 모집이 아닙니다."
+    ],
+    "trap": "'wheelchair'만 듣고 도우미 모집으로 고르지 마세요.",
+    "tip": "'please park only in ~'이 핵심 요청입니다."
+  },
+  {
+    "id": "m1b-18-02",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 2,
+    "type": "l-opinion",
+    "stem": "대화를 듣고, 남자의 의견으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "I'm packing for our family trip. I've already filled two big bags."
+      },
+      {
+        "speaker": "M",
+        "text": "For three days? What's in there?"
+      },
+      {
+        "speaker": "W",
+        "text": "Extra shoes, five books, and clothes for every kind of weather."
+      },
+      {
+        "speaker": "M",
+        "text": "I think it's better to travel light. You'll enjoy the trip more."
+      },
+      {
+        "speaker": "W",
+        "text": "But what if I need something?"
+      },
+      {
+        "speaker": "M",
+        "text": "You can manage with less than you think. Heavy bags only make you tired."
+      }
+    ],
+    "options": [
+      "여행할 때는 짐을 가볍게 싸는 것이 좋다.",
+      "여행 전에는 날씨를 꼭 확인해야 한다.",
+      "여행지에서는 책을 읽으며 쉬어야 한다.",
+      "가족 여행은 미리 계획해야 한다.",
+      "짐은 가족이 나누어 들어야 한다."
+    ],
+    "answer": 0,
+    "translation": "여: 가족 여행 짐을 싸고 있어. 벌써 큰 가방 두 개를 채웠어. / 남: 사흘 가는데? 안에 뭐가 들었어? / 여: 여분 신발, 책 다섯 권, 온갖 날씨에 대비한 옷. / 남: 짐을 가볍게 하고 여행하는 편이 낫다고 생각해. 여행이 더 즐거울 거야. / 여: 하지만 필요한 게 생기면? / 남: 생각보다 적게 가져도 지낼 수 있어. 무거운 가방은 지치게 할 뿐이야.",
+    "why": "남자는 짐을 가볍게 하는 편이 낫다고 말합니다.",
+    "optionNotes": [
+      "정답. 'it's better to travel light'와 일치합니다.",
+      "날씨 확인을 권하지 않습니다.",
+      "책은 짐의 예일 뿐입니다.",
+      "계획 이야기는 없습니다.",
+      "나누어 들자는 말은 없습니다."
+    ],
+    "trap": "'weather'만 듣고 날씨 확인으로 고르지 마세요.",
+    "tip": "'I think it's better to ~' 뒤를 확인하세요."
+  },
+  {
+    "id": "m1b-18-03",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 3,
+    "type": "l-relation",
+    "stem": "대화를 듣고, 두 사람의 관계를 가장 잘 나타낸 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "Your kicking has improved a lot, but your head is still too high."
+      },
+      {
+        "speaker": "M",
+        "text": "I'm afraid of getting water in my nose."
+      },
+      {
+        "speaker": "W",
+        "text": "Breathe out slowly through your nose while your face is in the water."
+      },
+      {
+        "speaker": "M",
+        "text": "And when should I turn to breathe in?"
+      },
+      {
+        "speaker": "W",
+        "text": "Every third stroke. Hold the kickboard and try one more length."
+      },
+      {
+        "speaker": "M",
+        "text": "Okay. Will you watch me from the side of the pool?"
+      }
+    ],
+    "options": [
+      "구조 요원 – 물에 빠진 사람",
+      "이비인후과 의사 – 환자",
+      "수영용품 판매원 – 손님",
+      "수영 강사 – 수영을 배우는 학생",
+      "수영장 청소부 – 관리인"
+    ],
+    "answer": 3,
+    "translation": "여: 발차기는 많이 좋아졌는데 머리가 아직 너무 높아. / 남: 코에 물이 들어갈까 봐 겁나요. / 여: 얼굴이 물에 있는 동안 코로 천천히 숨을 내쉬어. / 남: 그럼 숨 들이마시려고 언제 고개를 돌려요? / 여: 팔을 세 번 저을 때마다. 킥판을 잡고 한 번 더 끝까지 가 보자. / 남: 네. 수영장 옆에서 지켜봐 주실 거죠?",
+    "why": "'kicking', 'stroke', 'kickboard'로 보아 ④의 대화입니다.",
+    "optionNotes": [
+      "구조 상황이 아닙니다.",
+      "진료 상황이 아닙니다.",
+      "물건을 팔지 않습니다.",
+      "정답. 발차기와 숨쉬기를 가르치는 사람입니다.",
+      "청소 이야기는 없습니다."
+    ],
+    "trap": "'nose'만 듣고 병원 상황으로 고르지 마세요.",
+    "tip": "동작을 가르치는 말을 들으세요."
+  },
+  {
+    "id": "m1b-18-04",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 4,
+    "type": "l-picture",
+    "stem": "대화를 듣고, 그림에서 대화의 내용과 일치하지 않는 것을 고르시오.",
+    "picture": {
+      "title": "At the flower shop",
+      "image": "scenes/m1b-18-04.svg",
+      "items": [
+        {
+          "no": 1,
+          "emoji": "🌷",
+          "label": "a vase of tulips"
+        },
+        {
+          "no": 2,
+          "emoji": "👩",
+          "label": "a woman wearing an apron"
+        },
+        {
+          "no": 3,
+          "emoji": "🚿",
+          "label": "a watering can on a stool"
+        },
+        {
+          "no": 4,
+          "emoji": "🐈",
+          "label": "a cat sleeping under the table"
+        },
+        {
+          "no": 5,
+          "emoji": "🪧",
+          "label": "a round sign with a flower"
+        }
+      ]
+    },
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Is this your aunt's flower shop in the picture?"
+      },
+      {
+        "speaker": "W",
+        "text": "Yes. The tulips in the vase had just arrived that morning."
+      },
+      {
+        "speaker": "M",
+        "text": "Is the woman wearing an apron your aunt?"
+      },
+      {
+        "speaker": "W",
+        "text": "That's her. And the watering can on the stool is mine."
+      },
+      {
+        "speaker": "M",
+        "text": "Look, a cat is sleeping under the table."
+      },
+      {
+        "speaker": "W",
+        "text": "He sleeps there all day. And my aunt painted that square sign herself."
+      }
+    ],
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "translation": "남: 사진 속이 너희 이모 꽃집이야? / 여: 응. 꽃병의 튤립은 그날 아침에 막 들어온 거야. / 남: 앞치마를 두른 여자분이 이모셔? / 여: 맞아. 그리고 걸상 위의 물뿌리개는 내 거야. / 남: 봐, 탁자 밑에 고양이가 자고 있어. / 여: 하루 종일 거기서 자. 그리고 그 네모난 간판은 이모가 직접 그렸어.",
+    "why": "그림의 간판은 둥근데 대화에서는 네모나다고 하므로 ⑤이 일치하지 않습니다.",
+    "optionNotes": [
+      "튤립 꽃병 — 일치합니다.",
+      "앞치마를 두른 여자 — 일치합니다.",
+      "걸상 위의 물뿌리개 — 일치합니다.",
+      "탁자 밑에서 자는 고양이 — 일치합니다.",
+      "정답(불일치). 그림의 간판은 둥근데 대화에서는 네모난 간판이라고 합니다."
+    ],
+    "trap": "간판에 꽃이 있는지만 보지 말고 모양을 확인하세요.",
+    "tip": "마지막 항목까지 모양을 나타내는 말을 들으세요."
+  },
+  {
+    "id": "m1b-18-05",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 5,
+    "type": "l-todo",
+    "stem": "대화를 듣고, 여자가 할 일로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "Grandma's birthday dinner is tonight. Are we ready?"
+      },
+      {
+        "speaker": "M",
+        "text": "Dad has bought the cake, and I've set the table."
+      },
+      {
+        "speaker": "W",
+        "text": "Good. I'm making the seaweed soup now."
+      },
+      {
+        "speaker": "M",
+        "text": "Should I wrap her present?"
+      },
+      {
+        "speaker": "W",
+        "text": "Your sister is doing that. But Grandma doesn't know what time to come."
+      },
+      {
+        "speaker": "M",
+        "text": "Then I'll call her right now and tell her seven o'clock."
+      }
+    ],
+    "options": [
+      "저녁 상 차리기",
+      "생일 케이크 사 오기",
+      "할머니께 전화해 시각 알리기",
+      "할머니께 드릴 선물 예쁘게 포장하기",
+      "미역국 끓이는 것 돕기"
+    ],
+    "answer": 2,
+    "translation": "여: 오늘 밤이 할머니 생신 저녁이야. 준비됐니? / 남: 아빠가 케이크를 사 오셨고 저는 상을 차렸어요. / 여: 좋아. 나는 지금 미역국을 끓이고 있어. / 남: 선물을 포장할까요? / 여: 그건 누나가 하고 있어. 그런데 할머니가 몇 시에 오셔야 하는지 모르셔. / 남: 그럼 지금 바로 전화해서 7시라고 말씀드릴게요.",
+    "why": "남자의 마지막 말 'I'll call her right now'에서 알 수 있습니다.",
+    "optionNotes": [
+      "이미 차렸습니다.",
+      "아빠가 사 왔습니다.",
+      "정답. 남자는 지금 전화해 7시라고 알리겠다고 합니다.",
+      "누나가 하고 있습니다.",
+      "돕겠다는 말은 없습니다."
+    ],
+    "trap": "다른 사람이 하는 일을 남자의 일로 고르지 마세요.",
+    "tip": "누가 무엇을 하는지 하나씩 지우세요."
+  },
+  {
+    "id": "m1b-18-06",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 6,
+    "type": "l-price",
+    "stem": "대화를 듣고, 여자가 지불할 금액을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Ferry tickets to the island are ten dollars for adults and six for students."
+      },
+      {
+        "speaker": "W",
+        "text": "I need one adult ticket and two student tickets."
+      },
+      {
+        "speaker": "M",
+        "text": "Anything else?"
+      },
+      {
+        "speaker": "W",
+        "text": "My son's friend is coming too, so make that three students."
+      },
+      {
+        "speaker": "M",
+        "text": "All right. Are you taking any bikes? It's three dollars for each."
+      },
+      {
+        "speaker": "W",
+        "text": "Just one, please. The children will rent theirs on the island."
+      }
+    ],
+    "options": [
+      "$19",
+      "$22",
+      "$25",
+      "$28",
+      "$31"
+    ],
+    "answer": 4,
+    "translation": "남: 섬으로 가는 배표는 어른 10달러, 학생 6달러입니다. / 여: 어른 한 장, 학생 두 장이 필요해요. / 남: 더 필요한 것은요? / 여: 아들 친구도 가니까 학생 세 장으로 해 주세요. / 남: 알겠습니다. 자전거를 싣나요? 한 대에 3달러예요. / 여: 한 대만요. 아이들은 섬에서 빌릴 거예요.",
+    "why": "10 + 6 × 3 + 3 = 31달러입니다.",
+    "optionNotes": [
+      "학생 표를 한 장만 계산한 금액입니다.",
+      "자전거를 빼고 학생을 두 명으로 계산한 금액입니다.",
+      "학생을 두 명으로 계산한 금액입니다.",
+      "자전거 3달러를 빼먹은 금액입니다.",
+      "정답. 10달러, 18달러, 3달러를 더한 31달러입니다."
+    ],
+    "trap": "학생이 두 명에서 세 명으로 늘어납니다.",
+    "tip": "표와 자전거를 따로 계산해 더하세요."
+  },
+  {
+    "id": "m1b-18-07",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 7,
+    "type": "l-reason",
+    "stem": "대화를 듣고, 여자가 머리를 기르고 있는 이유를 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Your hair has grown really long. Aren't you going to cut it?"
+      },
+      {
+        "speaker": "W",
+        "text": "Not until spring."
+      },
+      {
+        "speaker": "M",
+        "text": "Is it for your dance performance?"
+      },
+      {
+        "speaker": "W",
+        "text": "No, we wear hats for that, so nobody will see my hair."
+      },
+      {
+        "speaker": "M",
+        "text": "Then are you just trying a new style?"
+      },
+      {
+        "speaker": "W",
+        "text": "I want to donate it. They make wigs for children who are sick."
+      }
+    ],
+    "options": [
+      "아픈 아이들에게 머리카락을 기부하려고",
+      "춤 공연에서 머리 모양을 꾸미려고",
+      "새로운 머리 모양을 해 보고 싶어서",
+      "추운 겨울에 목을 따뜻하게 하려고",
+      "미용실에 갈 시간이 도무지 나지 않아서"
+    ],
+    "answer": 0,
+    "translation": "남: 머리가 정말 많이 길었다. 안 자를 거야? / 여: 봄까지는 안 잘라. / 남: 춤 공연 때문이야? / 여: 아니, 공연 때는 모자를 써서 아무도 머리를 못 봐. / 남: 그럼 그냥 새 모양을 해 보는 거야? / 여: 기부하고 싶어. 아픈 아이들을 위한 가발을 만든대.",
+    "why": "아픈 아이들의 가발을 위해 기부하려는 것입니다.",
+    "optionNotes": [
+      "정답. 가발을 만들 수 있게 기부하려 합니다.",
+      "공연 때는 모자를 씁니다.",
+      "남자의 추측일 뿐입니다.",
+      "추위 이야기는 없습니다.",
+      "시간이 없다는 말은 없습니다."
+    ],
+    "trap": "'dance performance'를 이유로 고르지 마세요.",
+    "tip": "추측 두 가지를 지우고 마지막 말을 들으세요."
+  },
+  {
+    "id": "m1b-18-08",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 8,
+    "type": "l-notmentioned",
+    "stem": "대화를 듣고, 학교 신문 동아리에 관해 언급되지 않은 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "I saw a poster for the school newspaper club. Are you a member?"
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, I joined last year. We meet every Thursday after school."
+      },
+      {
+        "speaker": "M",
+        "text": "Where do you meet?"
+      },
+      {
+        "speaker": "W",
+        "text": "In the computer room on the third floor."
+      },
+      {
+        "speaker": "M",
+        "text": "What do you actually do there?"
+      },
+      {
+        "speaker": "W",
+        "text": "We interview people, write articles, and take photos."
+      },
+      {
+        "speaker": "M",
+        "text": "Sounds fun. How can I join?"
+      },
+      {
+        "speaker": "W",
+        "text": "Bring one short article to Ms. Noh by the end of the month."
+      }
+    ],
+    "options": [
+      "정기적으로 모이는 요일",
+      "모임이 열리는 장소",
+      "현재 활동하는 부원의 수",
+      "동아리에서 하는 활동",
+      "동아리에 가입하는 방법과 기한"
+    ],
+    "answer": 2,
+    "translation": "남: 학교 신문 동아리 포스터를 봤어. 너 부원이야? / 여: 응, 작년에 들었어. 매주 목요일 방과 후에 모여. / 남: 어디에서 모여? / 여: 3층 컴퓨터실에서. / 남: 거기서 실제로 뭘 해? / 여: 사람들을 인터뷰하고 기사를 쓰고 사진을 찍어. / 남: 재미있겠다. 어떻게 들어가? / 여: 이달 말까지 짧은 기사 하나를 노 선생님께 가져가.",
+    "why": "요일, 장소, 활동, 가입 방법은 나오지만 부원 수는 나오지 않습니다.",
+    "optionNotes": [
+      "매주 목요일입니다.",
+      "3층 컴퓨터실입니다.",
+      "정답(언급 안 됨). 부원 수는 언급되지 않았습니다.",
+      "인터뷰, 기사, 사진입니다.",
+      "이달 말까지 기사를 냅니다."
+    ],
+    "trap": "'I joined last year'를 부원 수로 듣지 마세요.",
+    "tip": "선택지를 먼저 읽고 나온 것을 지우세요."
+  },
+  {
+    "id": "m1b-18-09",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 9,
+    "type": "l-match",
+    "stem": "Winter Science Show에 관한 다음 내용을 듣고, 일치하지 않는 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "Hello, families. The Winter Science Show will take place on December twenty-third in the school auditorium. The show begins at two and lasts about forty minutes. You will see frozen soap bubbles, a cloud made in a bottle, and much more. Admission is free, but seats are limited, so each family should reserve them online. You are welcome to take photos, but please turn off the flash. After the show, children may try one simple experiment at the tables outside."
+      }
+    ],
+    "options": [
+      "12월 23일 학교 강당에서 열린다.",
+      "2시에 시작해 40분 정도 한다.",
+      "무료지만 온라인 예약이 필요하다.",
+      "끝난 뒤 아이들이 실험할 수 있다.",
+      "공연 중에는 사진을 전혀 찍을 수 없다."
+    ],
+    "answer": 4,
+    "translation": "가족 여러분, 안녕하세요. 겨울 과학 쇼가 12월 23일 학교 강당에서 열립니다. 쇼는 2시에 시작해 40분쯤 이어집니다. 얼어붙은 비눗방울, 병 속에 만든 구름 등을 보게 됩니다. 입장은 무료지만 좌석이 한정되어 있으니 가족마다 온라인으로 예약해야 합니다. 사진은 찍어도 되지만 플래시는 꺼 주세요. 쇼가 끝난 뒤 어린이는 바깥 탁자에서 간단한 실험 하나를 해 볼 수 있습니다.",
+    "why": "플래시를 끄면 촬영할 수 있으므로 ⑤은 일치하지 않습니다.",
+    "optionNotes": [
+      "첫 문장과 일치합니다.",
+      "'lasts about forty minutes'와 일치합니다.",
+      "'reserve them online'과 일치합니다.",
+      "'try one simple experiment'와 일치합니다.",
+      "정답(불일치). 플래시만 끄면 사진을 찍을 수 있습니다."
+    ],
+    "trap": "'turn off the flash'를 촬영 금지로 듣지 마세요.",
+    "tip": "날짜, 시간, 예약, 촬영, 체험 순으로 확인하세요."
+  },
+  {
+    "id": "m1b-18-10",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 10,
+    "type": "l-chart",
+    "stem": "다음 표를 보면서 대화를 듣고, 남자가 구입할 야구 글러브를 고르시오.",
+    "chart": {
+      "title": "Baseball Gloves",
+      "unit": "dollars",
+      "labels": [
+        "A: 10 inch, left hand, $18",
+        "B: 12 inch, right hand, $25",
+        "C: 11 inch, left hand, $29",
+        "D: 11 inch, left hand, $45",
+        "E: 12 inch, left hand, $33"
+      ],
+      "series": [
+        {
+          "name": "Price",
+          "values": [
+            18,
+            25,
+            29,
+            45,
+            33
+          ]
+        }
+      ]
+    },
+    "script": [
+      {
+        "speaker": "W",
+        "text": "Can I help you pick a baseball glove?"
+      },
+      {
+        "speaker": "M",
+        "text": "Yes. I throw with my right hand, so I wear it on my left."
+      },
+      {
+        "speaker": "W",
+        "text": "What size do you need?"
+      },
+      {
+        "speaker": "M",
+        "text": "My coach said eleven inches. A bigger one would be hard to control."
+      },
+      {
+        "speaker": "W",
+        "text": "How much can you spend?"
+      },
+      {
+        "speaker": "M",
+        "text": "Forty dollars at the most."
+      }
+    ],
+    "options": [
+      "A: 10 inch, left hand, $18",
+      "B: 12 inch, right hand, $25",
+      "C: 11 inch, left hand, $29",
+      "D: 11 inch, left hand, $45",
+      "E: 12 inch, left hand, $33"
+    ],
+    "answer": 2,
+    "translation": "여: 야구 글러브 고르는 것을 도와드릴까요? / 남: 네. 저는 오른손으로 던져서 왼손에 껴요. / 여: 어떤 크기가 필요하세요? / 남: 코치님이 11인치라고 하셨어요. 더 크면 다루기 어려울 거래요. / 여: 얼마까지 쓸 수 있어요? / 남: 많아야 40달러요.",
+    "why": "왼손에 끼는 11인치이고 40달러 이하인 것은 C입니다.",
+    "optionNotes": [
+      "10인치라 크기가 맞지 않습니다.",
+      "오른손에 끼는 것이라 맞지 않습니다.",
+      "정답. 11인치, 왼손용, 29달러라 모두 맞습니다.",
+      "45달러라 예산을 넘습니다.",
+      "12인치라 너무 큽니다."
+    ],
+    "trap": "D는 크기가 맞지만 예산을 넘습니다.",
+    "tip": "손 → 크기 → 가격 순서로 지우세요."
+  },
+  {
+    "id": "m1b-18-11",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 11,
+    "type": "l-response",
+    "stem": "대화를 듣고, 여자의 마지막 말에 대한 남자의 응답으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "How was your first dance class yesterday?"
+      },
+      {
+        "speaker": "W",
+        "text": "Harder than I expected. My legs still hurt."
+      }
+    ],
+    "options": [
+      "I usually listen to dance music on the way home.",
+      "That's normal at first. Are you going again next week?",
+      "The class was moved to the second floor last year.",
+      "No, I didn't expect the test to be so easy either.",
+      "You should wear a very warm coat because it's cold today."
+    ],
+    "answer": 1,
+    "translation": "남: 어제 첫 춤 수업은 어땠어? / 여: 생각보다 힘들었어. 다리가 아직도 아파.",
+    "why": "힘들었다는 말에 공감하며 이어 묻는 ②이 알맞습니다.",
+    "optionNotes": [
+      "수업이 힘들었다는 말에 맞지 않습니다.",
+      "정답. 처음엔 그렇다며 계속할지 묻습니다.",
+      "대화와 이어지지 않습니다.",
+      "시험 이야기는 없었습니다.",
+      "상황과 상관없습니다."
+    ],
+    "trap": "'dance', 'class'가 반복되는 보기에 끌리지 마세요.",
+    "tip": "상대의 느낌에 반응하는 말을 고르세요."
+  },
+  {
+    "id": "m1b-18-12",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 12,
+    "type": "l-response",
+    "stem": "대화를 듣고, 남자의 마지막 말에 대한 여자의 응답으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "Excuse me, could you hold the elevator door for me?"
+      },
+      {
+        "speaker": "M",
+        "text": "Of course. Your arms look very full."
+      }
+    ],
+    "options": [
+      "Thanks. Could you press the fifth floor, too?",
+      "Yes, my arm was broken when I was little.",
+      "The elevator in our school is brand new.",
+      "No, I've never been full after such a small meal.",
+      "I prefer taking the stairs for exercise these days."
+    ],
+    "answer": 0,
+    "translation": "여: 저기요, 승강기 문 좀 잡아 주시겠어요? / 남: 물론이죠. 짐을 한가득 안으셨네요.",
+    "why": "문을 잡아 준 사람에게 고마워하는 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 고마워하며 층 버튼을 부탁합니다.",
+      "'arms'를 이용한 오답입니다.",
+      "상황과 이어지지 않습니다.",
+      "'full'의 다른 뜻을 이용한 오답입니다.",
+      "문을 잡아 달라고 한 사람의 말로 어색합니다."
+    ],
+    "trap": "'full'을 배부르다는 뜻으로 알아듣지 마세요.",
+    "tip": "누가 부탁했고 누가 들어줬는지 확인하세요."
+  },
+  {
+    "id": "m1b-18-13",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 13,
+    "type": "l-response",
+    "stem": "대화를 듣고, 여자의 마지막 말에 대한 남자의 응답으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "I can't decide which of these two books to give my cousin."
+      },
+      {
+        "speaker": "W",
+        "text": "What does your cousin like to do?"
+      }
+    ],
+    "options": [
+      "I like to read in bed before I go to sleep.",
+      "Both books were on sale at the store downtown.",
+      "She loves cooking, so maybe the one with recipes.",
+      "My cousin lives about an hour away from us by train.",
+      "I've already decided what to wear to the party."
+    ],
+    "answer": 2,
+    "translation": "남: 사촌에게 이 두 책 중 어느 것을 줄지 못 정하겠어. / 여: 사촌은 뭘 하는 걸 좋아하는데?",
+    "why": "사촌이 무엇을 좋아하는지 답하는 ③이 알맞습니다.",
+    "optionNotes": [
+      "사촌의 취미를 묻고 있습니다.",
+      "질문에 답이 되지 않습니다.",
+      "정답. 취미를 말하며 책을 고릅니다.",
+      "사는 곳을 묻지 않았습니다.",
+      "다른 이야기입니다."
+    ],
+    "trap": "'cousin'이 들어간 보기에 끌리지 마세요.",
+    "tip": "What does ~ like to do?에는 취미를 답합니다."
+  },
+  {
+    "id": "m1b-18-14",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 14,
+    "type": "l-response",
+    "stem": "대화를 듣고, 남자의 마지막 말에 대한 여자의 응답으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "That's the fifth time you've yawned since we sat down."
+      },
+      {
+        "speaker": "M",
+        "text": "Sorry. It's not because you're boring."
+      }
+    ],
+    "options": [
+      "I sat down because my feet were very tired.",
+      "I hope not. Did you stay up late last night?",
+      "The fifth floor has a nice view of the river.",
+      "You can borrow this boring book if you like.",
+      "No, I haven't finished my homework for Monday."
+    ],
+    "answer": 1,
+    "translation": "여: 앉은 뒤로 하품을 벌써 다섯 번이나 했어. / 남: 미안. 네 얘기가 지루해서가 아니야.",
+    "why": "지루해서가 아니라는 말에 다른 까닭을 묻는 ②이 알맞습니다.",
+    "optionNotes": [
+      "'sat down'을 이용한 오답입니다.",
+      "정답. 잠을 늦게 잤는지 묻습니다.",
+      "'fifth'를 이용한 오답입니다.",
+      "'boring'을 이용한 오답입니다.",
+      "대화와 이어지지 않습니다."
+    ],
+    "trap": "앞 말의 낱말이 반복되는 보기에 끌리지 마세요.",
+    "tip": "하품의 원인을 묻는 흐름을 생각하세요."
+  },
+  {
+    "id": "m1b-18-15",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 15,
+    "type": "l-situation",
+    "stem": "다음 상황 설명을 듣고, Hyejin이 Dongha에게 할 말로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Hyejin and Dongha are making a class video together. Dongha is in charge of filming, and he has worked very hard for three days. When Hyejin watches the clips, she notices that the pictures are good. However, the wind is so loud that nobody's voice can be heard. Outside filming was Dongha's idea. Hyejin wants to point out the problem and suggest recording those parts again indoors. In this situation, what would Hyejin most likely say to Dongha?"
+      }
+    ],
+    "options": [
+      "Your pictures are too dark, so you should buy a better camera.",
+      "Why don't we film everything outside again on a windier day?",
+      "I'll do all the filming myself because you made too many mistakes.",
+      "The shots look great, but let's redo the talking parts inside.",
+      "The video is perfect, so let's show it to the class right away."
+    ],
+    "answer": 3,
+    "translation": "혜진과 동하는 함께 학급 영상을 만들고 있다. 동하는 촬영을 맡아 사흘 동안 아주 열심히 했다. 혜진이 영상을 보니 화면은 좋다. 하지만 바람 소리가 너무 커서 누구의 목소리도 들리지 않는다. 야외 촬영은 동하의 생각이었다. 혜진은 문제를 짚고 그 부분을 실내에서 다시 녹화하자고 제안하고 싶다. 이 상황에서 혜진이 동하에게 할 말로 가장 적절한 것은?",
+    "why": "바람 소리 문제를 말하고 실내 녹화를 제안하는 ④이 알맞습니다.",
+    "optionNotes": [
+      "화면은 좋다고 했습니다.",
+      "문제를 더 심하게 만듭니다.",
+      "상대를 배려하지 않는 말입니다.",
+      "정답. 장점을 말하고 실내에서 다시 하자고 합니다.",
+      "문제를 짚지 않습니다."
+    ],
+    "trap": "칭찬만 하고 문제를 넘기는 보기를 고르지 마세요.",
+    "tip": "말하려는 두 가지(문제와 제안)가 모두 있는지 보세요."
+  },
+  {
+    "id": "m1b-18-16",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 16,
+    "type": "l-set",
+    "group": "m1b-18-l16",
+    "stem": "[16~17] 다음을 듣고, 남자가 하는 말의 주제로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Hello, sports fans. In most races, athletes can see where they are going. But some sports ask them to move the other way. In rowing, the team sits with their backs to the finish line. In backstroke swimming, you look at the ceiling and count your strokes to the wall. In tug of war, the team that steps backward wins. Even the high jump belongs here, since most jumpers now cross the bar with their backs. Moving backward takes trust and a lot of practice."
+      }
+    ],
+    "options": [
+      "물에서 하는 스포츠의 종류",
+      "뒤쪽으로 움직이는 스포츠",
+      "팀워크가 필요한 운동 경기",
+      "올림픽에서 사라진 옛 경기",
+      "운동 전 준비 운동의 중요성"
+    ],
+    "answer": 1,
+    "translation": "스포츠를 좋아하는 여러분, 안녕하세요. 대부분의 경주에서 선수는 가는 곳을 볼 수 있습니다. 하지만 어떤 스포츠는 반대로 움직이기를 요구합니다. 조정에서는 팀이 결승선을 등지고 앉습니다. 배영에서는 천장을 보며 벽까지 팔 젓는 횟수를 셉니다. 줄다리기에서는 뒤로 걸음을 옮기는 팀이 이깁니다. 대부분의 선수가 이제 등으로 가로대를 넘으니 높이뛰기도 여기에 듭니다. 뒤로 움직이는 데에는 믿음과 많은 연습이 필요합니다.",
+    "why": "뒤를 향해 움직이는 종목들을 말하므로 ②이 알맞습니다.",
+    "optionNotes": [
+      "줄다리기와 높이뛰기는 물에서 하지 않습니다.",
+      "정답. 조정, 배영, 줄다리기, 높이뛰기를 소개합니다.",
+      "혼자 하는 종목도 있습니다.",
+      "사라진 경기를 말하지 않습니다.",
+      "준비 운동은 다루지 않습니다."
+    ],
+    "trap": "처음 두 종목이 물과 관련 있다고 물 스포츠로 고르지 마세요.",
+    "tip": "'move the other way'가 주제입니다."
+  },
+  {
+    "id": "m1b-18-17",
+    "level": "m1",
+    "set": "mock-18",
+    "no": 17,
+    "type": "l-set",
+    "group": "m1b-18-l16",
+    "stem": "[16~17] 언급되지 않은 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Hello, sports fans. In most races, athletes can see where they are going. But some sports ask them to move the other way. In rowing, the team sits with their backs to the finish line. In backstroke swimming, you look at the ceiling and count your strokes to the wall. In tug of war, the team that steps backward wins. Even the high jump belongs here, since most jumpers now cross the bar with their backs. Moving backward takes trust and a lot of practice."
+      }
+    ],
+    "options": [
+      "조정",
+      "배영",
+      "줄다리기",
+      "스케이트",
+      "높이뛰기"
+    ],
+    "answer": 3,
+    "translation": "스포츠를 좋아하는 여러분, 안녕하세요. 대부분의 경주에서 선수는 가는 곳을 볼 수 있습니다. 하지만 어떤 스포츠는 반대로 움직이기를 요구합니다. 조정에서는 팀이 결승선을 등지고 앉습니다. 배영에서는 천장을 보며 벽까지 팔 젓는 횟수를 셉니다. 줄다리기에서는 뒤로 걸음을 옮기는 팀이 이깁니다. 대부분의 선수가 이제 등으로 가로대를 넘으니 높이뛰기도 여기에 듭니다. 뒤로 움직이는 데에는 믿음과 많은 연습이 필요합니다.",
+    "why": "조정, 배영, 줄다리기, 높이뛰기는 나오지만 스케이트는 나오지 않습니다.",
+    "optionNotes": [
+      "결승선을 등지고 앉는 종목으로 나옵니다.",
+      "천장을 보며 헤엄치는 종목으로 나옵니다.",
+      "뒤로 가는 팀이 이기는 종목으로 나옵니다.",
+      "정답(언급 안 됨). 스케이트는 언급되지 않았습니다.",
+      "등으로 가로대를 넘는 종목으로 나옵니다."
+    ],
+    "trap": "뒤로 가는 동작이 있을 법한 운동이라도 말하지 않았으면 답입니다.",
+    "tip": "종목 이름이 나올 때마다 표시하세요."
+  }
+]
