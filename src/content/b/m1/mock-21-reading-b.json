@@ -1,0 +1,350 @@
+[
+  {
+    "id": "m1b-21-29",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 29,
+    "type": "grammar",
+    "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "In parts of Australia, a male bird about the size of a pigeon spends days building something that looks like a tiny avenue. He is a bowerbird, and the structure, {1|made} of two walls of upright sticks, is not a nest. No eggs will ever be laid in it. Its only purpose is to impress a female. In front of the walls, he arranges the treasures {2|that} he has collected. The satin bowerbird is famous for loving blue: feathers, berries, and even bottle caps taken from picnic sites. He moves each piece with care, stepping back as if {3|to judge} the effect. When a female arrives, she inspects the work closely while the male {4|dancing} nearby. If she is not satisfied, she simply leaves to visit a neighbor, and the builder {5|returns} to improving his display.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 3,
+    "translation": "호주의 어느 지역에서는 비둘기만 한 수컷 새가 작은 가로수 길처럼 생긴 것을 며칠 동안 짓는다. 그는 정원사새이고, 곧추선 막대 두 벽으로 만든 그 구조물은 둥지가 아니다. 거기에는 알을 낳는 일이 없다. 목적은 오직 암컷에게 깊은 인상을 주는 것이다. 벽 앞에는 모아 온 보물을 늘어놓는다. 새틴정원사새는 파란색을 좋아하기로 유명해서 깃털, 열매, 심지어 소풍 터에서 가져온 병뚜껑까지 모은다. 효과를 가늠하려는 듯 뒤로 물러서며 하나하나 정성껏 옮긴다. 암컷이 오면 수컷이 곁에서 춤추는 동안 암컷은 작품을 꼼꼼히 살핀다. 마음에 들지 않으면 암컷은 그냥 이웃을 찾아 떠나고, 짓던 수컷은 다시 진열을 다듬는다.",
+    "why": "while 뒤에 주어 'the male'이 있으므로 ④의 dancing은 dances가 되어야 합니다.",
+    "optionNotes": [
+      "구조물은 만들어진 것이므로 과거분사 made가 알맞습니다.",
+      "선행사 the treasures를 꾸미는 목적격 관계대명사 that이 알맞습니다.",
+      "'as if to ~'는 '마치 ~하려는 듯'이므로 to judge가 알맞습니다.",
+      "정답. while이 이끄는 절에 동사가 필요하므로 dancing이 아니라 dances여야 합니다.",
+      "주어 the builder가 단수이므로 returns가 알맞습니다."
+    ],
+    "trap": "'nearby' 때문에 분사 수식으로 보지 마세요.",
+    "tip": "접속사 뒤에 주어가 있으면 동사가 있는지 확인하세요."
+  },
+  {
+    "id": "m1b-21-30",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 30,
+    "type": "vocab",
+    "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "During the Second World War, British pilots became unusually good at finding enemy planes in the dark. Newspapers reported that these airmen ate plenty of carrots. The real {1|cause} of their success was a new system called radar, which officials wished to keep secret. By praising carrots, they could explain the victories and {2|expose} the invention at the same time. The story was easy to believe because there is some truth underneath it. Carrots contain a substance that the body turns into vitamin A, and the eyes need that vitamin to work in dim light. A person who badly {3|lacks} it may have trouble seeing at night, and the right food can help. But someone who already gets enough will see {4|no} better by eating more. Still, the tale proved so {5|successful} that many parents repeat it at the dinner table today.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 1,
+    "translation": "제2차 세계 대전 중 영국 조종사들은 어둠 속에서 적기를 찾는 데 유난히 능해졌다. 신문들은 이 비행사들이 당근을 많이 먹는다고 보도했다. 성공의 진짜 원인은 레이더라는 새 장치였는데, 당국은 그것을 비밀로 하고 싶어 했다. 당근을 칭찬함으로써 그들은 승리를 설명하는 동시에 발명품을 드러낼(→ 숨길) 수 있었다. 그 이야기는 밑바탕에 어느 정도 진실이 있어 믿기 쉬웠다. 당근에는 몸이 비타민 A로 바꾸는 물질이 들어 있고, 눈은 어두운 빛에서 일하려면 그 비타민이 필요하다. 그것이 몹시 모자란 사람은 밤에 잘 못 볼 수 있고 알맞은 음식이 도움이 된다. 그러나 이미 충분한 사람은 더 먹어도 더 잘 보이지 않는다. 그래도 이 이야기는 아주 성공적이어서 오늘날에도 많은 부모가 식탁에서 되풀이한다.",
+    "why": "레이더를 비밀로 하려고 당근 이야기를 내세웠으므로 ②의 expose는 hide가 되어야 합니다.",
+    "optionNotes": [
+      "성공의 진짜 원인이 레이더였으므로 cause가 알맞습니다.",
+      "정답. 비밀로 하려 했으므로 발명품을 드러낸다는 expose는 반대입니다.",
+      "비타민이 모자라면 밤눈이 어두우므로 lacks가 알맞습니다.",
+      "이미 충분하면 더 좋아지지 않으므로 no가 알맞습니다.",
+      "지금도 되풀이되므로 successful이 알맞습니다."
+    ],
+    "trap": "'explain the victories'만 보고 사실대로 설명했다고 생각하지 마세요.",
+    "tip": "앞의 'wished to keep secret'과 맞춰 보세요."
+  },
+  {
+    "id": "m1b-21-31",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 31,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "The wombat, a sturdy digging animal from Australia, produces droppings shaped like little cubes. For a long time this puzzled people, since nothing about the animal's body looks square. Studies of its insides suggest that the walls of the intestine stretch unevenly, squeezing the material into flat sides as it dries. The shape may also be useful. Wombats have poor eyesight and a good nose, and they leave their droppings on top of rocks and logs. In this way they send messages to other wombats about who lives there. A round pellet placed on a sloping stone would soon tumble off. A cube, by contrast, is much more likely to ______.",
+    "options": [
+      "stay right where it was left",
+      "smell much weaker after a few days",
+      "break into pieces as soon as it is touched",
+      "attract birds that will carry it away",
+      "sink quickly into the soft ground"
+    ],
+    "answer": 0,
+    "translation": "호주의 땅 파는 튼튼한 동물인 웜뱃은 작은 정육면체 모양의 똥을 눈다. 동물의 몸 어디도 네모나 보이지 않아 오랫동안 사람들은 이를 이상하게 여겼다. 몸속에 대한 연구는 창자 벽이 고르지 않게 늘어나 내용물이 마르면서 평평한 면이 눌려 만들어짐을 시사한다. 그 모양은 쓸모도 있을지 모른다. 웜뱃은 눈이 나쁘고 코가 좋으며, 바위와 통나무 위에 똥을 남긴다. 이렇게 거기에 누가 사는지 다른 웜뱃에게 소식을 전한다. 비탈진 돌 위의 둥근 알갱이는 곧 굴러떨어질 것이다. 반면 정육면체는 놓인 자리에 그대로 있을 가능성이 훨씬 크다.",
+    "why": "둥근 것과 달리 정육면체는 굴러가지 않으므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 모난 모양은 굴러떨어지지 않습니다.",
+      "냄새의 세기는 다루지 않습니다.",
+      "부서진다는 말은 없습니다.",
+      "새는 나오지 않습니다.",
+      "땅에 가라앉는 이야기가 아닙니다."
+    ],
+    "trap": "'good nose'만 보고 냄새에 관한 답을 고르지 마세요.",
+    "tip": "'by contrast' 앞의 둥근 알갱이와 반대되는 말을 찾으세요."
+  },
+  {
+    "id": "m1b-21-32",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 32,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "A weaver bird's nest is a marvel: a hollow ball of knotted grass hanging from the tip of a branch. Because every bird of its kind builds a similar one, it is tempting to think that the skill comes fully formed at birth. Watching young males suggests otherwise. Their first attempts are often loose and ragged. They drop strips of grass, tie knots that slip, and sometimes see the whole thing fall apart. Females pass by such nests without interest. Over the following months, the same birds choose better material, drop less of it, and weave more tightly. The urge to build seems to be inborn. The fine workmanship, on the other hand, is ______.",
+    "options": [
+      "copied exactly from the nests that older females have built",
+      "decided entirely by the kind of tree the bird happens to use",
+      "lost by most males once they have grown a little older",
+      "shared only among the birds that came from the same nest",
+      "something that each bird has to develop through repeated practice"
+    ],
+    "answer": 4,
+    "translation": "베짜는새의 둥지는 놀라운 작품이다. 가지 끝에 매달린, 풀을 매듭지어 만든 속 빈 공이다. 같은 종의 새는 모두 비슷한 것을 짓기 때문에 그 솜씨가 태어날 때부터 완성되어 있다고 생각하기 쉽다. 어린 수컷을 지켜보면 그렇지 않음을 알 수 있다. 첫 시도는 흔히 헐겁고 너덜너덜하다. 풀잎을 떨어뜨리고, 풀리는 매듭을 짓고, 때로는 전체가 무너지는 것을 본다. 암컷은 그런 둥지를 관심 없이 지나친다. 이후 몇 달 동안 같은 새들은 더 좋은 재료를 고르고, 덜 떨어뜨리고, 더 촘촘히 짠다. 짓고 싶은 충동은 타고나는 듯하다. 반면 훌륭한 솜씨는 새마다 거듭된 연습으로 길러야 하는 것이다.",
+    "why": "첫 둥지는 엉성하지만 몇 달 뒤 나아지므로 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "암컷은 둥지를 짓지 않습니다.",
+      "나무의 종류는 다루지 않습니다.",
+      "나이 들수록 나아집니다.",
+      "같은 둥지 출신 이야기는 없습니다.",
+      "정답. 어린 새는 서툴다가 연습으로 나아집니다."
+    ],
+    "trap": "'inborn'만 보고 솜씨도 타고난다고 고르지 마세요.",
+    "tip": "'on the other hand'로 충동과 솜씨를 대조합니다."
+  },
+  {
+    "id": "m1b-21-33",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 33,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "The lyrebird of Australian forests is one of the most gifted mimics in the world. A male can copy the calls of many other birds so well that those birds are sometimes fooled. Individuals living near people have been heard imitating camera clicks and other machine noises, although this is rarer than films suggest. Why take the trouble? He sings mostly in the breeding season, often from a low mound of earth that he has scraped together. A female listening nearby cannot measure his strength or his age directly. But a long and varied song takes years to learn and much energy to perform. For her, the rich mixture of sounds may therefore serve as ______.",
+    "options": [
+      "a warning that a loud machine is coming nearer",
+      "a way of finding food hidden under the leaves",
+      "a lesson that teaches her chicks to speak",
+      "a sign of how fine a partner he would be",
+      "a map showing where the other birds live"
+    ],
+    "answer": 3,
+    "translation": "호주 숲의 금조는 세계에서 가장 재능 있는 흉내쟁이 가운데 하나이다. 수컷은 다른 많은 새의 소리를 어찌나 잘 흉내 내는지 그 새들이 속기도 한다. 사람 가까이 사는 개체가 사진기 찰칵 소리나 다른 기계 소리를 흉내 내는 것이 들린 적도 있는데, 영상이 보여 주는 것보다는 드물다. 왜 그런 수고를 할까? 그는 주로 번식기에, 흔히 스스로 긁어모은 낮은 흙더미 위에서 노래한다. 가까이에서 듣는 암컷은 그의 힘이나 나이를 직접 잴 수 없다. 그러나 길고 다채로운 노래는 배우는 데 여러 해가 걸리고 부르는 데 많은 힘이 든다. 그러므로 암컷에게 풍부한 소리의 혼합은 그가 얼마나 좋은 짝일지 알려 주는 표시가 될 수 있다.",
+    "why": "직접 잴 수 없는 능력을 노래가 대신 보여 주므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "기계 소리는 흉내일 뿐 경고가 아닙니다.",
+      "먹이 찾기와 상관없습니다.",
+      "새끼를 가르치는 이야기가 아닙니다.",
+      "정답. 긴 노래는 힘과 경험을 드러냅니다.",
+      "다른 새의 위치와 상관없습니다."
+    ],
+    "trap": "'machine noises'만 보고 경고음으로 고르지 마세요.",
+    "tip": "'cannot measure ... directly. But ~'의 흐름을 보세요."
+  },
+  {
+    "id": "m1b-21-34",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 34,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "In June 1816, snow fell in parts of New England. Frosts killed crops in July, and in much of western Europe cold rain went on for weeks. Bread grew expensive, and many families went hungry. People had no idea what was wrong with the weather. Some blamed spots on the Sun. The main cause, scientists now believe, lay on the other side of the world. The year before, a volcano called Tambora, in what is now Indonesia, had exploded with tremendous force. It threw so much material high into the sky that a thin haze spread around the globe and reflected part of the sunlight. The farmers of New England had never even heard of the mountain. Their story shows that ______.",
+    "options": [
+      "volcanoes usually erupt in the coldest months of the year",
+      "farmers of that time studied the Sun with very great care",
+      "the price of bread rises and falls without any reason",
+      "an event in one place can be felt very far away",
+      "snow in summer was common two centuries ago"
+    ],
+    "answer": 3,
+    "translation": "1816년 6월 뉴잉글랜드 일부에 눈이 내렸다. 7월의 서리가 작물을 죽였고 서유럽 대부분에는 찬비가 몇 주씩 이어졌다. 빵값이 올랐고 많은 가족이 굶주렸다. 사람들은 날씨가 왜 이상한지 알 수 없었다. 어떤 이들은 태양의 흑점을 탓했다. 과학자들이 지금 믿는 주된 원인은 지구 반대편에 있었다. 그 전해에 지금의 인도네시아에 있는 Tambora라는 화산이 엄청난 힘으로 폭발했다. 하늘 높이 너무 많은 물질을 뿜어 올려 옅은 연무가 지구를 감싸고 햇빛의 일부를 반사했다. 뉴잉글랜드의 농부들은 그 산의 이름조차 들어 본 적이 없었다. 그들의 이야기는 한곳의 사건이 아주 먼 곳에서도 느껴질 수 있음을 보여 준다.",
+    "why": "지구 반대편의 화산 때문에 이상 기후가 생겼으므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "분출 시기의 규칙은 없습니다.",
+      "흑점 탓은 잘못된 짐작입니다.",
+      "이유가 있었습니다.",
+      "정답. 먼 화산이 다른 대륙의 날씨를 바꾸었습니다.",
+      "이례적인 일이었습니다."
+    ],
+    "trap": "'spots on the Sun'은 당시 사람들의 추측입니다.",
+    "tip": "'The main cause ... lay on the other side of the world'를 보세요."
+  },
+  {
+    "id": "m1b-21-35",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 35,
+    "type": "irrelevant",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "In the dry western parts of India, people long ago built wells that could be entered on foot. ① These stepwells are deep pits lined with stone stairs that lead down, flight after flight, toward the water. ② India today has one of the longest railway networks of any country in the world. ③ The water level rose after the summer rains and sank during the long dry season. ④ Thanks to the stairs, people could collect it whatever its height, simply by walking down. ⑤ The shaded lower levels were also much cooler than the street, so people gathered there to rest and talk. A fine stepwell was thus a water store, a meeting place, and a work of art at once.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 1,
+    "translation": "인도의 건조한 서부에서 사람들은 오래전에 걸어서 들어갈 수 있는 우물을 지었다. ① 이 계단식 우물은 돌계단이 층층이 물을 향해 내려가는 깊은 구덩이이다. ② 오늘날 인도는 세계에서 가장 긴 철도망을 가진 나라 가운데 하나이다. ③ 물 높이는 여름비 뒤에 올라갔다가 긴 건기에 내려갔다. ④ 계단 덕분에 물 높이가 어떻든 걸어 내려가기만 하면 길어 올 수 있었다. ⑤ 그늘진 아래층은 거리보다 훨씬 시원해서 사람들이 모여 쉬며 이야기했다. 이처럼 훌륭한 계단식 우물은 물 저장소이자 만남의 장소이자 예술품이었다.",
+    "why": "계단식 우물을 설명하는 흐름에서 벗어난 ②이 무관한 문장입니다.",
+    "optionNotes": [
+      "계단식 우물의 모양을 설명합니다.",
+      "정답. 철도망 이야기는 계단식 우물과 관계가 없습니다.",
+      "물 높이가 변한다는 설명입니다.",
+      "계단의 쓸모를 말합니다.",
+      "우물의 또 다른 쓸모입니다."
+    ],
+    "trap": "같은 인도 이야기라고 해서 이어지는 것은 아닙니다.",
+    "tip": "글의 중심 소재가 우물인지 확인하세요."
+  },
+  {
+    "id": "m1b-21-36",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 36,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "A simple notebook can be made by hand from nothing more than paper, a needle, and a length of strong thread.\n(A) With the holes ready, pass the thread in and out through them, from the center to each end and back. Tie the two ends together, trim them, and your notebook is finished.\n(B) First, fold several sheets of paper in half one at a time. Slide them inside one another to form a neat little booklet, with a cover of thicker paper outside.\n(C) Then open the booklet to the middle and poke five small holes along the fold. Space them evenly so that the stitches will hold every page firmly.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 2,
+    "translation": "종이와 바늘, 튼튼한 실 한 가닥만으로 손수 간단한 공책을 만들 수 있다. (B) 먼저 종이 여러 장을 한 장씩 반으로 접는다. 서로 안에 끼워 겉에 두꺼운 종이 표지를 두른 깔끔한 작은 책자를 만든다. (C) 그런 다음 책자의 가운데를 펴고 접은 선을 따라 작은 구멍 다섯 개를 뚫는다. 바느질이 모든 쪽을 단단히 잡도록 고르게 간격을 둔다. (A) 구멍이 준비되면 가운데에서 양 끝으로 갔다가 돌아오며 실을 구멍으로 드나들게 꿴다. 두 끝을 함께 묶고 자르면 공책이 완성된다.",
+    "why": "종이를 접어 겹치고(B) 구멍을 뚫은 뒤(C) 실로 꿰는(A) 순서이므로 ③이 알맞습니다. 따라서 (B) → (C) → (A) 순서입니다.",
+    "optionNotes": [
+      "(A)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "뒤 두 단락의 앞뒤가 바뀌면 흐름이 끊깁니다.",
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "(A)의 'With the holes ready'는 구멍을 뚫은 (C) 뒤에 옵니다.",
+    "tip": "'First', 'the booklet', 'the holes ready'를 따라가세요."
+  },
+  {
+    "id": "m1b-21-37",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 37,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "Herders on the grasslands of Central Asia have long lived in round tents that can be put up in a few hours.\n(A) Over this finished skeleton go thick layers of felt made from sheep wool. Ropes are then tied tightly around the outside so that strong winds cannot lift them.\n(B) The family first chooses a level spot. They stretch the folding wooden walls into a circle and fit a door frame into the side that faces south.\n(C) Next, a wooden ring for the roof is raised in the middle on two posts. Long poles are fitted from the ring down to the top of the walls like the spokes of a wheel.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 2,
+    "translation": "중앙아시아 초원의 목동들은 몇 시간이면 세울 수 있는 둥근 천막에서 오래도록 살아왔다. (B) 가족은 먼저 평평한 자리를 고른다. 접이식 나무 벽을 펴서 원을 만들고 남쪽을 향한 면에 문틀을 끼운다. (C) 다음으로 지붕용 나무 고리를 가운데에서 기둥 두 개로 들어 올린다. 긴 막대를 고리에서 벽 위까지 바큇살처럼 끼운다. (A) 완성된 이 뼈대 위에 양털로 만든 두꺼운 펠트를 여러 겹 덮는다. 그런 다음 센 바람에 들리지 않게 바깥을 밧줄로 단단히 묶는다.",
+    "why": "벽을 둘러 세우고(B) 지붕 고리와 막대를 올린 뒤(C) 펠트를 덮는(A) 순서이므로 ③이 알맞습니다. 따라서 (B) → (C) → (A) 순서입니다.",
+    "optionNotes": [
+      "(A)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "뒤 두 단락의 앞뒤가 바뀌면 흐름이 끊깁니다.",
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "(A)의 'this finished skeleton'은 (C)까지 마친 뼈대입니다.",
+    "tip": "'first', 'Next', 'this finished skeleton'을 따라가세요."
+  },
+  {
+    "id": "m1b-21-38",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 38,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nInstead of water, their tools struck pieces of hard baked clay.\n\n[글]\nIn 1974, some farmers in central China were digging a well to water their fields during a dry spell. ( ① ) Among the broken bits was what looked like a human head, along with some old bronze arrow points. ( ② ) News of the strange find soon reached experts, who began to dig carefully all around the spot. ( ③ ) What they uncovered astonished the world: thousands of life-sized soldiers standing in long rows. ( ④ ) No two faces appeared exactly alike, and traces of bright paint remained on some of the figures. ( ⑤ ) They had been made more than two thousand years earlier to guard the tomb of the first emperor of China.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 0,
+    "translation": "[주어진 문장] 물 대신 그들의 연장은 단단하게 구운 흙 조각에 부딪혔다. [글] 1974년 중국 중부의 농부들이 가뭄에 밭에 물을 대려고 우물을 파고 있었다. 부서진 조각들 가운데에는 사람 머리처럼 보이는 것과 오래된 청동 화살촉이 있었다. 이상한 발견 소식은 곧 전문가에게 전해졌고, 그들은 그 자리 둘레를 조심스럽게 파기 시작했다. 그들이 드러낸 것은 세계를 놀라게 했다. 사람 크기의 병사 수천이 긴 줄로 서 있었던 것이다. 똑같아 보이는 얼굴은 하나도 없었고 몇몇에는 밝은 칠의 흔적이 남아 있었다. 그것들은 2천여 년 전에 중국 첫 황제의 무덤을 지키려고 만든 것이었다.",
+    "why": "'Instead of water'는 우물을 파는 장면 뒤에 오고 'the broken bits'가 받으므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 우물을 파던 중 물 대신 흙 조각에 부딪히고, 'the broken bits'로 이어집니다.",
+      "뒤에 올 'the broken bits'가 이미 나와 늦습니다.",
+      "전문가가 파기 시작한 뒤라 어울리지 않습니다.",
+      "병사를 발견한 뒤에는 처음 부딪힌 순간이 올 수 없습니다.",
+      "병사를 설명하는 중이라 어울리지 않습니다."
+    ],
+    "trap": "발견 소식이 퍼진 뒤에는 처음 부딪힌 순간이 올 수 없습니다.",
+    "tip": "'the broken bits'가 가리키는 것이 처음 나오는 곳을 찾으세요."
+  },
+  {
+    "id": "m1b-21-39",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 39,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nHe had no way to see into it then, so he came back days later with three friends and a lamp.\n\n[글]\nIn September 1940, a young man in southern France was walking in the woods with his dog. ( ① ) The dog became very interested in a hole that a fallen tree had left behind. ( ② ) Its owner guessed that the hole might lead to a secret passage that local people talked about. ( ③ ) One by one, the four slid down the narrow opening into the darkness below. ( ④ ) When they raised the light, horses, bulls, and deer seemed to race across the walls above them. ( ⑤ ) They had found paintings made about seventeen thousand years earlier, among the finest ever discovered.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 2,
+    "translation": "[주어진 문장] 그때는 안을 들여다볼 방법이 없어서, 그는 며칠 뒤 친구 세 명과 등을 가지고 돌아왔다. [글] 1940년 9월 프랑스 남부의 한 젊은이가 개와 함께 숲을 걷고 있었다. 개는 쓰러진 나무가 남긴 구멍에 큰 관심을 보였다. 개 주인은 그 구멍이 마을 사람들이 말하던 비밀 통로로 이어질지 모른다고 짐작했다. 네 사람은 하나씩 좁은 입구를 미끄러져 아래의 어둠 속으로 내려갔다. 불을 치켜들자 말과 황소, 사슴이 머리 위 벽을 달리는 듯했다. 그들은 약 1만 7천 년 전에 그려진, 지금까지 발견된 것 가운데 가장 훌륭한 축에 드는 그림을 발견한 것이었다.",
+    "why": "'the four'는 그와 친구 세 명이므로 그 앞인 ③이 알맞습니다.",
+    "optionNotes": [
+      "구멍이 나오기 전이라 it이 가리킬 것이 없습니다.",
+      "개가 관심을 보인 직후라 짐작이 아직 나오지 않았습니다.",
+      "정답. 통로를 짐작한 뒤 며칠 뒤 돌아오고, 'the four'가 그 네 사람을 받습니다.",
+      "'the four'가 이미 나와 늦습니다.",
+      "벽의 그림을 본 뒤에는 돌아오는 이야기가 올 수 없습니다."
+    ],
+    "trap": "'days later'를 이야기의 맨 끝으로 보내지 마세요.",
+    "tip": "'the four'가 몇 명인지 앞에서 알 수 있어야 합니다."
+  },
+  {
+    "id": "m1b-21-40",
+    "level": "m1",
+    "set": "mock-21",
+    "rev": 2,
+    "no": 40,
+    "type": "summary",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Math workbooks usually arrange practice in blocks. After a lesson on one kind of problem, students solve ten of that kind, then move on. The page fills up with correct answers, and everyone feels confident. A research team wondered what would happen if the problems were shuffled instead. In several classrooms, some students practiced in blocks, while others worked through sets in which different types were mixed together. The total number of problems was the same. The mixed sets felt harder, and mistakes were more frequent during practice. Weeks later, however, on a test that nobody had specially prepared for, the mixed group scored far higher. In a block, you know the method before you read the question. When types are mixed, you must first decide which method fits, which is exactly what a real test demands.\n\n▶ Mixing problem types may make practice __(A)__ but helps students learn to __(B)__ the right method.",
+    "options": [
+      "harder …… choose",
+      "easier …… choose",
+      "harder …… forget",
+      "shorter …… guess",
+      "pleasant …… copy"
+    ],
+    "answer": 0,
+    "translation": "수학 문제집은 대개 연습을 덩어리로 배열한다. 한 종류의 문제를 배운 뒤 그 종류를 열 개 풀고 넘어간다. 쪽은 정답으로 채워지고 모두 자신감을 느낀다. 한 연구팀은 대신 문제를 섞으면 어떻게 될지 궁금했다. 몇몇 교실에서 어떤 학생은 덩어리로 연습하고, 다른 학생은 여러 유형이 섞인 묶음을 풀었다. 문제의 총수는 같았다. 섞은 묶음은 더 어렵게 느껴졌고 연습 중 실수도 더 잦았다. 그러나 몇 주 뒤 누구도 따로 준비하지 않은 시험에서 섞은 집단이 훨씬 높은 점수를 받았다. 덩어리에서는 문제를 읽기 전에 방법을 안다. 유형이 섞이면 먼저 어떤 방법이 맞는지 정해야 하는데, 이것이 바로 실제 시험이 요구하는 것이다.\n\n▶ 문제 유형을 섞으면 연습은 더 힘들어질 수 있지만 학생이 알맞은 방법을 고르는 법을 배우게 돕는다.",
+    "why": "연습 중에는 어려웠지만 방법을 골라야 해서 시험을 더 잘 보았으므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 섞으면 어렵지만 방법을 정하는 힘이 생깁니다.",
+      "섞은 연습은 더 어렵게 느껴졌습니다.",
+      "방법을 잊게 하는 것이 아닙니다.",
+      "문제 수는 같았습니다.",
+      "더 즐겁다는 말은 없습니다."
+    ],
+    "trap": "연습 때의 정답 수로 효과를 판단하지 마세요.",
+    "tip": "'you must first decide which method fits'를 보세요."
+  }
+]
