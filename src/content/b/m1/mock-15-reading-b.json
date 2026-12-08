@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Before music could be streamed, many people listened to it on round black records. A record looks smooth from a distance, but its surface holds one very long groove {1|that} spirals from the edge toward the center. The walls of this groove are not straight. They wiggle from side to side in tiny patterns that {2|matches} the shape of the original sound. When the record spins, a needle rides inside the groove and is shaken by these wiggles. The shaking is changed into an electric signal, which is then made {3|strong} enough to move a speaker. A loud drum makes the needle swing widely, while a soft voice barely moves it. It is amazing {4|how much} information such a simple line can carry. This is also why a scratch on the surface can cause a clicking noise every time the damaged spot {5|passes} the needle.",
+    "passage": "Before music could be streamed, many people listened to it on round black records. A record looks smooth from a distance, but its surface holds one very {1|long} groove that spirals from the edge toward the center. The walls of this groove are not straight. They wiggle from side to side in tiny patterns that {2|ignore} the shape of the original sound. When the record spins, a needle rides inside the groove and is shaken by these wiggles. The shaking is changed into an electric signal, which is then made {3|strong} enough to move a speaker. A loud drum makes the needle swing widely, while a soft voice barely moves it. It is {4|amazing} how much information such a simple line can carry. This is also why a scratch on the surface can cause a clicking noise every time the {5|damaged} spot passes the needle.",
     "options": [
       "①",
       "②",
@@ -46,16 +46,16 @@
     ],
     "answer": 1,
     "translation": "음악을 실시간으로 들을 수 있기 전에는 많은 사람이 둥근 검은 음반으로 음악을 들었다. 음반은 멀리서는 매끄러워 보이지만 표면에는 가장자리에서 가운데로 소용돌이치는 아주 긴 홈 하나가 있다. 이 홈의 벽은 곧지 않다. 원래 소리의 모양과 일치하는 아주 작은 무늬로 좌우로 구불거린다. 음반이 돌면 바늘이 홈 안을 따라가며 이 구불거림에 흔들린다. 그 흔들림은 전기 신호로 바뀌고, 신호는 스피커를 움직일 만큼 강해진다. 큰 북소리는 바늘을 크게 흔들고 부드러운 목소리는 거의 움직이지 않는다. 그렇게 단순한 선이 얼마나 많은 정보를 담을 수 있는지 놀랍다. 표면에 긁힌 자국이 있으면 손상된 곳이 바늘을 지날 때마다 딸깍 소리가 나는 것도 이 때문이다.",
-    "why": "관계대명사절의 동사는 선행사 patterns에 맞추므로 ②의 matches는 match가 되어야 합니다.",
+    "why": "홈의 무늬가 원래 소리를 그대로 옮기므로 ②의 ignore는 follow가 되어야 합니다.",
     "optionNotes": [
-      "groove를 꾸미는 주격 관계대명사 that이 알맞습니다.",
-      "정답. 선행사가 복수 tiny patterns이므로 matches가 아니라 match여야 합니다.",
-      "'be made + 형용사'이므로 strong이 알맞습니다.",
-      "셀 수 없는 information 앞이므로 how much가 알맞습니다.",
-      "주어가 단수 the damaged spot이므로 passes가 알맞습니다."
+      "아주 긴 홈 하나가 소용돌이친다고 했으므로 long이 알맞습니다.",
+      "정답. 홈의 구불거림이 소리를 담으므로 ignore는 흐름과 반대입니다.",
+      "스피커를 움직일 만큼 키워야 하므로 strong이 알맞습니다.",
+      "단순한 선이 많은 정보를 담아 놀라우므로 amazing이 알맞습니다.",
+      "긁힌 곳을 가리키므로 damaged가 알맞습니다."
     ],
-    "trap": "바로 앞의 that을 단수로 착각하지 마세요.",
-    "tip": "관계절의 동사는 선행사의 수를 확인하세요."
+    "trap": "아주 작은 무늬라는 이유로 소리와 상관없다고 보지 마세요.",
+    "tip": "바늘의 흔들림이 어떻게 소리가 되는지 따라가세요."
   },
   {
     "id": "m1b-15-31",

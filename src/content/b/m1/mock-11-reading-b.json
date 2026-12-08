@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "A zipper looks simple, but it holds two pieces of cloth together very firmly. On each side of the zipper, there is a long row of tiny metal or plastic teeth. When you pull the slider up, the teeth from the two sides {1|lock} into each other one by one. Inside the slider, a Y-shaped channel {2|pushes} the teeth together as it moves. When you pull the slider down, the same channel {3|separate} the teeth again. Because the teeth fit together like small hooks, the zipper stays closed even when you pull the cloth hard. A zipper stops working when a tooth is bent or when the slider becomes loose. In that case, it is usually {4|cheaper} to replace the slider than to buy new clothes. Many people also find that a bit of soap on the teeth {5|helps} the slider move more smoothly.",
+    "passage": "A zipper looks simple, but it holds two pieces of cloth together very {1|firmly}. On each side of the zipper, there is a long row of tiny metal or plastic teeth. When you pull the slider up, the teeth from the two sides {2|lock} into each other one by one. Inside the slider, a Y-shaped channel pushes the teeth together as it moves. When you pull the slider down, the same channel {3|joins} the teeth again. Because the teeth fit together like small hooks, the zipper stays {4|closed} even when you pull the cloth hard. A zipper stops working when a tooth is bent or when the slider becomes loose. In that case, it is usually {5|cheaper} to replace the slider than to buy new clothes. Many people also find that a bit of soap on the teeth helps the slider move more smoothly.",
     "options": [
       "①",
       "②",
@@ -46,16 +46,16 @@
     ],
     "answer": 2,
     "translation": "지퍼는 단순해 보이지만 두 천 조각을 매우 단단히 붙들어 준다. 지퍼의 양쪽에는 작은 금속이나 플라스틱 이빨이 길게 줄지어 있다. 슬라이더를 위로 당기면 양쪽의 이빨이 하나씩 서로 맞물린다. 슬라이더 안에서는 Y자 모양의 통로가 움직이면서 이빨을 서로 밀어 붙인다. 슬라이더를 아래로 당기면 같은 통로가 이빨을 다시 떼어 놓는다. 이빨이 작은 갈고리처럼 맞물리기 때문에 천을 세게 당겨도 지퍼는 닫힌 채로 있다. 이빨이 휘거나 슬라이더가 헐거워지면 지퍼는 작동하지 않는다. 그럴 때는 새 옷을 사는 것보다 슬라이더를 바꾸는 것이 보통 더 싸다. 많은 사람은 이빨에 비누를 조금 바르면 슬라이더가 더 매끄럽게 움직인다는 것도 알게 된다.",
-    "why": "주어 the same channel이 단수이므로 ③의 separate는 separates가 되어야 합니다.",
+    "why": "슬라이더를 내리면 이빨이 떨어지므로 ③의 joins는 separates가 되어야 합니다.",
     "optionNotes": [
-      "주어 the teeth가 복수이므로 lock이 알맞습니다.",
-      "주어 a Y-shaped channel이 단수이므로 pushes가 알맞습니다.",
-      "정답. 주어 the same channel이 단수이므로 separate가 아니라 separates여야 합니다.",
-      "비교 대상 than과 함께 쓰는 비교급 cheaper가 알맞습니다.",
-      "주어 a bit of soap이 단수이므로 helps가 알맞습니다."
+      "두 천을 단단히 붙들어 주므로 firmly가 알맞습니다.",
+      "올리면 이빨이 서로 맞물리므로 lock이 알맞습니다.",
+      "정답. 내리면 지퍼가 열리므로 joins는 흐름과 반대입니다.",
+      "세게 당겨도 열리지 않으므로 closed가 알맞습니다.",
+      "새 옷보다 슬라이더 교체가 싸므로 cheaper가 알맞습니다."
     ],
-    "trap": "바로 앞의 the slider down만 보고 주어를 헷갈리지 마세요.",
-    "tip": "동사 바로 앞 주어(the same channel)의 수를 확인하세요."
+    "trap": "'the same channel'이라고 해서 올릴 때와 같은 일을 한다고 보지 마세요.",
+    "tip": "슬라이더를 올릴 때와 내릴 때를 대조하세요."
   },
   {
     "id": "m1b-11-31",
