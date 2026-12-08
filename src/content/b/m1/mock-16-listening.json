@@ -1,0 +1,799 @@
+[
+  {
+    "id": "m1b-16-01",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 1,
+    "type": "l-purpose",
+    "stem": "다음을 듣고, 남자가 하는 말의 목적으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Attention, students. This is Mr. Seo, your P.E. teacher. After last week's classes, we found twelve gym shirts and five pairs of shorts in the changing rooms. None of them had a name inside, so we cannot return them to their owners. Starting this week, please write your name on the label of every piece of gym clothing with a permanent marker. If you have lost something, come to my office before Friday and check the box by the door. Thank you."
+      }
+    ],
+    "options": [
+      "탈의실 청소 당번을 새로 정해 알려 주려고",
+      "새 체육복을 신청하는 방법을 안내하려고",
+      "체육복에 이름을 써 두라고 당부하려고",
+      "체육 수업 시간이 바뀌었다고 알리려고",
+      "남은 옷을 기부해 달라고 부탁하려고"
+    ],
+    "answer": 2,
+    "translation": "학생 여러분, 알려 드립니다. 체육 담당 서 선생님입니다. 지난주 수업 뒤 탈의실에서 체육복 상의 열두 벌과 반바지 다섯 벌을 발견했습니다. 어느 것에도 안에 이름이 없어서 주인에게 돌려줄 수 없습니다. 이번 주부터는 모든 체육복의 상표에 지워지지 않는 펜으로 이름을 써 주세요. 잃어버린 것이 있으면 금요일 전에 제 사무실에 와서 문 옆 상자를 확인하세요. 감사합니다.",
+    "why": "이름이 없어 돌려줄 수 없으니 상표에 이름을 쓰라고 하므로 ③이 알맞습니다.",
+    "optionNotes": [
+      "청소 당번 이야기는 없습니다.",
+      "새 옷 신청은 다루지 않습니다.",
+      "정답. 주인을 알 수 없으니 이름을 써 달라고 합니다.",
+      "시간 변경은 없습니다.",
+      "주인에게 돌려주려는 것입니다."
+    ],
+    "trap": "'box by the door'를 기부함으로 생각하지 마세요.",
+    "tip": "'please write your name'이 핵심 요청입니다."
+  },
+  {
+    "id": "m1b-16-02",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 2,
+    "type": "l-opinion",
+    "stem": "대화를 듣고, 남자의 의견으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "I always sit with the same three friends at lunch."
+      },
+      {
+        "speaker": "M",
+        "text": "That's nice, but don't you ever sit somewhere else?"
+      },
+      {
+        "speaker": "W",
+        "text": "Why should I? I feel comfortable with them."
+      },
+      {
+        "speaker": "M",
+        "text": "I think it's good to eat with someone new once in a while."
+      },
+      {
+        "speaker": "W",
+        "text": "What if we have nothing to talk about?"
+      },
+      {
+        "speaker": "M",
+        "text": "Food is an easy start. You may find a friend you'd never have met."
+      }
+    ],
+    "options": [
+      "점심시간에는 말을 줄이고 식사에 집중해야 한다.",
+      "가끔은 새로운 사람과 점심을 먹어 보는 것이 좋다.",
+      "친한 친구와의 약속은 무엇보다 먼저 지켜야 한다.",
+      "급식은 남기지 말고 여러 반찬을 골고루 먹어야 한다.",
+      "친구를 사귀려면 같은 동아리에 드는 것이 좋다."
+    ],
+    "answer": 1,
+    "translation": "여: 난 점심때 늘 같은 친구 세 명이랑 앉아. / 남: 좋지만 다른 데 앉아 본 적은 없어? / 여: 왜 그래야 해? 그 애들이랑 있으면 편해. / 남: 가끔은 새로운 사람과 밥을 먹어 보는 것이 좋다고 생각해. / 여: 할 말이 없으면 어떡해? / 남: 음식 얘기로 쉽게 시작할 수 있어. 못 만날 뻔한 친구를 찾을지도 몰라.",
+    "why": "남자는 가끔 새로운 사람과 밥을 먹어 보라고 말합니다.",
+    "optionNotes": [
+      "조용히 먹으라는 말은 없습니다.",
+      "정답. 'eat with someone new once in a while'과 일치합니다.",
+      "약속 이야기는 없습니다.",
+      "편식 이야기는 없습니다.",
+      "동아리 이야기는 없습니다."
+    ],
+    "trap": "'Food is an easy start'를 식습관에 관한 말로 듣지 마세요.",
+    "tip": "'I think it's good to ~' 뒤를 확인하세요."
+  },
+  {
+    "id": "m1b-16-03",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 3,
+    "type": "l-relation",
+    "stem": "대화를 듣고, 두 사람의 관계를 가장 잘 나타낸 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "How have your teeth been feeling since I tightened the wire?"
+      },
+      {
+        "speaker": "M",
+        "text": "They hurt for two days, but they're fine now."
+      },
+      {
+        "speaker": "W",
+        "text": "That's normal. Let me check your braces. Open wide, please."
+      },
+      {
+        "speaker": "M",
+        "text": "One of the small brackets feels loose."
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, I see it. I'll glue it back on. Have you been eating hard candy?"
+      },
+      {
+        "speaker": "M",
+        "text": "Just once. I'm sorry."
+      }
+    ],
+    "options": [
+      "안경사 – 안경을 맞추는 손님",
+      "치과 교정 의사 – 교정 중인 환자",
+      "영양사 – 식단 상담을 받는 학생",
+      "사탕 가게 주인 – 손님",
+      "귀금속 수리공 – 목걸이를 맡긴 손님"
+    ],
+    "answer": 1,
+    "translation": "여: 지난번에 철사를 조인 뒤로 치아는 어땠어요? / 남: 이틀은 아팠는데 지금은 괜찮아요. / 여: 정상이에요. 교정 장치를 볼게요. 크게 벌려 보세요. / 남: 작은 장치 하나가 헐거운 것 같아요. / 여: 네, 보여요. 다시 붙일게요. 딱딱한 사탕 먹었어요? / 남: 딱 한 번이요. 죄송해요.",
+    "why": "'teeth', 'braces', 'Open wide'로 보아 ②의 대화입니다.",
+    "optionNotes": [
+      "안경이 아니라 치아 장치입니다.",
+      "정답. 교정 장치를 점검하고 다시 붙이는 의사입니다.",
+      "사탕은 장치 때문에 묻습니다.",
+      "사탕을 파는 상황이 아닙니다.",
+      "장신구 수리가 아닙니다."
+    ],
+    "trap": "'candy'만 듣고 가게 상황으로 고르지 마세요.",
+    "tip": "신체 부위와 도구를 나타내는 낱말을 들으세요."
+  },
+  {
+    "id": "m1b-16-04",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 4,
+    "type": "l-picture",
+    "stem": "대화를 듣고, 그림에서 대화의 내용과 일치하지 않는 것을 고르시오.",
+    "picture": {
+      "title": "In the snowy yard",
+      "image": "scenes/m1b-16-04.svg",
+      "items": [
+        {
+          "no": 1,
+          "emoji": "⛄",
+          "label": "a snowman wearing a bucket on its head"
+        },
+        {
+          "no": 2,
+          "emoji": "🛷",
+          "label": "a wooden sled"
+        },
+        {
+          "no": 3,
+          "emoji": "👧",
+          "label": "a girl holding a snowball"
+        },
+        {
+          "no": 4,
+          "emoji": "📮",
+          "label": "a mailbox covered with snow"
+        },
+        {
+          "no": 5,
+          "emoji": "🌲",
+          "label": "a pine tree"
+        }
+      ]
+    },
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Look at this picture of our yard after the first snow."
+      },
+      {
+        "speaker": "W",
+        "text": "How pretty! The snowman is wearing a straw hat."
+      },
+      {
+        "speaker": "M",
+        "text": "Yes, a straw hat. It was my dad's. See the wooden sled next to it?"
+      },
+      {
+        "speaker": "W",
+        "text": "I do. And a girl is holding a snowball."
+      },
+      {
+        "speaker": "M",
+        "text": "That's my sister. She threw it at me a second later."
+      },
+      {
+        "speaker": "W",
+        "text": "Ha! The mailbox is covered with snow, and the pine tree looks like a cake."
+      }
+    ],
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 0,
+    "translation": "남: 첫눈이 온 뒤의 우리 마당 사진이야. / 여: 예쁘다! 눈사람이 밀짚모자를 쓰고 있네. / 남: 응, 밀짚모자야. 아빠 거였어. 옆에 나무 썰매 보이지? / 여: 보여. 그리고 여자아이가 눈 뭉치를 들고 있어. / 남: 내 여동생이야. 바로 다음 순간 나한테 던졌어. / 여: 하하! 우편함은 눈에 덮였고 소나무는 케이크 같아.",
+    "why": "그림의 눈사람은 머리에 양동이를 썼는데 대화에서는 밀짚모자라고 하므로 ①이 일치하지 않습니다.",
+    "optionNotes": [
+      "정답(불일치). 그림의 눈사람은 양동이를 썼는데 대화에서는 밀짚모자라고 합니다.",
+      "나무 썰매 — 일치합니다.",
+      "눈 뭉치를 든 여자아이 — 일치합니다.",
+      "눈 덮인 우편함 — 일치합니다.",
+      "소나무 — 일치합니다."
+    ],
+    "trap": "눈사람이 있다는 것만 확인하지 말고 머리에 쓴 것을 보세요.",
+    "tip": "첫 번째 항목부터 어긋날 수 있으니 처음부터 집중하세요."
+  },
+  {
+    "id": "m1b-16-05",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 5,
+    "type": "l-todo",
+    "stem": "대화를 듣고, 남자가 할 일로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "The school play is on Friday, and we're still not ready."
+      },
+      {
+        "speaker": "M",
+        "text": "The stage background is finished, at least."
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, and I've printed the programs. But the king's crown broke this morning."
+      },
+      {
+        "speaker": "M",
+        "text": "Can't we buy a new one?"
+      },
+      {
+        "speaker": "W",
+        "text": "There's no money left. Could you fix it with glue and gold paper?"
+      },
+      {
+        "speaker": "M",
+        "text": "Sure. I'll repair the crown after class today."
+      }
+    ],
+    "options": [
+      "무대 배경 그리기",
+      "안내지 인쇄하기",
+      "새 왕관 사 오기",
+      "대사 연습 도와주기",
+      "망가진 왕관 고치기"
+    ],
+    "answer": 4,
+    "translation": "여: 학교 연극이 금요일인데 아직 준비가 안 됐어. / 남: 그래도 무대 배경은 끝났어. / 여: 응, 안내지도 내가 인쇄했어. 그런데 오늘 아침에 왕관이 망가졌어. / 남: 새로 사면 안 돼? / 여: 남은 돈이 없어. 풀이랑 금색 종이로 고쳐 줄 수 있어? / 남: 물론이지. 오늘 수업 끝나고 왕관을 고칠게.",
+    "why": "남자의 마지막 말 'I'll repair the crown'에서 알 수 있습니다.",
+    "optionNotes": [
+      "배경은 이미 끝났습니다.",
+      "여자가 이미 했습니다.",
+      "돈이 없어 사지 않습니다.",
+      "대사 이야기는 없습니다.",
+      "정답. 남자는 수업 뒤에 왕관을 고치겠다고 합니다."
+    ],
+    "trap": "이미 끝난 일을 할 일로 고르지 마세요.",
+    "tip": "부탁하는 말과 수락하는 말을 확인하세요."
+  },
+  {
+    "id": "m1b-16-06",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 6,
+    "type": "l-price",
+    "stem": "대화를 듣고, 여자가 지불할 금액을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Welcome to Happy Paws. A bath is twelve dollars for each small dog, and nail trimming is five dollars."
+      },
+      {
+        "speaker": "W",
+        "text": "I have two small dogs, and they both need a bath."
+      },
+      {
+        "speaker": "M",
+        "text": "How about their nails?"
+      },
+      {
+        "speaker": "W",
+        "text": "Only Coco's, please. Bori had hers cut last week."
+      },
+      {
+        "speaker": "M",
+        "text": "All right. Since this is your first visit, I'll take four dollars off."
+      },
+      {
+        "speaker": "W",
+        "text": "That's kind of you. I'll pick them up at five."
+      }
+    ],
+    "options": [
+      "$17",
+      "$20",
+      "$24",
+      "$25",
+      "$29"
+    ],
+    "answer": 3,
+    "translation": "남: Happy Paws에 오신 걸 환영합니다. 작은 개 목욕은 한 마리에 12달러, 발톱 손질은 5달러예요. / 여: 작은 개 두 마리인데 둘 다 목욕이 필요해요. / 남: 발톱은 어떻게 할까요? / 여: 코코만 해 주세요. 보리는 지난주에 깎았어요. / 남: 알겠습니다. 첫 방문이시니 4달러를 깎아 드릴게요. / 여: 친절하시네요. 5시에 데리러 올게요.",
+    "why": "12 × 2 + 5 = 29달러이고 4달러를 빼면 25달러입니다.",
+    "optionNotes": [
+      "개 한 마리만 맡긴 것으로 계산한 금액입니다.",
+      "발톱 손질 값을 빼먹고 할인한 금액입니다.",
+      "발톱 손질과 할인을 모두 빼먹은 금액입니다.",
+      "정답. 24달러에 발톱 5달러를 더하고 4달러를 뺀 25달러입니다.",
+      "첫 방문 할인을 빼먹은 금액입니다."
+    ],
+    "trap": "발톱은 한 마리만 손질합니다.",
+    "tip": "서비스마다 몇 마리인지 따로 확인하세요."
+  },
+  {
+    "id": "m1b-16-07",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 7,
+    "type": "l-reason",
+    "stem": "대화를 듣고, 남자가 레모네이드 가판대를 일찍 닫은 이유를 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "You're home already? I thought your lemonade stand was open until five."
+      },
+      {
+        "speaker": "M",
+        "text": "I closed it at two."
+      },
+      {
+        "speaker": "W",
+        "text": "Was it too hot out there?"
+      },
+      {
+        "speaker": "M",
+        "text": "No, the hot weather was great for business."
+      },
+      {
+        "speaker": "W",
+        "text": "Then did you run out of lemons?"
+      },
+      {
+        "speaker": "M",
+        "text": "I still had plenty of lemonade, but I used my last paper cup."
+      }
+    ],
+    "options": [
+      "날씨가 너무 더워서",
+      "레몬이 다 떨어져서",
+      "종이컵이 모두 떨어져서",
+      "손님이 거의 없어서",
+      "비가 갑자기 내리기 시작해서"
+    ],
+    "answer": 2,
+    "translation": "여: 벌써 왔어? 레모네이드 가판대는 5시까지 여는 줄 알았는데. / 남: 2시에 닫았어. / 여: 밖이 너무 더웠니? / 남: 아니, 더운 날씨는 장사에 아주 좋았어. / 여: 그럼 레몬이 떨어졌어? / 남: 레모네이드는 많이 남았는데 마지막 종이컵을 써 버렸어.",
+    "why": "레모네이드는 남았지만 종이컵이 떨어졌기 때문입니다.",
+    "optionNotes": [
+      "더위는 장사에 좋았습니다.",
+      "레모네이드는 남아 있었습니다.",
+      "정답. 마지막 종이컵을 써서 팔 수 없었습니다.",
+      "장사가 잘되었습니다.",
+      "비 이야기는 없습니다."
+    ],
+    "trap": "여자가 추측한 더위와 레몬은 모두 아닙니다.",
+    "tip": "'but' 뒤에 나오는 이유를 들으세요."
+  },
+  {
+    "id": "m1b-16-08",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 8,
+    "type": "l-notmentioned",
+    "stem": "대화를 듣고, 김치 담그기 행사에 관해 언급되지 않은 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Are you going to the kimchi-making day at the village hall?"
+      },
+      {
+        "speaker": "W",
+        "text": "I'd love to. When is it?"
+      },
+      {
+        "speaker": "M",
+        "text": "The third Saturday of November, starting at nine."
+      },
+      {
+        "speaker": "W",
+        "text": "Do I need to bring anything?"
+      },
+      {
+        "speaker": "M",
+        "text": "Just rubber gloves and an apron. The cabbages are already salted."
+      },
+      {
+        "speaker": "W",
+        "text": "Can children join, too?"
+      },
+      {
+        "speaker": "M",
+        "text": "Sure. Anyone who lives in the village can come."
+      }
+    ],
+    "options": [
+      "행사가 열리는 장소",
+      "내야 하는 참가비",
+      "행사 날짜와 시작 시각",
+      "각자 준비할 물건",
+      "참여할 수 있는 사람"
+    ],
+    "answer": 1,
+    "translation": "남: 마을 회관 김치 담그기 행사에 갈 거야? / 여: 가고 싶어. 언제야? / 남: 11월 셋째 토요일, 9시에 시작해. / 여: 뭘 가져가야 해? / 남: 고무장갑이랑 앞치마만. 배추는 이미 절여 놓는대. / 여: 어린이도 참여할 수 있어? / 남: 그럼. 마을에 사는 사람은 누구나 올 수 있어.",
+    "why": "장소, 때, 준비물, 대상은 나오지만 참가비는 나오지 않습니다.",
+    "optionNotes": [
+      "마을 회관입니다.",
+      "정답(언급 안 됨). 참가비는 언급되지 않았습니다.",
+      "11월 셋째 토요일 9시입니다.",
+      "고무장갑과 앞치마입니다.",
+      "마을 주민 누구나입니다."
+    ],
+    "trap": "배추가 준비되어 있다는 말을 비용 설명으로 듣지 마세요.",
+    "tip": "선택지를 먼저 읽고 나온 것을 지우세요."
+  },
+  {
+    "id": "m1b-16-09",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 9,
+    "type": "l-match",
+    "stem": "Puzzle Marathon에 관한 다음 내용을 듣고, 일치하지 않는 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "Hello, puzzle lovers. Our library will hold its first Puzzle Marathon on the last Sunday of January. Teams of two will race to finish a jigsaw of five hundred pieces. The race starts at one o'clock in the reading hall on the second floor. Each team will receive a new puzzle in a sealed box, so no one can practice with it in advance. The three fastest teams will win book coupons. To sign up, write your names on the list at the front desk by January twentieth."
+      }
+    ],
+    "options": [
+      "두 사람이 한 팀이 되어 참가한다.",
+      "2층 열람실에서 1시에 시작한다.",
+      "자기 집에 있는 퍼즐을 가져와서 맞춘다.",
+      "가장 빠른 세 팀이 도서 상품권을 받는다.",
+      "1월 20일까지 안내 데스크에서 신청한다."
+    ],
+    "answer": 2,
+    "translation": "퍼즐을 좋아하는 여러분, 안녕하세요. 우리 도서관은 1월 마지막 일요일에 첫 퍼즐 마라톤을 엽니다. 2인 1조가 500조각 직소 퍼즐을 맞추는 시합을 합니다. 시합은 1시에 2층 열람실에서 시작합니다. 각 팀은 봉인된 상자에 든 새 퍼즐을 받으므로 아무도 미리 연습할 수 없습니다. 가장 빠른 세 팀은 도서 상품권을 받습니다. 신청하려면 1월 20일까지 안내 데스크의 명단에 이름을 적으세요.",
+    "why": "각 팀은 새 퍼즐을 받으므로 ③은 일치하지 않습니다.",
+    "optionNotes": [
+      "'Teams of two'와 일치합니다.",
+      "'reading hall on the second floor'와 일치합니다.",
+      "정답(불일치). 봉인된 상자의 새 퍼즐을 받습니다.",
+      "'three fastest teams'와 일치합니다.",
+      "'by January twentieth'와 일치합니다."
+    ],
+    "trap": "'practice'가 나온다고 집의 퍼즐로 연습한다고 듣지 마세요.",
+    "tip": "인원, 장소, 퍼즐, 상품, 신청 순서로 확인하세요."
+  },
+  {
+    "id": "m1b-16-10",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 10,
+    "type": "l-chart",
+    "stem": "다음 표를 보면서 대화를 듣고, 남자가 구입할 물안경을 고르시오.",
+    "chart": {
+      "title": "Swimming Goggles",
+      "unit": "dollars",
+      "labels": [
+        "A: anti-fog, clear lens, $9",
+        "B: no anti-fog, dark lens, $7",
+        "C: anti-fog, dark lens, $23",
+        "D: no anti-fog, clear lens, $12",
+        "E: anti-fog, dark lens, $15"
+      ],
+      "series": [
+        {
+          "name": "Price",
+          "values": [
+            9,
+            7,
+            23,
+            12,
+            15
+          ]
+        }
+      ]
+    },
+    "script": [
+      {
+        "speaker": "W",
+        "text": "Are you looking for new goggles?"
+      },
+      {
+        "speaker": "M",
+        "text": "Yes. Mine get cloudy in the water, so I want an anti-fog pair."
+      },
+      {
+        "speaker": "W",
+        "text": "Do you swim indoors?"
+      },
+      {
+        "speaker": "M",
+        "text": "No, mostly outside. The sun is bright, so I'd like dark lenses."
+      },
+      {
+        "speaker": "W",
+        "text": "And your price range?"
+      },
+      {
+        "speaker": "M",
+        "text": "Under twenty dollars, please."
+      }
+    ],
+    "options": [
+      "A: anti-fog, clear lens, $9",
+      "B: no anti-fog, dark lens, $7",
+      "C: anti-fog, dark lens, $23",
+      "D: no anti-fog, clear lens, $12",
+      "E: anti-fog, dark lens, $15"
+    ],
+    "answer": 4,
+    "translation": "여: 새 물안경을 찾으세요? / 남: 네. 제 것은 물속에서 김이 서려서 김 서림 방지 제품을 원해요. / 여: 실내에서 수영하세요? / 남: 아니요, 주로 야외에서요. 햇빛이 강해서 어두운 렌즈가 좋겠어요. / 여: 가격대는요? / 남: 20달러 미만이요.",
+    "why": "김 서림 방지와 어두운 렌즈, 20달러 미만인 것은 E입니다.",
+    "optionNotes": [
+      "렌즈가 투명해 조건에 맞지 않습니다.",
+      "김 서림 방지가 없습니다.",
+      "조건에는 맞지만 23달러라 가격을 넘습니다.",
+      "김 서림 방지가 없고 렌즈도 투명합니다.",
+      "정답. 김 서림 방지, 어두운 렌즈, 15달러라 모두 맞습니다."
+    ],
+    "trap": "C는 기능이 맞지만 가격이 넘습니다.",
+    "tip": "기능 → 렌즈 → 가격 순서로 지우세요."
+  },
+  {
+    "id": "m1b-16-11",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 11,
+    "type": "l-response",
+    "stem": "대화를 듣고, 여자의 마지막 말에 대한 남자의 응답으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Who left the classroom lights on all night?"
+      },
+      {
+        "speaker": "W",
+        "text": "Wasn't it your turn to lock up yesterday?"
+      }
+    ],
+    "options": [
+      "Oh, you're right. I must have forgotten to switch them off.",
+      "The lights in our classroom are brighter than before.",
+      "Yes, the school gate opens at seven every morning.",
+      "I'd rather sit near the window where there is more light.",
+      "No, I have never turned down an invitation like that."
+    ],
+    "answer": 0,
+    "translation": "남: 누가 교실 불을 밤새 켜 두었지? / 여: 어제 문단속은 네 차례 아니었어?",
+    "why": "네 차례가 아니었느냐는 말에 인정하는 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 자기 차례였음을 깨닫고 잘못을 인정합니다.",
+      "문단속 차례를 묻는 말에 맞지 않습니다.",
+      "질문과 이어지지 않습니다.",
+      "대화의 흐름과 맞지 않습니다.",
+      "상황과 상관없는 말입니다."
+    ],
+    "trap": "'lights'가 반복되는 보기에 끌리지 마세요.",
+    "tip": "Wasn't it ~?에는 맞는지 아닌지를 밝히는 답을 찾으세요."
+  },
+  {
+    "id": "m1b-16-12",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 12,
+    "type": "l-response",
+    "stem": "대화를 듣고, 남자의 마지막 말에 대한 여자의 응답으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "W",
+        "text": "I've never tried this vegetable before."
+      },
+      {
+        "speaker": "M",
+        "text": "Why don't you take just one small bite?"
+      }
+    ],
+    "options": [
+      "All right, but only because you say it's sweet.",
+      "I bought these vegetables at the market near home.",
+      "No, I didn't water the plants in the garden today.",
+      "The dentist told me to brush my teeth after lunch.",
+      "Yes, the soup was served in a very small bowl."
+    ],
+    "answer": 0,
+    "translation": "여: 이 채소는 처음 먹어 봐. / 남: 딱 한 입만 먹어 보는 게 어때?",
+    "why": "한 입 먹어 보라는 권유를 받아들이는 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 마지못해 한 입 먹어 보겠다고 합니다.",
+      "권유에 대한 답이 아닙니다.",
+      "권유와 상관없습니다.",
+      "대화와 이어지지 않습니다.",
+      "권유에 대한 답으로 어색합니다."
+    ],
+    "trap": "'vegetable'이 반복되는 보기에 끌리지 마세요.",
+    "tip": "Why don't you ~?는 권유이므로 수락이나 거절로 답합니다."
+  },
+  {
+    "id": "m1b-16-13",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 13,
+    "type": "l-response",
+    "stem": "대화를 듣고, 여자의 마지막 말에 대한 남자의 응답으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "The vending machine took my coins, but no drink came out."
+      },
+      {
+        "speaker": "W",
+        "text": "Is there a phone number written on it anywhere?"
+      }
+    ],
+    "options": [
+      "I usually buy orange juice after my P.E. class.",
+      "The machine was moved next to the stairs in May.",
+      "No, I haven't changed my phone number since then.",
+      "Yes, there's one on the side. I'll call it now.",
+      "Two coins should be enough for a bottle of water."
+    ],
+    "answer": 3,
+    "translation": "남: 자판기가 동전은 먹었는데 음료가 안 나왔어. / 여: 어디에 전화번호가 적혀 있지 않아?",
+    "why": "번호가 적혀 있느냐는 물음에 있다며 전화하겠다는 ④이 알맞습니다.",
+    "optionNotes": [
+      "번호를 묻는 말에 맞지 않습니다.",
+      "질문과 이어지지 않습니다.",
+      "자판기에 적힌 번호를 묻고 있습니다.",
+      "정답. 번호가 있다며 전화하겠다고 합니다.",
+      "문제 해결과 상관없습니다."
+    ],
+    "trap": "'phone number'를 자기 번호로 알아듣지 마세요.",
+    "tip": "Is there ~?에는 있는지 여부와 다음 행동으로 답합니다."
+  },
+  {
+    "id": "m1b-16-14",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 14,
+    "type": "l-response",
+    "stem": "대화를 듣고, 여자의 마지막 말에 대한 남자의 응답으로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "I spent all evening making this poster, and my little brother drew all over it."
+      },
+      {
+        "speaker": "W",
+        "text": "Oh no. Can you cover the marks with something?"
+      }
+    ],
+    "options": [
+      "My brother will start elementary school next spring.",
+      "I usually draw cartoons in my free time at home.",
+      "The poster contest was held in the gym last year.",
+      "Maybe. I could paste photos over the worst parts.",
+      "No, I didn't cover my books before the term began."
+    ],
+    "answer": 3,
+    "translation": "남: 저녁 내내 이 포스터를 만들었는데 남동생이 온통 낙서를 해 놨어. / 여: 저런. 낙서를 뭔가로 가릴 수 없어?",
+    "why": "가릴 수 있느냐는 물음에 방법을 말하는 ④이 알맞습니다.",
+    "optionNotes": [
+      "가리는 방법에 대한 답이 아닙니다.",
+      "질문과 이어지지 않습니다.",
+      "질문과 상관없습니다.",
+      "정답. 사진을 붙여 가릴 수 있겠다고 합니다.",
+      "가리는 대상이 다릅니다."
+    ],
+    "trap": "'poster', 'brother'가 반복되는 보기에 끌리지 마세요.",
+    "tip": "Can you ~?에는 가능한 방법이나 어려운 이유를 답합니다."
+  },
+  {
+    "id": "m1b-16-15",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 15,
+    "type": "l-situation",
+    "stem": "다음 상황 설명을 듣고, Nari가 Seojun에게 할 말로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "N",
+        "text": "Seojun is going to give a speech in front of the class tomorrow. He asks his friend Nari to listen to him practice. His ideas are good, and he remembers every line. However, he is so nervous that he speaks very fast, and Nari can hardly follow what he is saying. Nari wants to help him without making him feel bad. In this situation, what would Nari most likely say to Seojun?"
+      }
+    ],
+    "options": [
+      "You should write a new speech because this one makes no sense.",
+      "Why don't you read the whole speech from your paper tomorrow?",
+      "I can give the speech for you if you are too afraid to do it.",
+      "Speak a little faster so that you can finish before the bell.",
+      "Your ideas are great. Try slowing down so we can enjoy them."
+    ],
+    "answer": 4,
+    "translation": "서준은 내일 학급 앞에서 발표할 예정이다. 그는 친구 나리에게 연습하는 것을 들어 달라고 한다. 생각도 좋고 모든 대사를 기억한다. 하지만 너무 긴장해서 아주 빨리 말해 나리는 그가 하는 말을 거의 따라갈 수 없다. 나리는 그의 기분을 상하게 하지 않고 돕고 싶다. 이 상황에서 나리가 서준에게 할 말로 가장 적절한 것은?",
+    "why": "말이 너무 빠른 것이 문제이므로 천천히 하라는 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "내용이 좋은데 새로 쓰라고 할 이유가 없습니다.",
+      "대사는 모두 기억합니다.",
+      "돕는 방법으로 알맞지 않습니다.",
+      "문제를 더 심하게 만드는 말입니다.",
+      "정답. 칭찬하고 천천히 말하라고 조언합니다."
+    ],
+    "trap": "'speech'가 들어갔다고 아무 조언이나 고르지 마세요.",
+    "tip": "'However' 뒤의 문제점을 해결하는 말을 고르세요."
+  },
+  {
+    "id": "m1b-16-16",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 16,
+    "type": "l-set",
+    "group": "m1b-16-l16",
+    "stem": "[16~17] 다음을 듣고, 남자가 하는 말의 주제로 가장 적절한 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Hello, class. Draw a coin, and you will probably draw a circle. But not every coin in the world is simply round. Japan's five yen coin has a hole in the middle, which makes it easy to tell apart by touch. In Britain, the fifty pence coin has seven sides. Australia's fifty cent coin goes even further, with twelve flat sides. And in the Cook Islands, there is a coin shaped like a triangle. Different shapes help people, especially those who cannot see well, to find the right coin quickly."
+      }
+    ],
+    "options": [
+      "모양이 특이한 세계의 동전들",
+      "동전을 처음 만들기 시작한 나라",
+      "여러 나라 화폐의 가치 비교",
+      "동전을 안전하게 모으는 방법",
+      "지폐보다 동전이 편리한 까닭"
+    ],
+    "answer": 0,
+    "translation": "여러분, 안녕하세요. 동전을 그리라고 하면 아마 원을 그릴 것입니다. 하지만 세상의 모든 동전이 그저 둥근 것은 아닙니다. 일본의 5엔 동전은 가운데에 구멍이 있어 만져서 구별하기 쉽습니다. 영국의 50펜스 동전은 변이 일곱 개입니다. 호주의 50센트 동전은 한술 더 떠 평평한 변이 열두 개입니다. 그리고 쿡 제도에는 삼각형 모양의 동전이 있습니다. 서로 다른 모양은 사람들, 특히 잘 볼 수 없는 사람들이 알맞은 동전을 빨리 찾도록 도와줍니다.",
+    "why": "둥글지 않은 여러 나라의 동전을 소개하므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 구멍, 칠각형, 십이각형, 삼각형 동전을 소개합니다.",
+      "동전의 기원은 다루지 않습니다.",
+      "가치를 비교하지 않습니다.",
+      "저축 방법은 다루지 않습니다.",
+      "지폐와 비교하지 않습니다."
+    ],
+    "trap": "나라 이름이 많이 나온다고 화폐 가치 비교로 고르지 마세요.",
+    "tip": "'not every coin in the world is simply round'가 주제입니다."
+  },
+  {
+    "id": "m1b-16-17",
+    "level": "m1",
+    "set": "mock-16",
+    "no": 17,
+    "type": "l-set",
+    "group": "m1b-16-l16",
+    "stem": "[16~17] 언급되지 않은 것을 고르시오.",
+    "script": [
+      {
+        "speaker": "M",
+        "text": "Hello, class. Draw a coin, and you will probably draw a circle. But not every coin in the world is simply round. Japan's five yen coin has a hole in the middle, which makes it easy to tell apart by touch. In Britain, the fifty pence coin has seven sides. Australia's fifty cent coin goes even further, with twelve flat sides. And in the Cook Islands, there is a coin shaped like a triangle. Different shapes help people, especially those who cannot see well, to find the right coin quickly."
+      }
+    ],
+    "options": [
+      "가운데 구멍이 있는 일본 동전",
+      "변이 일곱 개인 영국 동전",
+      "변이 열두 개인 호주 동전",
+      "삼각형인 쿡 제도의 동전",
+      "가장자리가 물결처럼 생긴 홍콩의 동전"
+    ],
+    "answer": 4,
+    "translation": "여러분, 안녕하세요. 동전을 그리라고 하면 아마 원을 그릴 것입니다. 하지만 세상의 모든 동전이 그저 둥근 것은 아닙니다. 일본의 5엔 동전은 가운데에 구멍이 있어 만져서 구별하기 쉽습니다. 영국의 50펜스 동전은 변이 일곱 개입니다. 호주의 50센트 동전은 한술 더 떠 평평한 변이 열두 개입니다. 그리고 쿡 제도에는 삼각형 모양의 동전이 있습니다. 서로 다른 모양은 사람들, 특히 잘 볼 수 없는 사람들이 알맞은 동전을 빨리 찾도록 도와줍니다.",
+    "why": "일본, 영국, 호주, 쿡 제도의 동전은 나오지만 홍콩의 동전은 나오지 않습니다.",
+    "optionNotes": [
+      "일본이 나옵니다.",
+      "영국이 나옵니다.",
+      "호주가 나옵니다.",
+      "쿡 제도가 나옵니다.",
+      "정답(언급 안 됨). 홍콩의 동전은 언급되지 않았습니다."
+    ],
+    "trap": "모양 설명을 하나씩 나라와 짝지어 들으세요.",
+    "tip": "나라 이름이 나올 때마다 표시하세요."
+  }
+]
