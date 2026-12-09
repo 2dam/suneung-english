@@ -31,6 +31,13 @@ const lyingCow = () =>
   line(-84, 0, 92, 0)
 
 export default {
+  'm1b-30-04': [
+    ['A', rect(-56, -22, 112, 22, G1, 6) + ellipse(0, -34, 30, 14, G2, { 'stroke-width': 3 }) + circle(-30, -34, 11, G2, { 'stroke-width': 3 }) + path('M-38 -44 L-34 -54 L-28 -44 M-28 -44 L-22 -52 L-20 -42', 'none', { 'stroke-width': 3 }) + path('M30 -34 Q50 -34 46 -20', 'none', { 'stroke-width': 4 }), [0, -48]],
+    ['B', ellipse(0, -50, 34, 17, '#fff', { 'stroke-width': 3 }) + circle(38, -66, 14, '#fff', { 'stroke-width': 3 }) + path('M30 -78 L26 -92 L38 -80 M46 -78 L52 -90 L50 -76', 'none', { 'stroke-width': 3 }) + rect(-22, -36, 8, 36, '#fff', 2) + rect(14, -36, 8, 36, '#fff', 2) + path('M30 -58 Q42 -48 52 -58', 'none', { 'stroke-width': 7 }) + path('M-34 -56 Q-48 -70 -44 -82', 'none', { 'stroke-width': 4 }), [40, -80]],
+    ['C', path('M-30 -22 Q0 14 30 -22 Z', G1, { 'stroke-width': 3 }) + ellipse(0, -22, 30, 7, '#fff', { 'stroke-width': 3 }) + path('M-10 -22 Q0 -18 10 -22', 'none', { 'stroke-width': 1.5 }), [0, -26]],
+    ['D', at(-14, 0, P('boy', { l: [-24, -62], r: [26, -58] })) + path('M26 -58 L52 4', 'none', { 'stroke-width': 4 }) + path('M44 4 L66 4 L60 14 L46 14 Z', G2, { 'stroke-width': 3 }), [-14, -110]],
+    ['E', at(-10, 0, P('girl', { l: [-24, -66], r: [24, -66] })) + ellipse(-8, -66, 13, 10, '#fff', { 'stroke-width': 3 }) + path('M-14 -76 L-16 -92 M-4 -76 L-2 -92', 'none', { 'stroke-width': 3 }) + ellipse(14, -66, 13, 10, G1, { 'stroke-width': 3 }) + path('M8 -76 L6 -92 M18 -76 L20 -92', 'none', { 'stroke-width': 3 }), [4, -96]],
+  ],
   'm1b-29-04': [
     ['A', at(0, 0, P('girl', { l: [-24, -62], r: [26, -100] })) + path('M26 -100 L8 -142 M26 -100 L30 -146 M26 -100 L50 -142', 'none', { 'stroke-width': 1.5 }) + circle(8, -154, 13, G2, { 'stroke-width': 3 }) + circle(30, -160, 13, '#fff', { 'stroke-width': 3 }) + circle(52, -154, 13, G1, { 'stroke-width': 3 }), [30, -160]],
     ['B', at(-10, 0, P('boy', { l: [-24, -62], r: [34, -116] })) + circle(50, -128, 9, '#fff', { 'stroke-width': 3 }) + path('M64 -120 L84 -112 M64 -130 L88 -130', 'none', { 'stroke-width': 1.5 }), [50, -128]],
