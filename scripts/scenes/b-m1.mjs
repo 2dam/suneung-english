@@ -31,6 +31,13 @@ const lyingCow = () =>
   line(-84, 0, 92, 0)
 
 export default {
+  'm1b-27-04': [
+    ['A', at(-10, 22, P('girl', { pose: 'sit', l: [-18, -50], r: [20, -50] })) + at(14, -22, k.openBook(36)) + line(-64, 2, 64, 2, { 'stroke-width': 3 }), [22, -26]],
+    ['B', at(-8, 0, P('man', { l: [-26, -62], r: [24, -66] })) + at(18, -84, k.bookPile(5)), [20, -108]],
+    ['C', line(-34, 0, -18, -150, { 'stroke-width': 6 }) + line(34, 0, 18, -150, { 'stroke-width': 6 }) + line(-30, -34, 30, -34, { 'stroke-width': 4 }) + line(-27, -68, 27, -68, { 'stroke-width': 4 }) + line(-23, -102, 23, -102, { 'stroke-width': 4 }) + at(0, -70, P('boy', { l: [-22, -62], r: [22, -62] }), 0.7), [16, -112]],
+    ['D', at(0, 0, P('woman', { l: [-22, -66], r: [22, -66] })) + k.counter(150, 60, 'CASHIER'), [14, -128]],
+    ['E', line(0, 0, 0, -96, { 'stroke-width': 6 }) + rect(-46, -150, 92, 54, '#fff', 6) + text(0, -114, 'SALE', 26), [-30, -140]],
+  ],
   'm1b-26-04': [
     ['A', at(-14, 0, P('woman', { l: [-26, -60], r: [24, -50] })) + at(40, 0, k.suitcase(G2), 1.1) + path('M34 -60 L34 -74', 'none', { 'stroke-width': 3 }), [38, -56]],
     ['B', P('boy', { l: [-24, -62], r: [26, -84] }) + rect(26, -108, 18, 28, '#fff', 2) + line(30, -100, 40, -100, { 'stroke-width': 2 }) + line(30, -94, 40, -94, { 'stroke-width': 2 }) + line(30, -88, 38, -88, { 'stroke-width': 2 }), [36, -104]],
