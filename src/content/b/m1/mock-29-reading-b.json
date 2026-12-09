@@ -1,0 +1,350 @@
+[
+  {
+    "id": "m1b-29-29",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 29,
+    "type": "grammar",
+    "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "Venice is a city in northern Italy, and it {1|built} on more than a hundred small islands in a shallow lagoon. The soil there is soft and muddy, so the first settlers pushed millions of wooden poles deep into the ground. These poles reach a hard layer of clay {2|where} they hold up the stone buildings above. Wood normally rots when it touches air. But under the water it {3|is protected} from oxygen, so the poles have lasted for more than a thousand years. The poles are made of alder, oak, and larch trees from nearby forests. Today, the city faces a new problem. Rising seas {4|flood} its streets several times a year, and engineers have built gates {5|to keep} the water out.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 0,
+    "translation": "베네치아는 이탈리아 북부의 도시로, 얕은 석호 안의 백 개가 넘는 작은 섬 위에 지어졌다. 그곳의 땅은 무르고 질척해서 처음 정착한 사람들은 수백만 개의 나무 기둥을 땅속 깊이 박았다. 이 기둥들은 단단한 점토층에 닿아 그곳에서 위의 돌 건물을 떠받친다. 나무는 보통 공기에 닿으면 썩는다. 그러나 물속에서는 산소로부터 보호되므로 기둥은 천 년이 넘게 버텼다. 기둥은 가까운 숲에서 나온 오리나무, 참나무, 낙엽송으로 만들어졌다. 오늘날 이 도시는 새로운 문제에 직면해 있다. 해수면 상승으로 거리가 일 년에 몇 번씩 물에 잠기고, 기술자들은 물을 막으려고 수문을 지었다.",
+    "why": "베네치아는 섬 위에 지어진 도시이므로 ①의 built는 수동태(is built)가 되어야 합니다.",
+    "optionNotes": [
+      "정답. 도시는 지어지는 대상이므로 수동태 is built(was built)가 알맞습니다. 능동형 built는 어색합니다.",
+      "앞의 clay를 꾸미는 장소의 관계부사 where가 알맞습니다.",
+      "기둥이 보호되는 것이므로 수동태 is protected가 알맞습니다.",
+      "주어 Rising seas가 복수이므로 동사원형 flood가 알맞습니다.",
+      "'~하기 위해'의 목적을 나타내는 to부정사 to keep이 알맞습니다."
+    ],
+    "trap": "'it built on islands'처럼 능동으로 읽으면 뜻이 맞지 않습니다.",
+    "tip": "주어가 동작을 하는지 받는지 확인하세요."
+  },
+  {
+    "id": "m1b-29-30",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 30,
+    "type": "vocab",
+    "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "The Salar de Uyuni in Bolivia is the largest salt flat in the world. It covers more than ten thousand square kilometers and looks like a {1|white} sea that never ends. For most of the year the ground is dry and hard, and trucks can drive across it. But in the rainy season, a thin layer of water covers the flat. The surface then becomes a giant mirror that {2|reflects} the clouds, so that the sky and the ground seem to {3|merge}. Tourists come from far away to take photos in this strange place. The flat is also {4|worthless} to the economy, because it holds a large share of the world's lithium, a metal used in batteries. As more visitors arrive, guides ask them to {5|protect} the fragile ground by staying on the marked roads.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 3,
+    "translation": "볼리비아의 우유니 소금 평원은 세계에서 가장 큰 소금 평원이다. 그곳은 1만 제곱킬로미터가 넘는 넓이를 덮고 있으며 끝없는 하얀 바다처럼 보인다. 일 년 중 대부분은 땅이 말라 단단해서 트럭이 그 위를 달릴 수 있다. 그러나 우기에는 얇은 물층이 평원을 덮는다. 그러면 표면은 구름을 비추는 거대한 거울이 되어 하늘과 땅이 하나로 합쳐진 듯 보인다. 관광객들은 이 낯선 곳에서 사진을 찍으려고 먼 곳에서 온다. 그 평원은 세계 리튬의 큰 몫을 품고 있어 경제에도 쓸모없지 않고(→ 중요하고), 리튬은 배터리에 쓰이는 금속이다. 방문객이 늘면서 안내원들은 표시된 길로만 다녀 약한 땅을 보호하라고 부탁한다.",
+    "why": "리튬이 많아서 경제에 중요하다는 흐름이므로 ④의 worthless는 important가 되어야 합니다.",
+    "optionNotes": [
+      "끝없이 펼쳐진 소금 평원이므로 white가 알맞습니다.",
+      "물 표면이 구름을 비추므로 reflects가 알맞습니다.",
+      "하늘과 땅이 합쳐진 듯 보이므로 merge가 알맞습니다.",
+      "정답. 리튬을 품고 있어 경제에 중요하므로 important가 알맞습니다. worthless는 반대입니다.",
+      "약한 땅이므로 보호하라고 부탁하는 protect가 알맞습니다."
+    ],
+    "trap": "'because it holds ~ lithium'이 평가의 단서입니다.",
+    "tip": "밑줄 뒤의 이유 문장과 뜻이 맞는지 확인하세요."
+  },
+  {
+    "id": "m1b-29-31",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 31,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "A fig is not really a fruit but a closed flower turned inside out, and the wind cannot carry its pollen. Instead, it depends on a tiny insect called the fig wasp. A female wasp pushes her way into a young fig through a small hole. Inside, she lays her eggs and, at the same time, spreads pollen that she has carried from another fig. The fig then grows seeds, and the baby wasps feed on some of them. When they become adults, the males dig an exit, and the females fly away carrying new pollen to another tree. Without the wasp, the fig tree would have no seeds, and without the fig, the wasp would have no home. This shows that in nature, two very different living things can ______.",
+    "options": [
+      "fight each other for the same food",
+      "depend on each other to survive",
+      "live far apart without ever meeting",
+      "learn new skills from their parents",
+      "grow larger than everything around them"
+    ],
+    "answer": 1,
+    "translation": "무화과는 사실 열매가 아니라 안쪽으로 뒤집힌 닫힌 꽃이며, 바람이 그 꽃가루를 옮길 수 없다. 대신 무화과는 무화과말벌이라는 작은 곤충에 의존한다. 암컷 말벌은 작은 구멍을 통해 어린 무화과 속으로 밀고 들어간다. 안에서 그녀는 알을 낳고 동시에 다른 무화과에서 가져온 꽃가루를 퍼뜨린다. 그러면 무화과는 씨앗을 맺고 새끼 말벌들은 그중 일부를 먹고 자란다. 어른이 되면 수컷이 출구를 파고 암컷들은 새 꽃가루를 지니고 다른 나무로 날아간다. 말벌이 없으면 무화과나무는 씨앗이 없고, 무화과가 없으면 말벌은 집이 없다. 이는 자연에서 서로 매우 다른 두 생물이 서로에게 의존해 살아갈 수 있음을 보여 준다.",
+    "why": "무화과와 말벌이 서로 없으면 살 수 없으므로 ②이 알맞습니다.",
+    "optionNotes": [
+      "먹이를 다투는 관계가 아닙니다.",
+      "정답. 서로에게 의존하며 살아갑니다.",
+      "서로 만나지 않는 이야기가 아닙니다.",
+      "부모에게 배우는 이야기가 아닙니다.",
+      "크기 이야기가 아닙니다."
+    ],
+    "trap": "'baby wasps feed on seeds'만 보고 먹이 경쟁으로 고르지 마세요.",
+    "tip": "'Without the wasp ~, without the fig ~'의 대응을 일반화하세요."
+  },
+  {
+    "id": "m1b-29-32",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 32,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Imagine that you are at a noisy party, talking with a friend. Many people around you are speaking at once, but you hear almost nothing of their words. Suddenly, someone across the room says your name, and you turn your head at once. It happens to almost everyone, and it feels like magic. This is known as the cocktail party effect. Scientists have found that our brains keep quietly watching all the sounds around us, even when we are not listening to them. Most of those sounds are ignored. But a sound that is important to us, such as our own name, breaks through the noise. It seems that our attention filters the world and lets through only what ______.",
+    "options": [
+      "has some special meaning for us",
+      "is the loudest sound in the room",
+      "comes from the person nearest to us",
+      "we have never heard before in our lives",
+      "is easy to understand without thinking"
+    ],
+    "answer": 0,
+    "translation": "시끄러운 파티에서 친구와 이야기하고 있다고 상상해 보라. 주위의 많은 사람이 동시에 말하고 있지만 당신은 그 말을 거의 듣지 못한다. 갑자기 방 저편의 누군가가 당신의 이름을 말하고, 당신은 곧바로 고개를 돌린다. 그것은 거의 모든 사람에게 일어나며 마법처럼 느껴진다. 이것은 칵테일파티 효과로 알려져 있다. 과학자들은 우리가 듣고 있지 않을 때에도 뇌가 주변의 모든 소리를 조용히 살핀다는 것을 발견했다. 그 소리 대부분은 무시된다. 하지만 우리 자신의 이름처럼 우리에게 중요한 소리는 소음을 뚫고 들어온다. 우리의 주의는 세상을 걸러서 우리에게 특별한 의미가 있는 것만 통과시키는 듯하다.",
+    "why": "자기 이름처럼 중요한 소리만 소음을 뚫고 들어오므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 우리에게 특별한 의미가 있는 것만 통과시킵니다.",
+      "가장 큰 소리가 아닙니다.",
+      "가장 가까운 사람의 소리가 아닙니다.",
+      "처음 듣는 소리가 아닙니다.",
+      "이해하기 쉬운 소리가 아닙니다."
+    ],
+    "trap": "'noisy'에 끌려 가장 큰 소리를 고르지 마세요.",
+    "tip": "'a sound that is important to us'를 일반화하세요."
+  },
+  {
+    "id": "m1b-29-33",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 33,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "In Japan, there is an old art called kintsugi, which means \"golden joining.\" When a bowl or a cup breaks, a craftsperson does not throw the pieces away. Instead, the pieces are glued together with a special lacquer mixed with gold powder. The golden lines are left clearly visible, so that every crack shines. This also shows respect for the object itself. A repaired bowl is often admired more than a perfect one. Behind this art is the belief that damage is part of an object's history. An object that has been broken and mended has lived a real life. In the same way, we can see our own failures as ______ rather than as something to hide.",
+    "options": [
+      "mistakes that we must repair as fast as we can",
+      "a part of our story that can become beautiful",
+      "signs that we are not as strong as others",
+      "gifts that other people ought to give to us",
+      "secrets that nobody else may ever see"
+    ],
+    "answer": 1,
+    "translation": "일본에는 \"금으로 잇기\"를 뜻하는 킨츠기라는 예술이 있다. 사발이나 컵이 깨지면 장인은 조각을 버리지 않는다. 대신 금가루를 섞은 특별한 옻으로 조각을 붙인다. 금빛 선은 뚜렷이 보이도록 남겨 모든 금이 빛난다. 이는 그 물건 자체에 대한 존중을 보여 주기도 한다. 수리된 사발은 흠 없는 사발보다 더 칭찬받는 경우가 많다. 이 예술의 바탕에는 손상이 물건의 역사의 일부라는 믿음이 있다. 깨졌다가 고쳐진 물건은 진짜 삶을 살았다. 마찬가지로 우리는 자신의 실패를 숨겨야 할 것이 아니라 아름다워질 수 있는 우리 이야기의 일부로 볼 수 있다.",
+    "why": "금이 간 부분을 숨기지 않고 빛나게 하므로 ②이 알맞습니다.",
+    "optionNotes": [
+      "빨리 고쳐야 할 대상이 아닙니다.",
+      "정답. 실패도 이야기의 일부이자 아름다워질 수 있는 것입니다.",
+      "약함의 증거가 아닙니다.",
+      "남이 주는 선물 이야기가 아닙니다.",
+      "숨기라는 뜻이 아닙니다."
+    ],
+    "trap": "'something to hide'와 반대되는 보기를 고르세요.",
+    "tip": "깨진 사발의 금빛 선을 실패에 비유해 보세요."
+  },
+  {
+    "id": "m1b-29-34",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 34,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Strong winds sometimes break big oak trees, but bamboo usually survives the same storm. The reason lies in the way they stand. One is stiff, and the other is soft. An oak tree is hard and does not move, so the wind keeps pushing until the trunk cracks. Bamboo, on the other hand, bends deeply toward the ground when the wind blows. Its hollow stem is light and flexible, and it springs back up as soon as the storm has passed. People who study stress in daily life often use bamboo as a symbol of a strong mind. When trouble comes, it is often wiser to ______ than to stand stiffly against it.",
+    "options": [
+      "bend with it and then stand up again",
+      "build a stronger wall to block it out",
+      "run away from it as fast as possible",
+      "wait for it to be carried off by others",
+      "pretend that it was never there at all"
+    ],
+    "answer": 0,
+    "translation": "강한 바람은 때때로 큰 참나무를 부러뜨리지만 대나무는 대개 같은 폭풍을 이겨 낸다. 그 이유는 서 있는 방식에 있다. 하나는 뻣뻣하고 다른 하나는 부드럽다. 참나무는 단단해서 움직이지 않으므로 바람은 줄기가 갈라질 때까지 계속 민다. 반면 대나무는 바람이 불면 땅 쪽으로 깊이 휜다. 속이 빈 줄기는 가볍고 유연해서 폭풍이 지나가자마자 다시 튀어 오른다. 일상의 스트레스를 연구하는 사람들은 흔히 대나무를 강한 마음의 상징으로 쓴다. 어려움이 올 때는 뻣뻣하게 맞서기보다 그것에 따라 휘었다가 회복하는 것이 더 현명한 경우가 많다.",
+    "why": "대나무는 휘었다가 다시 일어서므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 휘었다가 다시 일어서는 대나무의 방식입니다.",
+      "벽으로 막는 이야기가 아닙니다.",
+      "도망가라는 이야기가 아닙니다.",
+      "남에게 맡기라는 이야기가 아닙니다.",
+      "없는 척하라는 이야기가 아닙니다."
+    ],
+    "trap": "'stand stiffly'는 참나무의 방식으로 반대입니다.",
+    "tip": "'bamboo, on the other hand'의 설명을 일반화하세요."
+  },
+  {
+    "id": "m1b-29-35",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 35,
+    "type": "irrelevant",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "A woodpecker hits a tree trunk about twenty times every second, yet it never seems to get a headache. Its body has several clever features that protect its brain. ① Its skull is made of strong, spongy bone that spreads out the force of each hit. ② A cheetah can run faster than any other land animal, but only for a short distance. ③ A long tongue wraps around the back of the head like a belt and holds the brain in place. ④ Its neck muscles tighten just before every hit, which keeps the head from shaking. ⑤ Because of these features, the bird can drill into hard wood all day without harming itself. Helmet designers study the woodpecker's skull to learn how to protect human heads better.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 1,
+    "translation": "딱따구리는 나무 줄기를 초당 약 스무 번 두드리지만 두통을 앓는 것 같지 않다. 그 몸에는 뇌를 보호하는 영리한 특징이 여럿 있다. ① 두개골은 한 번 칠 때마다 생기는 충격을 분산시키는 단단하고 스펀지 같은 뼈로 되어 있다. ② 치타는 짧은 거리에서만이지만 다른 어떤 육상 동물보다 빨리 달릴 수 있다. ③ 긴 혀가 벨트처럼 머리 뒤를 감싸 뇌를 제자리에 잡아 준다. ④ 목 근육은 두드리기 직전마다 단단히 조여 머리가 흔들리지 않게 한다. ⑤ 이런 특징 덕분에 이 새는 하루 종일 단단한 나무에 구멍을 파도 다치지 않는다. 헬멧 설계자들은 사람의 머리를 더 잘 보호하는 법을 배우려고 딱따구리의 두개골을 연구한다.",
+    "why": "딱따구리가 뇌를 보호하는 특징을 설명하는 글에서 치타 이야기를 한 ②이 무관한 문장입니다.",
+    "optionNotes": [
+      "충격을 분산하는 두개골의 특징입니다.",
+      "정답. 치타의 달리기는 딱따구리의 뇌 보호와 관계가 없습니다.",
+      "혀가 뇌를 잡아 주는 특징입니다.",
+      "목 근육이 흔들림을 막는 특징입니다.",
+      "특징들의 결과를 말하는 문장입니다."
+    ],
+    "trap": "동물 이야기라고 해서 글의 흐름에 맞는 것은 아닙니다.",
+    "tip": "모든 문장이 딱따구리의 몸 이야기인지 확인하세요."
+  },
+  {
+    "id": "m1b-29-36",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 36,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "In winter, you can make a bird feeder from a pinecone and a few things from your kitchen. It costs almost nothing, and it helps hungry birds find food when the ground is covered with snow.\n(A) Hang the feeder on a branch near a window, and then wait quietly. Small birds will soon arrive and begin to eat the seeds.\n(B) Tie a long piece of string around the top of a large pinecone. Leave a loop at the end so that you can hang it on a branch later.\n(C) Spread peanut butter over the pinecone with a spoon, pushing it into the gaps between the scales. Then roll the pinecone in a plate of birdseed until it is covered.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 2,
+    "translation": "겨울에는 솔방울과 부엌의 몇 가지 재료로 새 모이통을 만들 수 있다. 돈이 거의 들지 않으며, 땅이 눈으로 덮였을 때 배고픈 새들이 먹이를 찾도록 돕는다. (B) 큰 솔방울의 윗부분에 긴 끈을 묶는다. 나중에 가지에 걸 수 있도록 끝에 고리를 남겨 둔다. (C) 숟가락으로 솔방울에 땅콩버터를 바르고 비늘 사이의 틈에 밀어 넣는다. 그런 다음 솔방울이 덮일 때까지 새 모이가 담긴 접시에 굴린다. (A) 창가 근처의 나뭇가지에 모이통을 걸고 조용히 기다린다. 작은 새들이 곧 와서 씨앗을 먹기 시작할 것이다.",
+    "why": "끈을 묶고(A) 땅콩버터와 모이를 바른(B) 뒤 가지에 거는(C) 순서이므로 ③이 알맞습니다. 따라서 (B) → (C) → (A) 순서입니다.",
+    "optionNotes": [
+      "(A)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "뒤 두 단락의 앞뒤가 바뀌면 흐름이 끊깁니다.",
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "(C)의 'Hang the feeder'는 모이를 다 묻힌 뒤입니다.",
+    "tip": "끈 묶기, 먹이 바르기, 걸기의 순서를 따라가세요."
+  },
+  {
+    "id": "m1b-29-37",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 37,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "A pizza box can be turned into a small oven that cooks food using only sunlight.\n(A) On a sunny day, put the box outside and tilt the flap toward the sun. Place a slice of cheese on bread inside the box, and it will melt in about thirty minutes.\n(B) First, cut a square flap in the lid of an empty pizza box, leaving the front edge attached. Cover the inside of the flap with aluminum foil. Fold it so that it will reflect sunlight into the box.\n(C) Next, line the bottom of the box with black paper, because dark colors take in heat. Cover the opening of the cut with clear plastic wrap. Tape it tightly so that the warm air stays inside.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 2,
+    "translation": "피자 상자는 햇빛만으로 음식을 익히는 작은 오븐으로 바꿀 수 있다. (B) 먼저 빈 피자 상자 뚜껑에 앞쪽 가장자리는 붙여 둔 채 네모난 덮개를 오려 낸다. 덮개 안쪽을 알루미늄 포일로 덮는다. 햇빛을 상자 안으로 반사하도록 접는다. (C) 다음으로 어두운 색이 열을 흡수하므로 상자 바닥에 검은 종이를 깐다. 오려 낸 구멍은 투명한 랩으로 덮는다. 따뜻한 공기가 안에 머물도록 단단히 테이프로 붙인다. (A) 맑은 날 상자를 밖에 두고 덮개를 해 쪽으로 기울인다. 상자 안에 빵 위의 치즈 한 장을 놓으면 약 30분 만에 녹는다.",
+    "why": "덮개와 포일을 만들고(A) 바닥과 랩을 준비한(B) 뒤 햇빛 아래 두는(C) 순서이므로 ③이 알맞습니다. 따라서 (B) → (C) → (A) 순서입니다.",
+    "optionNotes": [
+      "(A)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "뒤 두 단락의 앞뒤가 바뀌면 흐름이 끊깁니다.",
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "(C)의 'On a sunny day'는 오븐이 완성된 뒤입니다.",
+    "tip": "First, Next, On a sunny day의 순서를 따라가세요."
+  },
+  {
+    "id": "m1b-29-38",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 38,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nThen the dentist fills the empty space with a soft material that hardens under a bright blue light.\n\n[글]\nVisiting the dentist is easier when you know what will happen. ( ① ) First, the dentist looks at your teeth with a small mirror and takes pictures with a special camera. ( ② ) If there is a hole caused by decay, the dentist cleans out the soft, damaged part with a tiny drill. ( ③ ) The tooth is then washed and dried so that the new material will stick to it well. ( ④ ) Finally, the dentist checks that your teeth meet comfortably when you bite, and polishes the surface. ( ⑤ ) After a short time, you can eat and talk as usual, and your tooth looks as good as before.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 3,
+    "translation": "[주어진 문장] 그런 다음 치과 의사는 밝은 푸른빛을 받으면 굳는 부드러운 재료로 빈 공간을 채운다. [글] 무슨 일이 일어날지 알면 치과에 가는 것이 더 쉽다. 먼저 치과 의사는 작은 거울로 치아를 살펴보고 특수 카메라로 사진을 찍는다. 충치로 생긴 구멍이 있으면 치과 의사는 작은 드릴로 상한 부드러운 부분을 깨끗이 긁어낸다. 그다음 새 재료가 잘 붙도록 치아를 씻고 말린다. 그런 다음 치과 의사는 밝은 푸른빛을 받으면 굳는 부드러운 재료로 빈 공간을 채운다. 마지막으로 치과 의사는 깨물 때 치아가 편안하게 맞물리는지 확인하고 표면을 다듬는다. 잠시 뒤에는 평소처럼 먹고 말할 수 있고, 치아도 전처럼 멀쩡해 보인다.",
+    "why": "구멍을 파내고 씻어 말린 뒤에 빈 공간을 채우므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "첫 문장 앞이라 'the empty space'가 아직 나오지 않았습니다.",
+      "구멍을 파내기 전이라 'the empty space'가 어색합니다.",
+      "구멍을 파내는 문장 바로 앞에 채우는 내용이 오면 순서가 맞지 않습니다.",
+      "정답. 치아를 씻고 말린 뒤에 재료로 빈 곳을 채우므로 알맞습니다.",
+      "이미 마무리 단계가 나온 뒤라 채우는 문장이 어색합니다."
+    ],
+    "trap": "'the empty space'가 생긴 뒤에 채우는 내용이 와야 합니다.",
+    "tip": "'the new material'이 나오는 문장의 앞뒤를 확인하세요."
+  },
+  {
+    "id": "m1b-29-39",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 39,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nBecause of this success, the editor decided to publish a new puzzle every week.\n\n[글]\nIn 1913, a journalist named Arthur Wynne was asked to create a new game for the Sunday newspaper in New York. ( ① ) He remembered a word game that he had played as a child. In it, words had to be fitted into a square. ( ② ) He drew a diamond-shaped grid and added numbered clues for the words that went across and down. ( ③ ) The paper printed it just before Christmas, and readers sent letters saying that they loved the puzzle. ( ④ ) Within ten years, nearly every large newspaper in the country had its own puzzle page. ( ⑤ ) Today, millions of people solve crosswords every day, from a quick one on the train to a hard one at home.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 3,
+    "translation": "[주어진 문장] 이 성공 덕분에 편집자는 매주 새 퍼즐을 싣기로 했다. [글] 1913년 기자 Arthur Wynne은 뉴욕의 일요판 신문에 실을 새로운 게임을 만들어 달라는 요청을 받았다. 그는 어릴 때 했던 낱말 놀이를 기억해 냈다. 그 놀이에서는 단어를 네모 칸에 맞춰 넣어야 했다. 그는 마름모 모양의 격자를 그리고 가로와 세로로 들어갈 단어를 위한 번호 붙은 단서를 더했다. 신문은 크리스마스 직전에 그것을 실었고 독자들은 그 퍼즐이 좋다는 편지를 보냈다. 이 성공 덕분에 편집자는 매주 새 퍼즐을 싣기로 했다. 십 년 안에 나라의 거의 모든 큰 신문이 자기 퍼즐 면을 갖게 되었다. 오늘날 수백만 명이 기차에서 푸는 간단한 것부터 집에서 푸는 어려운 것까지 날마다 낱말 퍼즐을 푼다.",
+    "why": "독자의 호응(성공) 뒤에 매주 싣기로 결정하는 내용이 이어지므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "첫 문장 앞이라 'this success'가 가리키는 내용이 없습니다.",
+      "'this success'가 가리킬 성공이 아직 나오지 않았습니다.",
+      "퍼즐이 아직 신문에 실리기 전이라 성공을 말할 수 없습니다.",
+      "정답. 독자들이 퍼즐을 좋아한다는 편지를 보낸 뒤에 'this success'로 이어지므로 알맞습니다.",
+      "이미 십 년 뒤의 결과가 나온 뒤라 주간 게재 결정이 어색합니다."
+    ],
+    "trap": "'this success'가 가리키는 대상이 먼저 나와야 합니다.",
+    "tip": "'Within ten years' 앞에서 이유와 결정의 연결을 찾으세요."
+  },
+  {
+    "id": "m1b-29-40",
+    "level": "m1",
+    "set": "mock-29",
+    "rev": 2,
+    "no": 40,
+    "type": "summary",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Before a big test or a speech, many people feel nervous and keep telling themselves, \"I am going to fail.\" Researchers found that a small change in language can help. In one study, students were asked to prepare a short talk. Some were told to talk to themselves silently using \"I,\" while others were told to use their own name, as in \"You can do this, Jina.\" The students who used their own names felt less anxious, and their talks were judged to be better. The researchers explain that using one's name is like speaking as a friend. It puts a little distance between the speaker and the worry, so the situation seems less threatening.\n\n▶ People who talk to themselves in the __(A)__ person feel less __(B)__ because they gain some distance from the worry.",
+    "options": [
+      "first …… anxious",
+      "first …… confident",
+      "third …… excited",
+      "third …… proud",
+      "third …… anxious"
+    ],
+    "answer": 4,
+    "translation": "큰 시험이나 발표 전에 많은 사람이 긴장해 \"나는 실패할 거야.\"라고 계속 혼잣말을 한다. 연구자들은 말투의 작은 변화가 도움이 될 수 있음을 발견했다. 한 연구에서 학생들에게 짧은 발표를 준비하게 했다. 일부는 \"나\"를 써서 조용히 혼잣말을 하게 했고, 다른 일부는 \"넌 할 수 있어, 지나야.\"처럼 자기 이름을 쓰게 했다. 자기 이름을 쓴 학생들은 덜 불안해했고 발표도 더 좋게 평가되었다. 연구자들은 자기 이름을 쓰는 것이 친구로서 말하는 것과 같다고 설명한다. 그것은 말하는 사람과 걱정 사이에 약간의 거리를 두어 상황이 덜 위협적으로 보이게 한다.\n\n▶ 자신에게 3인칭으로 말하는 사람은 걱정과 거리를 두게 되어 덜 불안해한다.",
+    "why": "자기 이름(3인칭)으로 말한 학생들이 덜 불안했으므로 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "1인칭은 연구에서 효과가 작았습니다.",
+      "1인칭이 아닙니다.",
+      "불안이 줄어든 것이지 들뜬 것이 아닙니다.",
+      "자랑스러움 이야기가 아닙니다.",
+      "정답. 자기 이름으로 말하는 3인칭이며 덜 불안해합니다."
+    ],
+    "trap": "'I'를 쓴 집단과 이름을 쓴 집단을 서로 바꾸지 마세요.",
+    "tip": "'less anxious'가 나온 집단을 확인하세요."
+  }
+]

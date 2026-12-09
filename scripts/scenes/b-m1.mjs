@@ -31,6 +31,13 @@ const lyingCow = () =>
   line(-84, 0, 92, 0)
 
 export default {
+  'm1b-29-04': [
+    ['A', at(0, 0, P('girl', { l: [-24, -62], r: [26, -100] })) + path('M26 -100 L8 -142 M26 -100 L30 -146 M26 -100 L50 -142', 'none', { 'stroke-width': 1.5 }) + circle(8, -154, 13, G2, { 'stroke-width': 3 }) + circle(30, -160, 13, '#fff', { 'stroke-width': 3 }) + circle(52, -154, 13, G1, { 'stroke-width': 3 }), [30, -160]],
+    ['B', at(-10, 0, P('boy', { l: [-24, -62], r: [34, -116] })) + circle(50, -128, 9, '#fff', { 'stroke-width': 3 }) + path('M64 -120 L84 -112 M64 -130 L88 -130', 'none', { 'stroke-width': 1.5 }), [50, -128]],
+    ['C', at(0, 0, P('woman', { l: [-22, -66], r: [22, -66] })) + k.counter(150, 60, 'TICKET'), [14, -128]],
+    ['D', rect(-46, -34, 92, 50, G1) + path('M-58 -34 L0 -86 L58 -34 Z', G2) + rect(-12, -22, 24, 38, '#fff') + k.flag(0, -86), [28, -100]],
+    ['E', at(-14, 0, P('boy', { l: [-24, -62], r: [24, -92] })) + path('M24 -92 L34 -108', 'none', { 'stroke-width': 3 }) + circle(38, -122, 16, G1, { 'stroke-width': 3 }), [38, -122]],
+  ],
   'm1b-28-04': [
     ['A', at(0, 0, P('girl', { l: [-26, -90], r: [26, -90] })) + path('M-26 -90 C-70 -210 70 -210 26 -90', 'none', { 'stroke-width': 3 }) + path('M-26 -90 Q0 20 26 -90', 'none', { 'stroke-width': 3 }), [26, -110]],
     ['B', at(-10, 0, P('boy', { l: [-24, -62], r: [24, -38] })) + circle(34, -14, 12, '#fff', { 'stroke-width': 3 }) + path('M22 -14 Q34 -20 46 -14 M34 -26 L34 -2', 'none', { 'stroke-width': 1.5 }), [36, -18]],
