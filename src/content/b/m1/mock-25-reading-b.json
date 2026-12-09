@@ -1,0 +1,350 @@
+[
+  {
+    "id": "m1b-25-29",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 29,
+    "type": "grammar",
+    "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "Anyone who has stood in a supermarket knows the feeling of having chosen the wrong line. The one beside you always seems {1|to move} faster. Many banks and airports have an answer: a single line {2|that} feeds several counters. The person at the front simply goes to whichever clerk becomes free first. Mathematicians who study waiting have shown that this arrangement usually {3|reduce} the average wait. One slow customer no longer traps everybody behind. It also feels fair, since no one who arrived later can be served {4|earlier}. The single line has one drawback. It looks very long, and some people turn away at the door {5|without noticing} how quickly it is moving.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 2,
+    "translation": "슈퍼마켓에 서 본 사람이라면 줄을 잘못 골랐다는 느낌을 안다. 옆줄은 늘 더 빨리 움직이는 듯하다. 많은 은행과 공항에는 답이 있다. 여러 창구로 이어지는 한 줄이다. 맨 앞 사람은 먼저 비는 직원에게 가기만 하면 된다. 기다림을 연구하는 수학자들은 이 방식이 대개 평균 대기 시간을 줄인다는 것을 보였다. 느린 손님 한 명이 더는 뒤의 모두를 가두지 않는다. 늦게 온 사람이 먼저 서비스받을 수 없으니 공정하게 느껴지기도 한다. 한 줄에는 단점이 하나 있다. 아주 길어 보여서, 얼마나 빨리 움직이는지 알아채지 못한 채 문에서 돌아서는 사람이 있다.",
+    "why": "주어 this arrangement가 단수이므로 ③의 reduce는 reduces가 되어야 합니다.",
+    "optionNotes": [
+      "'seem to ~' 구문이므로 to move가 알맞습니다.",
+      "a single line을 꾸미는 관계대명사 that이 알맞습니다.",
+      "정답. that절의 주어 this arrangement는 단수이므로 reduces여야 합니다.",
+      "더 일찍 서비스를 받는다는 부사 earlier가 알맞습니다.",
+      "'~하지 않은 채'라는 뜻의 without + 동명사가 알맞습니다."
+    ],
+    "trap": "앞의 'Mathematicians'를 이 동사의 주어로 보지 마세요.",
+    "tip": "that절 안의 주어와 동사를 따로 맞추세요."
+  },
+  {
+    "id": "m1b-25-30",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 30,
+    "type": "vocab",
+    "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "Few sounds make people wince like chalk squealing across a blackboard. The cause lies in the way two surfaces slide against each other. We might expect the chalk to glide in a {1|jerky} manner when a hand moves it. In fact, it can catch on the board for an instant, bend very slightly, and then {2|spring} free, only to catch again. This cycle of sticking and slipping may repeat hundreds of times a second. The rapid shaking is passed to the air, and we hear a {3|high} shriek. Holding the chalk at a steeper angle or breaking a long piece in two often {4|stops} the noise, because it changes how the stick can vibrate. The same process makes door hinges creak, which a drop of oil usually {5|cures}.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 0,
+    "translation": "분필이 칠판을 끼익 긁는 소리만큼 사람을 움찔하게 하는 것도 드물다. 원인은 두 면이 서로 미끄러지는 방식에 있다. 손이 움직일 때 분필은 덜컥거리며(→ 매끄럽게) 미끄러질 것이라고 예상할 만하다. 실제로는 한순간 칠판에 걸려 아주 살짝 휘었다가 튕겨 풀리고, 다시 걸린다. 달라붙었다 미끄러지는 이 순환은 1초에 수백 번 되풀이될 수 있다. 빠른 떨림이 공기에 전해져 우리는 높은 비명 소리를 듣는다. 분필을 더 가파른 각도로 잡거나 긴 것을 둘로 부러뜨리면 흔히 소음이 멎는데, 막대가 떨 수 있는 방식이 바뀌기 때문이다. 같은 과정이 문 경첩을 삐걱거리게 하며, 대개 기름 한 방울이 고쳐 준다.",
+    "why": "실제의 걸림과 대조되는 예상이므로 ①의 jerky는 smooth가 되어야 합니다.",
+    "optionNotes": [
+      "정답. 'In fact' 뒤에서 걸렸다 풀린다고 하므로 처음 예상은 매끄러운 움직임이어야 합니다.",
+      "휘었던 것이 튕겨 풀리므로 spring이 알맞습니다.",
+      "끼익 소리는 높은 음이므로 high가 알맞습니다.",
+      "떨리는 방식을 바꾸면 소음이 멎으므로 stops가 알맞습니다.",
+      "기름이 삐걱거림을 없애므로 cures가 알맞습니다."
+    ],
+    "trap": "뒤의 'sticking and slipping'만 보고 jerky가 맞다고 하지 마세요.",
+    "tip": "'We might expect'와 'In fact'는 서로 반대 내용입니다."
+  },
+  {
+    "id": "m1b-25-31",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 31,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "A bite of very spicy food sends many people reaching for a glass of water. The relief lasts only as long as the water is in the mouth, and the burning soon returns. The heat of chili peppers comes mainly from a substance called capsaicin. It clings to the same sensors on the tongue that warn us of real heat. Capsaicin does not mix well with water, in much the way that oil does not. Rinsing therefore mostly moves it around. Milk does better. It contains fat, and also a protein called casein that can surround the molecules and carry them away. A cooling drink, it turns out, helps less than one that can ______.",
+    "options": [
+      "make the mouth so cold that it can no longer taste anything",
+      "actually grab the cause and wash it off the tongue",
+      "add a stronger flavor that hides the pepper for a moment",
+      "be swallowed as quickly as possible in very large amounts",
+      "raise the temperature of the sensors until they stop working"
+    ],
+    "answer": 1,
+    "translation": "아주 매운 음식을 한 입 먹으면 많은 사람이 물잔에 손을 뻗는다. 시원함은 물이 입에 있는 동안뿐이고 얼얼함은 곧 돌아온다. 고추의 매운 기운은 주로 캡사이신이라는 물질에서 온다. 그것은 진짜 뜨거움을 알려 주는 혀의 바로 그 감지기에 달라붙는다. 캡사이신은 기름처럼 물과 잘 섞이지 않는다. 그러니 헹구어도 대부분 이리저리 옮길 뿐이다. 우유가 낫다. 지방이 있고, 분자를 감싸 가져갈 수 있는 카세인이라는 단백질도 있다. 알고 보면 차가운 음료는 원인을 붙잡아 씻어 갈 수 있는 음료만큼 도움이 되지 못한다.",
+    "why": "물에 안 섞이는 물질을 감싸 가져가는 것이 중요하므로 ②이 알맞습니다.",
+    "optionNotes": [
+      "차게 하는 것은 잠깐뿐입니다.",
+      "정답. 우유가 캡사이신을 감싸 씻어 갑니다.",
+      "다른 맛으로 가리는 것이 아닙니다.",
+      "속도와 양 이야기가 아닙니다.",
+      "감지기를 데우는 것이 아닙니다."
+    ],
+    "trap": "'cooling'이 해결책이라고 생각하지 마세요.",
+    "tip": "우유가 물보다 나은 이유를 요약하세요."
+  },
+  {
+    "id": "m1b-25-32",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 32,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "In a packed stadium, tens of thousands of people suddenly begin to rise and sit in turn, and a great wave rolls around the stands. It looks as though someone must be conducting it. No one is. Nobody in the crowd can see the whole pattern clearly enough to give orders, and a shout from one side would not reach the other. Each spectator needs to follow only a very simple rule: when the people just to one side stand up, stand up too, then sit down. A few enthusiasts can start it, and after that it travels on by itself. The impressive shape that results shows how something large and orderly can come from ______.",
+    "options": [
+      "a leader who plans every movement in advance",
+      "everyone watching one large screen at once",
+      "long practice by the same group of fans",
+      "each person responding only to those nearby",
+      "the loud music that is played between games"
+    ],
+    "answer": 3,
+    "translation": "꽉 찬 경기장에서 수만 명이 갑자기 차례로 일어났다 앉기 시작하면 거대한 파도가 관중석을 돈다. 누군가 지휘하는 것처럼 보인다. 아무도 하지 않는다. 관중 누구도 명령을 내릴 만큼 전체 모양을 똑똑히 볼 수 없고, 한쪽의 외침은 반대쪽에 닿지 않는다. 관객 각자는 아주 간단한 규칙 하나만 따르면 된다. 바로 옆 사람들이 일어나면 자기도 일어났다 앉는 것이다. 열성적인 몇 사람이 시작하면 그 뒤로는 저절로 나아간다. 그렇게 나온 인상적인 모양은 크고 질서 있는 것이 각자가 이웃에게만 반응하는 데에서 나올 수 있음을 보여 준다.",
+    "why": "옆 사람을 따르는 규칙만으로 파도가 생기므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "지휘자가 없습니다.",
+      "화면 이야기는 없습니다.",
+      "연습 이야기가 아닙니다.",
+      "정답. 옆 사람만 보고 따르면 파도가 생깁니다.",
+      "음악이 이유가 아닙니다."
+    ],
+    "trap": "'conducting'만 보고 지도자를 떠올리지 마세요. 'No one is'가 바로 이어집니다.",
+    "tip": "관객이 따르는 규칙을 요약하세요."
+  },
+  {
+    "id": "m1b-25-33",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 33,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "You have probably seen thousands of bicycles. Try drawing one from memory, with the frame, the chain, and the pedals in their proper places. Many people are surprised at the result. Chains run to the front wheel, or the frame is joined in ways that would make steering impossible. These are people who can recognize a bicycle instantly and may even ride one daily. Recognizing a thing asks us only to notice that what is before us matches what we have met. Producing it requires us to supply the parts and their connections ourselves. The same gap can open before an exam, when a page that looks familiar turns out to be hard to explain. Seeing something often is therefore ______.",
+    "options": [
+      "the quickest way to learn every detail of it",
+      "likely to make us dislike it as time goes by",
+      "enough to repair it whenever something breaks",
+      "not the same thing as knowing how it is made",
+      "harmful to our memory of other useful objects"
+    ],
+    "answer": 3,
+    "translation": "아마 자전거를 수천 대는 보았을 것이다. 틀, 체인, 페달을 제자리에 두고 기억만으로 한 대를 그려 보라. 많은 사람이 결과에 놀란다. 체인이 앞바퀴로 가 있거나, 틀이 방향을 틀 수 없게 이어져 있다. 이들은 자전거를 곧바로 알아보고 날마다 타기까지 하는 사람들이다. 알아보는 일은 눈앞의 것이 만난 적 있는 것과 맞는지만 알아차리면 된다. 만들어 내는 일은 부분과 그 연결을 스스로 채워야 한다. 같은 틈이 시험 전에도 벌어질 수 있다. 낯익어 보이던 쪽이 설명하려니 어렵다. 그러므로 자주 보는 것은 그것을 아는 것과 같지 않다.",
+    "why": "알아보는 것과 스스로 재현하는 것이 다르다는 글이므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "보기만 해서는 세부를 모릅니다.",
+      "싫어진다는 말은 없습니다.",
+      "고칠 수 있다는 말이 아닙니다.",
+      "정답. 자주 본 것과 구성까지 아는 것은 다릅니다.",
+      "다른 기억에 해롭다는 말이 아닙니다."
+    ],
+    "trap": "'ride one daily'를 보고 잘 안다고 단정하지 마세요.",
+    "tip": "'Recognizing'과 'Producing'의 대비를 확인하세요."
+  },
+  {
+    "id": "m1b-25-34",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 34,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "The Inca ruled a vast empire in the Andes without any writing of the kind we know. Even so, officials needed to record how much grain lay in storehouses and how many people lived in each village. They used the quipu, a main cord from which dozens or even hundreds of smaller strings hung down. Knots were tied along these strings. The kind of knot and its position showed a number, with separate places for ones, tens, and hundreds. Colors and the order of the strings may have told what was being counted. Runners could carry the bundles over mountain roads, and trained keepers could read them. In the quipu, a society found a way of ______.",
+    "options": [
+      "weaving warm clothing for officials who crossed mountains",
+      "measuring the distance between one village and the next",
+      "teaching children to count before they could speak",
+      "trading colored strings for grain at the local market",
+      "storing information without making a single mark on a page"
+    ],
+    "answer": 4,
+    "translation": "잉카는 우리가 아는 방식의 문자 없이 안데스의 광대한 제국을 다스렸다. 그래도 관리들은 창고에 곡식이 얼마나 있고 마을마다 몇 명이 사는지 기록해야 했다. 그들은 키푸를 썼다. 굵은 줄 하나에 수십, 심지어 수백 개의 가는 끈이 늘어진 것이다. 이 끈들을 따라 매듭을 지었다. 매듭의 종류와 위치가 수를 나타냈는데, 일, 십, 백의 자리가 따로 있었다. 색과 끈의 순서는 무엇을 세는지 알려 주었을 수 있다. 파발꾼은 그 묶음을 들고 산길을 갈 수 있었고, 훈련받은 관리인은 읽을 수 있었다. 키푸에서 한 사회는 종이에 아무것도 표시하지 않고 정보를 저장하는 방법을 찾았다.",
+    "why": "문자 없이 매듭으로 정보를 남겼으므로 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "옷감 이야기가 아닙니다.",
+      "거리 측정이 아닙니다.",
+      "아이 교육이 아닙니다.",
+      "교환 수단이 아닙니다.",
+      "정답. 매듭으로 수와 정보를 기록했습니다."
+    ],
+    "trap": "'cord', 'strings'만 보고 옷감으로 읽지 마세요.",
+    "tip": "키푸가 해결한 필요가 무엇인지 첫 부분에서 확인하세요."
+  },
+  {
+    "id": "m1b-25-35",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 35,
+    "type": "irrelevant",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "Elephants have a very thick, wrinkled skin, but it is far more delicate than it looks. ① It has few ways to cool itself, and strong sunlight and biting insects can trouble it badly. ② To deal with this, an elephant often sucks up mud or dust with its trunk and throws it over its back. ③ The long tusks of elephants have unfortunately made them a target for illegal hunters. ④ The wet mud cools the body as the water in it slowly dries away. ⑤ Once dry, the crust that remains works as a shield against the sun and against many insects. A muddy elephant, then, is not being careless about its appearance.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 2,
+    "translation": "코끼리의 피부는 아주 두껍고 주름졌지만 보기보다 훨씬 예민하다. ① 몸을 식힐 방법이 적고, 강한 햇빛과 무는 곤충이 몹시 괴롭힐 수 있다. ② 이에 대처하려고 코끼리는 흔히 코로 진흙이나 흙먼지를 빨아들여 등에 끼얹는다. ③ 코끼리의 긴 엄니는 안타깝게도 코끼리를 불법 사냥꾼의 표적으로 만들었다. ④ 젖은 진흙은 속의 물이 천천히 마르면서 몸을 식혀 준다. ⑤ 마르고 나면 남은 딱지가 햇볕과 많은 곤충을 막는 방패 구실을 한다. 그러니 진흙투성이 코끼리는 겉모습에 무심한 것이 아니다.",
+    "why": "피부를 지키려는 진흙 목욕의 흐름에서 벗어난 ③이 무관한 문장입니다.",
+    "optionNotes": [
+      "피부가 예민한 까닭입니다.",
+      "대처하는 행동입니다.",
+      "정답. 엄니와 밀렵은 진흙 목욕과 관계가 없습니다.",
+      "젖은 진흙의 효과입니다.",
+      "마른 진흙의 효과입니다."
+    ],
+    "trap": "같은 'elephants'가 나온다고 이어지는 것은 아닙니다.",
+    "tip": "글의 중심이 피부 보호인지 확인하세요."
+  },
+  {
+    "id": "m1b-25-36",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 36,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "Long before yeast was sold in packets, bakers raised their bread with a living mixture that they made themselves. You can begin one with only flour and water.\n(A) After a day or two, a few bubbles will appear. From then on, throw away half each day and add fresh flour and water to feed the tiny living things inside.\n(B) Stir equal amounts of the two in a clean glass jar until no dry spots remain. Cover it loosely and leave it somewhere warm in the kitchen.\n(C) Within a week or so, the mixture should double in size a few hours after feeding and smell pleasantly sour. At that point it is strong enough to lift a loaf.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 1,
+    "translation": "봉지 효모를 팔기 훨씬 전에, 빵 굽는 이들은 직접 만든 살아 있는 반죽으로 빵을 부풀렸다. 밀가루와 물만으로 시작할 수 있다. (B) 깨끗한 유리병에 둘을 같은 양 넣고 마른 곳이 없을 때까지 젓는다. 느슨하게 덮어 부엌의 따뜻한 곳에 둔다. (A) 하루 이틀 지나면 거품이 몇 개 생긴다. 그때부터는 날마다 절반을 버리고 새 밀가루와 물을 넣어 안의 작은 생물을 먹인다. (C) 한 주쯤 지나면 반죽은 먹이를 준 몇 시간 뒤 두 배로 부풀고 기분 좋게 시큼한 냄새가 난다. 그때가 되면 빵 한 덩이를 부풀릴 만큼 힘이 세다.",
+    "why": "처음 섞어 두고(B) 거품이 생긴 뒤 먹이를 주며(A) 일주일 뒤 사용하게 되는(C) 순서이므로 ②이 알맞습니다. 따라서 (B) → (A) → (C) 순서입니다.",
+    "optionNotes": [
+      "(A)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "뒤 두 단락의 앞뒤가 바뀌면 흐름이 끊깁니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "(A)의 'After a day or two'는 처음 섞은 (B) 뒤입니다.",
+    "tip": "시간 표현의 순서를 따라가세요."
+  },
+  {
+    "id": "m1b-25-37",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 37,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "Onion skins that usually go straight into the trash can turn a plain white cotton cloth a warm golden color.\n(A) Start by saving a few large handfuls of dry brown skins. Put them in an old pot with plenty of water and let them simmer gently for about half an hour.\n(B) Keep it there for an hour, stirring now and then so that the color spreads evenly. Finally, rinse it until the water runs clear, and hang it somewhere shady to dry.\n(C) When the water has turned a deep reddish brown, lift out the skins with a strainer. Wet your cloth thoroughly in clean water, then lower it into the colored bath.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 0,
+    "translation": "대개 곧장 쓰레기통에 들어가는 양파 껍질이 흰 무명천을 따뜻한 금빛으로 바꿀 수 있다. (A) 먼저 마른 갈색 껍질을 몇 줌 크게 모은다. 낡은 냄비에 넉넉한 물과 함께 넣고 30분쯤 뭉근히 끓인다. (C) 물이 짙은 적갈색이 되면 체로 껍질을 건져 낸다. 천을 깨끗한 물에 푹 적신 다음 색물에 담근다. (B) 한 시간 동안 담가 두고 색이 고르게 배도록 가끔 젓는다. 마지막으로 물이 맑아질 때까지 헹궈 그늘진 곳에 널어 말린다.",
+    "why": "껍질을 끓여 색물을 만들고(A) 천을 담근 뒤(C) 저으며 두었다가 헹구는(B) 순서이므로 ①이 알맞습니다. 따라서 (A) → (C) → (B) 순서입니다.",
+    "optionNotes": [
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "(B)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(B)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "(C)의 'When the water has turned'는 껍질을 끓인 (A) 뒤입니다.",
+    "tip": "'it there'가 가리키는 장소가 먼저 나와야 합니다."
+  },
+  {
+    "id": "m1b-25-38",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 38,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nIn 1845 a Dutch scientist named Buys Ballot decided to test the idea with a railway train and some musicians.\n\n[글]\nA few years earlier, an Austrian had suggested that the pitch of a sound should change when its source moves. ( ① ) He placed a trumpeter on an open wagon and told him to hold one steady note as the train went by. ( ② ) Other musicians with trained ears stood beside the track and listened. ( ③ ) As the wagon approached, the note they heard was higher than the one being played. ( ④ ) As it moved away, the note dropped lower, just as predicted. ( ⑤ ) Today the same effect helps police measure the speed of cars and doctors measure the flow of blood.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 0,
+    "translation": "[주어진 문장] 1845년 Buys Ballot이라는 네덜란드 과학자는 열차와 음악가 몇 명으로 그 생각을 시험해 보기로 했다. [글] 몇 해 전 한 오스트리아인이 소리의 근원이 움직이면 음높이가 달라질 것이라고 제안했다. 그는 지붕 없는 화차에 나팔수를 태우고 열차가 지나가는 동안 한 음을 일정하게 내라고 했다. 귀가 훈련된 다른 음악가들이 선로 옆에 서서 들었다. 화차가 다가올 때 들리는 음은 연주되는 음보다 높았다. 멀어지자 예측대로 음이 낮아졌다. 오늘날 같은 효과는 경찰이 자동차의 속도를 재고 의사가 피의 흐름을 재는 데 도움을 준다.",
+    "why": "'the idea'는 첫 문장의 제안이고 'He'는 Buys Ballot이므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 'the idea'는 앞의 제안이고, 다음 문장의 'He'가 이 과학자입니다.",
+      "나팔수를 태우는 He가 가리킬 사람이 먼저 나와야 합니다.",
+      "실험이 진행 중이라 실험을 결심하는 문장은 늦습니다.",
+      "결과를 말하는 중이라 어울리지 않습니다.",
+      "결과가 끝난 뒤에 결심이 올 수 없습니다."
+    ],
+    "trap": "두 번째 'He'를 첫 문장의 오스트리아인으로 착각하지 마세요.",
+    "tip": "실험을 계획한 사람이 소개되는 자리를 찾으세요."
+  },
+  {
+    "id": "m1b-25-39",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 39,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nIn 1943 a woman named Vesta Stoudt, who packed ammunition at a factory, saw a serious problem with those boxes.\n\n[글]\nThe strong silvery tape found in many toolboxes has its roots in the Second World War. ( ① ) Boxes of ammunition were then sealed with paper tape and wax, with a thin tab that soldiers pulled to open them. ( ② ) The tab often tore off, leaving the men struggling with the box while under fire. ( ③ ) She suggested using a tape made of strong waterproof cloth instead. ( ④ ) Her bosses showed little interest, so she wrote a letter directly to the President. ( ⑤ ) The idea was approved, and a company was soon asked to produce the new tape.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 1,
+    "translation": "[주어진 문장] 1943년, 공장에서 탄약을 포장하던 Vesta Stoudt라는 여성이 그 상자들의 심각한 문제를 알아차렸다. [글] 많은 공구함에 있는 질긴 은빛 테이프는 제2차 세계 대전에 뿌리를 둔다. 당시 탄약 상자는 종이테이프와 밀랍으로 봉했고, 병사가 당겨 여는 얇은 꼬리가 달려 있었다. 그 꼬리는 자주 끊어져, 병사들은 포화 속에서 상자와 씨름해야 했다. 그녀는 대신 질긴 방수 천으로 만든 테이프를 쓰자고 제안했다. 상사들이 별 관심을 보이지 않자 대통령에게 직접 편지를 썼다. 그 생각은 승인되었고 곧 한 회사에 새 테이프를 만들라는 주문이 갔다.",
+    "why": "상자를 설명한 뒤 문제를 본 사람이 소개되고 문제 내용이 이어지므로 ②이 알맞습니다.",
+    "optionNotes": [
+      "those boxes가 가리킬 탄약 상자가 아직 나오지 않았습니다.",
+      "정답. 'those boxes'는 앞의 상자들이고, 다음 문장이 그 문제(꼬리가 끊어짐)를 설명합니다.",
+      "문제를 설명한 뒤에 알아차렸다고 하면 순서가 어색합니다.",
+      "이미 She로 해결책을 말한 뒤라 소개가 늦습니다.",
+      "상사의 반응까지 나온 뒤라 어울리지 않습니다."
+    ],
+    "trap": "'She suggested' 바로 앞에 넣으면 꼬리 문제가 소개 없이 나옵니다.",
+    "tip": "'those boxes'와 'a problem'이 앞뒤에서 무엇인지 확인하세요."
+  },
+  {
+    "id": "m1b-25-40",
+    "level": "m1",
+    "set": "mock-25",
+    "rev": 2,
+    "no": 40,
+    "type": "summary",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Suppose you must remember a list of words. You might write each one several times. Researchers in Canada compared that method with another: making a quick drawing of what each word means. Volunteers were shown simple words such as \"apple\" or \"kite\" one at a time. They were told either to write the word repeatedly or to sketch the thing for the same short period. Later they tried to recall as many words as they could. Drawing won by a wide margin. Artistic talent made no difference, and even crude sketches drawn in a few seconds helped. The researchers think that drawing makes a person do several things at once. One must picture the object, choose its features, and move the hand. The memory is then tied to more than one kind of experience.\n\n▶ Sketching what a word means helps us __(A)__ it better than writing it, probably because drawing involves __(B)__ kinds of mental and physical activity.",
+    "options": [
+      "recall …… several",
+      "spell …… several",
+      "recall …… fewer",
+      "dislike …… difficult",
+      "translate …… separate"
+    ],
+    "answer": 0,
+    "translation": "낱말 목록을 외워야 한다고 하자. 낱말마다 여러 번 쓸 수 있다. 캐나다의 연구자들은 그 방법을 다른 방법, 곧 낱말의 뜻을 재빨리 그림으로 그리는 것과 비교했다. 지원자들에게 \"사과\"나 \"연\" 같은 쉬운 낱말을 하나씩 보여 주었다. 그리고 같은 짧은 시간 동안 낱말을 거듭 쓰거나 그 사물을 그리게 했다. 나중에 가능한 한 많은 낱말을 떠올려 보게 했다. 그리기가 큰 차이로 이겼다. 그림 솜씨는 상관없었고, 몇 초 만에 대충 그린 것도 도움이 되었다. 연구자들은 그리기가 여러 일을 한꺼번에 하게 한다고 본다. 사물을 떠올리고, 특징을 고르고, 손을 움직여야 한다. 그러면 기억은 한 가지가 넘는 경험에 묶인다.\n\n▶ 낱말의 뜻을 그리면 쓰는 것보다 더 잘 기억하게 되는데, 아마 그리기에는 여러 종류의 정신적·신체적 활동이 담기기 때문일 것이다.",
+    "why": "그린 낱말을 더 많이 떠올렸고 여러 활동이 결합되므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 그리기는 여러 활동을 함께 해 더 잘 떠올렸습니다.",
+      "철자가 아니라 기억을 비교했습니다.",
+      "더 많은 활동을 합니다.",
+      "싫어한다는 말은 없습니다.",
+      "번역 이야기가 아닙니다."
+    ],
+    "trap": "그림을 잘 그려야 효과가 있다고 읽지 마세요.",
+    "tip": "'do several things at once'를 확인하세요."
+  }
+]
