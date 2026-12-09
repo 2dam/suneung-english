@@ -31,6 +31,13 @@ const lyingCow = () =>
   line(-84, 0, 92, 0)
 
 export default {
+  'm1b-28-04': [
+    ['A', at(0, 0, P('girl', { l: [-26, -90], r: [26, -90] })) + path('M-26 -90 C-70 -210 70 -210 26 -90', 'none', { 'stroke-width': 3 }) + path('M-26 -90 Q0 20 26 -90', 'none', { 'stroke-width': 3 }), [26, -110]],
+    ['B', at(-10, 0, P('boy', { l: [-24, -62], r: [24, -38] })) + circle(34, -14, 12, '#fff', { 'stroke-width': 3 }) + path('M22 -14 Q34 -20 46 -14 M34 -26 L34 -2', 'none', { 'stroke-width': 1.5 }), [36, -18]],
+    ['C', P('man', { wear: ['cap', 'whistle'], l: [-24, -62], r: [24, -62] }), [10, -110]],
+    ['D', rect(-60, -130, 120, 100, G1, 4) + at(0, -80, k.clock(34)), [26, -96]],
+    ['E', at(-14, 0, P('boy', { l: [-24, -62], r: [24, -70] })) + circle(34, -14, 12, '#fff', { 'stroke-width': 3 }) + path('M26 -20 L34 -26 L42 -20 M34 -26 L34 -14', 'none', { 'stroke-width': 1.5 }) + line(52, -12, 66, -12, { 'stroke-width': 2 }) + line(52, -20, 64, -22, { 'stroke-width': 2 }), [36, -18]],
+  ],
   'm1b-27-04': [
     ['A', at(-10, 22, P('girl', { pose: 'sit', l: [-18, -50], r: [20, -50] })) + at(14, -22, k.openBook(36)) + line(-64, 2, 64, 2, { 'stroke-width': 3 }), [22, -26]],
     ['B', at(-8, 0, P('man', { l: [-26, -62], r: [24, -66] })) + at(18, -84, k.bookPile(5)), [20, -108]],

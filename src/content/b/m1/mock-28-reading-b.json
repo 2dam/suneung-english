@@ -1,0 +1,350 @@
+[
+  {
+    "id": "m1b-28-29",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 29,
+    "type": "grammar",
+    "stem": "다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?",
+    "passage": "Machu Picchu is an Inca city that sits high in the Andes mountains of Peru. It {1|was built} around 1450 for an Inca ruler, but the Inca left it about a hundred years later. The builders had no iron tools and no wheels. Even so, they cut huge stones so precisely that the walls fit together without any mortar, {2|which} is why they have survived many earthquakes. They also dug drains under the city so that heavy rain {3|could flow} away. In 1911, an American explorer named Hiram Bingham {4|brought} the city to the world's attention. Today, more than a million people visit each year, and officials limit the number of daily visitors in order {5|protecting} the ancient stones.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "translation": "마추픽추는 페루의 안데스 산맥 높은 곳에 있는 잉카의 도시이다. 그것은 1450년경 잉카의 통치자를 위해 지어졌지만 잉카는 약 100년 뒤 그곳을 떠났다. 건축가들에게는 철 도구도 바퀴도 없었다. 그런데도 그들은 거대한 돌을 매우 정교하게 깎아 벽이 모르타르 없이 맞물리게 했고, 그래서 벽은 여러 번의 지진을 견뎌 냈다. 또 폭우가 흘러 나가도록 도시 아래에 배수로를 팠다. 1911년 미국인 탐험가 Hiram Bingham이 그 도시를 세상에 알렸다. 오늘날 해마다 백만 명이 넘는 사람이 찾아오며, 관계자들은 오래된 돌을 보호하려고 하루 방문객 수를 제한한다.",
+    "why": "목적을 나타내는 in order 뒤에는 to부정사가 오므로 ⑤의 protecting은 to protect가 되어야 합니다.",
+    "optionNotes": [
+      "도시는 지어진 대상이므로 수동태 was built가 알맞습니다.",
+      "앞 절 전체를 받는 계속적 용법의 관계대명사 which가 알맞습니다.",
+      "조동사 could 뒤에는 동사원형 flow가 알맞습니다.",
+      "과거의 일이므로 과거형 brought가 알맞습니다.",
+      "정답. '~하기 위해서'는 in order to + 동사원형이므로 to protect여야 합니다. protecting은 어색합니다."
+    ],
+    "trap": "'in order' 뒤에 -ing를 붙이면 목적의 뜻이 되지 않습니다.",
+    "tip": "'in order' 뒤의 형태를 확인하세요."
+  },
+  {
+    "id": "m1b-28-30",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 30,
+    "type": "vocab",
+    "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "Petra is an ancient city in the desert of Jordan. Its temples and tombs are carved directly into rose-colored cliffs. About two thousand years ago, a people called the Nabataeans lived there, and they grew {1|rich} by controlling the trade routes for spices and incense. Because the land is dry, they built clever channels and stone tanks to collect the rain. This careful system gave the city a {2|steady} supply of water, even in dry years. The most famous building, the Treasury, is reached through a canyon so {3|wide} that two camels could hardly pass side by side. Visitors are {4|amazed} when the canyon suddenly opens and the huge rock front appears. After earthquakes and a change in trade routes, the city was slowly {5|abandoned}.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 2,
+    "translation": "페트라는 요르단 사막에 있는 고대 도시이다. 신전과 무덤은 장밋빛 절벽에 곧바로 깎여 있다. 약 2천 년 전 나바테아인이라는 사람들이 그곳에 살았고, 향신료와 향의 무역로를 장악해 부유해졌다. 땅이 메말라서 그들은 빗물을 모으는 기발한 수로와 돌 저수조를 만들었다. 이 세심한 체계는 건조한 해에도 도시에 꾸준한 물 공급을 주었다. 가장 유명한 건물인 보물창고는 낙타 두 마리가 나란히 지나기도 어려울 만큼 넓은(→ 좁은) 협곡을 지나 닿는다. 협곡이 갑자기 열리고 거대한 바위 정면이 나타나면 방문객은 놀란다. 지진과 무역로의 변화 뒤 도시는 서서히 버려졌다.",
+    "why": "낙타 두 마리가 나란히 지나기 어렵다고 했으므로 ③의 wide는 narrow가 되어야 합니다.",
+    "optionNotes": [
+      "무역로를 장악해 부유해졌으므로 rich가 알맞습니다.",
+      "수로 덕분에 꾸준한 물 공급이 가능했으므로 steady가 알맞습니다.",
+      "정답. 낙타 두 마리가 나란히 지나기도 어려울 정도이므로 narrow(좁은)가 알맞습니다. wide는 반대입니다.",
+      "갑자기 거대한 건물이 나타나므로 amazed가 알맞습니다.",
+      "무역로가 바뀌고 지진이 난 뒤 사람들이 떠났으므로 abandoned가 알맞습니다."
+    ],
+    "trap": "'could hardly pass'가 협곡의 폭을 알려 주는 단서입니다.",
+    "tip": "밑줄 뒤의 결과 표현을 먼저 읽으세요."
+  },
+  {
+    "id": "m1b-28-31",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 31,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "In October 1918, an American battalion was trapped behind enemy lines in a French forest, and friendly guns began firing on its position by mistake. The commander had only a few pigeons left. He wrote a short, urgent note asking the guns to stop and attached it to the leg of a bird named Cher Ami. As the bird took off, enemy soldiers shot at it, and it fell, but it rose again. Wounded in the chest and blinded in one eye, it flew about forty kilometers in twenty-five minutes. The firing stopped soon afterward, and about two hundred tired men were saved. The story shows that, at a critical moment, ______.",
+    "options": [
+      "a large army is always better than a small group of men",
+      "guns are the only way to stop an enemy in the forest",
+      "written notes are much easier to lose than spoken words",
+      "one small helper can save the lives of many brave soldiers",
+      "long trips are always much more tiring for the weak"
+    ],
+    "answer": 3,
+    "translation": "1918년 10월 한 미국 대대가 프랑스 숲에서 적진 뒤에 갇혔고, 아군의 포가 실수로 그 위치를 쏘기 시작했다. 지휘관에게는 비둘기 몇 마리뿐이었다. 그는 포격을 멈춰 달라는 짧은 쪽지를 써서 Cher Ami라는 새의 다리에 매달았다. 새가 날아오르자 적군이 총을 쏘았고 새는 떨어졌지만 다시 날아올랐다. 가슴에 부상을 입고 한쪽 눈이 먼 채 새는 25분 만에 약 40킬로미터를 날았다. 곧 포격이 멈췄고 약 2백 명이 목숨을 구했다. 이 이야기는 결정적인 순간에 작은 도우미가 많은 사람을 구할 수 있음을 보여 준다.",
+    "why": "작은 새 한 마리가 약 2백 명을 구했으므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "대군이 낫다는 이야기가 아닙니다.",
+      "무기 이야기가 중심이 아닙니다.",
+      "쪽지의 분실 이야기가 아닙니다.",
+      "정답. 작은 도우미가 많은 사람의 목숨을 구합니다.",
+      "여행의 피로 이야기가 아닙니다."
+    ],
+    "trap": "'guns'가 반복되는 보기에 끌리지 마세요.",
+    "tip": "'about two hundred men were saved'의 의미를 일반화하세요."
+  },
+  {
+    "id": "m1b-28-32",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 32,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Is something more valuable when you make it yourself? In one experiment, researchers asked people to fold simple paper figures by following written instructions. Afterward, the makers were asked how much they would pay for their own figure. Other people, who had made nothing, were asked how much they would pay for the same figures, which had been folded by experts. The makers offered much more money for their own clumsy work than the others offered for the experts' neat work. Psychologists call this the IKEA effect, after the store that sells furniture for customers to put together themselves. When we create something with our own hands, we value it more because we ______.",
+    "options": [
+      "have paid a large amount of money for the materials",
+      "know that experts have made another one like it",
+      "have shown it to our classmates and received praise",
+      "have learned how to read the written instructions well",
+      "have put our own time and effort into it"
+    ],
+    "answer": 4,
+    "translation": "자신이 만든 것은 더 가치 있을까? 한 실험에서 연구자들은 사람들에게 글로 된 설명을 따라 간단한 종이 모형을 접게 했다. 그 뒤 만든 사람들에게 자기 작품에 얼마를 내겠느냐고 물었다. 아무것도 만들지 않은 다른 사람들에게는 전문가가 접은 같은 모형에 얼마를 내겠느냐고 물었다. 만든 사람들은 전문가의 깔끔한 작품에 다른 사람들이 낸 금액보다 훨씬 많은 돈을 자신의 서툰 작품에 내겠다고 했다. 심리학자들은 이것을 소비자가 직접 조립하는 가구를 파는 가게의 이름을 따 이케아 효과라 부른다. 우리가 손으로 무언가를 만들면 그것에 자신의 시간과 노력을 쏟았기 때문에 더 가치 있게 여긴다.",
+    "why": "직접 만든 사람이 자기 작품을 더 높게 치므로 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "재료비 이야기가 아닙니다.",
+      "전문가의 작품 이야기가 중심이 아닙니다.",
+      "칭찬 이야기가 아닙니다.",
+      "설명서 읽기 이야기가 아닙니다.",
+      "정답. 자기 시간과 노력을 쏟았기 때문에 더 가치 있게 여깁니다."
+    ],
+    "trap": "'experts'의 작품이 더 좋다는 말이 아닙니다.",
+    "tip": "만든 사람과 만들지 않은 사람의 가격 차이를 비교하세요."
+  },
+  {
+    "id": "m1b-28-33",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 33,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "A man is on his knees under a streetlight, looking for his keys. A police officer comes to help and asks, \"Where did you drop them?\" The man points to a dark park and says, \"Over there, but the light is better here.\" This old joke has given its name to the streetlight effect. People often search for answers where it is ______, not where the answers are most likely to be. Scientists may study only the questions for which they have good tools, and students may study only the topics that they already understand. The lesson is to ask not just where we can look, but where the real answer is hiding.",
+    "options": [
+      "the farthest from our homes",
+      "the easiest to look in",
+      "the quietest and the darkest",
+      "the best known to our friends",
+      "the most expensive to search"
+    ],
+    "answer": 1,
+    "translation": "한 남자가 가로등 아래에서 무릎을 꿇고 열쇠를 찾고 있다. 경찰관이 도우러 와서 묻는다. \"어디에서 떨어뜨리셨나요?\" 남자는 어두운 공원을 가리키며 말한다. \"저쪽이요. 하지만 여기가 더 밝아서요.\" 이 오래된 농담은 가로등 효과라는 이름을 낳았다. 사람들은 답이 있을 가능성이 가장 큰 곳이 아니라 찾기 가장 쉬운 곳에서 답을 찾는 경우가 많다. 과학자는 좋은 도구가 있는 질문만 연구할 수 있고, 학생은 이미 이해하는 주제만 공부할 수 있다. 교훈은 어디를 볼 수 있는지만이 아니라 진짜 답이 어디에 숨어 있는지를 묻는 것이다.",
+    "why": "밝아서 찾기 쉬운 곳에서 찾으므로 ②이 알맞습니다.",
+    "optionNotes": [
+      "집에서 먼 곳 이야기가 아닙니다.",
+      "정답. 찾기 가장 쉬운 곳에서 찾는다는 뜻입니다.",
+      "어둡다는 말은 반대입니다.",
+      "친구의 지식 이야기가 아닙니다.",
+      "비용 이야기가 아닙니다."
+    ],
+    "trap": "'dark park'가 열쇠가 있을 곳임을 놓치지 마세요.",
+    "tip": "남자의 마지막 말 'the light is better here'를 일반화하세요."
+  },
+  {
+    "id": "m1b-28-34",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 34,
+    "type": "blank",
+    "stem": "다음 빈칸에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "It is a happy tradition. In spring, millions of people in Japan gather under cherry trees to enjoy hanami, which means flower viewing. The blossoms open for only about a week before the wind carries them away. Families spread out blankets, share food, and talk beneath the pink branches. Some even return at night to see the trees under paper lanterns. Many Japanese people believe that the flowers are beautiful precisely because they do not last. If the trees bloomed all year, people might stop noticing them. Knowing that the moment is short makes everyone look more carefully and enjoy it more deeply. In this way, the beauty of a thing is often tied to the fact that we can enjoy it ______.",
+    "options": [
+      "for only a short time",
+      "whenever we feel like it",
+      "with as many people as we can",
+      "in a quiet place alone",
+      "after we have paid for it"
+    ],
+    "answer": 0,
+    "translation": "그것은 즐거운 전통이다. 봄이면 일본의 수백만 명이 벚나무 아래에 모여 꽃구경을 뜻하는 하나미를 즐긴다. 꽃은 바람이 실어 가기 전 약 일주일만 핀다. 가족들은 담요를 펴고 음식을 나누며 분홍빛 가지 아래에서 이야기한다. 어떤 사람들은 밤에 종이 등 아래의 나무를 보러 다시 오기도 한다. 많은 일본인은 꽃이 오래가지 않기 때문에 바로 그래서 아름답다고 믿는다. 나무가 일 년 내내 꽃을 피우면 사람들은 눈여겨보지 않을지도 모른다. 순간이 짧음을 알면 모두가 더 주의 깊게 보고 더 깊이 즐긴다. 이처럼 사물의 아름다움은 우리가 그것을 짧은 시간만 즐길 수 있다는 사실과 이어져 있는 경우가 많다.",
+    "why": "꽃이 짧게 피기에 더 아름답게 느껴지므로 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 짧은 시간만 즐길 수 있다는 뜻입니다.",
+      "언제든지 즐긴다는 뜻이 아닙니다.",
+      "사람 수 이야기가 아닙니다.",
+      "혼자 즐긴다는 이야기가 아닙니다.",
+      "비용 이야기가 아닙니다."
+    ],
+    "trap": "'all year'는 꽃이 지속되는 가정일 뿐입니다.",
+    "tip": "'do not last'를 일반화하세요."
+  },
+  {
+    "id": "m1b-28-35",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 35,
+    "type": "irrelevant",
+    "stem": "다음 글에서 전체 흐름과 관계 없는 문장은?",
+    "passage": "The pufferfish is a small, slow fish that lives in warm seas. It is also a favorite sight for divers. It has an unusual way of protecting itself. ① When a hunter comes near, it quickly takes in water and swells into a ball. ② Its skin is covered with sharp spines that stand up as the body grows round. ③ Sharks have skeletons made of soft cartilage instead of hard bone, which keeps their bodies light. ④ Many pufferfish also carry a strong poison that can harm an animal that eats them. ⑤ Some hunters learn to leave puffed-up fish alone after a bad experience. For the pufferfish, a round shape and sharp spines are a simple but very clever form of defense.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 2,
+    "translation": "복어는 따뜻한 바다에 사는 작고 느린 물고기이다. 잠수부들이 즐겨 보는 물고기이기도 하다. 복어에게는 자신을 보호하는 독특한 방법이 있다. ① 사냥꾼이 가까이 오면 재빨리 물을 들이마셔 공처럼 부푼다. ② 피부는 날카로운 가시로 덮여 있어 몸이 둥글어지면 가시가 선다. ③ 상어는 단단한 뼈 대신 부드러운 연골로 된 골격을 가지고 있어 몸이 가볍다. ④ 많은 복어는 또 자신을 먹는 동물에게 해로운 강한 독도 지니고 있다. ⑤ 어떤 사냥꾼은 나쁜 경험을 한 뒤 부푼 물고기를 건드리지 않는 법을 배운다. 복어에게 둥근 모양과 날카로운 가시는 단순하지만 영리한 방어이다.",
+    "why": "복어의 방어 방법을 설명하는 흐름에서 벗어난 ③이 무관한 문장입니다.",
+    "optionNotes": [
+      "부풀어 오르는 방어 방법입니다.",
+      "가시가 서는 방어 방법입니다.",
+      "정답. 상어의 골격은 복어의 방어와 관계가 없습니다.",
+      "독을 지닌 방어 방법입니다.",
+      "사냥꾼이 학습하는 결과입니다."
+    ],
+    "trap": "같은 물고기 이야기라고 해서 글의 흐름에 맞는 것은 아닙니다.",
+    "tip": "글의 중심이 복어의 방어인지 확인하세요."
+  },
+  {
+    "id": "m1b-28-36",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 36,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "You can make a rain stick that sounds like falling rain with a paper tube and a few simple things.\n(A) Take a long paper tube and seal one end with strong tape and a circle of cardboard. Then push about forty nails into the sides of the tube in a spiral, from top to bottom.\n(B) Decorate the outside of the tube with colored paper or paint. Hold the rain stick upright, and then turn it slowly. The rice slides over the nails and makes a soft sound like rain.\n(C) Pour a cup of rice into the open end. Cover that end with another circle of cardboard and tape it tightly so that nothing can fall out.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 0,
+    "translation": "종이 통과 몇 가지 간단한 재료로 빗소리 같은 소리가 나는 레인스틱을 만들 수 있다. (A) 긴 종이 통을 가져와 한쪽 끝을 강한 테이프와 둥근 판지로 막는다. 그다음 통 옆면에 위에서 아래로 나선형으로 못을 약 마흔 개 박는다. (C) 열린 쪽으로 쌀을 한 컵 붓는다. 그 끝을 또 다른 둥근 판지로 덮고 아무것도 떨어지지 않게 단단히 테이프로 붙인다. (B) 통 바깥을 색종이나 물감으로 꾸민다. 레인스틱을 똑바로 세운 뒤 천천히 돌린다. 쌀이 못 위를 미끄러지며 빗소리 같은 부드러운 소리를 낸다.",
+    "why": "통을 막고 못을 박은 뒤(A) 쌀을 붓고 막고(C) 꾸며서 돌려 보는(B) 순서이므로 ①이 알맞습니다. 따라서 (A) → (C) → (B) 순서입니다.",
+    "optionNotes": [
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "(B)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(B)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "(B)의 'turn it slowly'는 쌀을 넣고 막은 뒤입니다.",
+    "tip": "재료 준비, 속 채우기, 사용의 순서를 따라가세요."
+  },
+  {
+    "id": "m1b-28-37",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 37,
+    "type": "order",
+    "stem": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.",
+    "passage": "A paper helicopter is easy to make, and it spins around as it falls through the air.\n(A) Hold the helicopter high above your head and let it go. The flaps catch the air and make the paper spin as it drops slowly to the floor.\n(B) You need paper, scissors, and a paper clip. Cut a strip of paper about three centimeters wide and fifteen centimeters long. Then cut a slit down the middle of one end, about halfway along the strip.\n(C) Fold the two flaps made by the slit in opposite directions, so that one points forward and the other points backward. Fold the bottom of the strip upward and add a paper clip for weight.",
+    "options": [
+      "(A)-(C)-(B)",
+      "(B)-(A)-(C)",
+      "(B)-(C)-(A)",
+      "(C)-(A)-(B)",
+      "(C)-(B)-(A)"
+    ],
+    "answer": 2,
+    "translation": "종이 헬리콥터는 만들기 쉽고, 공중에서 떨어지며 빙글빙글 돈다. (B) 종이, 가위, 종이 클립이 필요하다. 너비 약 3센티미터, 길이 약 15센티미터의 종이띠를 자른다. 그다음 한쪽 끝의 가운데를 띠의 절반쯤까지 길게 자른다. (C) 칼집으로 생긴 두 날개를 서로 반대 방향으로 접어 하나는 앞으로, 다른 하나는 뒤로 향하게 한다. 띠의 아래쪽을 위로 접고 무게를 위해 종이 클립을 단다. (A) 헬리콥터를 머리 위로 높이 들고 놓는다. 날개가 공기를 받아 종이가 바닥으로 천천히 떨어지며 돈다.",
+    "why": "종이를 자르고(B) 날개를 접어 클립을 달고(C) 떨어뜨리는(A) 순서이므로 ③이 알맞습니다. 따라서 (B) → (C) → (A) 순서입니다.",
+    "optionNotes": [
+      "(A)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "뒤 두 단락의 앞뒤가 바뀌면 흐름이 끊깁니다.",
+      "정답. 지시어와 사건의 흐름이 이어집니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다.",
+      "(C)는 앞의 내용이 있어야 하므로 처음에 올 수 없습니다."
+    ],
+    "trap": "(A)의 'let it go'는 만들기를 모두 마친 뒤의 동작입니다.",
+    "tip": "자르기, 접기, 날리기의 순서를 따라가세요."
+  },
+  {
+    "id": "m1b-28-38",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 38,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nThen a driver collects the letters from the box and takes them to a large sorting center.\n\n[글]\nWhen you drop a letter into a mailbox, a long journey begins. ( ① ) At the center, machines read each address and sort the letters by city and street. ( ② ) Letters that are bound for faraway places are loaded onto trucks, trains, or planes. ( ③ ) When they arrive in the right city, they are sorted again by neighborhood and by street. ( ④ ) Finally, a mail carrier walks or rides along a route and brings each letter to the right door. ( ⑤ ) The whole trip may take only a day or two, even when the distance is very long and the weather is bad.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 0,
+    "translation": "[주어진 문장] 그러면 운전기사가 우체통에서 편지를 거두어 대형 분류 센터로 가져간다. [글] 우체통에 편지를 넣으면 긴 여행이 시작된다. 그러면 운전기사가 우체통에서 편지를 거두어 대형 분류 센터로 가져간다. 센터에서는 기계가 주소를 읽고 편지를 도시와 거리별로 나눈다. 먼 곳으로 가는 편지는 트럭, 기차, 비행기에 실린다. 알맞은 도시에 도착하면 동네별, 거리별로 다시 분류된다. 마침내 집배원이 걷거나 타고 경로를 따라 각 편지를 알맞은 집 문 앞으로 가져다준다. 거리가 아주 멀고 날씨가 나빠도 전체 여행은 하루나 이틀밖에 걸리지 않을 수 있다.",
+    "why": "'the center'를 소개하는 문장이므로 편지를 넣은 직후인 ①이 알맞습니다.",
+    "optionNotes": [
+      "정답. 편지를 넣는 장면 바로 뒤에 운전기사가 거두어 센터로 가져가므로 알맞습니다.",
+      "'the center'가 이미 나온 뒤라 센터로 가져가는 이야기가 어색합니다.",
+      "먼 곳으로 실려 가는 장면 뒤라 어색합니다.",
+      "도시에서 다시 분류하는 장면 뒤라 어색합니다.",
+      "배달하는 장면 뒤라 센터로 가져가는 이야기가 올 수 없습니다."
+    ],
+    "trap": "다음 문장의 'the center'가 가리키는 대상이 먼저 나와야 합니다.",
+    "tip": "'a large sorting center'와 'the center'의 순서를 확인하세요."
+  },
+  {
+    "id": "m1b-28-39",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 39,
+    "type": "insert",
+    "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
+    "passage": "[주어진 문장]\nMany years later, a toy maker watched the game and saw a chance to turn it into a toy.\n\n[글]\nIn the 1870s, a baker named William Frisbie in Connecticut sold pies in round metal tins. ( ① ) His pies were popular, and the tins carried his name on the bottom. ( ② ) Students at nearby colleges soon discovered that the empty tins sailed smoothly through the air. ( ③ ) They began to toss the tins across the lawns and shouted a warning to people nearby. ( ④ ) The toy maker made a plastic disc with a flat edge and sold it as a flying toy. ( ⑤ ) The new toy spread across the world, and the old pie tin was forgotten.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 3,
+    "translation": "[주어진 문장] 여러 해 뒤 한 장난감 제작자가 그 놀이를 보고 그것을 장난감으로 바꿀 기회를 보았다. [글] 1870년대 코네티컷의 제빵사 William Frisbie는 둥근 금속 틀에 담아 파이를 팔았다. 그의 파이는 인기가 있었고 틀 바닥에는 그의 이름이 새겨져 있었다. 근처 대학의 학생들은 빈 틀이 공중을 부드럽게 난다는 것을 곧 알아냈다. 그들은 잔디밭 위로 틀을 던지기 시작했고 근처 사람들에게 조심하라고 외쳤다. 여러 해 뒤 한 장난감 제작자가 그 놀이를 보고 그것을 장난감으로 바꿀 기회를 보았다. 그 제작자는 가장자리가 평평한 플라스틱 원반을 만들어 날리는 장난감으로 팔았다. 새 장난감은 세계로 퍼졌고 옛 파이 틀은 잊혔다.",
+    "why": "틀 던지기 놀이 뒤에 그 놀이를 본 장난감 제작자가 나오므로 ④이 알맞습니다.",
+    "optionNotes": [
+      "파이 장수 이야기 앞이라 'the game'과 장난감 제작자가 먼저 소개될 수 없습니다.",
+      "아직 놀이가 시작되기 전이라 놀이를 본 장난감 제작자가 이릅니다.",
+      "'the game'이 가리키는 틀 던지기 놀이가 아직 나오지 않았습니다.",
+      "정답. 학생들이 틀을 던지는 놀이를 한 뒤에 'the game'을 본 장난감 제작자가 이어지므로 알맞습니다.",
+      "장난감 제작자가 이미 등장한 뒤라 소개하는 문장이 어색합니다."
+    ],
+    "trap": "'the game'이 가리키는 놀이가 앞에 나와야 합니다.",
+    "tip": "'a toy maker'가 처음 등장하는 자리를 찾으세요."
+  },
+  {
+    "id": "m1b-28-40",
+    "level": "m1",
+    "set": "mock-28",
+    "rev": 2,
+    "no": 40,
+    "type": "summary",
+    "stem": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것을 고르시오.",
+    "passage": "Many children feel nervous when they have to read aloud in front of classmates. A reading program in the United States tried a gentle solution. Children who struggled with reading were invited to read aloud to a trained therapy dog once a week for ten weeks. The dog never laughed at a mistake or corrected a word. It simply lay quietly beside the child and listened. A comparison group read to an adult helper instead. At the end of the program, the children who had read to the dog had improved their reading scores more, and they said that they enjoyed reading more. The researchers believe that a calm, accepting listener lowers fear, and a child who is not afraid will practice more.\n\n▶ Children who read aloud to a(n) __(A)__ listener felt less __(B)__ and improved their reading more.",
+    "options": [
+      "strict …… proud",
+      "busy …… relaxed",
+      "noisy …… curious",
+      "young …… tired",
+      "calm …… nervous"
+    ],
+    "answer": 4,
+    "translation": "많은 아이가 반 친구들 앞에서 소리 내어 읽어야 할 때 긴장한다. 미국의 한 독서 프로그램이 부드러운 해법을 시도했다. 읽기가 서툰 아이들은 열 주 동안 일주일에 한 번 훈련받은 치료견에게 소리 내어 읽도록 초대되었다. 개는 실수에 웃지도 단어를 고쳐 주지도 않았다. 그저 아이 곁에 조용히 누워 들었다. 비교 집단은 대신 어른 도우미에게 읽었다. 프로그램이 끝날 때 개에게 읽은 아이들은 읽기 점수가 더 많이 올랐고 읽기가 더 즐겁다고 말했다. 연구자들은 차분하고 받아 주는 듣는 이가 두려움을 낮추고, 두렵지 않은 아이는 더 많이 연습한다고 믿는다.\n\n▶ 차분한 듣는 이에게 소리 내어 읽은 아이들은 덜 긴장했고 읽기가 더 많이 향상되었다.",
+    "why": "개는 웃거나 고치지 않고 조용히 들어 주었으므로 ⑤이 알맞습니다.",
+    "optionNotes": [
+      "엄격한 듣는 이가 아닙니다.",
+      "덜 편안해진 것이 아닙니다.",
+      "시끄러운 듣는 이가 아닙니다.",
+      "나이 이야기가 아닙니다.",
+      "정답. 차분한 듣는 이 앞에서 덜 긴장합니다."
+    ],
+    "trap": "'dog'만 보고 동물 이야기로 고르지 마세요.",
+    "tip": "'calm, accepting listener'를 확인하세요."
+  }
+]
