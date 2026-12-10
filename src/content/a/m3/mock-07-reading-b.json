@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Many people believe that multitasking makes them more {1|efficient}. However, research shows the opposite. For example, a student who reads a message while studying often has to read the same page again. When we switch between tasks, our brain needs time to {2|adjust}, and we often make more {3|mistakes}. In addition, constantly checking messages {4|interrupts} our concentration and increases stress. One study found that workers who were interrupted by emails took about twenty minutes to return to their original task. To work more effectively, experts advise us to focus on one task at a time and to {5|check} the notifications until we finish. A short break after each task can also help us restart with a clear mind.",
+    "passage": "The Leaning Tower of Pisa began to tilt while it was still being built in the twelfth century. The ground beneath it is soft clay and sand, and the foundation was only about three meters deep, far too {1|shallow} for such a heavy stone tower. By the time the builders reached the third floor, one side had already started to sink. Work then stopped for nearly a century because of wars, and this long pause turned out to be {2|fortunate}. It gave the soil time to settle and become firmer. Otherwise, the tower would probably have fallen. Over the following centuries, the lean continued to {3|increase}, and by 1990 the tower was closed to visitors. Engineers carefully removed soil from under the higher side, allowing the tower to {4|straighten} slightly. Today it is considered stable, although the engineers deliberately chose to {5|remove} its famous lean.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "많은 사람은 멀티태스킹이 자신을 더 효율적으로 만든다고 믿는다. 그러나 연구는 그 반대임을 보여 준다. 예를 들어 공부하다가 메시지를 읽는 학생은 같은 쪽을 다시 읽어야 하는 경우가 많다. 우리가 과제 사이를 전환할 때 뇌는 적응할 시간이 필요하고, 우리는 흔히 더 많은 실수를 한다. 게다가 메시지를 계속 확인하는 것은 집중을 방해하고 스트레스를 높인다. 한 연구에서는 이메일 때문에 방해받은 직원들이 원래 하던 일로 돌아오는 데 약 20분이 걸렸다. 더 효과적으로 일하려면 전문가들은 한 번에 한 가지 일에 집중하고 끝낼 때까지 알림을 무시하라고 조언한다. 각 일을 마친 뒤의 짧은 휴식도 우리가 맑은 정신으로 다시 시작하도록 도울 수 있다.",
-    "why": "한 번에 한 가지에 집중하라는 조언이므로 알림은 끝낼 때까지 '무시하거나 꺼 두어야(ignore)' 합니다. check(확인하다)는 앞 문장에서 문제로 지적한 행동입니다.",
+    "translation": "피사의 사탑은 12세기에 아직 지어지고 있을 때부터 기울기 시작했다. 그 아래 땅은 무른 점토와 모래이고, 기초는 깊이가 약 3미터에 불과해 그렇게 무거운 돌탑에는 너무 얕았다. 건축가들이 3층에 이르렀을 때 한쪽은 이미 가라앉기 시작했다. 그 뒤 전쟁 때문에 공사가 거의 한 세기 동안 멈추었고, 이 긴 중단은 다행스러운 일이 되었다. 그동안 흙이 가라앉아 더 단단해질 시간이 생겼다. 그렇지 않았다면 탑은 아마 쓰러졌을 것이다. 그 뒤 수백 년 동안 기울기는 계속 커졌고, 1990년에 탑은 방문객에게 문을 닫았다. 기술자들은 높은 쪽 아래의 흙을 조심스럽게 파내어 탑이 조금 바로 서게 했다. 오늘날 탑은 안정된 것으로 여겨지는데, 기술자들은 그 유명한 기울기를 일부러 없애기로(→ 남겨 두기로) 했다.",
+    "why": "탑은 '조금' 바로 섰을 뿐이고 지금도 기울어진 채 유명하므로, 기술자들은 기울기를 '없애기로(remove)'가 아니라 '남겨 두기로(keep)' 한 것입니다. ⑤가 적절하지 않습니다.",
     "optionNotes": [
-      "효율적이라고 믿는다는 의미로 efficient가 적절합니다.",
-      "전환할 때 뇌가 적응할 시간이 필요하다는 의미로 adjust가 적절합니다.",
-      "더 많은 실수를 한다는 의미로 mistakes가 적절합니다.",
-      "메시지 확인이 집중을 방해한다는 의미로 interrupts가 적절합니다.",
-      "정답(부적절). 한 가지에 집중하려면 알림을 확인하는 것이 아니라 무시(ignore)해야 합니다."
+      "3미터 깊이의 기초가 무거운 탑에 너무 얕았다는 의미로 shallow가 적절합니다.",
+      "공사 중단으로 흙이 단단해질 시간이 생겼으므로 fortunate가 적절합니다.",
+      "수백 년 동안 기울기가 계속 커졌다는 의미로 increase가 적절합니다.",
+      "높은 쪽 흙을 파내 탑이 조금 바로 섰다는 의미로 straighten이 적절합니다.",
+      "정답(부적절). 탑은 조금만 바로 섰고 여전히 기울어 있으므로 기울기를 남겨 두기로(keep) 한 것입니다."
     ],
-    "trap": "check은 'checking messages'와 같은 낱말이라 자연스러워 보입니다. 하지만 앞에서 문제로 지적한 행동을 해결책에 쓸 수는 없습니다.",
-    "tip": "해결책 문장의 낱말은 앞에서 문제로 지적한 행동과 반대 방향이어야 합니다."
+    "trap": "'slightly'와 'although'가 주는 단서를 놓치지 마세요.",
+    "tip": "'although'가 이끄는 절은 앞 절과 대조되는지 확인하세요."
   },
   {
     "id": "m3-07-31",

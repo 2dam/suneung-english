@@ -211,14 +211,14 @@
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
     "chart": {
-      "title": "How Students Spend Their Allowance (%)",
+      "title": "How Students Mainly Keep in Touch with Friends (%)",
       "unit": "%",
       "labels": [
-        "Snacks",
-        "Games",
-        "Books",
-        "Clothes",
-        "Savings"
+        "Messaging",
+        "Online games",
+        "Phone calls",
+        "Social media",
+        "Meeting in person"
       ],
       "series": [
         {
@@ -243,7 +243,7 @@
         }
       ]
     },
-    "passage": "Middle school students were asked what they spend most of their allowance on, and the graph shows the answers by gender. ① Games were the top choice among boys. ② Snacks were chosen by a larger share of boys than girls. ③ Girls chose clothes twice as often as boys did. ④ Among girls, snacks and savings had the same share. ⑤ Books had the smallest share among boys.",
+    "passage": "Middle school students were asked how they mainly keep in touch with their friends, and the graph shows the answers by gender. ① Online games were the top choice among boys. ② Messaging was chosen by a larger share of boys than girls. ③ Girls chose social media twice as often as boys did. ④ Among girls, messaging and meeting in person had the same share. ⑤ Phone calls had the smallest share among boys.",
     "options": [
       "①",
       "②",
@@ -252,10 +252,10 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "중학생들에게 용돈을 주로 무엇에 쓰는지 물었고, 그래프는 성별에 따른 답을 보여 준다. ① 남학생 사이에서는 게임이 1위였다. ② 간식은 여학생보다 남학생이 더 큰 비율로 골랐다. ③ 여학생은 남학생보다 옷을 두 배 자주 골랐다. ④ 여학생 사이에서는 간식과 저축의 비율이 같았다. ⑤ 남학생 사이에서는 책이 가장 작은 비율이었다.",
-    "why": "남학생은 간식이 30%로 게임 28%보다 높으므로 ①은 일치하지 않습니다.",
+    "translation": "중학생들에게 친구와 주로 어떻게 연락하는지 물었고, 그래프는 성별에 따른 답을 보여 준다. ① 남학생 사이에서는 온라인 게임이 1위였다. ② 메신저는 여학생보다 남학생이 더 큰 비율로 골랐다. ③ 여학생은 남학생보다 소셜 미디어를 두 배 자주 골랐다. ④ 여학생 사이에서는 메신저와 직접 만나기의 비율이 같았다. ⑤ 남학생 사이에서는 전화 통화가 가장 작은 비율이었다.",
+    "why": "남학생은 메신저가 30%로 온라인 게임 28%보다 높으므로 ①은 일치하지 않습니다.",
     "optionNotes": [
-      "정답(불일치). 간식 30%가 게임 28%보다 높습니다.",
+      "정답(불일치). 메신저 30%가 온라인 게임 28%보다 높습니다.",
       "30%가 26%보다 높습니다.",
       "24%는 12%의 두 배입니다.",
       "둘 다 26%입니다.",

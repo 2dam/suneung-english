@@ -211,14 +211,14 @@
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
     "chart": {
-      "title": "Preferred Ways to Read Stories (%)",
+      "title": "Favorite Museum Exhibits (%)",
       "unit": "%",
       "labels": [
-        "Paper books",
-        "E-books",
-        "Audiobooks",
-        "Comics",
-        "Web novels"
+        "Art",
+        "History",
+        "Old coins",
+        "Dinosaurs",
+        "Space"
       ],
       "series": [
         {
@@ -243,7 +243,7 @@
         }
       ]
     },
-    "passage": "Students at one middle school were asked how they most like to read stories, and the results for boys and girls are shown above. ① Among boys, comics were the most popular way to read. ② Paper books were the top choice among girls. ③ The gap between boys and girls was smaller for comics than for paper books. ④ Audiobooks had the lowest share in both groups. ⑤ More boys than girls chose web novels.",
+    "passage": "Students at one middle school were asked which museum exhibits they like best, and the results for boys and girls are shown above. ① Among boys, dinosaurs were the most popular exhibit. ② Art was the top choice among girls. ③ The gap between boys and girls was smaller for dinosaurs than for art. ④ Old coins had the lowest share in both groups. ⑤ More boys than girls chose space.",
     "options": [
       "①",
       "②",
@@ -252,12 +252,12 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "한 중학교 학생들에게 이야기를 어떤 방식으로 읽는 것을 가장 좋아하는지 물었고, 남학생과 여학생의 결과가 위에 나와 있다. ① 남학생 사이에서는 만화가 가장 인기 있는 읽기 방식이었다. ② 여학생 사이에서는 종이책이 1위였다. ③ 남녀 차이는 종이책보다 만화에서 더 작았다. ④ 오디오북은 두 집단 모두에서 가장 낮은 비율이었다. ⑤ 웹 소설을 고른 학생은 여학생보다 남학생이 더 많았다.",
-    "why": "만화의 차이는 14%p, 종이책의 차이는 10%p이므로 만화의 차이가 더 큽니다. 따라서 ③은 일치하지 않습니다.",
+    "translation": "한 중학교 학생들에게 어떤 박물관 전시를 가장 좋아하는지 물었고, 남학생과 여학생의 결과가 위에 나와 있다. ① 남학생 사이에서는 공룡이 가장 인기 있는 전시였다. ② 여학생 사이에서는 미술이 1위였다. ③ 남녀 차이는 미술보다 공룡에서 더 작았다. ④ 옛날 동전은 두 집단 모두에서 가장 낮은 비율이었다. ⑤ 우주를 고른 학생은 여학생보다 남학생이 더 많았다.",
+    "why": "공룡의 차이는 14%p, 미술의 차이는 10%p이므로 공룡의 차이가 더 큽니다. 따라서 ③은 일치하지 않습니다.",
     "optionNotes": [
       "30%로 남학생 1위입니다.",
       "30%로 여학생 1위입니다.",
-      "정답(불일치). 만화 14%p가 종이책 10%p보다 큽니다.",
+      "정답(불일치). 공룡 14%p가 미술 10%p보다 큽니다.",
       "8%, 12%로 두 집단 모두 최저입니다.",
       "28%가 24%보다 높습니다."
     ],

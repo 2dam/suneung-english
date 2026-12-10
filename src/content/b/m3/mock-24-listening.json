@@ -473,16 +473,16 @@
     "set": "mock-24",
     "no": 10,
     "type": "l-chart",
-    "stem": "다음 도표를 보면서 대화를 듣고, 두 사람이 보고서에서 다룰 공부 장소를 고르시오.",
+    "stem": "다음 도표를 보면서 대화를 듣고, 두 사람이 보고서에서 다룰 공부 방법을 고르시오.",
     "chart": {
-      "title": "Where Students Study After School (%)",
+      "title": "Ways Students Prepare for Exams (%)",
       "unit": "%",
       "labels": [
-        "Home",
-        "Library",
-        "Cafe",
-        "Friend's house",
-        "Academy"
+        "Solving problems",
+        "Rereading notes",
+        "Group study",
+        "Flashcards",
+        "Online lectures"
       ],
       "series": [
         {
@@ -500,19 +500,19 @@
     "script": [
       {
         "speaker": "W",
-        "text": "For our report, let's choose a study place whose share is less than half of home's."
+        "text": "For our report, let's choose a study method whose share is less than half of solving problems."
       },
       {
         "speaker": "M",
-        "text": "Home is thirty-four percent, so it must be under seventeen."
+        "text": "Solving problems is thirty-four percent, so it must be under seventeen."
       },
       {
         "speaker": "W",
-        "text": "Right. That leaves two places."
+        "text": "Right. That leaves two methods."
       },
       {
         "speaker": "M",
-        "text": "We already visited a cafe for our last report, though."
+        "text": "We already wrote about group study last time, though."
       },
       {
         "speaker": "W",
@@ -520,23 +520,23 @@
       }
     ],
     "options": [
-      "Home",
-      "Library",
-      "Cafe",
-      "Friend's house",
-      "Academy"
+      "Solving problems",
+      "Rereading notes",
+      "Group study",
+      "Flashcards",
+      "Online lectures"
     ],
     "answer": 3,
-    "translation": "여: 보고서에서는 비율이 집의 절반보다 낮은 공부 장소를 고르자. / 남: 집이 34퍼센트니까 17보다 낮아야 해. / 여: 맞아. 그러면 두 곳이 남아. / 남: 그런데 지난 보고서 때 카페는 이미 가 봤어. / 여: 그럼 다른 곳으로 하자.",
-    "why": "17%보다 낮은 곳은 Cafe(10)와 Friend's house(14)이고, 카페는 지난번에 다뤘으므로 Friend's house입니다.",
+    "translation": "여: 보고서에서는 비율이 문제 풀기의 절반보다 낮은 공부 방법을 고르자. / 남: 문제 풀기가 34퍼센트니까 17보다 낮아야 해. / 여: 맞아. 그러면 두 가지가 남아. / 남: 그런데 지난번에 모둠 공부는 이미 썼어. / 여: 그럼 다른 것으로 하자.",
+    "why": "17%보다 낮은 것은 Group study(10)와 Flashcards(14)이고, 모둠 공부는 지난번에 다뤘으므로 Flashcards입니다.",
     "optionNotes": [
       "기준이 되는 항목입니다.",
       "22%로 17%보다 높습니다.",
-      "지난 보고서에서 다뤘습니다.",
+      "지난번 보고서에서 다뤘습니다.",
       "정답. 14%로 조건을 만족합니다.",
       "20%로 17%보다 높습니다."
     ],
-    "trap": "'half of home's'를 계산하지 않으면 후보를 잘못 고릅니다.",
+    "trap": "'half of solving problems'를 계산하지 않으면 후보를 잘못 고릅니다.",
     "tip": "배수·절반 조건은 먼저 기준값을 계산하세요."
   },
   {

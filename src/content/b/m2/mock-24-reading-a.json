@@ -211,8 +211,8 @@
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
     "chart": {
-      "title": "Bike Rentals at a City Station by Season",
-      "unit": "hundred rentals",
+      "title": "Visitors to a Riverside Campground by Season",
+      "unit": "hundred people",
       "labels": [
         "Spring",
         "Summer",
@@ -240,7 +240,7 @@
         }
       ]
     },
-    "passage": "This graph shows how many bikes were rented at one city station in each season of 2021 and 2024. ① In 2021, summer had the most rentals. ② Rentals increased in every season from 2021 to 2024. ③ In 2024, fall was the busiest season. ④ Spring rentals in 2024 were more than twice those in 2021. ⑤ Winter had the fewest rentals in both years.",
+    "passage": "This graph shows how many people visited one riverside campground in each season of 2021 and 2024. ① In 2021, summer had the most visitors. ② Visitors increased in every season from 2021 to 2024. ③ In 2024, fall was the busiest season. ④ Spring visitors in 2024 were more than twice those in 2021. ⑤ Winter had the fewest visitors in both years.",
     "options": [
       "①",
       "②",
@@ -249,16 +249,16 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "이 그래프는 2021년과 2024년 각 계절에 한 도시 대여소에서 자전거가 얼마나 대여되었는지 보여 준다. ① 2021년에는 여름의 대여가 가장 많았다. ② 2021년부터 2024년까지 모든 계절에서 대여가 늘었다. ③ 2024년에는 가을이 가장 바쁜 계절이었다. ④ 2024년 봄 대여는 2021년의 두 배가 넘었다. ⑤ 겨울은 두 해 모두 대여가 가장 적었다.",
-    "why": "봄 대여는 4,500건에서 7,000건으로 늘었지만 두 배(9,000건)는 되지 않으므로 ④는 일치하지 않습니다.",
+    "translation": "이 그래프는 2021년과 2024년 각 계절에 한 강변 야영장을 찾은 사람이 얼마나 되는지 보여 준다. ① 2021년에는 여름의 방문객이 가장 많았다. ② 2021년부터 2024년까지 모든 계절에서 방문객이 늘었다. ③ 2024년에는 가을이 가장 바쁜 계절이었다. ④ 2024년 봄 방문객은 2021년의 두 배가 넘었다. ⑤ 겨울은 두 해 모두 방문객이 가장 적었다.",
+    "why": "봄 방문객은 4,500명에서 7,000명으로 늘었지만 두 배(9,000명)는 되지 않으므로 ④는 일치하지 않습니다.",
     "optionNotes": [
-      "6,000건으로 2021년 1위입니다.",
+      "6,000명으로 2021년 1위입니다.",
       "네 계절 모두 늘었습니다.",
-      "8,000건으로 2024년 1위입니다.",
-      "정답(불일치). 7,000건은 4,500건의 두 배보다 적습니다.",
-      "1,000건, 1,500건으로 두 해 모두 최저입니다."
+      "8,000명으로 2024년 1위입니다.",
+      "정답(불일치). 7,000명은 4,500명의 두 배보다 적습니다.",
+      "1,000명, 1,500명으로 두 해 모두 최저입니다."
     ],
-    "trap": "단위가 'hundred rentals'임에 유의하세요.",
+    "trap": "단위가 'hundred people'임에 유의하세요.",
     "tip": "배수 표현은 작은 값에 배수를 곱해 비교하세요."
   },
   {

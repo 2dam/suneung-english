@@ -36,7 +36,7 @@
     "no": 30,
     "type": "vocab",
     "stem": "다음 글의 밑줄 친 부분 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "An hourglass measures time with nothing but sand and a narrow neck. {1|Strangely}, the sand falls at a steady speed from the first grain to the last. Water behaves {2|similarly}. A full bottle pours fast at first, then slows as it empties, because the weight of the water above pushes harder. In a pile of sand, however, the grains rest against one another and against the glass walls. Much of the weight is {3|carried} by the sides. Therefore, the pressure at the neck stays nearly {4|constant}, no matter how much sand is left above it. This steady flow makes the glass {5|reliable}. Sailors have used it at sea for hundreds of years.",
+    "passage": "When the full moon rises over the hills, it looks {1|huge}. A few hours later, high in the sky, it seems much smaller. If you take a photograph at both times, however, the moon's size in the pictures {2|changes} a great deal. The difference is made by our brain, not by the moon. Near the horizon, we see the moon beside trees, roofs, and distant hills. These things make our brain judge the moon to be very {3|far} away. An object that seems far away but still fills the same space must be big, so we see it as larger. High in the empty sky, there is nothing to {4|compare} it with. You can test this yourself. Look at the rising moon through a paper tube, and it will seem to {5|shrink}.",
     "options": [
       "①",
       "②",
@@ -45,17 +45,17 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "모래시계는 모래와 좁은 목만으로 시간을 잰다. 이상하게도 모래는 첫 알갱이부터 마지막 알갱이까지 일정한 속도로 떨어진다. 물은 이와 비슷하게(→ 다르게) 행동한다. 가득 찬 병은 처음에는 빨리 쏟아지다 비어 갈수록 느려지는데, 위에 있는 물의 무게가 더 세게 누르기 때문이다. 하지만 모래 더미에서는 알갱이들이 서로와 유리벽에 기대어 있다. 무게의 많은 부분을 옆면이 떠받친다. 그래서 목에서의 압력은 위에 모래가 얼마나 남아 있든 거의 일정하다. 이 일정한 흐름이 모래시계를 믿을 만하게 한다. 선원들은 수백 년 동안 바다에서 이것을 썼다.",
-    "why": "앞 문장은 모래가 일정하게 떨어진다고 하고 물은 점점 느려진다고 하므로 ②의 similarly는 differently가 되어야 합니다.",
+    "translation": "보름달이 언덕 위로 떠오를 때는 거대해 보인다. 몇 시간 뒤 하늘 높이 있을 때는 훨씬 작아 보인다. 하지만 두 때에 사진을 찍으면 사진 속 달의 크기는 크게 달라진다(→ 거의 같다). 그 차이는 달이 아니라 우리 뇌가 만든다. 지평선 가까이에서 우리는 나무, 지붕, 먼 언덕 옆의 달을 본다. 이것들 때문에 뇌는 달이 아주 멀리 있다고 판단한다. 멀리 있는 것 같은데도 같은 공간을 차지하는 물체는 클 수밖에 없으므로 우리는 그것을 더 크게 본다. 텅 빈 높은 하늘에는 비교할 것이 없다. 직접 시험해 볼 수 있다. 떠오르는 달을 종이 통으로 보면 줄어드는 것처럼 보일 것이다.",
+    "why": "달 자체는 변하지 않고 차이는 뇌가 만든다고 하므로 사진 속 크기는 '달라지는(changes)' 것이 아니라 '거의 같아야(stays the same)' 합니다. ②가 적절하지 않습니다.",
     "optionNotes": [
-      "모래가 일정하게 떨어진다는 놀라움을 나타내므로 Strangely가 알맞습니다.",
-      "정답. 이어지는 문장이 물은 점점 느려진다고 하므로 모래와 다르게 행동한다는 뜻이어야 합니다. similarly는 differently가 되어야 합니다.",
-      "무게의 많은 부분을 옆면이 떠받친다는 뜻으로 carried가 알맞습니다.",
-      "압력이 거의 일정하다는 뜻으로 constant가 알맞습니다.",
-      "믿을 만하다는 뜻으로 reliable이 알맞습니다."
+      "떠오르는 달이 크게 보인다는 뜻으로 huge가 알맞습니다.",
+      "정답. 뒤에서 차이는 달이 아니라 뇌가 만든다고 하므로 사진 속 크기는 거의 같아야 합니다.",
+      "주변 사물 때문에 멀리 있다고 판단한다는 뜻으로 far가 알맞습니다.",
+      "빈 하늘에는 비교할 대상이 없다는 뜻으로 compare가 알맞습니다.",
+      "종이 통으로 주변을 가리면 작아 보인다는 뜻으로 shrink가 알맞습니다."
     ],
-    "trap": "모래와 물을 같은 종류로 보고 similarly를 그대로 두지 마세요.",
-    "tip": "colon(:) 뒤의 설명이 앞 문장과 같은지 다른지 확인하세요."
+    "trap": "'however'가 앞 문장과 반대되는 사실을 이끈다는 점을 놓치지 마세요.",
+    "tip": "바로 뒤 문장 'not by the moon'과 어울리는지 확인하세요."
   },
   {
     "id": "m1b-08-31",
