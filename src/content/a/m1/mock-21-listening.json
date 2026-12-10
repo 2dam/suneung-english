@@ -439,8 +439,8 @@
       "unit": "%",
       "labels": [
         "Math",
-        "Art",
-        "Science Experiments",
+        "History",
+        "Science",
         "Music",
         "PE"
       ],
@@ -464,7 +464,7 @@
       },
       {
         "speaker": "W",
-        "text": "Science experiments and PE."
+        "text": "Science and PE."
       },
       {
         "speaker": "M",
@@ -477,14 +477,14 @@
     ],
     "options": [
       "Math",
-      "Art",
-      "Science Experiments",
+      "History",
+      "Science",
       "Music",
       "PE"
     ],
     "answer": 2,
-    "translation": "남: 방문객에게 어떤 수업을 보여 줄까? 20퍼센트보다 높아야 해. / 여: 과학 실험과 체육이야. / 남: 체육은 교실 방문에 적합하지 않아. / 여: 그럼 다른 하나를 보여 주자.",
-    "why": "20%보다 높은 것은 Science Experiments(25)와 PE(22)이고, 체육이 제외되어 Science Experiments입니다.",
+    "translation": "남: 방문객에게 어떤 수업을 보여 줄까? 20퍼센트보다 높아야 해. / 여: 과학과 체육이야. / 남: 체육은 교실 방문에 적합하지 않아. / 여: 그럼 다른 하나를 보여 주자.",
+    "why": "20%보다 높은 것은 Science(25)와 PE(22)이고, 체육이 제외되어 Science입니다.",
     "optionNotes": [
       "15%로 20%보다 낮습니다.",
       "20%로 20%보다 높지 않습니다.",

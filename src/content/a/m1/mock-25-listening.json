@@ -453,9 +453,9 @@
       "unit": "dollars",
       "labels": [
         "Soup",
-        "Vegetable Dumplings",
+        "Dumplings",
         "Pasta",
-        "Salad",
+        "Fruit Salad",
         "Cookies"
       ],
       "series": [
@@ -503,14 +503,14 @@
     ],
     "options": [
       "Soup",
-      "Vegetable Dumplings",
+      "Dumplings",
       "Pasta",
-      "Salad",
+      "Fruit Salad",
       "Cookies"
     ],
     "answer": 1,
     "translation": "여: 어느 요리 수업을 들을 거야? / 남: 20달러까지 쓸 수 있어. / 여: 그럼 파스타는 너무 비싸. / 남: 응. 따뜻한 걸 만들고 싶으니 샐러드도 안 돼. / 여: 수프는? / 남: 작년에 배웠어. 달걀 때문에 쿠키도 못 먹어. / 여: 그럼 남은 건 하나네.",
-    "why": "예산, 따뜻함, 배운 것, 달걀 조건을 지우면 Vegetable Dumplings가 남습니다.",
+    "why": "예산, 따뜻함, 배운 것, 달걀 조건을 지우면 Dumplings가 남습니다.",
     "optionNotes": [
       "작년에 배웠습니다.",
       "정답. 조건에 모두 맞습니다.",
