@@ -273,11 +273,11 @@
     "script": [
       {
         "speaker": "W",
-        "text": "I'd like two notebooks and a pen, please."
+        "text": "I'd like two packs of sunflower seeds and a small shovel, please."
       },
       {
         "speaker": "M",
-        "text": "The notebooks are three dollars each, and the pen is two dollars."
+        "text": "The seeds are two dollars a pack, and the shovel is four dollars."
       },
       {
         "speaker": "W",
@@ -300,17 +300,17 @@
       "$12"
     ],
     "answer": 0,
-    "translation": "여: 공책 두 권과 펜 하나 주세요. / 남: 공책은 한 권에 3달러이고 펜은 2달러예요. / 여: 알겠어요. 그걸로 할게요. / 남: 봉투가 필요하세요? / 여: 아니요, 괜찮아요. 제 가방이 있어요.",
-    "why": "공책 3달러 × 2권 = 6달러에 펜 2달러를 더하면 8달러입니다.",
+    "translation": "여: 해바라기 씨앗 두 봉지와 작은 모종삽 하나 주세요. / 남: 씨앗은 한 봉지에 2달러이고 모종삽은 4달러예요. / 여: 네. 그것들을 살게요. / 남: 봉투 필요하세요? / 여: 아니요, 괜찮아요. 제 가방이 있어요.",
+    "why": "씨앗 두 봉지 4달러와 모종삽 4달러를 더하면 8달러입니다.",
     "optionNotes": [
-      "정답. 6 + 2 = 8달러입니다.",
-      "잘못된 계산입니다.",
-      "잘못된 계산입니다.",
-      "잘못된 계산입니다.",
-      "잘못된 계산입니다."
+      "정답. 4달러와 4달러를 더한 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다."
     ],
-    "trap": "공책 한 권 값만 계산하지 마세요.",
-    "tip": "가격 문제는 단가 × 수량을 계산한 뒤 합하세요."
+    "trap": "씨앗이 두 봉지라는 점을 놓치면 6달러로 잘못 계산합니다.",
+    "tip": "개수와 값을 곱한 뒤 더하세요."
   },
   {
     "id": "m2b-24-07",

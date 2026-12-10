@@ -211,8 +211,8 @@
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
     "chart": {
-      "title": "Visitors to a Town Park by Season",
-      "unit": "hundred people",
+      "title": "Bike Rentals at a City Station by Season",
+      "unit": "hundred rentals",
       "labels": [
         "Spring",
         "Summer",
@@ -221,26 +221,26 @@
       ],
       "series": [
         {
-          "name": "2022",
+          "name": "2021",
           "values": [
+            45,
             60,
             50,
-            70,
-            20
+            10
           ]
         },
         {
           "name": "2024",
           "values": [
+            70,
+            65,
             80,
-            40,
-            90,
-            30
+            15
           ]
         }
       ]
     },
-    "passage": "The graph shows the number of visitors, in hundreds, to a town park in each season of 2022 and 2024. ① Fall had the most visitors in both years. ② Winter had the fewest visitors in both years. ③ Summer was the only season with fewer visitors in 2024 than in 2022. ④ The number of spring visitors increased more than the number of fall visitors did, rising by three thousand. ⑤ In 2024, fall had more than twice as many visitors as summer.",
+    "passage": "This graph shows how many bikes were rented at one city station in each season of 2021 and 2024. ① In 2021, summer had the most rentals. ② Rentals increased in every season from 2021 to 2024. ③ In 2024, fall was the busiest season. ④ Spring rentals in 2024 were more than twice those in 2021. ⑤ Winter had the fewest rentals in both years.",
     "options": [
       "①",
       "②",
@@ -249,17 +249,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "그래프는 2022년과 2024년 계절별 마을 공원 방문자 수(백 명)를 보여 준다. ① 두 해 모두 가을이 방문자가 가장 많았다. ② 두 해 모두 겨울이 가장 적었다. ③ 여름은 2022년보다 2024년에 적은 유일한 계절이었다. ④ 봄 방문자는 가을보다 더 많이 늘어 3천 명이 증가했다. ⑤ 2024년에 가을 방문자는 여름의 두 배가 넘었다.",
-    "why": "봄과 가을 모두 2천 명(20백 명)씩 늘었으므로 ④는 일치하지 않습니다.",
+    "translation": "이 그래프는 2021년과 2024년 각 계절에 한 도시 대여소에서 자전거가 얼마나 대여되었는지 보여 준다. ① 2021년에는 여름의 대여가 가장 많았다. ② 2021년부터 2024년까지 모든 계절에서 대여가 늘었다. ③ 2024년에는 가을이 가장 바쁜 계절이었다. ④ 2024년 봄 대여는 2021년의 두 배가 넘었다. ⑤ 겨울은 두 해 모두 대여가 가장 적었다.",
+    "why": "봄 대여는 4,500건에서 7,000건으로 늘었지만 두 배(9,000건)는 되지 않으므로 ④는 일치하지 않습니다.",
     "optionNotes": [
-      "70, 90으로 가장 많습니다.",
-      "20, 30으로 가장 적습니다.",
-      "50에서 40으로 여름만 줄었습니다.",
-      "정답(불일치). 봄은 2천 명, 가을도 2천 명 늘었습니다.",
-      "90은 40의 두 배인 80보다 많습니다."
+      "6,000건으로 2021년 1위입니다.",
+      "네 계절 모두 늘었습니다.",
+      "8,000건으로 2024년 1위입니다.",
+      "정답(불일치). 7,000건은 4,500건의 두 배보다 적습니다.",
+      "1,000건, 1,500건으로 두 해 모두 최저입니다."
     ],
-    "trap": "단위가 백 명이라는 점을 놓치지 마세요.",
-    "tip": "증가량은 두 값의 차를 직접 계산하세요."
+    "trap": "단위가 'hundred rentals'임에 유의하세요.",
+    "tip": "배수 표현은 작은 값에 배수를 곱해 비교하세요."
   },
   {
     "id": "m2b-24-26",

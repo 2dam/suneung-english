@@ -210,36 +210,36 @@
     "no": 25,
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
-    "passage": "The graph shows how much water one person in a certain town used at home each day for five activities in 2015 and 2025. ① Showers used more water than any other activity in both years. ② The amount used for the toilet fell by more than ten liters. ③ Laundry used less water in 2025 than it had ten years earlier. ④ The amount used in the kitchen increased by two liters. ⑤ Washing hands and face used the least water in 2015, but it did not in 2025.",
+    "passage": "The graph shows how much electricity an average home in one town used each month for five appliances in 2015 and 2025. ① The air conditioner used the most electricity in both years. ② The refrigerator used 10 kWh less in 2025 than in 2015. ③ The electricity used for lights fell by more than half. ④ In 2025, the TV used more electricity than the washing machine. ⑤ The air conditioner was the only appliance that used less electricity in 2025.",
     "chart": {
-      "title": "Daily Household Water Use per Person by Activity in One Town",
-      "unit": "liters",
+      "title": "Monthly Electricity Use of Home Appliances in One Town (kWh)",
+      "unit": "kWh",
       "labels": [
-        "Shower",
-        "Toilet",
-        "Laundry",
-        "Kitchen",
-        "Washing hands and face"
+        "Refrigerator",
+        "Air conditioner",
+        "Washing machine",
+        "TV",
+        "Lights"
       ],
       "series": [
         {
           "name": "2015",
           "values": [
-            62,
-            48,
             40,
-            34,
-            16
+            60,
+            20,
+            25,
+            30
           ]
         },
         {
           "name": "2025",
           "values": [
-            70,
-            35,
-            32,
-            36,
-            21
+            30,
+            75,
+            15,
+            20,
+            12
           ]
         }
       ]
@@ -252,17 +252,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "그래프는 어떤 마을의 한 사람이 2015년과 2025년에 집에서 다섯 가지 활동에 하루에 쓴 물의 양을 보여 준다. ① 샤워는 두 해 모두 다른 어떤 활동보다 물을 많이 썼다. ② 화장실에 쓴 양은 10리터 넘게 줄었다. ③ 빨래는 10년 전보다 2025년에 물을 덜 썼다. ④ 부엌에서 쓴 양은 2리터 늘었다. ⑤ 손 씻기와 세수는 2015년에는 물을 가장 적게 썼지만 2025년에는 그렇지 않았다.",
-    "why": "2025년에도 손 씻기와 세수(21리터)가 가장 적으므로 ⑤는 일치하지 않습니다.",
+    "translation": "그래프는 한 마을의 평균 가정이 2015년과 2025년에 다섯 가지 가전제품에 매달 전기를 얼마나 썼는지 보여 준다. ① 에어컨은 두 해 모두 전기를 가장 많이 썼다. ② 냉장고는 2015년보다 2025년에 10킬로와트시 덜 썼다. ③ 조명에 쓴 전기는 절반 넘게 줄었다. ④ 2025년에 TV는 세탁기보다 전기를 더 많이 썼다. ⑤ 에어컨은 2025년에 전기를 덜 쓴 유일한 제품이었다.",
+    "why": "에어컨은 60에서 75킬로와트시로 오히려 늘었고, 나머지가 모두 줄었으므로 ⑤는 일치하지 않습니다.",
     "optionNotes": [
-      "62와 70리터로 가장 많습니다.",
-      "48에서 35로 13리터 줄었습니다.",
-      "40에서 32로 줄었습니다.",
-      "34에서 36으로 2리터 늘었습니다.",
-      "정답(불일치). 2025년에도 가장 적습니다."
+      "60, 75로 두 해 모두 1위입니다.",
+      "40에서 30으로 10 줄었습니다.",
+      "30에서 12로 절반 넘게 줄었습니다.",
+      "20이 15보다 많습니다.",
+      "정답(불일치). 에어컨만 늘었고 나머지는 모두 줄었습니다."
     ],
-    "trap": "늘었다고 해서 가장 적은 항목이 아닌 것은 아닙니다.",
-    "tip": "2025년의 다섯 값을 모두 비교하세요."
+    "trap": "'the only'가 들어간 문장은 나머지 항목도 모두 확인하세요.",
+    "tip": "증가·감소를 항목마다 표시해 보세요."
   },
   {
     "id": "m2b-28-26",

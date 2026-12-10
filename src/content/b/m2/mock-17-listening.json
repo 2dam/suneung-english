@@ -469,26 +469,26 @@
     "set": "mock-17",
     "no": 10,
     "type": "l-chart",
-    "stem": "다음 도표를 보면서 대화를 듣고, 두 사람이 발표에서 다룰 반려동물로 정해질 것을 고르시오.",
+    "stem": "다음 도표를 보면서 대화를 듣고, 두 사람이 보고서에서 다룰 종목으로 정해질 것을 고르시오.",
     "chart": {
-      "title": "Pets That Students Want to Have (%)",
+      "title": "Sports Students Want on Sports Day (%)",
       "unit": "%",
       "labels": [
-        "Dogs",
-        "Cats",
-        "Birds",
-        "Fish",
-        "Rabbits"
+        "Soccer",
+        "Relay",
+        "Three-legged race",
+        "Table tennis",
+        "Volleyball"
       ],
       "series": [
         {
           "name": "Percent",
           "values": [
-            35,
-            28,
-            12,
-            15,
-            10
+            32,
+            24,
+            10,
+            20,
+            14
           ]
         }
       ]
@@ -496,40 +496,40 @@
     "script": [
       {
         "speaker": "W",
-        "text": "For our presentation, let's choose a pet whose percentage is higher than ten percent but lower than twenty percent."
+        "text": "For our sports day report, let's skip the two most popular sports."
       },
       {
         "speaker": "M",
-        "text": "That means Birds or Fish."
+        "text": "Good idea. Everyone already writes about those."
       },
       {
         "speaker": "W",
-        "text": "We talked about birds last year."
+        "text": "But it should still be chosen by more than fifteen percent of students."
       },
       {
         "speaker": "M",
-        "text": "Then we should pick the other one."
+        "text": "Then only one sport is left."
       }
     ],
     "options": [
-      "Dogs",
-      "Cats",
-      "Birds",
-      "Fish",
-      "Rabbits"
+      "Soccer",
+      "Relay",
+      "Three-legged race",
+      "Table tennis",
+      "Volleyball"
     ],
     "answer": 3,
-    "translation": "여: 우리 발표에서는 비율이 10퍼센트보다 높고 20퍼센트보다 낮은 반려동물을 고르자. / 남: 그러면 새나 물고기야. / 여: 작년에 새에 관해 이야기했어. / 남: 그럼 다른 하나를 골라야겠다.",
-    "why": "10% 초과 20% 미만은 Birds(12)와 Fish(15)이고 Birds는 작년에 다뤘으므로 Fish입니다.",
+    "translation": "여: 체육 대회 보고서에서는 가장 인기 있는 두 종목은 빼자. / 남: 좋은 생각이야. 다들 그것들에 관해 쓰니까. / 여: 하지만 그래도 학생의 15퍼센트보다 많이 고른 것이어야 해. / 남: 그럼 한 종목만 남네.",
+    "why": "상위 두 종목(Soccer, Relay)을 빼고 15%보다 높은 것은 Table tennis(20%)뿐입니다.",
     "optionNotes": [
-      "35%로 20%보다 높습니다.",
-      "28%로 20%보다 높습니다.",
-      "12%이지만 작년에 다뤘습니다.",
-      "정답. 15%이고 제외 조건이 없습니다.",
-      "10%로 '10%보다 높은' 조건에 해당하지 않습니다."
+      "가장 인기 있는 종목이라 뺍니다.",
+      "두 번째로 인기 있는 종목이라 뺍니다.",
+      "10%로 15%보다 낮습니다.",
+      "정답. 20%로 조건을 만족합니다.",
+      "14%로 15%보다 낮습니다."
     ],
-    "trap": "경계값 10%(Rabbits)는 '10%보다 높은' 조건에 해당하지 않습니다.",
-    "tip": "도표 문제는 범위 조건 후 제외 조건을 순서대로 적용하세요."
+    "trap": "14%는 15%보다 낮다는 점에 유의하세요.",
+    "tip": "순위 조건과 수치 조건을 차례로 적용하세요."
   },
   {
     "id": "m2b-17-11",
@@ -619,28 +619,28 @@
       },
       {
         "speaker": "W",
-        "text": "I forgot my friend's birthday yesterday. I feel terrible. What should I do?"
+        "text": "I broke my brother's model airplane by accident. He doesn't know yet. What should I do?"
       }
     ],
     "options": [
-      "My birthday is in the middle of March every year.",
-      "Birthdays are celebrated with cakes in many countries.",
-      "Call her now, say sorry, and plan something special for her.",
-      "You should forget about it because it is too late to do anything now.",
-      "I was born at a hospital near my grandmother's house."
+      "My brother is two years older than me.",
+      "Model airplanes are made of plastic or wood.",
+      "Tell him the truth, say sorry, and offer to help fix it.",
+      "You should hide it because he may never notice it at all.",
+      "I flew on an airplane for the first time last summer."
     ],
     "answer": 2,
-    "translation": "남: 속상해 보이네. 무슨 일이야? / 여: 어제 친구 생일을 잊어버렸어. 기분이 너무 안 좋아. 어떻게 해야 할까?",
-    "why": "실수를 어떻게 해야 하냐는 질문에 지금 전화해서 사과하고 특별한 것을 준비하라는 조언이 알맞습니다.",
+    "translation": "남: 속상해 보이네. 무슨 일이야? / 여: 실수로 남동생의 모형 비행기를 망가뜨렸어. 동생은 아직 몰라. 어떻게 해야 할까?",
+    "why": "사실대로 말하고 사과한 뒤 고치는 것을 돕겠다고 하라는 ③이 알맞습니다.",
     "optionNotes": [
-      "자신의 생일은 질문에 대한 답이 아닙니다.",
-      "생일 풍습은 질문에 대한 답이 아닙니다.",
-      "정답. 구체적인 조언입니다.",
-      "잊으라는 말은 적절한 조언이 아닙니다.",
-      "출생 이야기는 질문에 대한 답이 아닙니다."
+      "나이 이야기는 조언이 아닙니다.",
+      "재료 설명은 조언이 아닙니다.",
+      "정답. 솔직하게 사과하라고 조언합니다.",
+      "숨기라는 말은 바람직하지 않습니다.",
+      "자기 경험은 조언이 아닙니다."
     ],
-    "trap": "'birthday'가 들린다고 같은 단어가 있는 문장(①②)을 고르지 마세요.",
-    "tip": "응답 문제는 What should I do?에는 구체적 조언으로 답하는 문장을 고르세요."
+    "trap": "'airplane'이 들어간 ②⑤에 이끌리지 마세요.",
+    "tip": "조언 요청에는 바람직한 해결 방법을 고르세요."
   },
   {
     "id": "m2b-17-14",

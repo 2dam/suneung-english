@@ -211,39 +211,39 @@
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
     "chart": {
-      "title": "Energy Sources of a Country (%)",
+      "title": "How People Mainly Listen to Music in One Country (%)",
       "unit": "%",
       "labels": [
-        "Coal",
-        "Oil",
-        "Gas",
-        "Nuclear",
-        "Renewables"
+        "CDs",
+        "Radio",
+        "Downloads",
+        "Streaming",
+        "Vinyl"
       ],
       "series": [
         {
-          "name": "2000",
+          "name": "2005",
           "values": [
-            40,
-            30,
+            45,
+            35,
             15,
-            10,
-            5
+            3,
+            2
           ]
         },
         {
-          "name": "2020",
+          "name": "2025",
           "values": [
+            5,
             20,
-            25,
-            25,
-            12,
-            18
+            8,
+            62,
+            5
           ]
         }
       ]
     },
-    "passage": "The graph shows the share of five energy sources in a country in 2000 and 2020. ① Coal had the highest share in 2000. ② The share of gas rose by 10 percentage points between the two years. ③ The share of renewables was more than three times as high in 2020 as in 2000. ④ The share of nuclear power increased by more than 5 percentage points. ⑤ In 2020, the combined share of gas and renewables was 43 percent.",
+    "passage": "The graph compares the main ways people in one country listened to music in 2005 and 2025. ① CDs were the most common way in 2005, but not in 2025. ② The share of radio listeners fell by 15 percentage points. ③ In 2025, streaming accounted for more than half of all listeners. ④ Downloads were more popular in 2025 than in 2005. ⑤ The share of vinyl in 2025 was the same as that of CDs.",
     "options": [
       "①",
       "②",
@@ -252,17 +252,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "그래프는 한 나라의 2000년과 2020년 다섯 가지 에너지원의 비율을 보여 준다. ① 2000년에 석탄의 비율이 가장 높았다. ② 가스의 비율은 두 해 사이에 10퍼센트포인트 올랐다. ③ 재생 에너지의 비율은 2020년에 2000년의 세 배 넘게 높았다. ④ 원자력의 비율은 5퍼센트포인트보다 많이 늘었다. ⑤ 2020년에 가스와 재생 에너지의 합은 43퍼센트였다.",
-    "why": "원자력은 10%에서 12%로 2퍼센트포인트 늘었을 뿐입니다.",
+    "translation": "그래프는 한 나라 사람들이 2005년과 2025년에 주로 음악을 들은 방식을 비교한다. ① CD는 2005년에 가장 흔한 방식이었지만 2025년에는 그렇지 않았다. ② 라디오 청취자의 비율은 15퍼센트포인트 떨어졌다. ③ 2025년에 스트리밍은 전체 청취자의 절반이 넘었다. ④ 다운로드는 2005년보다 2025년에 더 인기가 있었다. ⑤ 2025년 레코드판의 비율은 CD의 비율과 같았다.",
+    "why": "다운로드는 15%에서 8%로 줄었으므로 ④는 일치하지 않습니다.",
     "optionNotes": [
-      "2000년에 석탄은 40%로 가장 높습니다.",
-      "15%에서 25%로 10퍼센트포인트 올랐습니다.",
-      "5%에서 18%로 3배(15%)를 넘습니다.",
-      "정답(불일치). 원자력은 2퍼센트포인트만 늘었습니다.",
-      "25 + 18 = 43%입니다."
+      "2005년 45%로 1위였고 2025년에는 5%입니다.",
+      "35%에서 20%로 15%p 떨어졌습니다.",
+      "62%로 절반이 넘습니다.",
+      "정답(불일치). 15%에서 8%로 줄었습니다.",
+      "둘 다 5%입니다."
     ],
-    "trap": "'more than 5 percentage points'는 변화량이므로 10과 12의 차이를 직접 계산하세요.",
-    "tip": "퍼센트포인트 변화는 두 해의 값을 빼서 확인하세요."
+    "trap": "연도를 바꾸어 읽지 마세요.",
+    "tip": "두 해의 값을 순서대로 비교하세요."
   },
   {
     "id": "m3b-04-26",

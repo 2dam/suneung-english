@@ -211,39 +211,39 @@
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
     "chart": {
-      "title": "Share of Household Waste Recycled, One City (%)",
+      "title": "Households Owning Each Device in One Country (%)",
       "unit": "%",
       "labels": [
-        "Paper",
-        "Glass",
-        "Metal",
-        "Plastic",
-        "Food"
+        "Laptop",
+        "Tablet",
+        "Game console",
+        "Smart speaker",
+        "E-reader"
       ],
       "series": [
         {
-          "name": "2012",
+          "name": "2014",
           "values": [
-            64,
-            58,
-            45,
-            22,
-            30
+            62,
+            30,
+            28,
+            4,
+            12
           ]
         },
         {
-          "name": "2022",
+          "name": "2024",
           "values": [
-            78,
-            61,
-            59,
-            41,
-            52
+            70,
+            48,
+            31,
+            36,
+            9
           ]
         }
       ]
     },
-    "passage": "The graph shows the percentage of five kinds of household waste that were recycled in one city in 2012 and 2022. ① The share rose for all five kinds over the ten years. ② Paper had the highest share in both years. ③ The share for plastic more than doubled, the only case in which this happened. ④ Food showed the largest increase in percentage points, rising by twenty-two. ⑤ In 2022, glass was recycled at a higher rate than metal.",
+    "passage": "This graph compares the percentage of households in one country that owned each of five devices in 2014 and 2024. ① Laptops had the highest share in both years. ② The share of households with a tablet rose by 18 percentage points. ③ In 2024, smart speakers were less common than game consoles. ④ The share of smart speakers in 2024 was nine times that in 2014. ⑤ E-readers were the only device whose share decreased.",
     "options": [
       "①",
       "②",
@@ -252,17 +252,17 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "이 도표는 한 도시에서 2012년과 2022년에 다섯 가지 생활 쓰레기가 재활용된 비율을 보여 준다. ① 10년 동안 다섯 가지 모두 비율이 올랐다. ② 종이가 두 해 모두 가장 높았다. ③ 플라스틱 비율은 두 배 넘게 늘었고 그런 경우는 이것뿐이었다. ④ 음식물이 22포인트로 증가 폭이 가장 컸다. ⑤ 2022년 유리는 금속보다 높은 비율로 재활용되었다.",
-    "why": "플라스틱은 22%에서 41%로 두 배(44%)에 못 미치므로 ③은 일치하지 않습니다.",
+    "translation": "이 그래프는 한 나라에서 다섯 가지 기기를 가진 가구의 비율을 2014년과 2024년에 비교한다. ① 노트북은 두 해 모두 가장 높은 비율을 차지했다. ② 태블릿을 가진 가구의 비율은 18퍼센트포인트 증가했다. ③ 2024년에 스마트 스피커는 게임기보다 덜 흔했다. ④ 2024년 스마트 스피커의 비율은 2014년의 아홉 배였다. ⑤ 전자책 단말기는 비율이 줄어든 유일한 기기였다.",
+    "why": "2024년 스마트 스피커는 36%, 게임기는 31%로 스마트 스피커가 더 흔했습니다. 따라서 ③은 일치하지 않습니다.",
     "optionNotes": [
-      "다섯 가지 모두 올랐습니다.",
-      "64%와 78%로 가장 높습니다.",
-      "정답(불일치). 두 배가 안 됩니다.",
-      "22포인트로 가장 큽니다.",
-      "61%와 59%입니다."
+      "62%, 70%로 두 해 모두 1위입니다.",
+      "30%에서 48%로 18%p 올랐습니다.",
+      "정답(불일치). 36%가 31%보다 높습니다.",
+      "4%의 아홉 배는 36%입니다.",
+      "12%에서 9%로 줄어든 것은 전자책 단말기뿐입니다."
     ],
-    "trap": "22의 두 배는 44입니다.",
-    "tip": "'more than doubled'는 곱셈으로 확인하세요."
+    "trap": "같은 해의 두 막대를 정확히 비교하세요.",
+    "tip": "비교 대상의 연도가 같은지 먼저 확인하세요."
   },
   {
     "id": "m3-30-26",

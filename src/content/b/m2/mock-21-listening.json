@@ -281,19 +281,23 @@
       },
       {
         "speaker": "W",
-        "text": "I'll take two notebooks and a pen."
+        "text": "I'll take three bags of popcorn and a lemonade."
       },
       {
         "speaker": "M",
-        "text": "The notebooks are four dollars fifty each, and the pen is three dollars."
+        "text": "The popcorn is two fifty a bag, and the lemonade is three dollars."
       },
       {
         "speaker": "W",
-        "text": "I have a coupon for one dollar fifty off."
+        "text": "Can I use this coupon for a free drink?"
       },
       {
         "speaker": "M",
-        "text": "Sure. I'll take it off the total."
+        "text": "Sorry, that coupon is only for coffee."
+      },
+      {
+        "speaker": "W",
+        "text": "Oh, okay. Then here's the money."
       }
     ],
     "options": [
@@ -304,17 +308,17 @@
       "$12"
     ],
     "answer": 2,
-    "translation": "남: 무엇을 드릴까요? / 여: 공책 두 권과 펜 하나 주세요. / 남: 공책은 한 권에 4달러 50센트이고 펜은 3달러예요. / 여: 1달러 50센트 할인 쿠폰이 있어요. / 남: 네. 합계에서 빼 드릴게요.",
-    "why": "공책 9달러와 펜 3달러의 합계 12달러에서 쿠폰 1.5달러를 빼면 10.5달러입니다.",
+    "translation": "남: 무엇을 드릴까요? / 여: 팝콘 세 봉지와 레모네이드 하나 주세요. / 남: 팝콘은 한 봉지에 2달러 50센트이고 레모네이드는 3달러예요. / 여: 이 무료 음료 쿠폰을 쓸 수 있나요? / 남: 죄송하지만 그 쿠폰은 커피에만 쓸 수 있어요. / 여: 아, 네. 그럼 여기 돈이요.",
+    "why": "팝콘 세 봉지 7달러 50센트와 레모네이드 3달러를 더하면 10달러 50센트이고, 쿠폰은 쓸 수 없습니다.",
     "optionNotes": [
-      "잘못된 계산입니다.",
-      "잘못된 계산입니다.",
-      "정답. 12 - 1.5 = 10.50달러입니다.",
-      "잘못된 계산입니다.",
-      "쿠폰을 적용하지 않은 금액입니다."
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "정답. 7.5달러와 3달러를 더한 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다."
     ],
-    "trap": "공책은 두 권이므로 4.5달러가 아니라 9달러로 계산해야 합니다.",
-    "tip": "가격 문제는 수량 곱하기 → 합산 → 쿠폰 차감 순서로 계산하세요."
+    "trap": "쿠폰은 커피에만 쓸 수 있어 레모네이드 값을 빼면 안 됩니다.",
+    "tip": "쿠폰을 실제로 쓸 수 있는지 끝까지 들으세요."
   },
   {
     "id": "m2b-21-07",
@@ -469,26 +473,26 @@
     "set": "mock-21",
     "no": 10,
     "type": "l-chart",
-    "stem": "다음 도표를 보면서 대화를 듣고, 두 사람이 발표에서 소개할 과일로 정해질 것을 고르시오.",
+    "stem": "다음 도표를 보면서 대화를 듣고, 두 사람이 발표에서 소개할 책 장르로 정해질 것을 고르시오.",
     "chart": {
-      "title": "Favorite Fruits of Students (%)",
+      "title": "Favorite Book Genres of Students (%)",
       "unit": "%",
       "labels": [
-        "Apples",
-        "Bananas",
-        "Oranges",
-        "Grapes",
-        "Pears"
+        "Mystery",
+        "Comics",
+        "Fantasy",
+        "Science",
+        "History"
       ],
       "series": [
         {
           "name": "Percent",
           "values": [
-            28,
-            20,
-            22,
+            30,
             18,
-            12
+            26,
+            12,
+            14
           ]
         }
       ]
@@ -496,36 +500,40 @@
     "script": [
       {
         "speaker": "W",
-        "text": "For our presentation, let's pick a fruit whose percentage is higher than twenty-one percent but lower than twenty-five percent."
+        "text": "For our presentation, which book genre should we introduce?"
       },
       {
         "speaker": "M",
-        "text": "Let me check the graph. Only one fruit fits."
+        "text": "Let's pick one that's more popular than comics."
       },
       {
         "speaker": "W",
-        "text": "Perfect. That makes it easy."
+        "text": "Okay, but mystery is too common. It should be less popular than mystery."
+      },
+      {
+        "speaker": "M",
+        "text": "Then there's just one choice."
       }
     ],
     "options": [
-      "Apples",
-      "Bananas",
-      "Oranges",
-      "Grapes",
-      "Pears"
+      "Mystery",
+      "Comics",
+      "Fantasy",
+      "Science",
+      "History"
     ],
     "answer": 2,
-    "translation": "여: 우리 발표에서는 비율이 21퍼센트보다 높고 25퍼센트보다 낮은 과일을 고르자. / 남: 그래프를 확인해 볼게. 조건에 맞는 과일은 하나뿐이야. / 여: 좋아. 쉬워지네.",
-    "why": "21% 초과 25% 미만은 Oranges(22)뿐입니다.",
+    "translation": "여: 우리 발표에서 어떤 책 장르를 소개할까? / 남: 만화보다 인기 있는 것을 고르자. / 여: 좋아, 하지만 추리물은 너무 흔해. 추리물보다는 인기가 적어야 해. / 남: 그럼 하나뿐이네.",
+    "why": "만화(18%)보다 높고 추리물(30%)보다 낮은 것은 Fantasy(26%)뿐입니다.",
     "optionNotes": [
-      "28%로 25%보다 높습니다.",
-      "20%로 21%보다 낮습니다.",
-      "정답. 22%로 두 조건에 모두 맞습니다.",
-      "18%로 21%보다 낮습니다.",
-      "12%로 21%보다 낮습니다."
+      "기준이 되는 항목이라 뺍니다.",
+      "기준이 되는 항목입니다.",
+      "정답. 18%보다 높고 30%보다 낮습니다.",
+      "12%로 만화보다 낮습니다.",
+      "14%로 만화보다 낮습니다."
     ],
-    "trap": "20%와 22%처럼 가까운 값은 경계 조건을 정확히 확인해야 합니다.",
-    "tip": "도표 문제는 '초과·미만' 조건을 모두 만족하는 값을 고르세요."
+    "trap": "두 기준 항목의 값을 먼저 찾아 두세요.",
+    "tip": "\"~보다 높고 ~보다 낮은\" 조건은 범위를 정한 뒤 찾으세요."
   },
   {
     "id": "m2b-21-11",

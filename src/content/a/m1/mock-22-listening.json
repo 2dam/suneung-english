@@ -646,36 +646,36 @@
     "script": [
       {
         "speaker": "M",
-        "text": "Excuse me, is this seat taken?"
+        "text": "Hi, are you waiting for the bus, too?"
       },
       {
         "speaker": "W",
-        "text": "No, it is free. Go ahead."
+        "text": "Yes. It's late today."
       },
       {
         "speaker": "M",
-        "text": "Thanks. Do you mind if I open the window?"
+        "text": "It's raining hard. Do you mind if I share your umbrella until it comes?"
       }
     ],
     "options": [
-      "Yes, the seat is mine.",
-      "The window is made of glass.",
-      "Not at all. It is warm in here.",
-      "I opened a new bank account with my father last week.",
-      "The train leaves at nine."
+      "Yes, I take this bus every day.",
+      "The umbrella is made of cloth.",
+      "Not at all. Come and stand under it.",
+      "I bought a new umbrella with my father last week.",
+      "The bus leaves at nine."
     ],
     "answer": 2,
-    "translation": "남: 실례합니다. 이 자리 비었나요? / 여: 네, 비었어요. 앉으세요. / 남: 감사합니다. 창문을 열어도 될까요?",
-    "why": "'Do you mind ~?'에 괜찮다고 답하는 ③이 알맞습니다.",
+    "translation": "남: 안녕하세요, 버스 기다리세요? / 여: 네. 오늘은 늦네요. / 남: 비가 많이 오네요. 버스가 올 때까지 우산을 같이 써도 될까요?",
+    "why": "Do you mind ~? 에 괜찮다고 답하며 우산 아래로 오라고 하는 ③이 알맞습니다.",
     "optionNotes": [
-      "자리 이야기는 이미 끝났습니다.",
-      "창문의 재료를 묻지 않았습니다.",
-      "정답. 열어도 괜찮다는 답입니다.",
-      "'open'의 쓰임이 다릅니다.",
-      "출발 시각을 묻지 않았습니다."
+      "버스 이용 습관은 질문과 관계없습니다.",
+      "우산 재료는 질문과 관계없습니다.",
+      "정답. 괜찮다며 함께 쓰자고 합니다.",
+      "우산을 산 이야기는 관계없습니다.",
+      "버스 시간은 질문과 관계없습니다."
     ],
-    "trap": "'Do you mind'에는 'Not at all'이 허락입니다.",
-    "tip": "허락을 구하는 표현의 대답 방식을 익히세요."
+    "trap": "Do you mind ~? 에 'Yes'라고 하면 거절이 됩니다.",
+    "tip": "Do you mind ~? 에 허락할 때는 'Not at all.'로 답합니다."
   },
   {
     "id": "m1-22-15",

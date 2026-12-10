@@ -265,23 +265,23 @@
     "script": [
       {
         "speaker": "M",
-        "text": "One adult and one child ticket, please."
+        "text": "Can you fix my flat tire? And I'd like a new bell, too."
       },
       {
         "speaker": "W",
-        "text": "Adult tickets are eight dollars, and child tickets are five dollars."
+        "text": "Fixing a flat tire is eight dollars, and the bell is five dollars."
       },
       {
         "speaker": "M",
-        "text": "Do you have a discount for members?"
+        "text": "Do you have a discount for students?"
       },
       {
         "speaker": "W",
-        "text": "Yes. Members get two dollars off the total price."
+        "text": "Yes. Students get two dollars off the total."
       },
       {
         "speaker": "M",
-        "text": "Great. Here's my membership card."
+        "text": "Great. Here's my student card."
       }
     ],
     "options": [
@@ -292,17 +292,17 @@
       "$11"
     ],
     "answer": 4,
-    "translation": "남: 어른 한 장, 어린이 한 장 주세요. / 여: 어른은 8달러, 어린이는 5달러예요. / 남: 회원 할인이 있나요? / 여: 네. 회원은 총액에서 2달러를 할인해요. / 남: 좋아요. 여기 회원 카드요.",
-    "why": "8 + 5 = 13달러에서 2달러를 뺀 11달러입니다.",
+    "translation": "남: 펑크 난 타이어를 고쳐 주실 수 있나요? 그리고 새 벨도 하나 주세요. / 여: 타이어 수리는 8달러이고 벨은 5달러예요. / 남: 학생 할인이 있나요? / 여: 네. 학생은 합계에서 2달러를 할인받아요. / 남: 좋아요. 여기 학생증이요.",
+    "why": "수리비 8달러와 벨 5달러의 합계 13달러에서 학생 할인 2달러를 빼면 11달러입니다.",
     "optionNotes": [
-      "어른 표만의 금액입니다.",
-      "계산이 맞지 않습니다.",
-      "할인을 적용하지 않은 금액입니다.",
-      "계산이 맞지 않습니다.",
-      "정답. 8 + 5 - 2 = 11달러입니다."
+      "수리비만 낸 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "할인을 받기 전 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "정답. 13달러에서 2달러를 뺀 금액입니다."
     ],
-    "trap": "할인을 마지막에 적용하는 것을 놓치면 13달러를 고르게 됩니다.",
-    "tip": "가격 문제는 합계를 먼저 구하고 할인을 적용하세요."
+    "trap": "학생 할인을 놓치면 13달러를 고르게 됩니다.",
+    "tip": "할인 대상인지 확인하세요."
   },
   {
     "id": "m2-21-07",

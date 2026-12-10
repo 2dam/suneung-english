@@ -139,59 +139,59 @@
     "stem": "대화를 듣고, 그림에서 대화의 내용과 일치하지 않는 것을 고르시오.",
     "picture": {
       "image": "scenes/m3-23-04.svg",
-      "title": "Our camping spot",
+      "title": "A day at the zoo",
       "items": [
         {
           "no": 1,
-          "emoji": "⛺",
-          "label": "a green tent next to the lake"
+          "emoji": "🐘",
+          "label": "an elephant near the lake"
         },
         {
           "no": 2,
-          "emoji": "🏮",
-          "label": "a lantern on the table"
+          "emoji": "🦒",
+          "label": "two giraffes behind the fence"
         },
         {
           "no": 3,
-          "emoji": "🎣",
-          "label": "a boy fishing by the lake"
+          "emoji": "🎫",
+          "label": "a girl at the yellow ticket booth"
         },
         {
           "no": 4,
-          "emoji": "🪑",
-          "label": "two chairs around the fire"
+          "emoji": "🦌",
+          "label": "a boy feeding a deer"
         },
         {
           "no": 5,
-          "emoji": "🎒",
-          "label": "a blue backpack on the ground"
+          "emoji": "🗺️",
+          "label": "a girl holding a map"
         }
       ]
     },
     "script": [
       {
         "speaker": "W",
-        "text": "Look at this picture of our camping spot."
+        "text": "Look at this picture of our zoo trip."
       },
       {
         "speaker": "M",
-        "text": "There is a green tent next to the lake."
+        "text": "An elephant is standing near the lake."
       },
       {
         "speaker": "W",
-        "text": "A lantern is on the table."
+        "text": "Two giraffes are behind the fence."
       },
       {
         "speaker": "M",
-        "text": "And a boy is swimming in the lake."
+        "text": "A girl is buying a ticket at a red booth."
       },
       {
         "speaker": "W",
-        "text": "Two chairs are around the fire."
+        "text": "A boy is feeding a deer."
       },
       {
         "speaker": "M",
-        "text": "I can see a blue backpack on the ground, too."
+        "text": "I can see a girl holding a map, too."
       }
     ],
     "options": [
@@ -202,17 +202,17 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "여: 우리 야영지 그림을 봐. / 남: 호수 옆에 초록 텐트가 있네. / 여: 탁자에 랜턴이 있고. / 남: 남자아이가 호수에서 수영하고 있어. / 여: 불 둘레에 의자 두 개가 있어. / 남: 땅에 파란 배낭도 보여.",
-    "why": "그림의 남자아이는 낚시를 하고 있으므로 수영한다는 말이 일치하지 않습니다.",
+    "translation": "여: 우리 동물원 나들이 사진 좀 봐. / 남: 코끼리가 호수 근처에 서 있네. / 여: 기린 두 마리가 울타리 뒤에 있어. / 남: 여자아이가 빨간 매표소에서 표를 사고 있어. / 여: 남자아이가 사슴에게 먹이를 주고 있어. / 남: 지도를 든 여자아이도 보이네.",
+    "why": "그림의 매표소는 빨간색이 아니라 노란색이므로 ③이 일치하지 않습니다.",
     "optionNotes": [
-      "초록 텐트 — 일치합니다.",
-      "탁자 위 랜턴 — 일치합니다.",
-      "정답(불일치). 낚시를 하고 있습니다.",
-      "의자 두 개 — 일치합니다.",
-      "파란 배낭 — 일치합니다."
+      "호수 근처 코끼리 — 일치합니다.",
+      "울타리 뒤 기린 두 마리 — 일치합니다.",
+      "정답(불일치). 매표소는 노란색입니다.",
+      "사슴에게 먹이 주는 남자아이 — 일치합니다.",
+      "지도를 든 여자아이 — 일치합니다."
     ],
-    "trap": "호수 하면 수영을 떠올리기 쉽습니다.",
-    "tip": "동작을 정확히 대조하세요."
+    "trap": "표를 사는 모습은 맞아서 색깔을 놓치기 쉽습니다.",
+    "tip": "색깔과 수를 특히 주의해 들으세요."
   },
   {
     "id": "m3-23-05",

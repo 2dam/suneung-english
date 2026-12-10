@@ -269,11 +269,11 @@
     "script": [
       {
         "speaker": "W",
-        "text": "I'd like two sandwiches and one orange juice, please."
+        "text": "I'd like two bags of clay and a set of brushes, please."
       },
       {
         "speaker": "M",
-        "text": "The sandwiches are four dollars and fifty cents each, and the juice is three dollars."
+        "text": "The clay is four dollars and fifty cents a bag, and the brushes are three dollars."
       },
       {
         "speaker": "W",
@@ -281,11 +281,11 @@
       },
       {
         "speaker": "M",
-        "text": "Do you want a bag?"
+        "text": "Are you taking the pottery class on Saturday?"
       },
       {
         "speaker": "W",
-        "text": "No, thank you. I'll eat here."
+        "text": "Yes, it's my first class."
       }
     ],
     "options": [
@@ -296,17 +296,17 @@
       "$15"
     ],
     "answer": 1,
-    "translation": "여: 샌드위치 두 개와 오렌지 주스 하나 주세요. / 남: 샌드위치는 한 개에 4달러 50센트이고 주스는 3달러예요. / 여: 알겠어요. 그걸로 할게요. / 남: 봉투 필요하세요? / 여: 아니요, 괜찮아요. 여기서 먹을게요.",
-    "why": "샌드위치 4.5달러 × 2 = 9달러에 주스 3달러를 더하면 12달러입니다.",
+    "translation": "여: 점토 두 봉지와 붓 한 세트 주세요. / 남: 점토는 한 봉지에 4달러 50센트이고 붓은 3달러예요. / 여: 네. 그것들을 살게요. / 남: 토요일 도예 수업 들으세요? / 여: 네, 첫 수업이에요.",
+    "why": "점토 두 봉지 9달러와 붓 3달러를 더하면 12달러입니다.",
     "optionNotes": [
-      "잘못된 계산입니다.",
-      "정답. 9 + 3 = 12달러입니다.",
-      "잘못된 계산입니다.",
-      "잘못된 계산입니다.",
-      "잘못된 계산입니다."
+      "근거가 없는 금액입니다.",
+      "정답. 9달러와 3달러를 더한 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다."
     ],
-    "trap": "샌드위치 한 개 값만 계산하지 마세요.",
-    "tip": "가격 문제는 단가 × 수량을 계산한 뒤 합하세요."
+    "trap": "4달러 50센트 두 개는 9달러입니다.",
+    "tip": "센트가 있는 값은 두 배를 먼저 계산하세요."
   },
   {
     "id": "m2b-25-07",

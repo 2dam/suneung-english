@@ -211,39 +211,39 @@
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
     "chart": {
-      "title": "Favorite After-School Activities (%)",
+      "title": "Preferred Ways to Read Stories (%)",
       "unit": "%",
       "labels": [
-        "Sports",
-        "Games",
-        "Music",
-        "Reading",
-        "Art"
+        "Paper books",
+        "E-books",
+        "Audiobooks",
+        "Comics",
+        "Web novels"
       ],
       "series": [
         {
           "name": "Boys",
           "values": [
-            38,
-            34,
-            12,
-            10,
-            6
+            20,
+            14,
+            8,
+            30,
+            28
           ]
         },
         {
           "name": "Girls",
           "values": [
-            20,
+            30,
             18,
-            28,
-            19,
-            15
+            12,
+            16,
+            24
           ]
         }
       ]
     },
-    "passage": "The graph shows the favorite after-school activities of boys and girls at one middle school. ① Sports were the most popular choice among boys. ② Among girls, music received the highest percentage. ③ The gap between boys and girls was larger for games than for sports. ④ The percentage of girls who chose reading was nearly twice that of boys. ⑤ Art was the least popular activity for both groups.",
+    "passage": "Students at one middle school were asked how they most like to read stories, and the results for boys and girls are shown above. ① Among boys, comics were the most popular way to read. ② Paper books were the top choice among girls. ③ The gap between boys and girls was smaller for comics than for paper books. ④ Audiobooks had the lowest share in both groups. ⑤ More boys than girls chose web novels.",
     "options": [
       "①",
       "②",
@@ -252,17 +252,17 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "그래프는 한 중학교 남학생과 여학생이 가장 좋아하는 방과 후 활동을 보여 준다. ① 남학생에게 가장 인기 있는 선택은 운동이었다. ② 여학생 중에서는 음악의 비율이 가장 높았다. ③ 남녀 차이는 운동보다 게임에서 더 컸다. ④ 독서를 고른 여학생 비율은 남학생의 거의 두 배였다. ⑤ 미술은 두 집단 모두에게 가장 인기 없는 활동이었다.",
-    "why": "운동의 차이는 18%p, 게임의 차이는 16%p이므로 ③은 일치하지 않습니다.",
+    "translation": "한 중학교 학생들에게 이야기를 어떤 방식으로 읽는 것을 가장 좋아하는지 물었고, 남학생과 여학생의 결과가 위에 나와 있다. ① 남학생 사이에서는 만화가 가장 인기 있는 읽기 방식이었다. ② 여학생 사이에서는 종이책이 1위였다. ③ 남녀 차이는 종이책보다 만화에서 더 작았다. ④ 오디오북은 두 집단 모두에서 가장 낮은 비율이었다. ⑤ 웹 소설을 고른 학생은 여학생보다 남학생이 더 많았다.",
+    "why": "만화의 차이는 14%p, 종이책의 차이는 10%p이므로 만화의 차이가 더 큽니다. 따라서 ③은 일치하지 않습니다.",
     "optionNotes": [
-      "38%로 남학생 1위입니다.",
-      "28%로 여학생 1위입니다.",
-      "정답(불일치). 운동 18%p가 게임 16%p보다 큽니다.",
-      "19%는 10%의 거의 두 배입니다.",
-      "6%, 15%로 두 집단 모두 최저입니다."
+      "30%로 남학생 1위입니다.",
+      "30%로 여학생 1위입니다.",
+      "정답(불일치). 만화 14%p가 종이책 10%p보다 큽니다.",
+      "8%, 12%로 두 집단 모두 최저입니다.",
+      "28%가 24%보다 높습니다."
     ],
-    "trap": "남학생 값이 둘 다 높다고 차이를 눈대중하지 말고 빼서 비교하세요.",
-    "tip": "차이(gap)는 항목마다 두 값을 빼서 확인하세요."
+    "trap": "차이는 눈대중하지 말고 빼서 비교하세요.",
+    "tip": "항목마다 두 값의 차이를 계산해 보세요."
   },
   {
     "id": "m2b-11-26",

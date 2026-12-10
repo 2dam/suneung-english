@@ -211,39 +211,39 @@
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
     "chart": {
-      "title": "Students Joining School Clubs by Type (people)",
-      "unit": "people",
+      "title": "Tickets Sold at School Festival Booths",
+      "unit": "tickets",
       "labels": [
-        "Sports",
-        "Music",
-        "Science",
-        "Art",
-        "Reading"
+        "Food",
+        "Games",
+        "Haunted house",
+        "Photo booth",
+        "Bake sale"
       ],
       "series": [
         {
           "name": "2023",
           "values": [
-            120,
-            80,
-            60,
-            50,
-            40
+            300,
+            220,
+            180,
+            90,
+            150
           ]
         },
         {
           "name": "2025",
           "values": [
-            110,
-            90,
-            90,
-            50,
-            30
+            320,
+            200,
+            260,
+            140,
+            150
           ]
         }
       ]
     },
-    "passage": "The graph shows the number of students who joined five types of school clubs in 2023 and 2025. ① Sports clubs had the most members in both years. ② The number of students in science clubs increased by half. ③ Music clubs had more members than science clubs in 2025. ④ The number of art club members did not change. ⑤ Reading clubs had the fewest members in both years.",
+    "passage": "At one school festival, students sold tickets for five kinds of booths, and the graph compares the numbers in 2023 and 2025. ① The food booth sold the most tickets in both years. ② Ticket sales for games dropped by 20 from 2023 to 2025. ③ The haunted house sold fewer tickets in 2025 than in 2023. ④ The photo booth sold 50 more tickets in 2025 than in 2023. ⑤ The bake sale sold the same number of tickets in both years.",
     "options": [
       "①",
       "②",
@@ -252,17 +252,17 @@
       "⑤"
     ],
     "answer": 2,
-    "translation": "그래프는 2023년과 2025년에 다섯 종류의 동아리에 가입한 학생 수를 보여 준다. ① 두 해 모두 운동 동아리의 회원이 가장 많았다. ② 과학 동아리 학생 수는 절반만큼 늘었다. ③ 2025년에 음악 동아리는 과학 동아리보다 회원이 많았다. ④ 미술 동아리 회원 수는 변하지 않았다. ⑤ 두 해 모두 독서 동아리의 회원이 가장 적었다.",
-    "why": "2025년에 음악과 과학은 모두 90명이므로 음악이 더 많다고 할 수 없습니다.",
+    "translation": "한 학교 축제에서 학생들은 다섯 종류의 부스 표를 팔았고, 그래프는 2023년과 2025년의 판매량을 비교한다. ① 음식 부스는 두 해 모두 표를 가장 많이 팔았다. ② 게임 표 판매는 2023년에서 2025년까지 20장 줄었다. ③ 귀신의 집은 2023년보다 2025년에 표를 더 적게 팔았다. ④ 사진 부스는 2023년보다 2025년에 50장 더 팔았다. ⑤ 빵 판매 부스는 두 해에 같은 수의 표를 팔았다.",
+    "why": "귀신의 집은 180장에서 260장으로 늘었으므로 ③은 일치하지 않습니다.",
     "optionNotes": [
-      "120명과 110명으로 가장 많습니다.",
-      "60명에서 90명으로 50% 늘었습니다.",
-      "정답(불일치). 2025년 음악과 과학은 90명으로 같습니다.",
-      "두 해 모두 50명입니다.",
-      "40명과 30명으로 가장 적습니다."
+      "300장, 320장으로 두 해 모두 1위입니다.",
+      "220장에서 200장으로 20장 줄었습니다.",
+      "정답(불일치). 180장에서 260장으로 늘었습니다.",
+      "90장에서 140장으로 50장 늘었습니다.",
+      "두 해 모두 150장입니다."
     ],
-    "trap": "두 막대의 높이가 같은 경우를 'more than'으로 착각하지 마세요.",
-    "tip": "비교 문장은 두 값이 같은지부터 확인하세요."
+    "trap": "연도의 순서를 바꾸어 읽지 마세요.",
+    "tip": "증가인지 감소인지 두 해의 값을 순서대로 확인하세요."
   },
   {
     "id": "m2b-09-26",

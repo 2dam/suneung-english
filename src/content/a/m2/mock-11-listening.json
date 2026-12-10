@@ -273,11 +273,11 @@
     "script": [
       {
         "speaker": "W",
-        "text": "Hello. I'd like two T-shirts and a cap."
+        "text": "Hello. I'd like two pots of basil and a watering can."
       },
       {
         "speaker": "M",
-        "text": "The T-shirts are thirteen dollars each, and the cap is eight dollars."
+        "text": "The basil is nine dollars a pot, and the watering can is sixteen dollars."
       },
       {
         "speaker": "W",
@@ -285,7 +285,7 @@
       },
       {
         "speaker": "M",
-        "text": "Yes. If you buy two T-shirts, you get four dollars off the total."
+        "text": "Yes. If you spend more than thirty dollars, you get four dollars off."
       },
       {
         "speaker": "W",
@@ -300,17 +300,17 @@
       "$32"
     ],
     "answer": 3,
-    "translation": "여: 안녕하세요. 티셔츠 두 장과 모자 하나 주세요. / 남: 티셔츠는 한 장에 13달러이고 모자는 8달러입니다. / 여: 할인이 있나요? / 남: 네. 티셔츠를 두 장 사시면 총액에서 4달러가 할인됩니다. / 여: 좋아요. 그걸로 할게요.",
-    "why": "티셔츠 2장(26달러)과 모자(8달러)는 34달러이고 4달러를 할인받아 30달러입니다.",
+    "translation": "여: 안녕하세요. 바질 화분 두 개와 물뿌리개 하나 주세요. / 남: 바질은 화분 하나에 9달러이고 물뿌리개는 16달러예요. / 여: 할인이 있나요? / 남: 네. 30달러보다 많이 쓰시면 4달러를 깎아 드려요. / 여: 좋아요. 그것들을 살게요.",
+    "why": "바질 두 화분 18달러와 물뿌리개 16달러의 합계 34달러에서 4달러를 빼면 30달러입니다.",
     "optionNotes": [
-      "계산이 맞지 않습니다.",
-      "티셔츠만의 금액입니다.",
-      "계산이 맞지 않습니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다.",
       "정답. 34달러에서 4달러를 뺀 금액입니다.",
-      "계산이 맞지 않습니다."
+      "근거가 없는 금액입니다."
     ],
-    "trap": "할인 전 금액 34달러와 혼동하지 마세요.",
-    "tip": "가격 문제는 합계를 구한 뒤 할인 조건을 반영하세요."
+    "trap": "합계가 30달러를 넘는지 먼저 확인하세요.",
+    "tip": "합계 → 할인 조건 → 할인 순서로 계산하세요."
   },
   {
     "id": "m2-11-07",

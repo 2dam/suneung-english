@@ -211,39 +211,39 @@
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
     "chart": {
-      "title": "Favorite After-School Activities (%)",
+      "title": "How Students Spend Their Allowance (%)",
       "unit": "%",
       "labels": [
-        "Sports",
+        "Snacks",
         "Games",
-        "Reading",
-        "Music",
-        "Videos"
+        "Books",
+        "Clothes",
+        "Savings"
       ],
       "series": [
         {
           "name": "Boys",
           "values": [
-            34,
             30,
+            28,
             8,
-            10,
-            18
+            12,
+            22
           ]
         },
         {
           "name": "Girls",
           "values": [
-            18,
-            12,
-            22,
             26,
-            22
+            10,
+            14,
+            24,
+            26
           ]
         }
       ]
     },
-    "passage": "The graph shows the favorite after-school activities of boys and girls at one middle school. ① Sports were the top choice for both boys and girls. ② The gap between boys and girls was largest for games. ③ A larger percentage of girls than boys chose reading. ④ Music was the most popular activity among girls. ⑤ The percentage of girls who chose videos was four points higher than that of boys.",
+    "passage": "Middle school students were asked what they spend most of their allowance on, and the graph shows the answers by gender. ① Games were the top choice among boys. ② Snacks were chosen by a larger share of boys than girls. ③ Girls chose clothes twice as often as boys did. ④ Among girls, snacks and savings had the same share. ⑤ Books had the smallest share among boys.",
     "options": [
       "①",
       "②",
@@ -252,17 +252,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "그래프는 한 중학교 남학생과 여학생이 가장 좋아하는 방과 후 활동을 보여 준다. ① 운동은 남녀 모두의 1위 선택이었다. ② 남녀 차이는 게임에서 가장 컸다. ③ 독서를 고른 비율은 여학생이 남학생보다 높았다. ④ 여학생 사이에서 가장 인기 있는 활동은 음악이었다. ⑤ 영상을 고른 여학생의 비율은 남학생보다 4포인트 높았다.",
-    "why": "여학생의 1위는 음악(26%)이고 운동은 18%이므로 ①은 일치하지 않습니다.",
+    "translation": "중학생들에게 용돈을 주로 무엇에 쓰는지 물었고, 그래프는 성별에 따른 답을 보여 준다. ① 남학생 사이에서는 게임이 1위였다. ② 간식은 여학생보다 남학생이 더 큰 비율로 골랐다. ③ 여학생은 남학생보다 옷을 두 배 자주 골랐다. ④ 여학생 사이에서는 간식과 저축의 비율이 같았다. ⑤ 남학생 사이에서는 책이 가장 작은 비율이었다.",
+    "why": "남학생은 간식이 30%로 게임 28%보다 높으므로 ①은 일치하지 않습니다.",
     "optionNotes": [
-      "정답(불일치). 여학생의 1위는 음악입니다.",
-      "게임의 차이가 18포인트로 가장 큽니다(음악은 16포인트).",
-      "22%와 8%입니다.",
-      "26%로 가장 높습니다.",
-      "22%와 18%의 차이는 4포인트입니다."
+      "정답(불일치). 간식 30%가 게임 28%보다 높습니다.",
+      "30%가 26%보다 높습니다.",
+      "24%는 12%의 두 배입니다.",
+      "둘 다 26%입니다.",
+      "8%로 남학생 중 가장 낮습니다."
     ],
-    "trap": "남학생 자료만 보면 ①이 맞아 보입니다.",
-    "tip": "'both'는 두 집단을 모두 확인하세요."
+    "trap": "비슷한 높이의 두 막대는 숫자로 비교하세요.",
+    "tip": "1위를 묻는 문장은 모든 항목과 비교하세요."
   },
   {
     "id": "m2b-18-26",

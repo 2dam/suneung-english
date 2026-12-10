@@ -289,11 +289,11 @@
     "script": [
       {
         "speaker": "M",
-        "text": "I'd like two sandwiches and two orange juices, please."
+        "text": "I'd like to print forty photos, please. And I need a photo album."
       },
       {
         "speaker": "W",
-        "text": "Sandwiches are six dollars each, and juices are three dollars each."
+        "text": "Prints are thirty cents each, and the album is six dollars."
       },
       {
         "speaker": "M",
@@ -309,11 +309,7 @@
       },
       {
         "speaker": "W",
-        "text": "Thank you. Is it for here or to go?"
-      },
-      {
-        "speaker": "M",
-        "text": "To go, please."
+        "text": "Thank you. The prints will be ready in an hour."
       }
     ],
     "options": [
@@ -324,17 +320,17 @@
       "$15"
     ],
     "answer": 0,
-    "translation": "남: 샌드위치 두 개와 오렌지 주스 두 잔 주세요. / 여: 샌드위치는 개당 6달러이고 주스는 개당 3달러예요. / 남: 할인받을 수 있나요? 학생이에요. / 여: 네, 학생은 합계에서 2달러 할인돼요. / 남: 좋아요. 여기 학생증이요. / 여: 감사합니다. 드시고 가실 건가요, 포장인가요? / 남: 포장이요.",
-    "why": "샌드위치 12달러와 주스 6달러의 합계 18달러에서 학생 할인 2달러를 빼면 16달러입니다.",
+    "translation": "남: 사진 40장을 인화하고 싶어요. 그리고 사진첩도 하나 필요해요. / 여: 인화는 한 장에 30센트이고 사진첩은 6달러예요. / 남: 할인받을 수 있나요? 학생이에요. / 여: 네, 학생은 합계에서 2달러 할인돼요. / 남: 좋아요. 여기 학생증이요. / 여: 감사합니다. 인화는 한 시간 뒤에 준비돼요.",
+    "why": "인화 40장 12달러와 사진첩 6달러의 합계 18달러에서 학생 할인 2달러를 빼면 16달러입니다.",
     "optionNotes": [
-      "정답. 18 - 2 = 16달러입니다.",
-      "할인을 적용하지 않은 금액입니다.",
-      "할인을 두 번 적용한 잘못된 금액입니다.",
-      "잘못된 계산입니다.",
-      "잘못된 계산입니다."
+      "정답. 18달러에서 2달러를 뺀 금액입니다.",
+      "할인을 받기 전 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다."
     ],
-    "trap": "할인은 개당이 아니라 합계에서 2달러입니다.",
-    "tip": "가격 문제는 단가×개수 → 합산 → 할인 순서로 계산하세요."
+    "trap": "한 장에 30센트이므로 40장은 12달러입니다.",
+    "tip": "센트 단위를 달러로 바꾸어 계산하세요."
   },
   {
     "id": "m2b-10-07",

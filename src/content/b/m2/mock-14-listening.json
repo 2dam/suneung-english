@@ -285,23 +285,23 @@
     "script": [
       {
         "speaker": "W",
-        "text": "I'd like three T-shirts and one cap, please."
+        "text": "I'd like two pairs of swimming goggles and a swim cap, please."
       },
       {
         "speaker": "M",
-        "text": "The T-shirts are ten dollars each, and the cap is eight dollars."
+        "text": "The goggles are twelve dollars each, and the cap is nine dollars."
       },
       {
         "speaker": "W",
-        "text": "Is there a special offer?"
+        "text": "I'm a member of the swimming club. Do I get a discount?"
       },
       {
         "speaker": "M",
-        "text": "Yes, if you buy two T-shirts, the third one is half price."
+        "text": "Members get three dollars off, but your card expired last month."
       },
       {
         "speaker": "W",
-        "text": "That's good. I'll take it."
+        "text": "Oh, I see. Then I'll pay the full price."
       },
       {
         "speaker": "M",
@@ -320,17 +320,17 @@
       "$38"
     ],
     "answer": 2,
-    "translation": "여: 티셔츠 세 장과 모자 하나 주세요. / 남: 티셔츠는 장당 10달러이고 모자는 8달러예요. / 여: 특별 할인이 있나요? / 남: 네, 티셔츠 두 장을 사시면 세 번째는 반값이에요. / 여: 좋아요. 그걸로 할게요. / 남: 봉투 필요하세요? / 여: 아니요, 괜찮아요.",
-    "why": "티셔츠 10 + 10 + 5 = 25달러에 모자 8달러를 더한 33달러입니다.",
+    "translation": "여: 수경 두 개와 수영모 하나 주세요. / 남: 수경은 하나에 12달러이고 수영모는 9달러예요. / 여: 저는 수영 동호회 회원이에요. 할인되나요? / 남: 회원은 3달러를 할인받지만 회원 카드가 지난달에 만료되었어요. / 여: 아, 그렇군요. 그럼 정가로 낼게요. / 남: 봉투 필요하세요? / 여: 아니요, 괜찮아요.",
+    "why": "수경 두 개 24달러와 수영모 9달러를 더한 33달러이며, 회원 카드가 만료되어 할인을 받지 못합니다.",
     "optionNotes": [
-      "티셔츠 세 장 값만 반영한 금액입니다.",
-      "잘못된 계산입니다.",
-      "정답. 25 + 8 = 33달러입니다.",
-      "할인을 적용하지 않은 금액입니다.",
-      "잘못된 계산입니다."
+      "만료된 카드로 할인을 받은 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "정답. 할인 없이 낸 33달러입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다."
     ],
-    "trap": "반값은 세 번째 티셔츠에만 적용됩니다.",
-    "tip": "가격 문제는 할인 대상 → 합산 순서로 계산하세요."
+    "trap": "'your card expired'를 놓치면 30달러를 고르게 됩니다.",
+    "tip": "할인을 실제로 받을 수 있는지 끝까지 들으세요."
   },
   {
     "id": "m2b-14-07",

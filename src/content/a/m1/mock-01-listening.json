@@ -293,44 +293,40 @@
     "script": [
       {
         "speaker": "W",
-        "text": "Hello. I want to buy a notebook and three pens."
+        "text": "Hello. I'd like three sunflowers, please."
       },
       {
         "speaker": "M",
-        "text": "The notebook is two dollars. Each pen is one dollar."
+        "text": "They're three dollars each. Do you want a card, too? It's one dollar."
       },
       {
         "speaker": "W",
-        "text": "Okay. Do you have any discount?"
+        "text": "Yes, please. I have a coupon for two dollars off."
       },
       {
         "speaker": "M",
-        "text": "Yes. If you spend more than four dollars, you get two dollars off."
-      },
-      {
-        "speaker": "W",
-        "text": "Then I'll take them."
+        "text": "Okay. You can use it."
       }
     ],
     "options": [
-      "$3",
-      "$4",
-      "$5",
-      "$6",
-      "$7"
+      "$8",
+      "$9",
+      "$10",
+      "$11",
+      "$12"
     ],
     "answer": 0,
-    "translation": "여: 안녕하세요. 공책 한 권과 펜 세 자루를 사고 싶어요. / 남: 공책은 2달러이고, 펜은 한 자루에 1달러예요. / 여: 네. 할인이 있나요? / 남: 네. 4달러보다 많이 쓰면 2달러를 깎아 드려요. / 여: 그럼 그것들을 살게요.",
-    "why": "공책 2달러 + 펜 3자루 3달러 = 5달러입니다. 4달러보다 많이 썼으므로 2달러를 할인받아 3달러를 냅니다.",
+    "translation": "여: 안녕하세요. 해바라기 세 송이 주세요. / 남: 한 송이에 3달러예요. 카드도 필요하세요? 1달러예요. / 여: 네, 주세요. 2달러 할인 쿠폰이 있어요. / 남: 네. 쓰실 수 있어요.",
+    "why": "해바라기 3송이 9달러와 카드 1달러를 더한 10달러에서 쿠폰 2달러를 빼면 8달러입니다.",
     "optionNotes": [
-      "정답. 5달러에서 2달러를 할인한 금액입니다.",
-      "근거가 없는 금액입니다.",
-      "할인을 받기 전 금액입니다.",
+      "정답. 10달러에서 2달러를 뺀 금액입니다.",
+      "해바라기 값만 낸 금액입니다.",
+      "쿠폰을 쓰기 전 금액입니다.",
       "근거가 없는 금액입니다.",
       "근거가 없는 금액입니다."
     ],
-    "trap": "할인 조건(more than four dollars)을 놓치면 5달러를 고르게 됩니다.",
-    "tip": "금액 문제는 '합계를 먼저 구하고 → 할인 조건을 적용'하는 순서로 계산하세요."
+    "trap": "쿠폰을 빼는 것을 잊으면 10달러를 고르게 됩니다.",
+    "tip": "물건 값을 모두 더한 뒤 쿠폰을 빼세요."
   },
   {
     "id": "m1-01-07",

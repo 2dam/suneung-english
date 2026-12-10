@@ -143,59 +143,59 @@
     "stem": "대화를 듣고, 그림에서 대화의 내용과 일치하지 않는 것을 고르시오.",
     "picture": {
       "image": "scenes/m3b-30-04.svg",
-      "title": "In a school cafeteria",
+      "title": "At a toy store",
       "items": [
         {
           "no": 1,
-          "emoji": "🍽️",
-          "label": "a girl taking a tray"
+          "emoji": "🤖",
+          "label": "two robots on the top shelf"
         },
         {
           "no": 2,
-          "emoji": "🥛",
-          "label": "a boy pouring milk into a cup"
+          "emoji": "🧸",
+          "label": "a girl holding a teddy bear"
         },
         {
           "no": 3,
-          "emoji": "🧑‍🤝‍🧑",
-          "label": "two students eating at a table"
+          "emoji": "🪁",
+          "label": "two kites on the wall"
         },
         {
           "no": 4,
-          "emoji": "🍲",
-          "label": "a cook serving soup"
+          "emoji": "🛹",
+          "label": "a boy holding a skateboard"
         },
         {
           "no": 5,
-          "emoji": "🧽",
-          "label": "a student wiping a table"
+          "emoji": "🎁",
+          "label": "a clerk putting a gift on the counter"
         }
       ]
     },
     "script": [
       {
         "speaker": "W",
-        "text": "The cafeteria is crowded at lunchtime."
+        "text": "I took this picture at the new toy store downtown."
       },
       {
         "speaker": "M",
-        "text": "A girl is taking a tray."
+        "text": "Two robots are standing on the top shelf."
       },
       {
         "speaker": "W",
-        "text": "A boy is carrying a tray with both hands."
+        "text": "A girl is hugging a stuffed rabbit with long ears."
       },
       {
         "speaker": "M",
-        "text": "Two students are eating at a table."
+        "text": "Two kites are displayed on the wall."
       },
       {
         "speaker": "W",
-        "text": "A cook is serving soup."
+        "text": "A boy is holding a skateboard in both hands."
       },
       {
         "speaker": "M",
-        "text": "And a student is wiping a table."
+        "text": "And a clerk is putting a gift box on the counter."
       }
     ],
     "options": [
@@ -206,17 +206,17 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "여: 점심시간이라 급식실이 붐비네. / 남: 한 소녀가 쟁반을 집고 있어. / 여: 한 소년이 두 손으로 쟁반을 나르고 있어. / 남: 두 학생이 식탁에서 먹고 있어. / 여: 조리사가 국을 푸고 있어. / 남: 그리고 한 학생이 식탁을 닦고 있어.",
-    "why": "그림 속 소년은 컵에 우유를 따르고 있는데 대화에서는 쟁반을 나른다고 했으므로 ②가 일치하지 않습니다.",
+    "translation": "여: 시내에 새로 생긴 장난감 가게에서 이 사진을 찍었어. / 남: 맨 위 선반에 로봇 두 개가 서 있네. / 여: 여자아이가 귀가 긴 토끼 인형을 안고 있어. / 남: 벽에는 연 두 개가 걸려 있어. / 여: 남자아이가 두 손으로 스케이트보드를 들고 있어. / 남: 그리고 점원이 계산대에 선물 상자를 놓고 있네.",
+    "why": "그림의 여자아이는 토끼 인형이 아니라 곰 인형을 안고 있으므로 ②가 일치하지 않습니다.",
     "optionNotes": [
-      "쟁반을 집는 소녀가 일치합니다.",
-      "정답(불일치). 우유를 따르는 것이 아니라 쟁반을 나른다고 했습니다.",
-      "식탁에서 먹는 두 학생이 일치합니다.",
-      "국을 푸는 조리사가 일치합니다.",
-      "식탁을 닦는 학생이 일치합니다."
+      "선반 위 로봇 두 개 — 일치합니다.",
+      "정답(불일치). 토끼가 아니라 곰 인형입니다.",
+      "벽의 연 두 개 — 일치합니다.",
+      "스케이트보드를 든 남자아이 — 일치합니다.",
+      "선물을 놓는 점원 — 일치합니다."
     ],
-    "trap": "소년이 급식 중이라는 점은 같아서 동작의 차이를 놓치기 쉽습니다.",
-    "tip": "그림 문제는 인물의 동작(pouring milk / carrying a tray)을 정확히 확인하세요."
+    "trap": "인형을 안고 있다는 점만 맞아서 넘기기 쉽습니다.",
+    "tip": "동작뿐 아니라 물건의 종류까지 그림과 대조하세요."
   },
   {
     "id": "m3b-30-05",
@@ -277,27 +277,27 @@
     "script": [
       {
         "speaker": "M",
-        "text": "I'd like four muffins and two coffees, please."
+        "text": "I'd like to print five posters for our school club, please."
       },
       {
         "speaker": "W",
-        "text": "The muffins are three dollars each, and the coffees are four dollars each."
+        "text": "Each poster is four dollars."
       },
       {
         "speaker": "M",
-        "text": "Do you have a student discount?"
+        "text": "Do you have a discount for school clubs?"
       },
       {
         "speaker": "W",
-        "text": "Yes. Students with an ID get twenty-five percent off the total."
+        "text": "Yes. School clubs get twenty-five percent off the total."
       },
       {
         "speaker": "M",
-        "text": "Here is my student ID."
+        "text": "Here is the letter from our teacher."
       },
       {
         "speaker": "W",
-        "text": "Thank you. I'll apply the discount."
+        "text": "Thank you. They'll be ready tomorrow morning."
       }
     ],
     "options": [
@@ -308,17 +308,17 @@
       "$18"
     ],
     "answer": 2,
-    "translation": "남: 머핀 네 개와 커피 두 잔 주세요. / 여: 머핀은 개당 3달러, 커피는 잔당 4달러예요. / 남: 학생 할인이 있나요? / 여: 네. 학생증이 있으면 총액에서 25퍼센트 할인해 드려요. / 남: 여기 학생증 있어요. / 여: 감사합니다. 할인을 적용해 드릴게요.",
-    "why": "머핀 12달러와 커피 8달러의 합 20달러에서 25%를 할인하면 15달러입니다.",
+    "translation": "남: 우리 학교 동아리 포스터 다섯 장을 인쇄하고 싶어요. / 여: 포스터는 한 장에 4달러예요. / 남: 학교 동아리 할인이 있나요? / 여: 네. 학교 동아리는 합계에서 25퍼센트 할인돼요. / 남: 여기 선생님께서 쓰신 편지예요. / 여: 감사합니다. 내일 아침에 준비돼요.",
+    "why": "포스터 다섯 장 20달러에서 25퍼센트(5달러)를 빼면 15달러입니다.",
     "optionNotes": [
-      "잘못된 계산입니다.",
-      "잘못된 계산입니다.",
-      "정답. 20 × 0.75 = 15달러입니다.",
-      "잘못된 계산입니다.",
-      "잘못된 계산입니다."
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "정답. 20달러에서 25퍼센트를 뺀 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다."
     ],
-    "trap": "할인 전 금액(20달러)을 정확히 구한 뒤 25%를 적용하세요.",
-    "tip": "가격 문제는 항목별 합계 → 할인율 적용 순서로 계산하세요."
+    "trap": "25퍼센트는 20달러의 4분의 1인 5달러입니다.",
+    "tip": "퍼센트 할인은 합계를 구한 뒤 계산하세요."
   },
   {
     "id": "m3b-30-07",

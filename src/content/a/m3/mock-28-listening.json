@@ -135,59 +135,59 @@
     "stem": "대화를 듣고, 그림에서 대화의 내용과 일치하지 않는 것을 고르시오.",
     "picture": {
       "image": "scenes/m3-28-04.svg",
-      "title": "Inside the bakery",
+      "title": "At the school talent show",
       "items": [
         {
           "no": 1,
-          "emoji": "🥖",
-          "label": "long baguettes in a basket"
+          "emoji": "🎸",
+          "label": "a boy playing the guitar"
         },
         {
           "no": 2,
-          "emoji": "🧑‍🍳",
-          "label": "a baker holding a tray"
+          "emoji": "👏",
+          "label": "people clapping in the front row"
         },
         {
           "no": 3,
-          "emoji": "🐱",
-          "label": "a cat sleeping on the counter"
+          "emoji": "💡",
+          "label": "a spotlight above the stage"
         },
         {
           "no": 4,
-          "emoji": "🍩",
-          "label": "five donuts on a plate"
+          "emoji": "🎤",
+          "label": "a girl singing on the stage"
         },
         {
           "no": 5,
-          "emoji": "💐",
-          "label": "a vase with three flowers"
+          "emoji": "🎺",
+          "label": "a boy playing the trumpet"
         }
       ]
     },
     "script": [
       {
         "speaker": "W",
-        "text": "Here is a picture of the new bakery."
+        "text": "Here is a picture from our school talent show."
       },
       {
         "speaker": "M",
-        "text": "There are long baguettes in a basket."
+        "text": "A boy is playing the guitar."
       },
       {
         "speaker": "W",
-        "text": "A baker is holding a tray."
+        "text": "People in the front row are clapping."
       },
       {
         "speaker": "M",
-        "text": "A cat is sleeping on the counter."
+        "text": "A spotlight is hanging above the stage."
       },
       {
         "speaker": "W",
-        "text": "You can count five donuts on a plate."
+        "text": "A girl is singing into a microphone on the stage."
       },
       {
         "speaker": "M",
-        "text": "And there is a birthday cake with candles on the right."
+        "text": "And a boy on the right is playing the drums."
       }
     ],
     "options": [
@@ -198,17 +198,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "여: 새 빵집 그림이야. / 남: 바구니에 긴 바게트가 있네. / 여: 제빵사가 쟁반을 들고 있어. / 남: 계산대에서 고양이가 자고 있고. / 여: 접시에 도넛 다섯 개가 보여. / 남: 오른쪽에는 초가 꽂힌 생일 케이크가 있네.",
-    "why": "그림 오른쪽에는 꽃 세 송이가 담긴 꽃병이 있으므로 케이크라는 말이 일치하지 않습니다.",
+    "translation": "여: 우리 학교 장기 자랑 사진이야. / 남: 남자아이가 기타를 치고 있네. / 여: 앞줄 사람들이 박수를 치고 있어. / 남: 무대 위에 조명이 달려 있어. / 여: 여자아이가 무대에서 마이크에 대고 노래하고 있어. / 남: 그리고 오른쪽 남자아이는 드럼을 치고 있네.",
+    "why": "그림 오른쪽 남자아이는 드럼이 아니라 트럼펫을 불고 있으므로 ⑤가 일치하지 않습니다.",
     "optionNotes": [
-      "바게트 바구니 — 일치합니다.",
-      "쟁반 든 제빵사 — 일치합니다.",
-      "자는 고양이 — 일치합니다.",
-      "도넛 다섯 개 — 일치합니다.",
-      "정답(불일치). 꽃병입니다."
+      "기타 치는 남자아이 — 일치합니다.",
+      "박수 치는 앞줄 — 일치합니다.",
+      "무대 위 조명 — 일치합니다.",
+      "노래하는 여자아이 — 일치합니다.",
+      "정답(불일치). 드럼이 아니라 트럼펫입니다."
     ],
-    "trap": "빵집이라 케이크가 있을 법해 넘기기 쉽습니다.",
-    "tip": "그림의 물건과 대조하세요."
+    "trap": "악기를 연주한다는 점만 맞아서 넘기기 쉽습니다.",
+    "tip": "악기 이름처럼 구체적인 낱말을 그림과 대조하세요."
   },
   {
     "id": "m3-28-05",

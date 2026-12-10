@@ -211,8 +211,8 @@
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
     "chart": {
-      "title": "Books Borrowed by Students at One School",
-      "unit": "books",
+      "title": "Lost Items Brought to the School Office",
+      "unit": "items",
       "labels": [
         "March",
         "April",
@@ -221,26 +221,26 @@
       ],
       "series": [
         {
-          "name": "First year",
+          "name": "Umbrellas",
           "values": [
-            120,
-            180,
-            150,
-            210
+            12,
+            30,
+            18,
+            40
           ]
         },
         {
-          "name": "Second year",
+          "name": "Water bottles",
           "values": [
-            100,
-            130,
-            170,
-            160
+            20,
+            22,
+            35,
+            25
           ]
         }
       ]
     },
-    "passage": "The graph shows how many books first-year and second-year students borrowed from their school library from March to June. ① First-year students borrowed the most books in June. ② In April, first-year students borrowed fifty more books than second-year students. ③ May was the only month in which second-year students borrowed more than first-year students. ④ The number borrowed by second-year students rose from March to May. ⑤ Both groups borrowed more books in June than in May.",
+    "passage": "The school office counted two kinds of lost items that students brought in from March to June. ① More umbrellas were brought in during June than in any other month. ② In March, there were more water bottles than umbrellas. ③ The number of umbrellas in April was more than twice that in March. ④ Water bottles reached their highest number in May. ⑤ The total number of lost items was the same in April and May.",
     "options": [
       "①",
       "②",
@@ -249,17 +249,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "그래프는 1학년과 2학년 학생이 3월부터 6월까지 학교 도서관에서 빌린 책 수를 보여 준다. ① 1학년은 6월에 가장 많이 빌렸다. ② 4월에는 1학년이 2학년보다 50권 더 빌렸다. ③ 5월은 2학년이 1학년보다 많이 빌린 유일한 달이었다. ④ 2학년이 빌린 수는 3월에서 5월까지 늘었다. ⑤ 두 학년 모두 5월보다 6월에 더 많이 빌렸다.",
-    "why": "2학년은 5월 170권에서 6월 160권으로 줄었으므로 ⑤는 일치하지 않습니다.",
+    "translation": "학교 행정실은 3월부터 6월까지 학생들이 가져온 두 종류의 분실물을 세었다. ① 우산은 다른 어느 달보다 6월에 더 많이 들어왔다. ② 3월에는 우산보다 물병이 더 많았다. ③ 4월의 우산 수는 3월의 두 배가 넘었다. ④ 물병은 5월에 가장 많았다. ⑤ 분실물의 합계는 4월과 5월이 같았다.",
+    "why": "4월은 30+22=52개, 5월은 18+35=53개이므로 ⑤는 일치하지 않습니다.",
     "optionNotes": [
-      "210권으로 가장 많습니다.",
-      "180권과 130권입니다.",
-      "170권 대 150권인 5월뿐입니다.",
-      "100, 130, 170권입니다.",
-      "정답(불일치). 2학년은 줄었습니다."
+      "40개로 6월이 가장 많습니다.",
+      "20개가 12개보다 많습니다.",
+      "30개는 12개의 두 배(24개)보다 많습니다.",
+      "35개로 5월이 가장 많습니다.",
+      "정답(불일치). 52개와 53개로 다릅니다."
     ],
-    "trap": "1학년의 증가만 보고 판단하지 마세요.",
-    "tip": "'Both groups'는 두 학년을 모두 확인해야 합니다."
+    "trap": "합계는 두 항목을 모두 더해 비교하세요.",
+    "tip": "달마다 합계를 따로 계산해 보세요."
   },
   {
     "id": "m2b-23-26",

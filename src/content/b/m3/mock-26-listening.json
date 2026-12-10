@@ -277,27 +277,27 @@
     "script": [
       {
         "speaker": "M",
-        "text": "Two tickets for the science museum, please."
+        "text": "We'd like to book the escape room for four people, please."
       },
       {
         "speaker": "W",
-        "text": "They're fifteen dollars each."
+        "text": "It's eight dollars per person."
       },
       {
         "speaker": "M",
-        "text": "Is there a discount for students? We both have our student IDs."
+        "text": "Is there any discount on weekdays?"
       },
       {
         "speaker": "W",
-        "text": "Yes, students get twenty percent off the total price."
+        "text": "Yes, weekday games are twenty-five percent off the total price."
       },
       {
         "speaker": "M",
-        "text": "Great. Here are our IDs."
+        "text": "Great. We'll play this Wednesday afternoon."
       },
       {
         "speaker": "W",
-        "text": "Thank you. Enjoy your visit."
+        "text": "Okay. Please arrive ten minutes early."
       }
     ],
     "options": [
@@ -308,17 +308,17 @@
       "$28"
     ],
     "answer": 2,
-    "translation": "남: 과학관 표 두 장 주세요. / 여: 한 장에 15달러예요. / 남: 학생 할인이 있나요? 우리 둘 다 학생증이 있어요. / 여: 네, 학생은 총액에서 20퍼센트 할인돼요. / 남: 좋아요. 여기 학생증이요. / 여: 감사합니다. 즐거운 관람 되세요.",
-    "why": "합계 30달러에서 20% 할인하면 24달러입니다.",
+    "translation": "남: 방탈출 게임을 네 명으로 예약하고 싶어요. / 여: 한 사람에 8달러예요. / 남: 평일 할인이 있나요? / 여: 네, 평일 게임은 합계에서 25퍼센트 할인돼요. / 남: 좋아요. 이번 수요일 오후에 할게요. / 여: 네. 10분 일찍 와 주세요.",
+    "why": "네 명 32달러에서 25퍼센트(8달러)를 빼면 24달러입니다.",
     "optionNotes": [
-      "잘못된 계산입니다.",
-      "잘못된 계산입니다.",
-      "정답. 30 × 0.8 = 24달러입니다.",
-      "잘못된 계산입니다.",
-      "잘못된 계산입니다."
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "정답. 32달러에서 25퍼센트를 뺀 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "근거가 없는 금액입니다."
     ],
-    "trap": "한 장 가격(15달러)에 할인을 적용하고 두 장을 곱하는 계산 순서에 유의하세요.",
-    "tip": "가격 문제는 수량 곱하기 → 할인율 적용 순서로 계산하세요."
+    "trap": "수요일은 평일이므로 할인을 받습니다.",
+    "tip": "요일이 할인 조건에 맞는지 확인하세요."
   },
   {
     "id": "m3b-26-07",

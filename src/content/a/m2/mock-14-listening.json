@@ -273,15 +273,23 @@
     "script": [
       {
         "speaker": "M",
-        "text": "I'd like two T-shirts and a cap, please."
+        "text": "I'd like a badminton set and some extra shuttlecocks, please."
       },
       {
         "speaker": "W",
-        "text": "The T-shirt is ten dollars, and the cap is six dollars. We have a sale today. If you buy two T-shirts, the second one is half price."
+        "text": "The set is fifteen dollars. A tube of shuttlecocks is three dollars."
       },
       {
         "speaker": "M",
-        "text": "Great. I'll take them."
+        "text": "I'll take two tubes, please."
+      },
+      {
+        "speaker": "W",
+        "text": "Okay. Anything else?"
+      },
+      {
+        "speaker": "M",
+        "text": "No, that's all."
       }
     ],
     "options": [
@@ -292,17 +300,17 @@
       "$26"
     ],
     "answer": 3,
-    "translation": "남: 티셔츠 두 장과 모자 하나 주세요. / 여: 티셔츠는 10달러, 모자는 6달러예요. 오늘 할인 행사가 있어요. 티셔츠를 두 장 사면 두 번째는 반값이에요. / 남: 좋아요. 그걸로 할게요.",
-    "why": "티셔츠 10달러 + 두 번째 5달러 + 모자 6달러 = 21달러입니다.",
+    "translation": "남: 배드민턴 세트와 셔틀콕을 좀 더 주세요. / 여: 세트는 15달러예요. 셔틀콕 한 통은 3달러예요. / 남: 두 통 주세요. / 여: 네. 더 필요하신 건요? / 남: 아니요, 그게 다예요.",
+    "why": "세트 15달러와 셔틀콕 두 통 6달러를 더하면 21달러입니다.",
     "optionNotes": [
-      "티셔츠를 한 장만 센 금액입니다.",
-      "계산이 맞지 않습니다.",
-      "할인을 잘못 적용한 금액입니다.",
-      "정답. 10 + 5 + 6 = 21달러입니다.",
-      "할인을 적용하지 않은 금액입니다."
+      "근거가 없는 금액입니다.",
+      "셔틀콕을 한 통만 산 금액입니다.",
+      "근거가 없는 금액입니다.",
+      "정답. 15달러와 6달러를 더한 금액입니다.",
+      "근거가 없는 금액입니다."
     ],
-    "trap": "반값은 두 번째 티셔츠에만 적용됩니다.",
-    "tip": "가격 문제는 할인 대상과 조건을 먼저 확인하세요."
+    "trap": "셔틀콕이 두 통이라는 점을 놓치면 18달러를 고르게 됩니다.",
+    "tip": "추가로 산 개수를 끝까지 들으세요."
   },
   {
     "id": "m2-14-07",

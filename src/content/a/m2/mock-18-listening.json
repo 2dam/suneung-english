@@ -135,59 +135,59 @@
     "stem": "대화를 듣고, 그림에서 대화의 내용과 일치하지 않는 것을 고르시오.",
     "picture": {
       "image": "scenes/m2-18-04.svg",
-      "title": "In a science lab",
+      "title": "At the park on Sunday",
       "items": [
         {
           "no": 1,
-          "emoji": "🔬",
-          "label": "a microscope on the table"
+          "emoji": "🍂",
+          "label": "a boy picking up leaves"
         },
         {
           "no": 2,
-          "emoji": "🧪",
-          "label": "three test tubes in a rack"
+          "emoji": "🪁",
+          "label": "a boy with a red kite"
         },
         {
           "no": 3,
-          "emoji": "🥽",
-          "label": "a boy wearing goggles"
+          "emoji": "🍦",
+          "label": "an ice cream cart with a blue umbrella"
         },
         {
           "no": 4,
-          "emoji": "📊",
-          "label": "a poster of the periodic table"
+          "emoji": "👴",
+          "label": "an old man sitting on a bench"
         },
         {
           "no": 5,
-          "emoji": "🧤",
-          "label": "a girl wearing white gloves"
+          "emoji": "🐕",
+          "label": "a girl walking a dog"
         }
       ]
     },
     "script": [
       {
         "speaker": "W",
-        "text": "The science lab looks ready for class."
+        "text": "This is the park near my house on Sunday."
       },
       {
         "speaker": "M",
-        "text": "There's a microscope on the table."
+        "text": "A boy is picking up leaves."
       },
       {
         "speaker": "W",
-        "text": "Three test tubes are in a rack."
+        "text": "Another boy is flying a red kite."
       },
       {
         "speaker": "M",
-        "text": "A boy is wearing goggles."
+        "text": "There's an ice cream cart with a blue umbrella."
       },
       {
         "speaker": "W",
-        "text": "A poster of the human body is on the wall."
+        "text": "An old woman is knitting on the bench."
       },
       {
         "speaker": "M",
-        "text": "And a girl is wearing white gloves."
+        "text": "And a girl is walking her dog."
       }
     ],
     "options": [
@@ -198,17 +198,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "여: 과학실이 수업 준비가 된 것 같아. / 남: 탁자 위에 현미경이 있어. / 여: 시험관 세 개가 걸이에 꽂혀 있어. / 남: 한 소년이 보안경을 쓰고 있어. / 여: 벽에 인체 포스터가 있어. / 남: 그리고 한 소녀가 흰 장갑을 끼고 있어.",
-    "why": "그림의 ④는 주기율표 포스터이지만, 대화에서는 인체 포스터(the human body)라고 말합니다.",
+    "translation": "여: 일요일의 우리 집 근처 공원이야. / 남: 남자아이가 나뭇잎을 줍고 있네. / 여: 다른 남자아이는 빨간 연을 날리고 있어. / 남: 파란 파라솔이 달린 아이스크림 수레가 있어. / 여: 할머니가 벤치에서 뜨개질을 하고 있어. / 남: 그리고 여자아이가 개를 산책시키고 있네.",
+    "why": "그림의 벤치에는 뜨개질하는 할머니가 아니라 할아버지가 앉아 있으므로 ④가 일치하지 않습니다.",
     "optionNotes": [
-      "탁자 위의 현미경 — 일치합니다.",
-      "걸이의 시험관 세 개 — 일치합니다.",
-      "보안경을 쓴 소년 — 일치합니다.",
-      "정답(불일치). 그림은 주기율표, 대화는 인체 포스터입니다.",
-      "흰 장갑을 낀 소녀 — 일치합니다."
+      "나뭇잎 줍는 남자아이 — 일치합니다.",
+      "빨간 연 — 일치합니다.",
+      "파란 파라솔의 아이스크림 수레 — 일치합니다.",
+      "정답(불일치). 할머니가 아니라 할아버지가 앉아 있습니다.",
+      "개를 산책시키는 여자아이 — 일치합니다."
     ],
-    "trap": "'A poster of ~'이 같아서 포스터의 내용 차이를 놓치기 쉽습니다.",
-    "tip": "그림 문제는 대상의 종류와 수식어를 항목마다 대조하세요."
+    "trap": "벤치에 사람이 앉아 있다는 점만 맞아서 넘기기 쉽습니다.",
+    "tip": "인물이 누구이고 무엇을 하는지 함께 확인하세요."
   },
   {
     "id": "m2-18-05",

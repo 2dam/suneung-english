@@ -211,39 +211,39 @@
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
     "chart": {
-      "title": "Weekly Exercise Time by Grade (minutes)",
+      "title": "Average Daily Walking Time by Age Group (minutes)",
       "unit": "min",
       "labels": [
-        "Grade 5",
-        "Grade 6",
-        "Grade 7",
-        "Grade 8",
-        "Grade 9"
+        "20s",
+        "30s",
+        "40s",
+        "50s",
+        "60s"
       ],
       "series": [
         {
-          "name": "Boys",
+          "name": "Men",
           "values": [
-            320,
-            300,
-            270,
-            240,
-            200
+            42,
+            35,
+            30,
+            38,
+            50
           ]
         },
         {
-          "name": "Girls",
+          "name": "Women",
           "values": [
-            260,
-            230,
-            180,
-            150,
-            120
+            38,
+            32,
+            34,
+            45,
+            55
           ]
         }
       ]
     },
-    "passage": "The graph shows how many minutes a week boys and girls in five grades exercised in one survey. ① In every grade, boys exercised longer than girls. ② For both boys and girls, the time fell as the grade rose. ③ The gap between boys and girls was smallest in Grade 5. ④ Girls in Grade 9 exercised less than half as long as girls in Grade 5. ⑤ Boys in Grade 9 exercised for a longer time than girls in Grade 6.",
+    "passage": "The graph compares how many minutes men and women in five age groups walk on an average day. ① Among men, those in their 60s walk the longest. ② Men walk more than women in their 20s and 30s. ③ Women in their 40s walk 4 minutes more than men in their 40s. ④ The walking time of women increases steadily from their 30s to their 60s. ⑤ Men in their 50s walk longer than women in their 50s.",
     "options": [
       "①",
       "②",
@@ -252,17 +252,17 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "그래프는 한 조사에서 다섯 학년의 남녀 학생이 일주일에 몇 분 운동했는지 보여 준다. ① 모든 학년에서 남학생이 여학생보다 오래 운동했다. ② 남녀 모두 학년이 올라갈수록 시간이 줄었다. ③ 남녀 차이는 5학년에서 가장 작았다. ④ 9학년 여학생은 5학년 여학생의 절반보다 적게 운동했다. ⑤ 9학년 남학생은 6학년 여학생보다 오래 운동했다.",
-    "why": "9학년 남학생은 200분, 6학년 여학생은 230분이므로 남학생이 더 짧습니다. ⑤는 일치하지 않습니다.",
+    "translation": "이 그래프는 다섯 연령대의 남성과 여성이 하루 평균 몇 분 걷는지 비교한다. ① 남성 중에서는 60대가 가장 오래 걷는다. ② 20대와 30대에서는 남성이 여성보다 더 많이 걷는다. ③ 40대 여성은 40대 남성보다 4분 더 걷는다. ④ 여성의 걷는 시간은 30대부터 60대까지 꾸준히 늘어난다. ⑤ 50대 남성은 50대 여성보다 더 오래 걷는다.",
+    "why": "50대 남성은 38분, 여성은 45분이므로 ⑤는 일치하지 않습니다.",
     "optionNotes": [
-      "모든 학년에서 남학생이 깁니다.",
-      "두 집단 모두 학년이 올라갈수록 줄어듭니다.",
-      "60분 차이로 가장 작습니다.",
-      "120분은 260분의 절반(130분)보다 적습니다.",
-      "정답(불일치). 200분은 230분보다 짧습니다."
+      "50분으로 남성 중 가장 깁니다.",
+      "42>38, 35>32입니다.",
+      "34분−30분=4분입니다.",
+      "32, 34, 45, 55분으로 늘어납니다.",
+      "정답(불일치). 38분이 45분보다 짧습니다."
     ],
-    "trap": "서로 다른 성별과 학년을 비교하므로 값을 정확히 찾아야 합니다.",
-    "tip": "비교하는 두 값의 성별과 학년을 하나씩 확인하세요."
+    "trap": "남성과 여성의 막대를 바꾸어 읽지 마세요.",
+    "tip": "범례의 색을 먼저 확인하세요."
   },
   {
     "id": "m2b-15-26",

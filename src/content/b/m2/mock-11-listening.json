@@ -489,26 +489,26 @@
     "set": "mock-11",
     "no": 10,
     "type": "l-chart",
-    "stem": "다음 도표를 보면서 대화를 듣고, 두 사람이 학교 신문에서 다룰 과목으로 정해질 것을 고르시오.",
+    "stem": "다음 도표를 보면서 대화를 듣고, 두 사람이 학교 신문에서 다룰 활동으로 정해질 것을 고르시오.",
     "chart": {
-      "title": "Favorite School Subjects (%)",
+      "title": "Ways Students Relax After School (%)",
       "unit": "%",
       "labels": [
-        "Math",
-        "Art",
-        "PE",
         "Music",
-        "Science"
+        "Games",
+        "Drawing",
+        "Walking",
+        "Cooking"
       ],
       "series": [
         {
           "name": "Percent",
           "values": [
-            24,
+            26,
             22,
-            18,
             14,
-            12
+            16,
+            22
           ]
         }
       ]
@@ -516,19 +516,19 @@
     "script": [
       {
         "speaker": "W",
-        "text": "For the school paper, let's choose a subject whose percentage is lower than twenty percent but higher than ten percent."
+        "text": "Let's write about one way students relax for the school paper."
       },
       {
         "speaker": "M",
-        "text": "That means PE, Music, and Science."
+        "text": "Okay. How about one that fewer students chose than games?"
       },
       {
         "speaker": "W",
-        "text": "PE was in the last issue."
+        "text": "Then cooking is out, because it got the same percentage as games."
       },
       {
         "speaker": "M",
-        "text": "And Science already has its own page this month."
+        "text": "Right. And we interviewed the drawing club last month."
       },
       {
         "speaker": "W",
@@ -536,24 +536,24 @@
       }
     ],
     "options": [
-      "Math",
-      "Art",
-      "PE",
       "Music",
-      "Science"
+      "Games",
+      "Drawing",
+      "Walking",
+      "Cooking"
     ],
     "answer": 3,
-    "translation": "여: 학교 신문에는 비율이 20퍼센트보다 낮고 10퍼센트보다 높은 과목을 고르자. / 남: 그러면 체육, 음악, 과학이야. / 여: 체육은 지난 호에 나왔어. / 남: 그리고 과학은 이번 달에 이미 전용 페이지가 있어. / 여: 그럼 선택이 정해졌네.",
-    "why": "10% 초과 20% 미만은 PE(18), Music(14), Science(12)이고 PE와 Science가 제외되어 Music입니다.",
+    "translation": "여: 학교 신문에 학생들이 쉬는 방법 하나에 관해 쓰자. / 남: 좋아. 게임보다 고른 학생이 적은 것은 어때? / 여: 그럼 요리는 빠져. 게임과 비율이 같거든. / 남: 맞아. 그리고 지난달에 미술 동아리를 인터뷰했잖아. / 여: 그럼 답이 나왔네.",
+    "why": "게임(22%)보다 낮은 것은 Drawing(14)과 Walking(16)이고, 미술은 지난달에 다뤘으므로 Walking입니다.",
     "optionNotes": [
-      "24%로 20%보다 높습니다.",
-      "22%로 20%보다 높습니다.",
-      "18%이지만 지난 호에 나왔습니다.",
-      "정답. 14%이고 제외 조건이 없습니다.",
-      "12%이지만 이미 전용 페이지가 있습니다."
+      "26%로 게임보다 높습니다.",
+      "기준이 되는 항목입니다.",
+      "지난달에 미술 동아리를 인터뷰했습니다.",
+      "정답. 조건을 모두 만족합니다.",
+      "게임과 같은 22%입니다."
     ],
-    "trap": "범위에 드는 세 과목 중 제외 조건 두 개를 모두 적용해야 합니다.",
-    "tip": "도표 문제는 범위 조건 후 제외 조건을 순서대로 적용하세요."
+    "trap": "같은 비율은 \"적은 것\"에 들어가지 않습니다.",
+    "tip": "조건을 하나씩 적용해 후보를 줄이세요."
   },
   {
     "id": "m2b-11-11",

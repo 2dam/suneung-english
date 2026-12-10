@@ -210,26 +210,26 @@
     "no": 25,
     "type": "chart",
     "stem": "다음 도표의 내용과 일치하지 않는 것은?",
-    "passage": "The graph shows students' favorite school subjects. ① English is the most popular subject. ② PE is 2 percentage points higher than science. ③ Math and science together make up 40 percent. ④ Art is less than half as popular as English. ⑤ English is 12 percentage points higher than art.",
+    "passage": "The chart presents the foreign languages that students at one middle school most want to learn. ① Chinese is the most popular choice, chosen by 30 percent of the students. ② Spanish is 2 percentage points more popular than Japanese. ③ Together, French and German account for less than a quarter of the students. ④ Japanese is chosen by more than twice as many students as French. ⑤ German is the least popular language among the five.",
     "chart": {
-      "title": "Students' Favorite School Subjects (%)",
+      "title": "Foreign Languages Students Want to Learn (%)",
       "unit": "%",
       "labels": [
-        "Math",
-        "English",
-        "Science",
-        "PE",
-        "Art"
+        "Spanish",
+        "Chinese",
+        "Japanese",
+        "French",
+        "German"
       ],
       "series": [
         {
           "name": "Percent",
           "values": [
+            24,
+            30,
             22,
-            26,
-            18,
-            20,
-            14
+            14,
+            10
           ]
         }
       ]
@@ -242,17 +242,17 @@
       "⑤"
     ],
     "answer": 3,
-    "translation": "이 도표는 학생들이 가장 좋아하는 교과목을 보여 준다. ① 영어가 가장 인기 있는 과목이다. ② 체육은 과학보다 2퍼센트포인트 더 높다. ③ 수학과 과학을 합하면 40퍼센트이다. ④ 미술은 영어의 절반보다 인기가 적다. ⑤ 영어는 미술보다 12퍼센트포인트 더 높다.",
-    "why": "영어는 26%이므로 그 절반은 13%이고 미술은 14%입니다. 미술이 절반보다 높으므로 ④는 도표와 일치하지 않습니다.",
+    "translation": "이 도표는 한 중학교 학생들이 가장 배우고 싶어 하는 외국어를 나타낸다. ① 중국어가 학생의 30퍼센트가 골라 가장 인기 있는 선택이다. ② 스페인어는 일본어보다 2퍼센트포인트 더 인기가 있다. ③ 프랑스어와 독일어를 합하면 학생의 4분의 1보다 적다. ④ 일본어를 고른 학생은 프랑스어를 고른 학생의 두 배가 넘는다. ⑤ 독일어는 다섯 언어 가운데 가장 인기가 적다.",
+    "why": "일본어는 22%, 프랑스어는 14%이므로 두 배(28%)가 되지 않습니다. 따라서 ④는 도표와 일치하지 않습니다.",
     "optionNotes": [
-      "영어가 26%로 가장 높습니다.",
-      "체육 20%에서 과학 18%를 빼면 2퍼센트포인트입니다.",
-      "22%와 18%를 합하면 40%입니다.",
-      "정답(불일치). 영어의 절반은 13%인데 미술은 14%이므로 절반 미만이 아닙니다.",
-      "26%에서 14%를 빼면 12퍼센트포인트입니다."
+      "중국어가 30%로 가장 높습니다.",
+      "24%와 22%의 차이는 2%p입니다.",
+      "14%+10%=24%로 25%보다 적습니다.",
+      "정답(불일치). 22%는 14%의 두 배(28%)보다 작습니다.",
+      "10%로 가장 낮습니다."
     ],
-    "trap": "'less than half'는 영어 26%의 절반인 13%와 미술 14%를 직접 비교해야 합니다. 비슷한 값이라 눈대중으로 판단하면 틀립니다.",
-    "tip": "'half', 'twice' 같은 배수 표현이 나오면 기준값을 계산한 뒤 해당 항목의 값과 정확히 비교하세요."
+    "trap": "'more than twice'는 곱해서 확인하세요.",
+    "tip": "배수 표현은 작은 값에 배수를 곱해 비교하세요."
   },
   {
     "id": "m3-20-26",
