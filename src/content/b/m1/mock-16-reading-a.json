@@ -222,31 +222,23 @@
       ],
       "series": [
         {
-          "name": [
-            "Spring survey",
-            "Fall survey"
-          ],
+          "name": "Spring survey",
           "values": [
-            [
-              40,
-              18
-            ],
-            [
-              15,
-              38
-            ],
-            [
-              28,
-              24
-            ],
-            [
-              7,
-              12
-            ],
-            [
-              10,
-              8
-            ]
+            40,
+            15,
+            28,
+            7,
+            10
+          ]
+        },
+        {
+          "name": "Fall survey",
+          "values": [
+            18,
+            38,
+            24,
+            12,
+            8
           ]
         }
       ]

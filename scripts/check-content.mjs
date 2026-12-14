@@ -128,6 +128,10 @@ for (const q of questions) {
       err(id, 'chart.series의 values 길이가 labels와 같아야 합니다')
     }
   }
+  // 도표 형식: series는 [{ name, values: [숫자] }] 이어야 막대가 그려진다.
+  if (q.chart?.series?.some((s) => typeof s.name !== 'string' || !s.values?.every((v) => typeof v === 'number'))) {
+    err(id, 'chart.series는 이름(문자)과 숫자 values로 써야 합니다')
+  }
   if (q.type === 'blank' && q.passage && !/_{5,}/.test(q.passage)) err(id, '빈칸 문제에 ____ 표기가 없습니다')
   // 개정판 44번(지칭): 밑줄은 모두 대명사여야 하고, 정답만 성별이 달라 바로 풀리면 안 된다.
   if (q.rev === 2 && q.no === 44 && q.passage) {

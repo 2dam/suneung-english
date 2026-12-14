@@ -159,6 +159,10 @@ button:disabled { cursor: not-allowed; opacity: 0.5; }
 .pic-emoji { font-size: 1.6rem; line-height: 1; }
 .pic-label { font-family: Georgia, 'Times New Roman', serif; font-size: 0.95rem; }
 .chart svg { width: 100%; height: auto; display: block; }
+.choice-table { width: 100%; border-collapse: collapse; font-size: 0.9em; }
+.choice-table th, .choice-table td { border: 1px solid var(--line); padding: 4px 6px; text-align: center; }
+.choice-table th { white-space: nowrap; }
+.print-root .choice-table th, .print-root .choice-table td { border-color: #999; padding: 0.25em 0.35em; }
 .scene { margin: 12px 0 0; }
 .scene img { display: block; width: 100%; max-width: 600px; height: auto; margin: 0 auto; background: #fff; }
 .print-root .scene { break-inside: avoid; }
@@ -287,6 +291,52 @@ button:disabled { cursor: not-allowed; opacity: 0.5; }
 .course-switch button span { color: var(--muted); font-size: 0.8rem; }
 .course-switch button.on { border-color: var(--primary); background: var(--primary-soft); }
 .course-switch button.on strong { color: var(--primary); }
+
+/* 문제지: A4 한 쪽 2단, 4문항. 화면과 종이에서 크기가 같아야 글자 맞춤이 유지되므로 mm로 잡는다. */
+.print-root.sheets { display: block; position: absolute; left: -10000px; top: 0; width: 182mm; color: #000; font-family: Georgia, 'Times New Roman', 'Noto Serif KR', serif; }
+.print-root.sheets.preview { position: static; margin: 0 auto 40px; width: 202mm; }
+.sheets .sheet { box-sizing: content-box; width: 182mm; height: 266mm; display: flex; flex-direction: column; background: #fff; overflow: hidden; }
+.sheets.preview .sheet { padding: 12mm 10mm; margin-bottom: 12px; border: 1px solid #bbb; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12); }
+.sheets .sheet-head { display: flex; justify-content: space-between; align-items: center; gap: 6mm; padding-bottom: 2.5mm; margin-bottom: 4mm; border-bottom: 1.5pt solid #000; }
+.sheets .sheet-head h1 { font-size: 15pt; line-height: 1.3; margin: 0 0 3mm; }
+.sheets .sheet-head p { margin: 0; font-size: 9pt; line-height: 1.6; }
+.sheets .sheet-name i { display: inline-block; width: 30mm; margin: 0 5mm 0 1mm; border-bottom: 0.75pt solid #000; }
+.sheets .sheet-head .qr { width: 26mm; height: 26mm; flex: none; }
+.sheets .sheet-head.small { font-size: 8.5pt; color: #444; border-bottom-width: 0.75pt; }
+.sheets .sheet-body { flex: 1; min-height: 0; font-size: 10.5pt; line-height: 1.45; }
+.sheets .sheet-body:not(.wide) { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 100%; }
+.sheets .sheet-body.wide { columns: 2; column-gap: 9mm; column-rule: 0.75pt solid #999; column-fill: auto; }
+.sheets .sheet-col { display: flex; flex-direction: column; min-height: 0; min-width: 0; overflow: hidden; }
+.sheets .sheet-col:first-child { padding-right: 4.5mm; border-right: 0.75pt solid #999; }
+.sheets .sheet-col:last-child { padding-left: 4.5mm; }
+.sheets .sheet-col .sq { flex: 1 1 0; }
+.sheets .sq { padding-bottom: 0.8em; }
+.sheets .sheet-body.split > .passage + .sq { break-before: column; margin-top: 0; }
+.sheets .sheet-body.wide .sq { break-inside: avoid; margin-top: 0.6em; }
+.sheets .sq h2 { font-size: 1.02em; font-weight: 700; line-height: 1.4; margin: 0 0 0.45em; word-break: keep-all; }
+.sheets .sq h2 small { font-size: 0.75em; font-weight: 400; color: #666; }
+.sheets .passage { margin: 0; padding: 0.5em 0.65em; border: 0.75pt solid #999; border-radius: 0; background: #fff; font-size: 1em; line-height: 1.42; }
+.sheets .sheet-body.wide > .passage { line-height: 1.5; }
+.sheets .passage p { margin: 0 0 0.3em; }
+.sheets .passage p:last-child { margin-bottom: 0; }
+.sheets .sq-options { list-style: none; margin: 0.5em 0 0; padding: 0; }
+.sheets .sq-options li { display: flex; gap: 0.4em; margin: 0.12em 0; line-height: 1.35; }
+.sheets .sq-note { margin: 0.5em 0 0; font-size: 0.92em; color: #333; }
+.sheets .scene { margin: 0.4em 0 0; }
+.sheets .scene img { width: auto; max-width: 100%; max-height: 17em; }
+.sheets .chart, .sheets .picture { margin: 0.4em 0 0; padding: 0.4em; border: 0.75pt solid #999; border-radius: 0; background: #fff; }
+.sheets .chart figcaption, .sheets .picture figcaption { font-size: 0.9em; margin-bottom: 0.3em; text-align: center; }
+.sheets .chart svg { max-width: 23em; margin: 0 auto; }
+.sheets .chart .tick, .sheets .chart .axis, .sheets .chart .value { fill: #000; }
+.sheets .picture ul { grid-template-columns: 1fr 1fr; gap: 0.3em; }
+.sheets .picture li { padding: 0.2em 0.4em; background: #fff; border-color: #bbb; }
+.sheets .sheet-foot { padding-top: 1.5mm; text-align: center; font-size: 8.5pt; }
+@media print {
+  .print-root.sheets, .print-root.sheets.preview { position: static; width: 182mm; margin: 0; zoom: 1 !important; }
+  .sheets.preview .sheet { padding: 0; margin: 0; border: 0; box-shadow: none; }
+  .sheets .sheet { break-after: page; }
+  .sheets .sheet:last-child { break-after: auto; }
+}
 
 /* PDF·인쇄 용지 */
 @page { size: A4; margin: 14mm; }

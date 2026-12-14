@@ -35,11 +35,53 @@ function Picture({ picture }) {
 
 const SERIES_COLORS = ['var(--primary)', '#e0a030', '#2fa36b']
 
+// 'A: steel, 2 layers, $19'처럼 상품의 조건을 늘어놓은 자료는 막대가 아니라 표로 보여 준다(수능의 표 문항).
+export const isChoiceTable = (chart) => Boolean(chart) && chart.labels.every((label) => /^[A-E]: /.test(label))
+
+function ChoiceTable({ chart }) {
+  return (
+    <figure className="chart">
+      {chart.title && <figcaption>{chart.title}</figcaption>}
+      <table className="choice-table">
+        <tbody>
+          {chart.labels.map((label, index) => (
+            <tr key={label}>
+              <th scope="row">
+                {CIRCLED[index]} {label[0]}
+              </th>
+              {label.slice(3).split(', ').map((cell, cellIndex) => (
+                <td key={cellIndex}>{cell}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </figure>
+  )
+}
+
+// 항목 이름이 칸보다 길면 낱말 단위로 줄을 나눈다.
+function wrapLabel(label, maxChars) {
+  const lines = []
+  for (const word of label.split(' ')) {
+    const last = lines.length - 1
+    if (last >= 0 && lines[last].length + word.length + 1 <= maxChars) lines[last] += ` ${word}`
+    else lines.push(word)
+  }
+  return lines
+}
+
 function Chart({ chart }) {
   const width = 360
-  const height = 210
-  const pad = { top: 26, right: 12, bottom: 44, left: 34 }
-  const innerW = width - pad.left - pad.right
+  const side = { left: 34, right: 12 }
+  const innerW = width - side.left - side.right
+  const groupW = innerW / chart.labels.length
+  const labelLines = chart.labels.map((label) => wrapLabel(label, Math.floor(groupW / 5.6)))
+  const pad = { ...side, top: 26, bottom: 32 + 12 * Math.max(...labelLines.map((lines) => lines.length)) }
+  const height = 166 + pad.bottom
+  // 더 나눌 수 없는 긴 낱말이 있으면 항목 이름 글자를 줄인다.
+  const longest = Math.max(...labelLines.flat().map((line) => line.length))
+  const axisStyle = longest * 5.8 > groupW - 4 ? { fontSize: 9 } : undefined
   const innerH = height - pad.top - pad.bottom
   const all = chart.series.flatMap((series) => series.values)
   const max = Math.max(...all)
@@ -48,7 +90,6 @@ function Chart({ chart }) {
   const ticks = []
   for (let value = 0; value <= top; value += step) ticks.push(value)
 
-  const groupW = innerW / chart.labels.length
   const barW = Math.min(30, (groupW * 0.7) / chart.series.length)
 
   return (
@@ -84,8 +125,12 @@ function Chart({ chart }) {
                   </g>
                 )
               })}
-              <text x={groupX} y={height - pad.bottom + 16} textAnchor="middle" className="axis">
-                {label}
+              <text x={groupX} y={height - pad.bottom + 16} textAnchor="middle" className="axis" style={axisStyle}>
+                {labelLines[labelIndex].map((line, lineIndex) => (
+                  <tspan key={lineIndex} x={groupX} dy={lineIndex === 0 ? 0 : 12}>
+                    {line}
+                  </tspan>
+                ))}
               </text>
             </g>
           )
@@ -109,7 +154,7 @@ export default function Visual({ question }) {
   return (
     <>
       {question.picture && <Picture picture={question.picture} />}
-      {question.chart && <Chart chart={question.chart} />}
+      {question.chart && (isChoiceTable(question.chart) ? <ChoiceTable chart={question.chart} /> : <Chart chart={question.chart} />)}
     </>
   )
 }

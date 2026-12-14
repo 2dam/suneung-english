@@ -6,6 +6,7 @@ import Passage, { CIRCLED } from './Passage'
 import { listenUrl } from '../data/site'
 import QrCode from './QrCode'
 import Visual from './Visual'
+import QuestionSheets from './QuestionSheets'
 
 /**
  * 인쇄용 문서. 화면에서는 숨겨져 있고(@media print에서만 보임), 마운트되면 인쇄 창을 연다.
@@ -46,6 +47,11 @@ export default function PrintSheet({ job, onDone }) {
   // 듣기 QR은 문서에 하나만: 이 문서의 듣기 문항 전체를 담아 첫 듣기 문항 앞에 둔다.
   const listening = questions.filter((question) => TYPES[question.type]?.section === 'listening')
   const listenNumbers = listening.map((question) => question.no ?? questions.indexOf(question) + 1)
+
+  // 문제지는 2단·쪽당 4문항 배치로 그린다. 해설이 들어가는 문서는 1단 그대로.
+  if (mode === 'questions') {
+    return createPortal(<QuestionSheets title={title} questions={questions} preview={job.onScreen} />, document.body)
+  }
 
   return createPortal(
     <div className={job.onScreen ? 'print-root on-screen' : 'print-root'}>

@@ -222,36 +222,28 @@
       ],
       "series": [
         {
-          "name": [
-            "2020",
-            "2025"
-          ],
+          "name": "2020",
           "values": [
-            [
-              22,
-              31
-            ],
-            [
-              30,
-              24
-            ],
-            [
-              19,
-              23
-            ],
-            [
-              8,
-              15
-            ],
-            [
-              21,
-              7
-            ]
+            22,
+            30,
+            19,
+            8,
+            21
+          ]
+        },
+        {
+          "name": "2025",
+          "values": [
+            31,
+            24,
+            23,
+            15,
+            7
           ]
         }
       ]
     },
-    "passage": "The graph above shows the drinks sold at the Hillside School Café in 2020 and 2025. ① Juice was the best seller in 2020, followed by soda. ② The share of water rose by nine percentage points from 2020 to 2025. ③ Milk was the only drink whose share changed by fewer than five percentage points. ④ In 2025, tea was sold more than soda. ⑤ Tea had the lowest share of all five drinks in both years.",
+    "passage": "The graph above shows the drinks sold at the Hillside School Café in 2020 and 2025. ① Juice was the best seller in 2020, followed by water. ② The share of water rose by nine percentage points from 2020 to 2025. ③ Milk was the only drink whose share changed by fewer than five percentage points. ④ In 2025, tea was sold more than soda. ⑤ Tea had the lowest share of all five drinks in both years.",
     "options": [
       "①",
       "②",
@@ -260,10 +252,10 @@
       "⑤"
     ],
     "answer": 4,
-    "translation": "위 도표는 2020년과 2025년에 Hillside 학교 카페에서 팔린 음료를 보여 준다. ① 2020년에는 주스가 가장 잘 팔렸고 탄산음료가 뒤를 이었다. ② 물의 비율은 2020년에서 2025년 사이에 9%p 올랐다. ③ 우유는 비율 변화가 5%p 미만인 유일한 음료였다. ④ 2025년에는 차가 탄산음료보다 많이 팔렸다. ⑤ 차는 두 해 모두 다섯 음료 가운데 비율이 가장 낮았다.",
+    "translation": "위 도표는 2020년과 2025년에 Hillside 학교 카페에서 팔린 음료를 보여 준다. ① 2020년에는 주스가 가장 잘 팔렸고 물이 뒤를 이었다. ② 물의 비율은 2020년에서 2025년 사이에 9%p 올랐다. ③ 우유는 비율 변화가 5%p 미만인 유일한 음료였다. ④ 2025년에는 차가 탄산음료보다 많이 팔렸다. ⑤ 차는 두 해 모두 다섯 음료 가운데 비율이 가장 낮았다.",
     "why": "2025년에는 탄산음료(7%)가 차(15%)보다 낮으므로 ⑤이 일치하지 않습니다.",
     "optionNotes": [
-      "30% 다음이 21%이므로 일치합니다.",
+      "30% 다음이 22%이므로 일치합니다.",
       "22%에서 31%로 9%p 올랐으므로 일치합니다.",
       "19%에서 23%로 4%p 변해 가장 작으므로 일치합니다.",
       "15%는 7%보다 크므로 일치합니다.",
