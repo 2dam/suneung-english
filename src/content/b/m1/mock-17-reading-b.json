@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThere was one catch, however: the message had to share the front with the picture.\n\n[글]\nWhen the first postcards appeared in the second half of the nineteenth century, they were plain pieces of stiff paper. ( ① ) People liked them because they were cheap and quick, with no envelope to seal. ( ② ) Later, printers began to decorate them with drawings and photographs of famous places. ( ③ ) The back was reserved for the address alone, as postal rules demanded. ( ④ ) So travelers squeezed their greetings into the margins or wrote right across the sky of a mountain scene. ( ⑤ ) Only in the early 1900s was the back divided in two, leaving the whole front free for the picture.",
+    "passage": "[주어진 문장]\nThere was one catch, however: the message had to share the front with the picture.\n\n[글]\nWhen the first postcards appeared in the second half of the nineteenth century, they were plain pieces of stiff paper. ( ① ) People liked them because they were cheap and quick, with no envelope to seal. ( ② ) Later, printers began to decorate them with drawings and photographs of famous places. ( ③ ) That was because the back was reserved for the address alone, as postal rules demanded. ( ④ ) So travelers squeezed their greetings into the margins or wrote right across the sky of a mountain scene. ( ⑤ ) Only in the early 1900s was the back divided in two, leaving the whole front free for the picture.",
     "options": [
       "①",
       "②",
@@ -276,18 +276,18 @@
       "④",
       "⑤"
     ],
-    "answer": 3,
-    "translation": "[주어진 문장] 그러나 한 가지 문제가 있었다. 글이 그림과 앞면을 나눠 써야 했던 것이다. [글] 19세기 후반 처음 나온 우편엽서는 뻣뻣한 종이 한 장일 뿐이었다. 봉투를 붙일 필요 없이 싸고 빨라서 사람들은 좋아했다. 나중에 인쇄업자들은 엽서를 그림과 명소 사진으로 꾸미기 시작했다. 뒷면은 우편 규칙에 따라 주소만 적게 되어 있었다. 그래서 여행자들은 가장자리에 인사말을 억지로 끼워 넣거나 산 풍경의 하늘을 가로질러 글을 썼다. 1900년대 초에야 뒷면이 둘로 나뉘어 앞면 전체를 그림에 내줄 수 있게 되었다.",
-    "why": "그림이 들어간 뒤 생긴 문제를 말하고 그 이유(뒷면은 주소용)가 이어지므로 ④이 알맞습니다.",
+    "answer": 2,
+    "translation": "[주어진 문장] 그러나 한 가지 문제가 있었다. 글이 그림과 앞면을 나눠 써야 했던 것이다. [글] 19세기 후반 처음 나온 우편엽서는 뻣뻣한 종이 한 장일 뿐이었다. 봉투를 붙일 필요 없이 싸고 빨라서 사람들은 좋아했다. 나중에 인쇄업자들은 엽서를 그림과 명소 사진으로 꾸미기 시작했다. 우편 규칙에 따라 뒷면에는 주소만 적게 되어 있었기 때문이다. 그래서 여행자들은 가장자리에 인사말을 억지로 끼워 넣거나 산 풍경의 하늘을 가로질러 글을 썼다. 1900년대 초에야 뒷면이 둘로 나뉘어 앞면 전체를 그림에 내줄 수 있게 되었다.",
+    "why": "엽서에 그림이 실린 뒤 생긴 문제를 말하고, 'That was because'가 그 까닭(뒷면은 주소 전용)을 설명하므로 ③이 알맞습니다.",
     "optionNotes": [
       "그림이 아직 없는 때라 맞지 않습니다.",
-      "싸고 빠르다는 장점을 말하는 흐름에는 어울리지 않습니다.",
-      "그림이 들어가기 전이라 이릅니다.",
-      "정답. 그림이 생긴 뒤에 문제를 말하고, 뒷면 규칙 설명으로 이어집니다.",
-      "뒷면 규칙을 말한 뒤라 설명의 순서가 어긋납니다."
+      "그림으로 꾸몄다는 말이 나오기 전이라 이릅니다.",
+      "정답. 그림으로 꾸미기 시작했다는 말 뒤에 문제를 꺼내고, 'That was because'가 까닭을 잇습니다.",
+      "까닭을 이미 말한 뒤라 However로 문제를 새로 꺼낼 수 없습니다.",
+      "여행자들이 대처한 방법까지 나온 뒤라 늦습니다."
     ],
     "trap": "'front'라는 말만 보고 마지막 문장 앞에 넣지 마세요.",
-    "tip": "'The back was reserved for the address alone'이 문제의 이유입니다."
+    "tip": "'That was because'의 That이 가리키는 말을 앞에서 찾으세요."
   },
   {
     "id": "m1b-17-39",
