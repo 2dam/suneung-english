@@ -268,7 +268,7 @@
     "no": 38,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nHowever, this does not work equally well for every kind of noise.\n\n[글]\nSome headphones can reduce the sounds around you by producing their own sound. ( ① ) A tiny microphone listens to outside noise, and the device creates a wave that cancels it out. ( ② ) A steady, low hum, such as that of an airplane engine, is easy to predict and can be greatly reduced. ( ③ ) Sudden, sharp sounds like a baby's cry change too quickly for the device to follow. ( ④ ) They therefore reach your ears much as before. ( ⑤ ) Still, many travelers find that removing the constant hum alone makes a long trip far less tiring.",
+    "passage": "[주어진 문장]\nHowever, this does not work equally well for every kind of noise.\n\n[글]\nSome headphones can reduce the sounds around you by producing their own sound. ( ① ) A tiny microphone listens to outside noise, and the device creates a wave that cancels it out. ( ② ) A steady, low hum, such as that of an airplane engine, is easy to predict and can be greatly reduced. ( ③ ) Sudden, sharp sounds like a baby's cry, on the other hand, change too quickly for the device to follow. ( ④ ) They therefore reach your ears much as before. ( ⑤ ) Still, many travelers find that removing the constant hum alone makes a long trip far less tiring.",
     "options": [
       "①",
       "②",
@@ -277,7 +277,7 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 그러나 이것이 모든 종류의 소음에 똑같이 잘 듣는 것은 아니다. [글] 어떤 헤드폰은 스스로 소리를 내어 주위 소리를 줄일 수 있다. ( ① ) 작은 마이크가 바깥 소음을 듣고, 기기가 그것을 상쇄하는 파동을 만든다. ( ② ) 비행기 엔진 소리처럼 일정하고 낮은 웅웅거림은 예측하기 쉬워 크게 줄일 수 있다. ( ③ ) 아기 울음 같은 갑작스럽고 날카로운 소리는 너무 빨리 변해 기기가 따라가지 못한다. ( ④ ) 그래서 이전과 거의 같이 귀에 닿는다. ( ⑤ ) 그래도 많은 여행자는 일정한 웅웅거림만 없애도 긴 여행이 훨씬 덜 피곤하다고 느낀다.",
+    "translation": "[주어진 문장] 그러나 이것이 모든 종류의 소음에 똑같이 잘 듣는 것은 아니다. [글] 어떤 헤드폰은 스스로 소리를 내어 주위 소리를 줄일 수 있다. ( ① ) 작은 마이크가 바깥 소음을 듣고, 기기가 그것을 상쇄하는 파동을 만든다. ( ② ) 비행기 엔진 소리처럼 일정하고 낮은 웅웅거림은 예측하기 쉬워 크게 줄일 수 있다. ( ③ ) 반면 아기 울음 같은 갑작스럽고 날카로운 소리는 너무 빨리 변해 기기가 따라가지 못한다. ( ④ ) 그래서 이전과 거의 같이 귀에 닿는다. ( ⑤ ) 그래도 많은 여행자는 일정한 웅웅거림만 없애도 긴 여행이 훨씬 덜 피곤하다고 느낀다.",
     "why": "원리를 설명한 뒤 'However ~ not equally well'로 소음 종류의 차이를 열고, 낮은 소음과 날카로운 소음이 이어지므로 ②입니다.",
     "optionNotes": [
       "'this'가 가리킬 원리가 아직 없습니다.",
@@ -286,7 +286,7 @@
       "날카로운 소리의 설명 도중이라 어색합니다.",
       "결론 앞에서는 늦습니다."
     ],
-    "trap": "③도 가능해 보이지만, 낮은 소음의 예가 '모든 소음에 똑같지는 않다'는 말 뒤에 와야 대비가 됩니다.",
+    "trap": "③도 그럴듯해 보이지만, 'on the other hand'는 낮은 소음의 예와 바로 맞서야 하므로 그 사이에 'However' 문장이 끼면 어색합니다.",
     "tip": "'not equally well' 뒤에는 잘되는 예와 안되는 예가 이어집니다."
   },
   {

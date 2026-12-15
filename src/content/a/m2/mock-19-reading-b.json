@@ -297,7 +297,7 @@
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nThe trouble was that each of them assumed someone else had already done it.\n\n[글]\nFour classmates were responsible for feeding the class fish over the long weekend. ( ① ) They had cheerfully agreed that \"one of us\" would stop by the school on Saturday. ( ② ) Mina thought that Joon lived nearest and would surely go. ( ③ ) Joon supposed that Mina, who loved the fish, could not stay away. ( ④ ) On Monday morning the fish were very hungry but, luckily, still lively. ( ⑤ ) Since then the class has written one name beside each date on the calendar.",
+    "passage": "[주어진 문장]\nHowever, nobody had said which of them that \"one\" would be.\n\n[글]\nFour classmates were responsible for feeding the class fish over the long weekend. ( ① ) They had cheerfully agreed that \"one of us\" would stop by the school on Saturday. ( ② ) Mina thought that Joon lived nearest and would surely go. ( ③ ) Joon supposed that Mina, who loved the fish, could not stay away. ( ④ ) On Monday morning the fish were very hungry but, luckily, still lively. ( ⑤ ) Since then the class has written one name beside each date on the calendar.",
     "options": [
       "①",
       "②",
@@ -306,17 +306,17 @@
       "⑤"
     ],
     "answer": 1,
-    "translation": "[주어진 문장] 문제는 저마다 누군가가 이미 했으리라 여겼다는 것이었다. [글] 네 명의 반 친구가 긴 주말 동안 학급 물고기 먹이 주기를 맡았다. ( ① ) 그들은 \"우리 중 한 명\"이 토요일에 학교에 들르기로 했었다. ( ② ) 미나는 준이 가장 가까이 살아 틀림없이 가리라 생각했다. ( ③ ) 준은 물고기를 아끼는 미나가 안 갈 리 없다고 짐작했다. ( ④ ) 월요일 아침 물고기는 몹시 배고팠지만 다행히 여전히 활발했다. ( ⑤ ) 그 뒤로 학급은 달력의 날짜마다 이름 하나를 적는다.",
-    "why": "'one of us'라는 약속 뒤에 문제를 제시하고, 미나와 준의 예가 이어지므로 ②입니다.",
+    "translation": "[주어진 문장] 그러나 그 '한 명'이 누구인지는 아무도 말하지 않았다. [글] 네 명의 반 친구가 긴 주말 동안 학급 물고기 먹이 주기를 맡았다. ( ① ) 그들은 \"우리 중 한 명\"이 토요일에 학교에 들르기로 했었다. ( ② ) 미나는 준이 가장 가까이 살아 틀림없이 가리라 생각했다. ( ③ ) 준은 물고기를 아끼는 미나가 안 갈 리 없다고 짐작했다. ( ④ ) 월요일 아침 물고기는 몹시 배고팠지만 다행히 여전히 활발했다. ( ⑤ ) 그 뒤로 학급은 달력의 날짜마다 이름 하나를 적는다.",
+    "why": "'that \"one\"'은 앞의 약속 속 'one of us'를 받으므로 ②입니다.",
     "optionNotes": [
-      "'it'(들르기)이 아직 나오지 않았습니다.",
-      "정답. 약속 뒤 문제 제시, 이어 각자의 생각이 예로 옵니다.",
-      "미나의 생각만 나온 뒤라 일반화가 늦습니다.",
-      "두 예가 끝난 뒤에는 어색합니다.",
-      "해결 방법 앞에는 맞지 않습니다."
+      "'that \"one\"'이 가리킬 말이 없습니다.",
+      "정답. 'one of us'를 바로 받고, 미나와 준의 짐작이 이어집니다.",
+      "'one of us'에서 멀어지고 미나의 짐작이 먼저 나옵니다.",
+      "두 사람의 짐작 뒤에는 늦습니다.",
+      "월요일의 결과 뒤에는 맞지 않습니다."
     ],
-    "trap": "④는 요약 위치로 보이지만 'The trouble was'는 예시 앞에서 문제를 여는 말입니다.",
-    "tip": "'it'이 가리키는 행동이 바로 앞에 있어야 합니다."
+    "trap": "④는 정리하는 자리처럼 보이지만 'that \"one\"'은 'one of us' 바로 뒤에 와야 합니다.",
+    "tip": "따옴표 속 말을 다시 받는 표현을 찾으세요."
   },
   {
     "id": "m2-19-40",
