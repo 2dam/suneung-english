@@ -297,7 +297,7 @@
     "no": 39,
     "type": "insert",
     "stem": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳을 고르시오.",
-    "passage": "[주어진 문장]\nAt first, I thought he was only being slow.\n\n[글]\nMy grandfather takes a very long time to cross the street. ( ① ) He stops at the curb and looks left, right, and left again. ( ② ) He waits even when the cars are still far away. ( ③ ) One day I asked him why he was so careful. ( ④ ) He said that a driver had once stopped only a hand's length from him. ( ⑤ ) Since then, I have looked twice as well.",
+    "passage": "[주어진 문장]\nAt first, I thought he was only being slow.\n\n[글]\nMy grandfather takes a very long time to cross the street. ( ① ) Watching him closely, however, I noticed that he stops at the curb and looks left, right, and left again. ( ② ) He waits even when the cars are still far away. ( ③ ) One day I asked him why he was so careful. ( ④ ) He said that a driver had once stopped only a hand's length from him. ( ⑤ ) Since then, I have looked twice as well.",
     "options": [
       "①",
       "②",
@@ -306,17 +306,17 @@
       "⑤"
     ],
     "answer": 0,
-    "translation": "[주어진 문장] 처음에 나는 할아버지가 그저 느리신 줄 알았다. [글] 할아버지는 길을 건너는 데 아주 오래 걸린다. ( ① ) 연석에 서서 왼쪽, 오른쪽, 다시 왼쪽을 본다. ( ② ) 차가 아직 멀리 있어도 기다린다. ( ③ ) 어느 날 왜 그렇게 조심하느냐고 물었다. ( ④ ) 한 운전자가 손 한 뼘 앞에서 겨우 멈춘 적이 있다고 하셨다. ( ⑤ ) 그 뒤 나도 두 번 살핀다.",
-    "why": "첫 문장의 느림을 보고 처음 생각을 말하는 자리이므로 ①입니다.",
+    "translation": "[주어진 문장] 처음에 나는 할아버지가 그저 느리신 줄 알았다. [글] 할아버지는 길을 건너는 데 아주 오래 걸린다. ( ① ) 하지만 자세히 지켜보니, 연석에 서서 왼쪽, 오른쪽, 다시 왼쪽을 살피신다. ( ② ) 차가 아직 멀리 있어도 기다린다. ( ③ ) 어느 날 왜 그렇게 조심하느냐고 물었다. ( ④ ) 한 운전자가 손 한 뼘 앞에서 겨우 멈춘 적이 있다고 하셨다. ( ⑤ ) 그 뒤 나도 두 번 살핀다.",
+    "why": "주어진 문장의 '처음에는 느리신 줄 알았다'가 ① 뒤의 '하지만 자세히 지켜보니'와 대비되므로 ①입니다.",
     "optionNotes": [
-      "정답. 관찰 → 처음 생각 → 구체적 모습입니다.",
-      "구체 모습 뒤라 흐름이 어색합니다.",
-      "조심의 설명 중이라 늦습니다.",
+      "정답. 처음 생각 → 자세히 본 뒤 달라진 생각의 순서입니다.",
+      "이미 자세히 지켜본 뒤라 늦습니다.",
+      "이미 조심하는 모습을 안 뒤라 '처음에는'과 맞지 않습니다.",
       "이유를 묻고 난 뒤라 맞지 않습니다.",
       "교훈을 얻은 뒤라 맞지 않습니다."
     ],
-    "trap": "③은 '묻기 전의 생각'처럼 보이지만 흐름이 끊깁니다.",
-    "tip": "'At first'는 관찰 직후의 생각입니다."
+    "trap": "③은 '묻기 전의 생각'처럼 보이지만, 앞에서 이미 조심하는 모습을 알아챘습니다.",
+    "tip": "'At first'와 'however'가 짝을 이루는지 보세요."
   },
   {
     "id": "m1-10-40",
